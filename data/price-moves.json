@@ -1,5 +1,71 @@
 [
   {
+    "id": "1b10f95f4ce49238",
+    "modelId": "nvidia/nemotron-3.5-super-vl",
+    "name": "NVIDIA: Nemotron 3.5 Super VL",
+    "lab": "nvidia",
+    "at": "2026-11-28T23:44:45.720Z",
+    "field": "completion",
+    "from": 0.47,
+    "to": 0.45,
+    "change": -4.3
+  },
+  {
+    "id": "f95766b81f971732",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-11-28T23:44:45.720Z",
+    "field": "prompt",
+    "from": 0.07,
+    "to": 0.05,
+    "change": -28.6
+  },
+  {
+    "id": "102d003b2422ca60",
+    "modelId": "deepseek/deepseek-v4-flash-0731",
+    "name": "DeepSeek: DeepSeek V4 Flash 0731",
+    "lab": "deepseek",
+    "at": "2026-11-28T23:44:45.720Z",
+    "field": "prompt",
+    "from": 0.0443,
+    "to": 0.0456,
+    "change": 2.9
+  },
+  {
+    "id": "a8dba25d3adca06e",
+    "modelId": "deepseek/deepseek-v4-flash-0731",
+    "name": "DeepSeek: DeepSeek V4 Flash 0731",
+    "lab": "deepseek",
+    "at": "2026-11-28T23:44:45.720Z",
+    "field": "completion",
+    "from": 0.3,
+    "to": 0.27,
+    "change": -10
+  },
+  {
+    "id": "a3f968dd1b36c206",
+    "modelId": "google/gemma-3-4b-it",
+    "name": "Google: Gemma 3 4B",
+    "lab": "google-deepmind",
+    "at": "2026-11-28T23:44:45.720Z",
+    "field": "prompt",
+    "from": 0.05,
+    "to": 0.04,
+    "change": -20
+  },
+  {
+    "id": "94ac29ed51aeb86e",
+    "modelId": "google/gemma-3-4b-it",
+    "name": "Google: Gemma 3 4B",
+    "lab": "google-deepmind",
+    "at": "2026-11-28T23:44:45.720Z",
+    "field": "completion",
+    "from": 0.1,
+    "to": 0.05,
+    "change": -50
+  },
+  {
     "id": "46bfc356028174cd",
     "modelId": "thinkingmachines/inkling-2-small",
     "name": "Thinking Machines: Inkling 2 Small",
