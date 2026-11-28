@@ -1,5 +1,69 @@
 [
   {
+    "id": "46bfc356028174cd",
+    "modelId": "thinkingmachines/inkling-2-small",
+    "name": "Thinking Machines: Inkling 2 Small",
+    "at": "2026-11-28T17:38:52.069Z",
+    "field": "prompt",
+    "from": 0.3,
+    "to": 0.15,
+    "change": -50
+  },
+  {
+    "id": "9475708205dba358",
+    "modelId": "thinkingmachines/inkling-2-small",
+    "name": "Thinking Machines: Inkling 2 Small",
+    "at": "2026-11-28T17:38:52.069Z",
+    "field": "completion",
+    "from": 1,
+    "to": 0.5,
+    "change": -50
+  },
+  {
+    "id": "57a788be34628388",
+    "modelId": "deepseek/deepseek-v4.1-flash",
+    "name": "DeepSeek: DeepSeek V4.1 Flash",
+    "lab": "deepseek",
+    "at": "2026-11-28T17:38:52.069Z",
+    "field": "prompt",
+    "from": 0.0498,
+    "to": 0.051,
+    "change": 2.4
+  },
+  {
+    "id": "fb02eaf314546d0a",
+    "modelId": "deepseek/deepseek-v4.1-flash",
+    "name": "DeepSeek: DeepSeek V4.1 Flash",
+    "lab": "deepseek",
+    "at": "2026-11-28T17:38:52.069Z",
+    "field": "completion",
+    "from": 0.1992,
+    "to": 0.567,
+    "change": 184.6
+  },
+  {
+    "id": "7d4ea35209d9c02b",
+    "modelId": "qwen/qwen3.5-9b",
+    "name": "Qwen: Qwen3.5-9B",
+    "lab": "qwen",
+    "at": "2026-11-28T17:38:52.069Z",
+    "field": "prompt",
+    "from": 0.1,
+    "to": 0.085,
+    "change": -15
+  },
+  {
+    "id": "f6fa729ec3c82b3f",
+    "modelId": "qwen/qwen3.5-9b",
+    "name": "Qwen: Qwen3.5-9B",
+    "lab": "qwen",
+    "at": "2026-11-28T17:38:52.069Z",
+    "field": "completion",
+    "from": 0.25,
+    "to": 0.125,
+    "change": -50
+  },
+  {
     "id": "f42256259617d86f",
     "modelId": "thinkingmachines/inkling-2-mini",
     "name": "Thinking Machines: Inkling 2 Mini",
