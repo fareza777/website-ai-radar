@@ -1,5 +1,35 @@
 [
   {
+    "id": "868fd5bd70d4e0b5",
+    "lab": "qwen",
+    "title": "Qwen Code v0.29.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-29T17:43:37.000Z",
+    "firstSeenAt": "2026-11-29T17:57:52.683Z",
+    "updatedAt": "2026-11-29T17:43:37.000Z",
+    "excerpt": "What's Changed docs(design): mark verify-pr adversarial & guard gates merged ( #18549 ) and align zh-CN wording by @wenshao in #18591 feat(web-shell): clear final 16 managed-host daemon imports and add CI zero-daemon bundle guard (slice 6c) by @wenshao in #18582 feat(managed-agent): Reserve a Harness claim until its writer acquires by @doudouOUC in #18589 ci(managed-agent): Require the Session resource GC MQ test by…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.29.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "55e6d04e8995",
+    "meta": {
+      "version": "v0.29.1",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "07e6bf5b29386884",
     "lab": "qwen",
     "title": "Qwen Code desktop v0.29.0",
@@ -1850,7 +1880,7 @@
     "importance": 45,
     "contentHash": "561f1736274c",
     "meta": {
-      "stars": 345,
+      "stars": 346,
       "repo": "QwenLM/BlenderWorld",
       "language": "Python"
     }
@@ -1969,7 +1999,7 @@
     "contentHash": "ba989c597179",
     "meta": {
       "likes": 1169,
-      "downloads": 29359,
+      "downloads": 29632,
       "repo": "Qwen/Qwen-Image-2.1-Turbo",
       "pipeline": "text-to-image",
       "license": "other"
@@ -2117,7 +2147,7 @@
     "contentHash": "d108635bb7df",
     "meta": {
       "likes": 76,
-      "downloads": 6207,
+      "downloads": 6091,
       "repo": "Qwen/Qwen-Image-2.1-PE-I2I",
       "license": "other"
     }
@@ -2147,7 +2177,7 @@
     "contentHash": "2deb903ef0b2",
     "meta": {
       "likes": 79,
-      "downloads": 4638,
+      "downloads": 4696,
       "repo": "Qwen/Qwen-Image-2.1-PE-T2I",
       "pipeline": "text-to-image",
       "license": "other"
@@ -2233,8 +2263,8 @@
     "importance": 80,
     "contentHash": "8adc2e24a56d",
     "meta": {
-      "likes": 3770,
-      "downloads": 291309,
+      "likes": 3778,
+      "downloads": 291657,
       "repo": "Qwen/Qwen-Image-2.1",
       "pipeline": "text-to-image",
       "license": "other"

@@ -6,7 +6,7 @@
     "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-27T00:00:00.000Z",
-    "upvotes": 137,
+    "upvotes": 140,
     "org": "memtensor",
     "firstSeenAt": "2026-11-27T12:42:03.098Z"
   },
@@ -17,7 +17,7 @@
     "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-27T00:00:00.000Z",
-    "upvotes": 115,
+    "upvotes": 116,
     "org": "touchstone-ai",
     "githubRepo": "https://github.com/OS-Copilot/OS-Omni",
     "firstSeenAt": "2026-11-27T12:42:03.098Z"
@@ -29,7 +29,7 @@
     "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-27T00:00:00.000Z",
-    "upvotes": 65,
+    "upvotes": 67,
     "org": "carnegiemellonu",
     "firstSeenAt": "2026-11-27T23:32:09.192Z"
   },
@@ -89,7 +89,7 @@
     "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-26T00:00:00.000Z",
-    "upvotes": 78,
+    "upvotes": 80,
     "org": "bytedance-seed",
     "lab": "bytedance",
     "githubRepo": "https://github.com/hustvl/MoLT",
@@ -126,7 +126,7 @@
     "summary": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-26T00:00:00.000Z",
-    "upvotes": 47,
+    "upvotes": 49,
     "org": "cmu-scs",
     "githubRepo": "https://github.com/HorizonWind2004/i2v-transfer",
     "firstSeenAt": "2026-11-26T17:02:34.281Z"
@@ -248,7 +248,7 @@
     "summary": "We propose loom attention, which allows a Transformer to dynamically rewire its circuits at every token by interweaving a head's vertical attention over the outputs of earlier heads (to obtain its query, key and value) with its horizontal attention over tokens. We instantiate vertical attention efficiently with normalized and gated linear attention over a per-token matrix memory, which stores the compressed head…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-11-25T00:00:00.000Z",
-    "upvotes": 96,
+    "upvotes": 97,
     "org": null,
     "githubRepo": "https://github.com/Caiyun-AI/LoomFormer",
     "firstSeenAt": "2026-11-25T19:24:45.184Z"
@@ -320,7 +320,7 @@
     "summary": "Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive diffusion methods generate motion incrementally, but bounded attention caches limit access to distant history, while repeated denoising introduces substantial inference overhead. We present…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-11-24T00:00:00.000Z",
-    "upvotes": 229,
+    "upvotes": 230,
     "org": "pekinguniversity",
     "githubRepo": "https://github.com/AIGeeksGroup/MotionMamba2.0",
     "firstSeenAt": "2026-11-24T13:55:03.267Z"
@@ -344,9 +344,21 @@
     "summary": "Frontier multimodal models exhibit extraordinary generalization in generating robot actions from observations and instructions, enabling a new paradigm in which they serve directly as policies within closed-loop robotic harnesses. However, the design principles of such harnesses, and the capabilities underlying their strong performance, remain unclear. We present Embo-Harness, a framework for systematically studying…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-11-24T00:00:00.000Z",
-    "upvotes": 107,
+    "upvotes": 108,
     "org": "mmlab-ntu",
     "githubRepo": "https://github.com/DravenALG/Embo-Harness",
+    "firstSeenAt": "2026-11-24T13:55:03.267Z"
+  },
+  {
+    "id": "2611.12164",
+    "title": "Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood",
+    "url": "https://huggingface.co/papers/2611.12164",
+    "summary": "Code localizers are usually trained to predict the files a reference patch edits, but the code a fixer needs to read is not the same as the code it changes. We propose Fixer-Guided Localization (FGL): the localizer proposes several localizations, a frozen fixer scores each by how likely it makes a verified patch, and the localizer is trained on these scores with weighted supervised fine-tuning, without running tests…",
+    "publishedAt": "2026-11-09T00:00:00.000Z",
+    "submittedAt": "2026-11-24T00:00:00.000Z",
+    "upvotes": 63,
+    "org": "misraj",
+    "githubRepo": "https://github.com/misraj-ai/locfix",
     "firstSeenAt": "2026-11-24T13:55:03.267Z"
   },
   {
@@ -359,18 +371,6 @@
     "upvotes": 62,
     "org": "pekinguniversity",
     "githubRepo": "https://github.com/OpenDCAI/GameFactory-3A",
-    "firstSeenAt": "2026-11-24T13:55:03.267Z"
-  },
-  {
-    "id": "2611.12164",
-    "title": "Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood",
-    "url": "https://huggingface.co/papers/2611.12164",
-    "summary": "Code localizers are usually trained to predict the files a reference patch edits, but the code a fixer needs to read is not the same as the code it changes. We propose Fixer-Guided Localization (FGL): the localizer proposes several localizations, a frozen fixer scores each by how likely it makes a verified patch, and the localizer is trained on these scores with weighted supervised fine-tuning, without running tests…",
-    "publishedAt": "2026-11-09T00:00:00.000Z",
-    "submittedAt": "2026-11-24T00:00:00.000Z",
-    "upvotes": 62,
-    "org": "misraj",
-    "githubRepo": "https://github.com/misraj-ai/locfix",
     "firstSeenAt": "2026-11-24T13:55:03.267Z"
   },
   {
@@ -392,7 +392,7 @@
     "summary": "We present WeMM-Ecom, a family of multimodal large language models that deliver frontier e-commerce capabilities while achieving state-of-the-art general-purpose performance at their respective scales. The family spans five sizes, from a 0.8B dense model to a 35B mixture-of-experts model with 3B active parameters. Our training pipeline begins with two-stage continued pre-training that progressively raises the…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-11-24T00:00:00.000Z",
-    "upvotes": 55,
+    "upvotes": 56,
     "org": "tencent",
     "lab": "tencent",
     "githubRepo": "https://github.com/Tencent/WeMM-Ecom",
@@ -440,7 +440,7 @@
     "summary": "Depth-recurrent (Looped) models raise effective depth by applying a shared stack of blocks several times. Scaling them usually requires pipeline parallelism, but commonly used interleaved 1F1B is drawn for an acyclic stage graph in which each micro-batch enters each stage once. Once that stack is split across stages, the same stage is visited several times on one micro-batch and later stages feed earlier ones…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-11-24T00:00:00.000Z",
-    "upvotes": 11,
+    "upvotes": 12,
     "org": "tencent",
     "lab": "tencent",
     "firstSeenAt": "2026-11-24T13:55:03.267Z"
@@ -452,7 +452,7 @@
     "summary": "Manifold-constrained Hyper-Connections (mHC) extends residual connections to multiple streams and stabilizes residual propagation by constraining stream-mixing residual matrices to the Birkhoff polytope, the set of doubly stochastic matrices. In this work, we investigate how to effectively mix residual streams within the Birkhoff polytope. We reveal a mixing trade-off: when under-mixed residual matrices stay close…",
     "publishedAt": "2026-11-20T00:00:00.000Z",
     "submittedAt": "2026-11-23T00:00:00.000Z",
-    "upvotes": 94,
+    "upvotes": 96,
     "org": "xingchen-agi",
     "githubRepo": "https://github.com/Newiz430/cmHC",
     "firstSeenAt": "2026-11-23T13:06:33.508Z"
@@ -476,7 +476,7 @@
     "summary": "We introduce Clover-35B-A3B-Preview (Clover), a mixture-of-experts diffusion language model with 35 billion total parameters and 3 billion activated parameters, supporting thinking-mode generation. Clover adapts Gated Delta Networks to block diffusion by combining recurrent memory of previously generated context with bidirectional softmax attention inside the current block. Historical memory readout competes with…",
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "submittedAt": "2026-11-23T00:00:00.000Z",
-    "upvotes": 45,
+    "upvotes": 46,
     "org": "diffuspace",
     "githubRepo": "https://github.com/DiffuSpace/Clover-35B-A3B-Preview",
     "firstSeenAt": "2026-11-24T13:55:03.267Z"
