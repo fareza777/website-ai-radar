@@ -1,5 +1,71 @@
 [
   {
+    "id": "caab691a7a62f147",
+    "modelId": "z-ai/glm-5.2",
+    "name": "Z.ai: GLM 5.2",
+    "lab": "zai",
+    "at": "2026-11-29T07:39:54.811Z",
+    "field": "prompt",
+    "from": 0.62,
+    "to": 0.007,
+    "change": -98.9
+  },
+  {
+    "id": "b4f26f0daec4482d",
+    "modelId": "z-ai/glm-5.2",
+    "name": "Z.ai: GLM 5.2",
+    "lab": "zai",
+    "at": "2026-11-29T07:39:54.811Z",
+    "field": "completion",
+    "from": 2.42,
+    "to": 6.8,
+    "change": 181
+  },
+  {
+    "id": "c6fd893e1fe6741d",
+    "modelId": "deepseek/deepseek-v4-pro",
+    "name": "DeepSeek: DeepSeek V4 Pro 0423",
+    "lab": "deepseek",
+    "at": "2026-11-29T07:39:54.811Z",
+    "field": "prompt",
+    "from": 1.28,
+    "to": 0.89,
+    "change": -30.5
+  },
+  {
+    "id": "073dbce64d47a0ff",
+    "modelId": "deepseek/deepseek-v4-pro",
+    "name": "DeepSeek: DeepSeek V4 Pro 0423",
+    "lab": "deepseek",
+    "at": "2026-11-29T07:39:54.811Z",
+    "field": "completion",
+    "from": 2.56,
+    "to": 1.5069,
+    "change": -41.1
+  },
+  {
+    "id": "a0d5ded9e9cb325b",
+    "modelId": "deepseek/deepseek-r1-0528",
+    "name": "DeepSeek: R1 0528",
+    "lab": "deepseek",
+    "at": "2026-11-29T07:39:54.811Z",
+    "field": "prompt",
+    "from": 0.571,
+    "to": 0.5,
+    "change": -12.4
+  },
+  {
+    "id": "ced37f6873f9993e",
+    "modelId": "deepseek/deepseek-r1-0528",
+    "name": "DeepSeek: R1 0528",
+    "lab": "deepseek",
+    "at": "2026-11-29T07:39:54.811Z",
+    "field": "completion",
+    "from": 2.286,
+    "to": 2.18,
+    "change": -4.6
+  },
+  {
     "id": "1b10f95f4ce49238",
     "modelId": "nvidia/nemotron-3.5-super-vl",
     "name": "NVIDIA: Nemotron 3.5 Super VL",
