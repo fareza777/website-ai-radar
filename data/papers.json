@@ -1,13 +1,110 @@
 [
   {
+    "id": "2611.35081",
+    "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "url": "https://huggingface.co/papers/2611.35081",
+    "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving…",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 100,
+    "org": "horizonrobotics",
+    "githubRepo": "https://github.com/GarlicBa/EponaX",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
+    "id": "2611.24578",
+    "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "url": "https://huggingface.co/papers/2611.24578",
+    "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new…",
+    "publishedAt": "2026-11-18T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 81,
+    "org": "cuhksz",
+    "githubRepo": "https://github.com/beita6969/BaseRSI",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
+    "id": "2611.36088",
+    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+    "url": "https://huggingface.co/papers/2611.36088",
+    "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and…",
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 56,
+    "org": "nju-link",
+    "githubRepo": "https://github.com/NJU-LINK/LongWM-Bench",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
+    "id": "2611.32172",
+    "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+    "url": "https://huggingface.co/papers/2611.32172",
+    "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light…",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 49,
+    "org": "mediatech-tech",
+    "githubRepo": "https://github.com/MediaStorm-Tech/MediaStormBench",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
+    "id": "2611.37375",
+    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "url": "https://huggingface.co/papers/2611.37375",
+    "summary": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary…",
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 43,
+    "org": "cuhkdbgroup",
+    "githubRepo": "https://github.com/LightDecision/lightdecision-1",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
+    "id": "2611.37561",
+    "title": "DMTP: A Better First Token for Block Drafting via MTP",
+    "url": "https://huggingface.co/papers/2611.37561",
+    "summary": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modules trained alongside the target model offer strong…",
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 8,
+    "org": "qwen",
+    "lab": "qwen",
+    "githubRepo": "https://github.com/Sylvan820/sglang-dmtp",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
+    "id": "2611.35735",
+    "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
+    "url": "https://huggingface.co/papers/2611.35735",
+    "summary": "Video relighting enables creators to reshape the mood and visual emphasis of captured footage. However, existing methods lack real-time visual feedback, limit editing flexibility, and struggle with precise spatiotemporal control, while scarce real-world pairs hinder realistic generation. To address these challenges, we present FiatLux, an interactive video relighting system built around Lightgram---a pixel-aligned…",
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 6,
+    "org": "tencent",
+    "lab": "tencent",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
+    "id": "2611.32445",
+    "title": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
+    "url": "https://huggingface.co/papers/2611.32445",
+    "summary": "Video world models synthesize photorealistic observations in response to user actions but struggle to remain consistent over long interactions. Coding agents and text-to-3D models instead generate explicit 3D worlds whose geometry and state persist by construction, but whose appearance falls far short of photorealism. Recent methods combine the strengths of both by rendering such worlds into coarse proxies that…",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 4,
+    "org": "nvidia",
+    "lab": "nvidia",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
     "id": "2611.34051",
     "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
     "url": "https://huggingface.co/papers/2611.34051",
     "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-27T00:00:00.000Z",
-    "upvotes": 140,
-    "org": "memtensor",
+    "upvotes": 144,
+    "org": null,
     "firstSeenAt": "2026-11-27T12:42:03.098Z"
   },
   {
@@ -17,7 +114,7 @@
     "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-27T00:00:00.000Z",
-    "upvotes": 116,
+    "upvotes": 122,
     "org": "touchstone-ai",
     "githubRepo": "https://github.com/OS-Copilot/OS-Omni",
     "firstSeenAt": "2026-11-27T12:42:03.098Z"
@@ -29,7 +126,7 @@
     "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-27T00:00:00.000Z",
-    "upvotes": 71,
+    "upvotes": 73,
     "org": "carnegiemellonu",
     "firstSeenAt": "2026-11-27T23:32:09.192Z"
   },
@@ -89,7 +186,7 @@
     "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-26T00:00:00.000Z",
-    "upvotes": 83,
+    "upvotes": 86,
     "org": "bytedance-seed",
     "lab": "bytedance",
     "githubRepo": "https://github.com/hustvl/MoLT",
@@ -102,7 +199,7 @@
     "summary": "Diffusion Transformers (DiTs) scale model capacity by increasing both parameter count and computation. Mixture-of-Experts (MoE) variants expand parameter capacity while keeping per-token computation roughly fixed, but still require substantial parameter storage. In this paper, we propose Dynamic Looped MoE DiT (DyLoMo-DiT), which reuses parameters rather than adding them: a weight-shared loop repeatedly applies the…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-11-26T00:00:00.000Z",
-    "upvotes": 76,
+    "upvotes": 77,
     "org": null,
     "githubRepo": "https://github.com/OneBoxCream/DyLoMo-DiT",
     "firstSeenAt": "2026-11-26T17:02:34.281Z"
@@ -156,6 +253,19 @@
     "firstSeenAt": "2026-11-26T17:02:34.281Z"
   },
   {
+    "id": "2611.34147",
+    "title": "Letting Models Manage Their Own Context: Where We Stand",
+    "url": "https://huggingface.co/papers/2611.34147",
+    "summary": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context management, in which the model itself decides when and what to compact through a context API. We gave models control over their own context in \\nooa, NVIDIA's open source agent harness, and compared the two strategies on…",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "submittedAt": "2026-11-26T00:00:00.000Z",
+    "upvotes": 18,
+    "org": "nvidia",
+    "lab": "nvidia",
+    "githubRepo": "https://github.com/nvidia-nemo/labs-OO-Agents",
+    "firstSeenAt": "2026-11-26T17:02:34.281Z"
+  },
+  {
     "id": "2611.34347",
     "title": "AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos",
     "url": "https://huggingface.co/papers/2611.34347",
@@ -166,19 +276,6 @@
     "org": "tencent",
     "lab": "tencent",
     "githubRepo": "https://github.com/AIRIS-bench/AIRIS",
-    "firstSeenAt": "2026-11-26T17:02:34.281Z"
-  },
-  {
-    "id": "2611.34147",
-    "title": "Letting Models Manage Their Own Context: Where We Stand",
-    "url": "https://huggingface.co/papers/2611.34147",
-    "summary": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context management, in which the model itself decides when and what to compact through a context API. We gave models control over their own context in \\nooa, NVIDIA's open source agent harness, and compared the two strategies on…",
-    "publishedAt": "2026-11-25T00:00:00.000Z",
-    "submittedAt": "2026-11-26T00:00:00.000Z",
-    "upvotes": 17,
-    "org": "nvidia",
-    "lab": "nvidia",
-    "githubRepo": "https://github.com/nvidia-nemo/labs-OO-Agents",
     "firstSeenAt": "2026-11-26T17:02:34.281Z"
   },
   {
@@ -230,6 +327,18 @@
     "firstSeenAt": "2026-11-25T19:24:45.184Z"
   },
   {
+    "id": "2611.30634",
+    "title": "Rewirable Circuits in Transformers with Loom Attention",
+    "url": "https://huggingface.co/papers/2611.30634",
+    "summary": "We propose loom attention, which allows a Transformer to dynamically rewire its circuits at every token by interweaving a head's vertical attention over the outputs of earlier heads (to obtain its query, key and value) with its horizontal attention over tokens. We instantiate vertical attention efficiently with normalized and gated linear attention over a per-token matrix memory, which stores the compressed head…",
+    "publishedAt": "2026-11-23T00:00:00.000Z",
+    "submittedAt": "2026-11-25T00:00:00.000Z",
+    "upvotes": 99,
+    "org": null,
+    "githubRepo": "https://github.com/Caiyun-AI/LoomFormer",
+    "firstSeenAt": "2026-11-25T19:24:45.184Z"
+  },
+  {
     "id": "2611.32884",
     "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
     "url": "https://huggingface.co/papers/2611.32884",
@@ -242,25 +351,13 @@
     "firstSeenAt": "2026-11-25T19:24:45.184Z"
   },
   {
-    "id": "2611.30634",
-    "title": "Rewirable Circuits in Transformers with Loom Attention",
-    "url": "https://huggingface.co/papers/2611.30634",
-    "summary": "We propose loom attention, which allows a Transformer to dynamically rewire its circuits at every token by interweaving a head's vertical attention over the outputs of earlier heads (to obtain its query, key and value) with its horizontal attention over tokens. We instantiate vertical attention efficiently with normalized and gated linear attention over a per-token matrix memory, which stores the compressed head…",
-    "publishedAt": "2026-11-23T00:00:00.000Z",
-    "submittedAt": "2026-11-25T00:00:00.000Z",
-    "upvotes": 98,
-    "org": null,
-    "githubRepo": "https://github.com/Caiyun-AI/LoomFormer",
-    "firstSeenAt": "2026-11-25T19:24:45.184Z"
-  },
-  {
     "id": "2611.31205",
     "title": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
     "url": "https://huggingface.co/papers/2611.31205",
     "summary": "Coding agents can construct and revise robot behavior during execution, but using one agent for the whole robot can delay otherwise independent work. We introduce Asynchronous Coding Agents as Policy (ACAP), an asynchronous framework that organizes one robot as a team of persistent agents. Each member reasons and acts for a configurable control group, such as an arm with its gripper or the torso and chassis…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-11-25T00:00:00.000Z",
-    "upvotes": 68,
+    "upvotes": 69,
     "org": "mmlab-ntu",
     "firstSeenAt": "2026-11-25T08:47:27.753Z"
   },
@@ -295,7 +392,7 @@
     "summary": "Spatial intelligence, the ability to reason about 3D space from visual observations, becomes essential as multimodal large language models (MLLMs) move into the physical world. Beyond perceiving each view, it rests on two cornerstones of human cognition: fusing multiple views into one coherent 3D scene and mentally transforming that scene to new viewpoints as reasoning unfolds. Yet our spatial probes reveal that…",
     "publishedAt": "2026-11-21T00:00:00.000Z",
     "submittedAt": "2026-11-25T00:00:00.000Z",
-    "upvotes": 42,
+    "upvotes": 43,
     "org": "nanyangtechnologicaluniversity",
     "githubRepo": "https://github.com/KANABOON1/S-Mind",
     "firstSeenAt": "2026-11-25T19:24:45.184Z"
@@ -320,7 +417,7 @@
     "summary": "Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive diffusion methods generate motion incrementally, but bounded attention caches limit access to distant history, while repeated denoising introduces substantial inference overhead. We present…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-11-24T00:00:00.000Z",
-    "upvotes": 231,
+    "upvotes": 232,
     "org": "pekinguniversity",
     "githubRepo": "https://github.com/AIGeeksGroup/MotionMamba2.0",
     "firstSeenAt": "2026-11-24T13:55:03.267Z"
@@ -356,7 +453,7 @@
     "summary": "Code localizers are usually trained to predict the files a reference patch edits, but the code a fixer needs to read is not the same as the code it changes. We propose Fixer-Guided Localization (FGL): the localizer proposes several localizations, a frozen fixer scores each by how likely it makes a verified patch, and the localizer is trained on these scores with weighted supervised fine-tuning, without running tests…",
     "publishedAt": "2026-11-09T00:00:00.000Z",
     "submittedAt": "2026-11-24T00:00:00.000Z",
-    "upvotes": 63,
+    "upvotes": 64,
     "org": "misraj",
     "githubRepo": "https://github.com/misraj-ai/locfix",
     "firstSeenAt": "2026-11-24T13:55:03.267Z"
@@ -428,7 +525,7 @@
     "summary": "Generative Pre-Training (GPT) represents a profound milestone in natural language processing, serving as the foundation for most of today's state-of-the-art large language models. By casting diverse understanding and generation problems into a shared token representation, GPT enables a single architecture and unified optimization loop to master heterogeneous tasks across massive corpora, giving rise to powerful…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-11-24T00:00:00.000Z",
-    "upvotes": 12,
+    "upvotes": 13,
     "org": "google",
     "lab": "google-deepmind",
     "firstSeenAt": "2026-11-24T23:56:55.486Z"

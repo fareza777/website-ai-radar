@@ -1,5 +1,29 @@
 [
   {
+    "id": "f3bee7db7ea18b7f",
+    "lab": "amazon",
+    "title": "New features for AWS Quick include Kiro integration and a shared license",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-30T00:58:00.000Z",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z",
+    "updatedAt": "2026-11-30T00:58:00.000Z",
+    "excerpt": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Quick desktop app, then bring in Kiro to build the right software, without explaining the context again. For example, an…",
+    "summary": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents"
+    ],
+    "importance": 50,
+    "contentHash": "c80be7621d44"
+  },
+  {
     "id": "607236f3e9cacc88",
     "lab": "amazon",
     "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
@@ -24,6 +48,30 @@
     "contentHash": "46c0fcc51e02"
   },
   {
+    "id": "c51a3487fa84ac42",
+    "lab": "amazon",
+    "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-29T18:56:00.000Z",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z",
+    "updatedAt": "2026-11-29T18:56:00.000Z",
+    "excerpt": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria. It also keeps that model meeting those criteria in production. Teams moving generative AI applications to production often spend weeks building an evaluation dataset, improving models that fall short, and checking…",
+    "summary": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents"
+    ],
+    "importance": 60,
+    "contentHash": "8c282aae76c4"
+  },
+  {
     "id": "5bddab9ee83484a3",
     "lab": "amazon",
     "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
@@ -44,6 +92,104 @@
     "tags": [],
     "importance": 50,
     "contentHash": "86c095f23391"
+  },
+  {
+    "id": "f8ec55a130fedae0",
+    "lab": "amazon",
+    "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-29T17:00:00.000Z",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z",
+    "updatedAt": "2026-11-29T17:00:00.000Z",
+    "excerpt": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant session history, not only the current message. Your application sends its system prompt and the earlier turns. Amazon Bedrock Guardrails selects the context that matters for each turn. The preview…",
+    "summary": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents"
+    ],
+    "importance": 50,
+    "contentHash": "a751caa02aa4"
+  },
+  {
+    "id": "ade9936ebc0e4ab0",
+    "lab": "amazon",
+    "title": "Simplified external tool integration for AgentCore harness is now available in preview",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-29T17:00:00.000Z",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z",
+    "updatedAt": "2026-11-29T17:00:00.000Z",
+    "excerpt": "Amazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview. Previously, developers needed to manage complex gateway constructions directly in their workflows. With this new console experience, an administrator sets up a tool once and approves the actions agents can take. Developers then attach it to an AgentCore harness without handling…",
+    "summary": "Amazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview.",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 45,
+    "contentHash": "d22b4c9b124c"
+  },
+  {
+    "id": "969222894e0c33cd",
+    "lab": "amazon",
+    "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, Paypal and Amazon Pay",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-29T17:00:00.000Z",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z",
+    "updatedAt": "2026-11-29T17:00:00.000Z",
+    "excerpt": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to pay, they send buyers to a separate checkout page. Developers can now use AgentCore payments APIs to add checkout to their existing shopping agents and connect them to Stripe, PayPal and Amazon Pay…",
+    "summary": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents"
+    ],
+    "importance": 50,
+    "contentHash": "386e2e4a1c4a"
+  },
+  {
+    "id": "a1cf541f67ec46c2",
+    "lab": "amazon",
+    "title": "Amazon Bedrock AgentCore Runtime adds x86 support",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-29T16:00:00.000Z",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z",
+    "updatedAt": "2026-11-29T16:00:00.000Z",
+    "excerpt": "Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64). Until now, agents on Runtime had to run on ARM64, so teams whose agents depend on x86-native code (such as compiled libraries, vendor binaries, or tools with no ARM64 build) had to cross-compile and re-validate their images before deploying. Those agents now run unchanged, with the same hardware-isolated microVM sessions and…",
+    "summary": "Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64).",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding",
+      "multimodal"
+    ],
+    "importance": 30,
+    "contentHash": "e4e28b0b106c"
   },
   {
     "id": "d0ff1c177b15d5b1",
@@ -68,6 +214,52 @@
     ],
     "importance": 60,
     "contentHash": "ff4b92aebb7d"
+  },
+  {
+    "id": "9b6bc0de78508408",
+    "lab": "amazon",
+    "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-29T08:00:00.000Z",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z",
+    "updatedAt": "2026-11-29T08:00:00.000Z",
+    "excerpt": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning services and stay up to date in Amazon S3 Tables in your account. Query them with Amazon Athena, Amazon Redshift, or any Iceberg-compatible engine, or with AWS Agent Toolkit skills in Kiro or any…",
+    "summary": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents"
+    ],
+    "importance": 50,
+    "contentHash": "fd6a2b56f9b1"
+  },
+  {
+    "id": "c07904a102efa514",
+    "lab": "amazon",
+    "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-29T08:00:00.000Z",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z",
+    "updatedAt": "2026-11-29T08:00:00.000Z",
+    "excerpt": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in Amazon S3 Tables in your AWS account. Administrators use this history to see which domain units and projects are growing, which blueprints their environments use, and how notebooks, assets, and subscriptions…",
+    "summary": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in Amazon S3…",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 50,
+    "contentHash": "5f6394747e40"
   },
   {
     "id": "a264adb01d03b7d8",
@@ -6228,7 +6420,7 @@
     "contentHash": "f6b52138e9a2",
     "meta": {
       "likes": 16,
-      "downloads": 235,
+      "downloads": 227,
       "repo": "amazon/LAR-27B",
       "license": "apache-2.0"
     }
@@ -7288,7 +7480,7 @@
     "contentHash": "2462e1ba8e00",
     "meta": {
       "likes": 14,
-      "downloads": 694,
+      "downloads": 678,
       "repo": "amazon/ALoDLM-1.7B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
@@ -7319,7 +7511,7 @@
     "contentHash": "48b7b19078e5",
     "meta": {
       "likes": 67,
-      "downloads": 936,
+      "downloads": 938,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"

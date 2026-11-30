@@ -1,5 +1,35 @@
 [
   {
+    "id": "86b6f6945977ff3e",
+    "lab": "ibm",
+    "title": "Docling v2.155.0",
+    "url": "https://github.com/docling-project/docling/releases/tag/v2.155.0",
+    "sourceId": "docling",
+    "sourceName": "GitHub · docling-project/docling",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-30T11:58:16.000Z",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z",
+    "updatedAt": "2026-11-30T11:58:16.000Z",
+    "excerpt": "Feature vlm: Add Granite Docling v2 presets (500M, 2B) with MLX, doclang tasks and crop-based layout path ( #5612 ) ( cc8aa2b ) Fix pptx: Read a chart title linked to a cell ( #5622 ) ( 01f7db4 ) table: Preserve native line cells when word cells are absent ( #5531 ) ( 68a965c ) Documentation Add security rules for untrusted input to AGENTS.md ( #5616 ) ( 40e490c ) Copy the VLM spec before mutating it in the RTX…",
+    "summary": "IBM shipped Docling v2.155.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "safety"
+    ],
+    "importance": 40,
+    "contentHash": "ce833f1eaac9",
+    "meta": {
+      "version": "v2.155.0",
+      "semver": "minor",
+      "repo": "docling-project/docling"
+    }
+  },
+  {
     "id": "3e55e8342411e477",
     "lab": "ibm",
     "title": "Docling v2.154.0",
@@ -76,6 +106,38 @@
     "tags": [],
     "importance": 50,
     "contentHash": "b9c31141d0fc"
+  },
+  {
+    "id": "d5c944aa7ac9ea44",
+    "lab": "ibm",
+    "title": "granite-docling-v2-2b",
+    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "sourceId": "ibm-granite-hf",
+    "sourceName": "Hugging Face · ibm-granite",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-23T14:03:57.000Z",
+    "firstSeenAt": "2026-11-30T13:56:41.153Z",
+    "updatedAt": "2026-11-23T14:03:57.000Z",
+    "excerpt": "image-text-to-text · license: apache-2.0",
+    "summary": "IBM published the granite-docling-v2-2b model on Hugging Face for multimodal (image + text). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "2B",
+      "multimodal"
+    ],
+    "importance": 59,
+    "contentHash": "35644ac0db5b",
+    "meta": {
+      "likes": 13,
+      "downloads": 4,
+      "repo": "ibm-granite/granite-docling-v2-2b",
+      "pipeline": "image-text-to-text",
+      "license": "apache-2.0"
+    }
   },
   {
     "id": "e8ad642777ffb0b3",
@@ -1120,7 +1182,7 @@
     "contentHash": "b3f73903e073",
     "meta": {
       "likes": 56,
-      "downloads": 4705,
+      "downloads": 4736,
       "repo": "ibm-granite/granite-switch-4.1-8b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1151,7 +1213,7 @@
     "contentHash": "6f6f69225449",
     "meta": {
       "likes": 48,
-      "downloads": 3739,
+      "downloads": 3737,
       "repo": "ibm-granite/granite-switch-4.1-30b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1364,8 +1426,8 @@
     "importance": 66,
     "contentHash": "a598e14a409a",
     "meta": {
-      "likes": 87,
-      "downloads": 13797,
+      "likes": 88,
+      "downloads": 13796,
       "repo": "ibm-granite/granite-speech-5.0-2b",
       "pipeline": "automatic-speech-recognition",
       "license": "apache-2.0"
@@ -1596,7 +1658,7 @@
     "contentHash": "e90d15ccd854",
     "meta": {
       "likes": 20,
-      "downloads": 1755,
+      "downloads": 1835,
       "repo": "ibm-granite/granite-4.1-8b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1627,7 +1689,7 @@
     "contentHash": "4a790aae3abc",
     "meta": {
       "likes": 18,
-      "downloads": 2780,
+      "downloads": 2883,
       "repo": "ibm-granite/granite-4.1-3b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1678,7 +1740,7 @@
     "contentHash": "30e0f1167733",
     "meta": {
       "likes": 8,
-      "downloads": 272,
+      "downloads": 274,
       "repo": "ibm-granite/granite-timeseries-ensemble-r1",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
