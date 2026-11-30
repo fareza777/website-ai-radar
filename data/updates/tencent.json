@@ -23,7 +23,7 @@
     "importance": 64,
     "contentHash": "b66cc474955a",
     "meta": {
-      "likes": 49,
+      "likes": 62,
       "downloads": 975,
       "repo": "tencent/OmniEVIE-4B",
       "pipeline": "feature-extraction",
@@ -58,6 +58,38 @@
       "likes": 26,
       "downloads": 2484,
       "repo": "tencent/WeMM-Ecom-35B-A3B",
+      "pipeline": "image-text-to-text",
+      "license": "apache-2.0"
+    }
+  },
+  {
+    "id": "bc621dc29a7ee6bf",
+    "lab": "tencent",
+    "title": "WeMM-Ecom-9B",
+    "url": "https://huggingface.co/tencent/WeMM-Ecom-9B",
+    "sourceId": "tencent-hf",
+    "sourceName": "Hugging Face · tencent",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-18T09:53:46.000Z",
+    "firstSeenAt": "2026-11-30T00:26:13.965Z",
+    "updatedAt": "2026-11-18T09:53:46.000Z",
+    "excerpt": "image-text-to-text · license: apache-2.0",
+    "summary": "Tencent published the WeMM-Ecom-9B model on Hugging Face for multimodal (image + text). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "9B",
+      "multimodal"
+    ],
+    "importance": 58,
+    "contentHash": "f46aa7b8f379",
+    "meta": {
+      "likes": 10,
+      "downloads": 1709,
+      "repo": "tencent/WeMM-Ecom-9B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
     }
@@ -308,7 +340,7 @@
     "importance": 73,
     "contentHash": "0c5e110eebf3",
     "meta": {
-      "likes": 805,
+      "likes": 821,
       "downloads": 14790,
       "repo": "tencent/Hy4-flash",
       "pipeline": "image-text-to-text",
@@ -405,10 +437,10 @@
     "tags": [
       "30B-A3B"
     ],
-    "importance": 70,
+    "importance": 71,
     "contentHash": "ea0c79d82629",
     "meta": {
-      "likes": 301,
+      "likes": 428,
       "downloads": 1223,
       "repo": "tencent/Hy-MT3-30B-A3B",
       "pipeline": "translation",
@@ -468,7 +500,7 @@
     "importance": 38,
     "contentHash": "8894e7b099da",
     "meta": {
-      "stars": 127,
+      "stars": 132,
       "repo": "Tencent-Hunyuan/Hy-MT3",
       "language": "Python"
     }
@@ -522,7 +554,7 @@
     "importance": 41,
     "contentHash": "dfa8335339e5",
     "meta": {
-      "stars": 445,
+      "stars": 448,
       "repo": "Tencent-Hunyuan/MovieRoll",
       "language": "Python"
     }

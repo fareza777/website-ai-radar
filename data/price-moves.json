@@ -1,5 +1,49 @@
 [
   {
+    "id": "5687c794d0a48726",
+    "modelId": "moonshotai/kimi-k3.1-pro",
+    "name": "MoonshotAI: Kimi K3.1 Pro",
+    "lab": "moonshot",
+    "at": "2026-11-30T00:26:13.965Z",
+    "field": "prompt",
+    "from": 0.2403,
+    "to": 0.253,
+    "change": 5.3
+  },
+  {
+    "id": "1a60171116627ef9",
+    "modelId": "moonshotai/kimi-k3.1-pro",
+    "name": "MoonshotAI: Kimi K3.1 Pro",
+    "lab": "moonshot",
+    "at": "2026-11-30T00:26:13.965Z",
+    "field": "completion",
+    "from": 8.4023,
+    "to": 8.8,
+    "change": 4.7
+  },
+  {
+    "id": "dceb8f093f56c70b",
+    "modelId": "openai/gpt-oss-20b",
+    "name": "OpenAI: gpt-oss-20b",
+    "lab": "openai",
+    "at": "2026-11-30T00:26:13.965Z",
+    "field": "prompt",
+    "from": 0.03,
+    "to": 0.075,
+    "change": 150
+  },
+  {
+    "id": "20274c97ea8fa2d2",
+    "modelId": "openai/gpt-oss-20b",
+    "name": "OpenAI: gpt-oss-20b",
+    "lab": "openai",
+    "at": "2026-11-30T00:26:13.965Z",
+    "field": "completion",
+    "from": 0.13,
+    "to": 0.3,
+    "change": 130.8
+  },
+  {
     "id": "7726db97f45a4258",
     "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
     "name": "NVIDIA: Nemotron 3 Ultra",

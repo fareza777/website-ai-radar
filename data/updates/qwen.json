@@ -1,5 +1,66 @@
 [
   {
+    "id": "ef5902efe2c7fc78",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.41",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.41",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-29T19:14:12.000Z",
+    "firstSeenAt": "2026-11-30T00:26:13.965Z",
+    "updatedAt": "2026-11-29T19:14:12.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.29.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.28.7 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.41 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "d8a9ab1aa2de",
+    "meta": {
+      "version": "v0.1.41",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
+    "id": "9f0c6cc21088cbc2",
+    "lab": "qwen",
+    "title": "Qwen Code desktop v0.29.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.1",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-29T18:57:14.000Z",
+    "firstSeenAt": "2026-11-30T00:26:13.965Z",
+    "updatedAt": "2026-11-29T18:57:14.000Z",
+    "excerpt": "What's Changed docs(design): mark verify-pr adversarial & guard gates merged ( #18549 ) and align zh-CN wording by @wenshao in #18591 feat(web-shell): clear final 16 managed-host daemon imports and add CI zero-daemon bundle guard (slice 6c) by @wenshao in #18582 feat(managed-agent): Reserve a Harness claim until its writer acquires by @doudouOUC in #18589 ci(managed-agent): Require the Session resource GC MQ test by…",
+    "summary": "Alibaba Qwen shipped Qwen Code desktop v0.29.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "d8cb2427abb5",
+    "meta": {
+      "version": "v0.29.1",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "desktop"
+    }
+  },
+  {
     "id": "868fd5bd70d4e0b5",
     "lab": "qwen",
     "title": "Qwen Code v0.29.1",
@@ -11,18 +72,17 @@
     "verified": true,
     "publishedAt": "2026-11-29T17:43:37.000Z",
     "firstSeenAt": "2026-11-29T17:57:52.683Z",
-    "updatedAt": "2026-11-29T17:43:37.000Z",
-    "excerpt": "What's Changed docs(design): mark verify-pr adversarial & guard gates merged ( #18549 ) and align zh-CN wording by @wenshao in #18591 feat(web-shell): clear final 16 managed-host daemon imports and add CI zero-daemon bundle guard (slice 6c) by @wenshao in #18582 feat(managed-agent): Reserve a Harness claim until its writer acquires by @doudouOUC in #18589 ci(managed-agent): Require the Session resource GC MQ test by…",
+    "updatedAt": "2026-11-30T00:26:13.965Z",
+    "excerpt": "Highlights Hosted Harness can now claim released Sessions over a work poll instead of round-robin placement, with hardened polling and an opt-in setting off by default. ( #18592 , #18624 , #18626 ) Sessions can reuse a shared resident external Workspace with read-only concurrent dispatch, reattach, recovery, and EPHEMERAL storage registration. ( #17472 ) /autofix-pr adds one-click controls and shared live watch…",
     "summary": "Alibaba Qwen shipped Qwen Code v0.29.1 (patch release) on GitHub.",
     "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
     "summarySource": "template",
     "category": "developer",
     "tags": [
-      "agents",
       "coding"
     ],
     "importance": 25,
-    "contentHash": "55e6d04e8995",
+    "contentHash": "78cb7689e7f7",
     "meta": {
       "version": "v0.29.1",
       "semver": "patch",
@@ -2263,7 +2323,7 @@
     "importance": 80,
     "contentHash": "8adc2e24a56d",
     "meta": {
-      "likes": 3778,
+      "likes": 3786,
       "downloads": 291657,
       "repo": "Qwen/Qwen-Image-2.1",
       "pipeline": "text-to-image",
@@ -2302,7 +2362,7 @@
     "importance": 45,
     "contentHash": "4548238eeeb7",
     "meta": {
-      "stars": 304,
+      "stars": 305,
       "repo": "QwenLM/Qwen-Live-Harness",
       "language": "TypeScript"
     }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:57:52.683Z",
+  "generatedAt": "2026-11-30T00:26:13.965Z",
   "stories": [
     {
       "id": "f3f6304a8cca8254",
@@ -219,30 +219,6 @@
       "importance": 57
     },
     {
-      "id": "google-deepmind:57dfc08c341b91",
-      "title": "Google’s Gemini 4 lineup splits power, speed and price across four models",
-      "entity": "Gemini 4",
-      "labs": [
-        "google-deepmind"
-      ],
-      "official": 0,
-      "press": 4,
-      "outlets": [
-        "Crypto Briefing",
-        "Fello AI",
-        "Digg",
-        "R&D World"
-      ],
-      "firstAt": "2026-11-19T20:41:21.000Z",
-      "lastAt": "2026-11-25T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTY2ZydXZCWHhEbHd5UmdSMXNlM2Y4dFI5bnlpUUdXdllzcUZxdjc2X2V2anNSaGFHT3kxc0F1OG04eGFYQUFFcm5JWkhod2lnakhtbndNeDZ2eFQ2VklBX01xTWRLZ3BNdERvOGpXeXVoQQ?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "google-deepmind:57dfc08c341b91"
-      },
-      "importance": 56
-    },
-    {
       "id": "google-deepmind:f7c033fac72451",
       "title": "Gemini 4 Carbon is now available in Google Antigravity for AI Pro",
       "entity": "Gemini 4 Carbon",
@@ -399,12 +375,6 @@
         ]
       },
       {
-        "name": "DeepSeek 4.1 Flash",
-        "count": 3,
-        "prev": 9,
-        "labs": []
-      },
-      {
         "name": "Qwen 4 Max",
         "count": 3,
         "prev": 38,
@@ -414,14 +384,13 @@
     "topics": [
       {
         "name": "agents",
-        "count": 24,
-        "prev": 73,
+        "count": 25,
+        "prev": 71,
         "labs": [
           "anthropic",
           "google-deepmind",
           "openai",
           "meta",
-          "cohere",
           "qwen",
           "microsoft",
           "amazon",
@@ -431,7 +400,7 @@
       {
         "name": "coding",
         "count": 24,
-        "prev": 40,
+        "prev": 41,
         "labs": [
           "anthropic",
           "google-deepmind",
@@ -451,7 +420,6 @@
         "labs": [
           "google-deepmind",
           "openai",
-          "cohere",
           "tencent",
           "amazon",
           "ibm",
@@ -466,16 +434,6 @@
           "anthropic",
           "openai",
           "mistral",
-          "amazon"
-        ]
-      },
-      {
-        "name": "safety",
-        "count": 3,
-        "prev": 7,
-        "labs": [
-          "anthropic",
-          "openai",
           "amazon"
         ]
       },

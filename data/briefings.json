@@ -1,35 +1,35 @@
 [
   {
     "date": "2026-11-30",
-    "generatedAt": "2026-11-29T17:57:52.683Z",
+    "generatedAt": "2026-11-30T00:26:13.965Z",
     "stats": {
-      "updates24h": 1,
-      "labsActive24h": 1,
-      "updates7d": 75,
-      "newModels7d": 12
+      "updates24h": 6,
+      "labsActive24h": 2,
+      "updates7d": 74,
+      "newModels7d": 13
     },
     "source": "template",
-    "headline": "A quiet day — here are the highlights from the last 72 hours across 2 labs.",
+    "headline": "6 updates from 2 AI labs in the last 24 hours · 13 model releases this week.",
     "bullets": [
       {
-        "text": "Alibaba Qwen: Qwen Code desktop v0.29.0",
-        "itemId": "07e6bf5b29386884",
-        "lab": "qwen"
-      },
-      {
-        "text": "Alibaba Qwen: Qwen Code v0.29.0",
-        "itemId": "5cb2cdbcd4b9cfb1",
-        "lab": "qwen"
-      },
-      {
-        "text": "Amazon: Strands Agents SDK harness-cli v0.6.0",
-        "itemId": "a264adb01d03b7d8",
+        "text": "Amazon: Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+        "itemId": "d0ff1c177b15d5b1",
         "lab": "amazon"
       },
       {
-        "text": "Amazon: Strands Agents SDK python v1.68.0",
-        "itemId": "99b10e58ec4dc0a2",
+        "text": "Amazon: Amazon S3 Files now supports mounting from agents outside your VPC",
+        "itemId": "607236f3e9cacc88",
         "lab": "amazon"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code sdk-typescript v0.1.41",
+        "itemId": "ef5902efe2c7fc78",
+        "lab": "qwen"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code desktop v0.29.1",
+        "itemId": "9f0c6cc21088cbc2",
+        "lab": "qwen"
       }
     ]
   },
