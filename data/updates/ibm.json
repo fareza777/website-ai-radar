@@ -1,5 +1,31 @@
 [
   {
+    "id": "d14ffd10da2f94c8",
+    "lab": "ibm",
+    "title": "New Granite models help agents put documents to work",
+    "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-30T15:00:00.000Z",
+    "firstSeenAt": "2026-12-01T05:52:52.728Z",
+    "updatedAt": "2026-11-30T15:00:00.000Z",
+    "excerpt": "Granite Docling V2 500M & 2B, Granite Vision 5.0 4B, and Granite Embedding 748M Vision R2 convert, read, and retrieve documents directly from the page.",
+    "summary": "Granite Docling V2 500M & 2B, Granite Vision 5.0 4B, and Granite Embedding 748M Vision R2 convert, read, and retrieve documents directly from the page.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents",
+      "multimodal",
+      "rag"
+    ],
+    "importance": 60,
+    "contentHash": "88e71efbcf5d"
+  },
+  {
     "id": "86b6f6945977ff3e",
     "lab": "ibm",
     "title": "Docling v2.155.0",
@@ -129,10 +155,10 @@
       "2B",
       "multimodal"
     ],
-    "importance": 59,
+    "importance": 67,
     "contentHash": "35644ac0db5b",
     "meta": {
-      "likes": 13,
+      "likes": 137,
       "downloads": 4,
       "repo": "ibm-granite/granite-docling-v2-2b",
       "pipeline": "image-text-to-text",
@@ -693,6 +719,39 @@
     "contentHash": "c0aef61eb180"
   },
   {
+    "id": "470b8b24b978866d",
+    "lab": "ibm",
+    "title": "granite-embedding-748m-vision-r2",
+    "url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2",
+    "sourceId": "ibm-granite-hf",
+    "sourceName": "Hugging Face · ibm-granite",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-10-30T21:37:33.000Z",
+    "firstSeenAt": "2026-12-01T05:52:52.728Z",
+    "updatedAt": "2026-10-30T21:37:33.000Z",
+    "excerpt": "visual-document-retrieval · license: apache-2.0",
+    "summary": "IBM published the granite-embedding-748m-vision-r2 model on Hugging Face for visual document retrieval. License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "748M",
+      "multimodal",
+      "rag"
+    ],
+    "importance": 60,
+    "contentHash": "b93874c89525",
+    "meta": {
+      "likes": 19,
+      "downloads": 16,
+      "repo": "ibm-granite/granite-embedding-748m-vision-r2",
+      "pipeline": "visual-document-retrieval",
+      "license": "apache-2.0"
+    }
+  },
+  {
     "id": "360807184a6bee5e",
     "lab": "ibm",
     "title": "Docling v2.145.0",
@@ -1181,7 +1240,7 @@
     "importance": 64,
     "contentHash": "b3f73903e073",
     "meta": {
-      "likes": 56,
+      "likes": 57,
       "downloads": 4736,
       "repo": "ibm-granite/granite-switch-4.1-8b",
       "pipeline": "text-generation",
@@ -1216,6 +1275,38 @@
       "downloads": 3737,
       "repo": "ibm-granite/granite-switch-4.1-30b",
       "pipeline": "text-generation",
+      "license": "apache-2.0"
+    }
+  },
+  {
+    "id": "a31476ff4c40cf8a",
+    "lab": "ibm",
+    "title": "granite-vision-5.0-4b",
+    "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b",
+    "sourceId": "ibm-granite-hf",
+    "sourceName": "Hugging Face · ibm-granite",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-10-14T15:47:02.000Z",
+    "firstSeenAt": "2026-12-01T05:52:52.728Z",
+    "updatedAt": "2026-10-14T15:47:02.000Z",
+    "excerpt": "image-text-to-text · license: apache-2.0",
+    "summary": "IBM published the granite-vision-5.0-4b model on Hugging Face for multimodal (image + text). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "4B",
+      "multimodal"
+    ],
+    "importance": 62,
+    "contentHash": "9f91b8b3c099",
+    "meta": {
+      "likes": 30,
+      "downloads": 55,
+      "repo": "ibm-granite/granite-vision-5.0-4b",
+      "pipeline": "image-text-to-text",
       "license": "apache-2.0"
     }
   },
@@ -1426,7 +1517,7 @@
     "importance": 66,
     "contentHash": "a598e14a409a",
     "meta": {
-      "likes": 88,
+      "likes": 89,
       "downloads": 13796,
       "repo": "ibm-granite/granite-speech-5.0-2b",
       "pipeline": "automatic-speech-recognition",
@@ -1739,7 +1830,7 @@
     "importance": 58,
     "contentHash": "30e0f1167733",
     "meta": {
-      "likes": 8,
+      "likes": 9,
       "downloads": 274,
       "repo": "ibm-granite/granite-timeseries-ensemble-r1",
       "pipeline": "time-series-forecasting",

@@ -1,12 +1,25 @@
 [
   {
+    "id": "2611.31098",
+    "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+    "url": "https://huggingface.co/papers/2611.31098",
+    "summary": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework…",
+    "publishedAt": "2026-11-23T00:00:00.000Z",
+    "submittedAt": "2026-12-01T00:00:00.000Z",
+    "upvotes": 7,
+    "org": "nvidia",
+    "lab": "nvidia",
+    "githubRepo": "https://github.com/real2worlds2real/real2worlds2real",
+    "firstSeenAt": "2026-12-01T05:52:52.728Z"
+  },
+  {
     "id": "2611.35081",
     "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
     "url": "https://huggingface.co/papers/2611.35081",
     "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-30T00:00:00.000Z",
-    "upvotes": 100,
+    "upvotes": 110,
     "org": "horizonrobotics",
     "githubRepo": "https://github.com/GarlicBa/EponaX",
     "firstSeenAt": "2026-11-30T13:56:41.153Z"
@@ -18,7 +31,7 @@
     "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new…",
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "submittedAt": "2026-11-30T00:00:00.000Z",
-    "upvotes": 81,
+    "upvotes": 90,
     "org": "cuhksz",
     "githubRepo": "https://github.com/beita6969/BaseRSI",
     "firstSeenAt": "2026-11-30T13:56:41.153Z"
@@ -30,7 +43,7 @@
     "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and…",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "submittedAt": "2026-11-30T00:00:00.000Z",
-    "upvotes": 56,
+    "upvotes": 61,
     "org": "nju-link",
     "githubRepo": "https://github.com/NJU-LINK/LongWM-Bench",
     "firstSeenAt": "2026-11-30T13:56:41.153Z"
@@ -42,7 +55,7 @@
     "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light…",
     "publishedAt": "2026-11-24T00:00:00.000Z",
     "submittedAt": "2026-11-30T00:00:00.000Z",
-    "upvotes": 49,
+    "upvotes": 51,
     "org": "mediatech-tech",
     "githubRepo": "https://github.com/MediaStorm-Tech/MediaStormBench",
     "firstSeenAt": "2026-11-30T13:56:41.153Z"
@@ -54,10 +67,22 @@
     "summary": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary…",
     "publishedAt": "2026-11-27T00:00:00.000Z",
     "submittedAt": "2026-11-30T00:00:00.000Z",
-    "upvotes": 43,
+    "upvotes": 47,
     "org": "cuhkdbgroup",
     "githubRepo": "https://github.com/LightDecision/lightdecision-1",
     "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
+    "id": "2611.34703",
+    "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+    "url": "https://huggingface.co/papers/2611.34703",
+    "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To…",
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 40,
+    "org": null,
+    "githubRepo": "https://github.com/LiberCoders/Maco-RL",
+    "firstSeenAt": "2026-12-01T05:52:52.728Z"
   },
   {
     "id": "2611.37561",
@@ -66,7 +91,7 @@
     "summary": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modules trained alongside the target model offer strong…",
     "publishedAt": "2026-11-27T00:00:00.000Z",
     "submittedAt": "2026-11-30T00:00:00.000Z",
-    "upvotes": 8,
+    "upvotes": 16,
     "org": "qwen",
     "lab": "qwen",
     "githubRepo": "https://github.com/Sylvan820/sglang-dmtp",
@@ -79,10 +104,23 @@
     "summary": "Video relighting enables creators to reshape the mood and visual emphasis of captured footage. However, existing methods lack real-time visual feedback, limit editing flexibility, and struggle with precise spatiotemporal control, while scarce real-world pairs hinder realistic generation. To address these challenges, we present FiatLux, an interactive video relighting system built around Lightgram---a pixel-aligned…",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "submittedAt": "2026-11-30T00:00:00.000Z",
-    "upvotes": 6,
+    "upvotes": 12,
     "org": "tencent",
     "lab": "tencent",
     "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
+    "id": "2611.38444",
+    "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+    "url": "https://huggingface.co/papers/2611.38444",
+    "summary": "Large Language Models (LLMs) are increasingly employed to automate CAD modeling, yet most Agentic CAD systems either generate intermediate modeling code like CadQuery or emit low-level API calls one by one. The former struggles to generate complex CAD models in a single pass, whereas the latter creates excessively long-horizon tasks in which errors accumulate. To overcome these limitations, we present Workflow-CAD…",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 9,
+    "org": "tencent-hunyuan",
+    "lab": "tencent",
+    "githubRepo": "https://github.com/workflowcad/Workflow-CAD",
+    "firstSeenAt": "2026-12-01T05:52:52.728Z"
   },
   {
     "id": "2611.32445",
@@ -91,10 +129,23 @@
     "summary": "Video world models synthesize photorealistic observations in response to user actions but struggle to remain consistent over long interactions. Coding agents and text-to-3D models instead generate explicit 3D worlds whose geometry and state persist by construction, but whose appearance falls far short of photorealism. Recent methods combine the strengths of both by rendering such worlds into coarse proxies that…",
     "publishedAt": "2026-11-24T00:00:00.000Z",
     "submittedAt": "2026-11-30T00:00:00.000Z",
-    "upvotes": 4,
+    "upvotes": 7,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-11-30T13:56:41.153Z"
+  },
+  {
+    "id": "2611.35119",
+    "title": "Metric 4D Modeling for Embodied Perception",
+    "url": "https://huggingface.co/papers/2611.35119",
+    "summary": "Metric 3D geometry and motion are essential for embodied reasoning. Yet existing feedforward 4D models underuse synchronized views and calibrated cameras available to embodied systems. We introduce SCALE4D, a unified feedforward model that predicts metric 3D geometry and trajectories from single- or multiview videos, with optional camera conditioning. A shared point-query representation integrates spatiotemporal…",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "submittedAt": "2026-11-30T00:00:00.000Z",
+    "upvotes": 2,
+    "org": "meta",
+    "lab": "meta",
+    "githubRepo": "https://github.com/facebookresearch/rlr_scale4d",
+    "firstSeenAt": "2026-12-01T05:52:52.728Z"
   },
   {
     "id": "2611.34051",
@@ -103,7 +154,7 @@
     "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-27T00:00:00.000Z",
-    "upvotes": 144,
+    "upvotes": 147,
     "org": null,
     "firstSeenAt": "2026-11-27T12:42:03.098Z"
   },
@@ -114,7 +165,7 @@
     "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-27T00:00:00.000Z",
-    "upvotes": 122,
+    "upvotes": 124,
     "org": "touchstone-ai",
     "githubRepo": "https://github.com/OS-Copilot/OS-Omni",
     "firstSeenAt": "2026-11-27T12:42:03.098Z"
@@ -126,7 +177,7 @@
     "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-27T00:00:00.000Z",
-    "upvotes": 73,
+    "upvotes": 74,
     "org": "carnegiemellonu",
     "firstSeenAt": "2026-11-27T23:32:09.192Z"
   },
@@ -137,7 +188,7 @@
     "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier, a tool that computes it from…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-11-27T00:00:00.000Z",
-    "upvotes": 60,
+    "upvotes": 62,
     "org": null,
     "githubRepo": "https://github.com/therealram18/vernier",
     "firstSeenAt": "2026-11-27T23:32:09.192Z"
@@ -186,7 +237,7 @@
     "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-26T00:00:00.000Z",
-    "upvotes": 86,
+    "upvotes": 87,
     "org": "bytedance-seed",
     "lab": "bytedance",
     "githubRepo": "https://github.com/hustvl/MoLT",
@@ -246,7 +297,7 @@
     "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advance, plan each shot before generating it, and regenerate failed shots, which a live stream does not allow. We present…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-11-26T00:00:00.000Z",
-    "upvotes": 26,
+    "upvotes": 27,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/NVlabs/LongLive",

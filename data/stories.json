@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:56:41.153Z",
+  "generatedAt": "2026-12-01T05:52:52.728Z",
   "stories": [
     {
       "id": "f3f6304a8cca8254",
@@ -29,7 +29,7 @@
         "zai"
       ],
       "official": 0,
-      "press": 14,
+      "press": 15,
       "outlets": [
         "TechNode",
         "OrcaRouter",
@@ -54,7 +54,8 @@
         "Fello AI",
         "Wccftech",
         "alphaXiv",
-        "MarkTechPost"
+        "MarkTechPost",
+        "RamaOnHealthcare"
       ],
       "firstAt": "2026-11-23T06:51:56.000Z",
       "lastAt": "2026-11-25T13:09:18.000Z",
@@ -63,7 +64,7 @@
         "kind": "press",
         "id": "zai:bdf692c9271d94"
       },
-      "importance": 68
+      "importance": 69
     },
     {
       "id": "xai:999bc2d66b53f2",
@@ -107,6 +108,38 @@
         "id": "xai:999bc2d66b53f2"
       },
       "importance": 68
+    },
+    {
+      "id": "openai:c238d9af1e2b95",
+      "title": "OpenAI countersues Apple for stealing trade secrets",
+      "entity": null,
+      "labs": [
+        "openai"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "Al Jazeera",
+        "CBS News",
+        "CNN",
+        "Reuters",
+        "Financial Times",
+        "Barron's",
+        "Law Commentary",
+        "PYMNTS.com",
+        "Engadget",
+        "CNBC",
+        "Human Resources Director",
+        "The Verge"
+      ],
+      "firstAt": "2026-11-27T18:20:05.000Z",
+      "lastAt": "2026-11-29T22:36:54.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFNnMVlYZkZkOXB1Sk41M093UXdVMnBDZFZQMFFKQXhWeFVYZnlDYjVfNlJ1NFBvYnA4YWp2YjdTeWxEcGlad2RRb3pCd0JLVU5HNVZxRmlYTlVBNXVzSlk5TURYYXpBZERNMmUzTUZLVFF4ZDhyY3E2emE3MWtMZEZIY3A?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "openai:c238d9af1e2b95"
+      },
+      "importance": 63
     },
     {
       "id": "baidu:df7e6af558ae11",
@@ -167,32 +200,6 @@
       "importance": 60
     },
     {
-      "id": "minimax:0a993fa232f1d1",
-      "title": "Apple pulls MiniMax's Talkie AI companion app from the App Store worldwide over sexual content",
-      "entity": null,
-      "labs": [
-        "minimax"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "MLQ.ai",
-        "Startup Fortune",
-        "Moneycontrol.com",
-        "Wisevoter",
-        "Brand Icon Image",
-        "Arise News"
-      ],
-      "firstAt": "2026-11-25T14:07:57.000Z",
-      "lastAt": "2026-11-26T07:18:22.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZlJPWnFBV1R1bjZVaFhsUVBZWmpNOUwtOVFabnNUYk9zVzZkOTFadzRZWjBvOVFxa3pjWEMyZVcxOHlXdWNYT3YtN3lsSjdTNWxtRnBHcTZYN2l5Q0J4MUYxT0luV25BTHIzQ3dLNzJkRXFqYXUtTTdFLXMyU3BFR0sxSWlaaGxfbUhFUk9mdC1VOTFYbUFXOE5seWh4S0tsT2dnUHB5aFRuQ0ZPSkJDLUFRR0o?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "minimax:0a993fa232f1d1"
-      },
-      "importance": 58
-    },
-    {
       "id": "google-deepmind:be67ef342dd2a7",
       "title": "Google Launches Gemini 4 Neon With Faster Reasoning for Complex Work",
       "entity": "Gemini 4 Neon",
@@ -216,6 +223,30 @@
         "id": "google-deepmind:be67ef342dd2a7"
       },
       "importance": 57
+    },
+    {
+      "id": "ibm:3b6984b4bb5b81",
+      "title": "IBM Releases Granite Docling V2 for Structured Document Conversion",
+      "entity": "Granite 2",
+      "labs": [
+        "ibm"
+      ],
+      "official": 0,
+      "press": 3,
+      "outlets": [
+        "explainx.ai",
+        "Unite.AI",
+        "RuntimeWire",
+        "news.lavx.hu"
+      ],
+      "firstAt": "2026-11-30T00:00:00.000Z",
+      "lastAt": "2026-11-30T22:32:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2RHUV9DYU4tcVR3OWlqSDBlbFhQN0ppTnhLakRramtON3NKSW42WElKc0oxdTA2V1k3LXpBVzlnM0N5RF9XYnRtNGdxSUhzZnRnNlFyYmUwWGlJRFltc3RIU2dtMUUyS2RBRmpuNlQySk40UkZjbVk4bjRtdkhvby05ZEZXQkRtV1k4QzZCbV9ndw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "ibm:3b6984b4bb5b81"
+      },
+      "importance": 56
     },
     {
       "id": "microsoft:bbbc00c49e3a0e",
@@ -360,15 +391,9 @@
   "trending": {
     "entities": [
       {
-        "name": "GLM 5.4",
-        "count": 11,
-        "prev": 15,
-        "labs": []
-      },
-      {
         "name": "ERNIE 5.5 Flash",
-        "count": 10,
-        "prev": 4,
+        "count": 7,
+        "prev": 7,
         "labs": [
           "baidu"
         ]
@@ -376,16 +401,34 @@
       {
         "name": "GLM 5.5",
         "count": 6,
-        "prev": 4,
+        "prev": 3,
+        "labs": []
+      },
+      {
+        "name": "GLM 5.4",
+        "count": 5,
+        "prev": 22,
         "labs": []
       },
       {
         "name": "Gemini 4 Neon",
         "count": 5,
-        "prev": 30,
+        "prev": 31,
         "labs": [
           "google-deepmind"
         ]
+      },
+      {
+        "name": "Granite 2",
+        "count": 3,
+        "prev": 0,
+        "labs": []
+      },
+      {
+        "name": "Qwen 3.1 Live",
+        "count": 3,
+        "prev": 0,
+        "labs": []
       },
       {
         "name": "Mistral Large 4",
@@ -398,25 +441,20 @@
         "count": 3,
         "prev": 2,
         "labs": []
-      },
-      {
-        "name": "Gemini 4",
-        "count": 3,
-        "prev": 3,
-        "labs": []
       }
     ],
     "topics": [
       {
         "name": "agents",
-        "count": 32,
-        "prev": 69,
+        "count": 31,
+        "prev": 67,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "meta",
           "qwen",
+          "cohere",
           "microsoft",
           "amazon",
           "ibm",
@@ -425,12 +463,12 @@
       },
       {
         "name": "coding",
-        "count": 24,
-        "prev": 41,
+        "count": 19,
+        "prev": 44,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "qwen",
           "cohere",
           "microsoft",
@@ -441,31 +479,33 @@
       },
       {
         "name": "multimodal",
-        "count": 7,
-        "prev": 23,
+        "count": 8,
+        "prev": 24,
         "labs": [
-          "google-deepmind",
           "openai",
+          "google-deepmind",
+          "mistral",
           "tencent",
+          "baidu",
           "amazon",
           "ibm",
           "nvidia"
         ]
       },
       {
-        "name": "mcp",
-        "count": 5,
-        "prev": 9,
+        "name": "safety",
+        "count": 4,
+        "prev": 7,
         "labs": [
           "anthropic",
           "openai",
-          "mistral",
-          "amazon"
+          "amazon",
+          "ibm"
         ]
       },
       {
         "name": "reasoning",
-        "count": 3,
+        "count": 2,
         "prev": 6,
         "labs": [
           "openai",
@@ -477,17 +517,42 @@
         ]
       },
       {
-        "name": "safety",
+        "name": "rag",
         "count": 2,
-        "prev": 7,
+        "prev": 4,
         "labs": [
-          "anthropic",
-          "openai",
+          "google-deepmind",
+          "mistral",
           "amazon",
           "ibm"
         ]
       }
     ]
   },
-  "unconfirmed": []
+  "unconfirmed": [
+    {
+      "id": "mistral:259a50f86c083f",
+      "lab": "mistral",
+      "title": "Mistral releases Clipstral open multimodal embedding model",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWszZ1c3YXRYTk9Ec0owTURoRXBzaE5VWHB0VkpXa3E2aks0NEpyOTdYQkR5cWkybmI3d1g0czRKb3FBRkVqLW50V3dxY2k1bWlUdUFRVWttUWwtRWZfV1UwNF9ycmRoX1B0cEF1M0lUSG16WmFRaVJRdjRNVkJRMExZNFc3bFo3WXkwV2dDRlh6RWRN?oc=5",
+      "outlets": [
+        "TestingCatalog AI News",
+        "Pasquale Pillitteri"
+      ],
+      "reports": 2,
+      "at": "2026-11-30T18:31:33.000Z"
+    },
+    {
+      "id": "ibm:3b6984b4bb5b81",
+      "lab": "ibm",
+      "title": "IBM Releases Granite Docling V2 for Structured Document Conversion",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2RHUV9DYU4tcVR3OWlqSDBlbFhQN0ppTnhLakRramtON3NKSW42WElKc0oxdTA2V1k3LXpBVzlnM0N5RF9XYnRtNGdxSUhzZnRnNlFyYmUwWGlJRFltc3RIU2dtMUUyS2RBRmpuNlQySk40UkZjbVk4bjRtdkhvby05ZEZXQkRtV1k4QzZCbV9ndw?oc=5",
+      "outlets": [
+        "Unite.AI",
+        "RuntimeWire"
+      ],
+      "reports": 2,
+      "at": "2026-11-30T15:34:03.000Z"
+    }
+  ]
 }

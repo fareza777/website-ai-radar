@@ -1,5 +1,60 @@
 [
   {
+    "id": "7c34c4f120bc19d9",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-12-01T05:52:52.728Z",
+    "field": "prompt",
+    "from": 0.05,
+    "to": 0.07,
+    "change": 40
+  },
+  {
+    "id": "3e2813549a543485",
+    "modelId": "tencent/hy3",
+    "name": "Tencent: Hy3",
+    "lab": "tencent",
+    "at": "2026-12-01T05:52:52.728Z",
+    "field": "prompt",
+    "from": 0.14,
+    "to": 0.132,
+    "change": -5.7
+  },
+  {
+    "id": "ac2a3ec42e74e0b2",
+    "modelId": "tencent/hy3",
+    "name": "Tencent: Hy3",
+    "lab": "tencent",
+    "at": "2026-12-01T05:52:52.728Z",
+    "field": "completion",
+    "from": 0.58,
+    "to": 0.528,
+    "change": -9
+  },
+  {
+    "id": "6137dbd5d5ce924c",
+    "modelId": "z-ai/glm-4.7",
+    "name": "Z.ai: GLM 4.7",
+    "lab": "zai",
+    "at": "2026-12-01T05:52:52.728Z",
+    "field": "prompt",
+    "from": 0.6,
+    "to": 0.4,
+    "change": -33.3
+  },
+  {
+    "id": "fbd07a6a49a992bd",
+    "modelId": "z-ai/glm-4.7",
+    "name": "Z.ai: GLM 4.7",
+    "lab": "zai",
+    "at": "2026-12-01T05:52:52.728Z",
+    "field": "completion",
+    "from": 2.2,
+    "to": 1.75,
+    "change": -20.5
+  },
+  {
     "id": "5687c794d0a48726",
     "modelId": "moonshotai/kimi-k3.1-pro",
     "name": "MoonshotAI: Kimi K3.1 Pro",
