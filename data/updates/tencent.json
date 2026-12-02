@@ -1,5 +1,31 @@
 [
   {
+    "id": "17f7f8625db1f8f4",
+    "lab": "tencent",
+    "title": "HyBioBench",
+    "url": "https://github.com/Tencent-Hunyuan/HyBioBench",
+    "sourceId": "hunyuan-gh",
+    "sourceName": "GitHub · Tencent-Hunyuan (new repos)",
+    "sourceType": "github-new-repos",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-01T05:34:09.000Z",
+    "firstSeenAt": "2026-12-02T02:57:04.851Z",
+    "updatedAt": "2026-12-01T05:34:09.000Z",
+    "excerpt": "",
+    "summary": "Tencent created a new public repository: HyBioBench.",
+    "benefit": "A new open-source project from this lab that you can study or use right away.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 33,
+    "contentHash": "32d1cb797fa8",
+    "meta": {
+      "stars": 23,
+      "repo": "Tencent-Hunyuan/HyBioBench"
+    }
+  },
+  {
     "id": "de90eced465097c3",
     "lab": "tencent",
     "title": "RiRoPE",
@@ -18,10 +44,10 @@
     "summarySource": "template",
     "category": "developer",
     "tags": [],
-    "importance": 29,
+    "importance": 33,
     "contentHash": "b3fabf061d00",
     "meta": {
-      "stars": 3,
+      "stars": 22,
       "repo": "Tencent-Hunyuan/RiRoPE",
       "language": "Python"
     }
@@ -47,14 +73,44 @@
     "tags": [
       "4B"
     ],
-    "importance": 66,
+    "importance": 67,
     "contentHash": "b66cc474955a",
     "meta": {
-      "likes": 110,
-      "downloads": 1227,
+      "likes": 147,
+      "downloads": 1609,
       "repo": "tencent/OmniEVIE-4B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
+    }
+  },
+  {
+    "id": "7bed7520c0139033",
+    "lab": "tencent",
+    "title": "SODA",
+    "url": "https://github.com/Tencent-Hunyuan/SODA",
+    "sourceId": "hunyuan-gh",
+    "sourceName": "GitHub · Tencent-Hunyuan (new repos)",
+    "sourceType": "github-new-repos",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-23T09:39:06.000Z",
+    "firstSeenAt": "2026-12-02T02:57:04.851Z",
+    "updatedAt": "2026-11-23T09:39:06.000Z",
+    "excerpt": "Official code of Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning [EMNLP26 SAC Highlight]",
+    "summary": "Tencent created a new public repository: SODA.",
+    "benefit": "A new open-source project from this lab that you can study or use right away.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding",
+      "multimodal"
+    ],
+    "importance": 27,
+    "contentHash": "0957c5ce0fb6",
+    "meta": {
+      "stars": 1,
+      "repo": "Tencent-Hunyuan/SODA",
+      "language": "Python"
     }
   },
   {
@@ -83,7 +139,7 @@
     "contentHash": "f1eaa703fece",
     "meta": {
       "likes": 28,
-      "downloads": 2849,
+      "downloads": 3168,
       "repo": "tencent/WeMM-Ecom-35B-A3B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -115,7 +171,7 @@
     "contentHash": "f46aa7b8f379",
     "meta": {
       "likes": 10,
-      "downloads": 2000,
+      "downloads": 2236,
       "repo": "tencent/WeMM-Ecom-9B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -147,7 +203,7 @@
     "contentHash": "38b6e23bf4cb",
     "meta": {
       "likes": 10,
-      "downloads": 1495,
+      "downloads": 1691,
       "repo": "tencent/WeMM-Ecom-2B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -178,7 +234,7 @@
     "contentHash": "536afc8181af",
     "meta": {
       "likes": 12,
-      "downloads": 1406,
+      "downloads": 1475,
       "repo": "tencent/Hy4-base",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -210,7 +266,7 @@
     "contentHash": "0fc23db76794",
     "meta": {
       "likes": 25,
-      "downloads": 2281,
+      "downloads": 2414,
       "repo": "tencent/WeMM-Video-2B",
       "pipeline": "video-text-to-text",
       "license": "apache-2.0"
@@ -242,7 +298,7 @@
     "contentHash": "c13985d011c3",
     "meta": {
       "likes": 13,
-      "downloads": 1141,
+      "downloads": 1247,
       "repo": "tencent/WeMM-Video-4B",
       "pipeline": "video-text-to-text",
       "license": "apache-2.0"
@@ -274,7 +330,7 @@
     "contentHash": "93eea8e2dba5",
     "meta": {
       "likes": 20,
-      "downloads": 1691,
+      "downloads": 1807,
       "repo": "tencent/WeMM-Video-9B",
       "pipeline": "video-text-to-text",
       "license": "apache-2.0"
@@ -305,8 +361,8 @@
     "importance": 65,
     "contentHash": "62f4debc2f30",
     "meta": {
-      "likes": 67,
-      "downloads": 2880,
+      "likes": 68,
+      "downloads": 3098,
       "repo": "tencent/WeMM-Video-35BA3B",
       "pipeline": "video-text-to-text",
       "license": "apache-2.0"
@@ -338,7 +394,7 @@
     "contentHash": "718249a08493",
     "meta": {
       "likes": 14,
-      "downloads": 1237,
+      "downloads": 1291,
       "repo": "tencent/WePocketModel1.0-4B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -369,7 +425,7 @@
     "contentHash": "431d7a816878",
     "meta": {
       "likes": 25,
-      "downloads": 1626,
+      "downloads": 1670,
       "repo": "tencent/Hy4-flash-base",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -399,8 +455,8 @@
     "importance": 73,
     "contentHash": "0c5e110eebf3",
     "meta": {
-      "likes": 846,
-      "downloads": 15579,
+      "likes": 851,
+      "downloads": 16623,
       "repo": "tencent/Hy4-flash",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -437,8 +493,8 @@
     "importance": 67,
     "contentHash": "ecc4032f6b6f",
     "meta": {
-      "likes": 131,
-      "downloads": 1779,
+      "likes": 135,
+      "downloads": 2002,
       "repo": "tencent/Hy-MT3-1.8B",
       "pipeline": "translation",
       "license": "apache-2.0"
@@ -468,8 +524,8 @@
     "importance": 62,
     "contentHash": "549578f9e47d",
     "meta": {
-      "likes": 31,
-      "downloads": 1401,
+      "likes": 32,
+      "downloads": 1550,
       "repo": "tencent/Hy-MT3-7B",
       "pipeline": "translation",
       "license": "apache-2.0"
@@ -499,8 +555,8 @@
     "importance": 74,
     "contentHash": "ea0c79d82629",
     "meta": {
-      "likes": 957,
-      "downloads": 4376,
+      "likes": 986,
+      "downloads": 6893,
       "repo": "tencent/Hy-MT3-30B-A3B",
       "pipeline": "translation",
       "license": "apache-2.0"
@@ -531,7 +587,7 @@
     "contentHash": "3b8d5db3c6c3",
     "meta": {
       "likes": 23,
-      "downloads": 136,
+      "downloads": 145,
       "repo": "tencent/WeVisForensics",
       "pipeline": "video-text-to-text",
       "license": "apache-2.0"
@@ -559,7 +615,7 @@
     "importance": 38,
     "contentHash": "8894e7b099da",
     "meta": {
-      "stars": 148,
+      "stars": 156,
       "repo": "Tencent-Hunyuan/Hy-MT3",
       "language": "Python"
     }
@@ -613,7 +669,7 @@
     "importance": 41,
     "contentHash": "dfa8335339e5",
     "meta": {
-      "stars": 486,
+      "stars": 505,
       "repo": "Tencent-Hunyuan/MovieRoll",
       "language": "Python"
     }
@@ -642,8 +698,8 @@
     "importance": 85,
     "contentHash": "4d0a858273b2",
     "meta": {
-      "likes": 284,
-      "downloads": 9359,
+      "likes": 285,
+      "downloads": 9506,
       "repo": "tencent/Qwen3.8-27B-DSpine-b16",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -671,7 +727,7 @@
     "importance": 36,
     "contentHash": "d8aab10e57c5",
     "meta": {
-      "stars": 62,
+      "stars": 63,
       "repo": "Tencent-Hunyuan/FlashTopK",
       "language": "Python"
     }
@@ -875,8 +931,8 @@
     "importance": 67,
     "contentHash": "8a1d2c0f7679",
     "meta": {
-      "likes": 136,
-      "downloads": 30962,
+      "likes": 137,
+      "downloads": 33980,
       "repo": "tencent/WeVisOne-VL-4B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -908,7 +964,7 @@
     "contentHash": "ee6717133fbc",
     "meta": {
       "likes": 93,
-      "downloads": 12101,
+      "downloads": 12082,
       "repo": "tencent/WeVisOne-VL-2B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -939,7 +995,7 @@
     "contentHash": "1383bbe2659d",
     "meta": {
       "likes": 16,
-      "downloads": 577,
+      "downloads": 453,
       "repo": "tencent/Hy-SimulMT-30B-A3B-Interleave",
       "pipeline": "translation",
       "license": "apache-2.0"
@@ -970,7 +1026,7 @@
     "contentHash": "1f93e6955462",
     "meta": {
       "likes": 51,
-      "downloads": 899,
+      "downloads": 762,
       "repo": "tencent/Hy-SimulMT-30B-A3B",
       "pipeline": "translation",
       "license": "apache-2.0"
@@ -1026,7 +1082,7 @@
     "contentHash": "6e6b860ed408",
     "meta": {
       "likes": 156,
-      "downloads": 46128,
+      "downloads": 47049,
       "repo": "tencent/Hy-Nomas",
       "license": "apache-2.0"
     },
@@ -1062,8 +1118,8 @@
     "importance": 77,
     "contentHash": "b80a8b33297c",
     "meta": {
-      "likes": 33,
-      "downloads": 1270,
+      "likes": 34,
+      "downloads": 1282,
       "repo": "tencent/Qwen3-8B-DSpine-b16",
       "license": "apache-2.0"
     }
@@ -1119,8 +1175,8 @@
     "importance": 70,
     "contentHash": "d780f7f18b0b",
     "meta": {
-      "likes": 327,
-      "downloads": 4174,
+      "likes": 328,
+      "downloads": 4200,
       "repo": "tencent/Hy-Memory-30B-A3B",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1238,7 +1294,7 @@
     "contentHash": "17ed023e66bd",
     "meta": {
       "likes": 136,
-      "downloads": 2418,
+      "downloads": 2482,
       "repo": "tencent/Youtu-Parsing-Omni",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -1326,7 +1382,7 @@
     "contentHash": "c86c9e33d02c",
     "meta": {
       "likes": 52,
-      "downloads": 8605,
+      "downloads": 8601,
       "repo": "tencent/WeVisDoc-4B",
       "license": "apache-2.0"
     }
@@ -1356,7 +1412,7 @@
     "contentHash": "2dd0738488f5",
     "meta": {
       "likes": 31,
-      "downloads": 6333,
+      "downloads": 6404,
       "repo": "tencent/WeVisDoc-2B",
       "license": "apache-2.0"
     }
@@ -1441,7 +1497,7 @@
     "contentHash": "4221f3f97b3d",
     "meta": {
       "likes": 32,
-      "downloads": 16929,
+      "downloads": 16892,
       "repo": "tencent/WeVisCut",
       "pipeline": "any-to-any",
       "license": "other"
@@ -1500,7 +1556,7 @@
     "contentHash": "e57ae848d21c",
     "meta": {
       "likes": 34,
-      "downloads": 259,
+      "downloads": 258,
       "repo": "tencent/EVIE-8B",
       "pipeline": "visual-document-retrieval",
       "license": "apache-2.0"
@@ -1532,7 +1588,7 @@
     "contentHash": "83b19eefd490",
     "meta": {
       "likes": 40,
-      "downloads": 1355,
+      "downloads": 1323,
       "repo": "tencent/EVIE-4.5B",
       "pipeline": "visual-document-retrieval",
       "license": "apache-2.0"

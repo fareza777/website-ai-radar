@@ -1,5 +1,49 @@
 [
   {
+    "id": "32f300015a9033fe",
+    "lab": "google-deepmind",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-01T17:01:46.000Z",
+    "firstSeenAt": "2026-12-02T02:57:04.851Z",
+    "updatedAt": "2026-12-01T17:01:46.000Z",
+    "excerpt": "",
+    "summary": "Official research update from Google DeepMind (Google DeepMind Blog).",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [],
+    "importance": 45,
+    "contentHash": "041f9c12cd5c"
+  },
+  {
+    "id": "6c1f442dff00b5bf",
+    "lab": "google-deepmind",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-01T16:58:29.000Z",
+    "firstSeenAt": "2026-12-02T02:57:04.851Z",
+    "updatedAt": "2026-12-01T16:58:29.000Z",
+    "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [],
+    "importance": 45,
+    "contentHash": "4194b5f78580"
+  },
+  {
     "id": "bfe2889e22dfdeff",
     "lab": "google-deepmind",
     "title": "How agents are reshaping software engineering",
@@ -2032,6 +2076,37 @@
     "contentHash": "dd7fb1e46903"
   },
   {
+    "id": "d34514a482ec7bd3",
+    "lab": "google-deepmind",
+    "title": "cellgemma-e4b",
+    "url": "https://huggingface.co/google/cellgemma-e4b",
+    "sourceId": "google-hf",
+    "sourceName": "Hugging Face · google",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-09-27T03:08:55.000Z",
+    "firstSeenAt": "2026-12-02T02:57:04.851Z",
+    "updatedAt": "2026-09-27T03:08:55.000Z",
+    "excerpt": "text-generation · license: apache-2.0",
+    "summary": "Google DeepMind published the cellgemma-e4b model on Hugging Face for text generation (LLM). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "4B"
+    ],
+    "importance": 73,
+    "contentHash": "e41b93941a5f",
+    "meta": {
+      "likes": 159,
+      "downloads": 36,
+      "repo": "google/cellgemma-e4b",
+      "pipeline": "text-generation",
+      "license": "apache-2.0"
+    }
+  },
+  {
     "id": "91625e27c986178e",
     "lab": "google-deepmind",
     "title": "Introducing Gemini 3.8 Live with Live Avatar",
@@ -2394,8 +2469,8 @@
     "importance": 80,
     "contentHash": "66048f001a44",
     "meta": {
-      "likes": 3538,
-      "downloads": 494965,
+      "likes": 3548,
+      "downloads": 479223,
       "repo": "google/embeddinggemma-2",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"

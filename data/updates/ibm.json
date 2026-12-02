@@ -1,5 +1,49 @@
 [
   {
+    "id": "29a5bfd09e56750e",
+    "lab": "ibm",
+    "title": "What Anthropic’s new research means for PQC",
+    "url": "https://research.ibm.com/blog/anthropic-pqc-security",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "firstSeenAt": "2026-12-02T02:57:04.851Z",
+    "updatedAt": "2026-12-01T06:00:00.000Z",
+    "excerpt": "New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA.",
+    "summary": "New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA.",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [],
+    "importance": 40,
+    "contentHash": "10b21df02c45"
+  },
+  {
+    "id": "f9dbc72b837245ba",
+    "lab": "ibm",
+    "title": "Ponder This Challenge - December 2026 - Big Fish",
+    "url": "https://research.ibm.com/blog/ponder-this-december-2026",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-30T23:00:00.000Z",
+    "firstSeenAt": "2026-12-02T02:57:04.851Z",
+    "updatedAt": "2026-11-30T23:00:00.000Z",
+    "excerpt": "",
+    "summary": "Official feature update from IBM (IBM Research Blog).",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 50,
+    "contentHash": "72f0d8ca0f5e"
+  },
+  {
     "id": "d14ffd10da2f94c8",
     "lab": "ibm",
     "title": "New Granite models help agents put documents to work",
@@ -155,11 +199,11 @@
       "2B",
       "multimodal"
     ],
-    "importance": 67,
+    "importance": 70,
     "contentHash": "35644ac0db5b",
     "meta": {
-      "likes": 137,
-      "downloads": 4,
+      "likes": 287,
+      "downloads": 602,
       "repo": "ibm-granite/granite-docling-v2-2b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -741,11 +785,11 @@
       "multimodal",
       "rag"
     ],
-    "importance": 60,
+    "importance": 63,
     "contentHash": "b93874c89525",
     "meta": {
-      "likes": 19,
-      "downloads": 16,
+      "likes": 36,
+      "downloads": 152,
       "repo": "ibm-granite/granite-embedding-748m-vision-r2",
       "pipeline": "visual-document-retrieval",
       "license": "apache-2.0"
@@ -1240,7 +1284,7 @@
     "importance": 64,
     "contentHash": "b3f73903e073",
     "meta": {
-      "likes": 57,
+      "likes": 58,
       "downloads": 4736,
       "repo": "ibm-granite/granite-switch-4.1-8b",
       "pipeline": "text-generation",
@@ -1272,7 +1316,7 @@
     "contentHash": "6f6f69225449",
     "meta": {
       "likes": 48,
-      "downloads": 3737,
+      "downloads": 3605,
       "repo": "ibm-granite/granite-switch-4.1-30b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1300,11 +1344,11 @@
       "4B",
       "multimodal"
     ],
-    "importance": 62,
+    "importance": 63,
     "contentHash": "9f91b8b3c099",
     "meta": {
-      "likes": 30,
-      "downloads": 55,
+      "likes": 42,
+      "downloads": 245,
       "repo": "ibm-granite/granite-vision-5.0-4b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1518,7 +1562,7 @@
     "contentHash": "a598e14a409a",
     "meta": {
       "likes": 89,
-      "downloads": 13796,
+      "downloads": 14462,
       "repo": "ibm-granite/granite-speech-5.0-2b",
       "pipeline": "automatic-speech-recognition",
       "license": "apache-2.0"
@@ -1749,7 +1793,7 @@
     "contentHash": "e90d15ccd854",
     "meta": {
       "likes": 20,
-      "downloads": 1835,
+      "downloads": 1897,
       "repo": "ibm-granite/granite-4.1-8b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1780,7 +1824,7 @@
     "contentHash": "4a790aae3abc",
     "meta": {
       "likes": 18,
-      "downloads": 2883,
+      "downloads": 3017,
       "repo": "ibm-granite/granite-4.1-3b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1831,7 +1875,7 @@
     "contentHash": "30e0f1167733",
     "meta": {
       "likes": 9,
-      "downloads": 274,
+      "downloads": 279,
       "repo": "ibm-granite/granite-timeseries-ensemble-r1",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"

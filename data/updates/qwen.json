@@ -1,5 +1,36 @@
 [
   {
+    "id": "5429a95aa1395016",
+    "lab": "qwen",
+    "title": "Qwen Code v0.29.2",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T00:55:24.000Z",
+    "firstSeenAt": "2026-12-02T02:57:04.851Z",
+    "updatedAt": "2026-12-02T00:55:24.000Z",
+    "excerpt": "Highlights New read-only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user-invocable Session Skills. ( #18674 ) Web Shell Settings → Models now supports per-model thinking, effort and context window defaults, with source display and reset to inherit. ( #18529 ) Independent tool calls now run PreToolUse hooks concurrently, cutting the six-read fixture's median from 1,897.54…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.29.2 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding",
+      "reasoning"
+    ],
+    "importance": 25,
+    "contentHash": "c5f61584cd2a",
+    "meta": {
+      "version": "v0.29.2",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "ef5902efe2c7fc78",
     "lab": "qwen",
     "title": "Qwen Code sdk-typescript v0.1.41",
@@ -1940,7 +1971,7 @@
     "importance": 45,
     "contentHash": "561f1736274c",
     "meta": {
-      "stars": 346,
+      "stars": 347,
       "repo": "QwenLM/BlenderWorld",
       "language": "Python"
     }
@@ -2058,8 +2089,8 @@
     "importance": 80,
     "contentHash": "ba989c597179",
     "meta": {
-      "likes": 1171,
-      "downloads": 29774,
+      "likes": 1174,
+      "downloads": 29701,
       "repo": "Qwen/Qwen-Image-2.1-Turbo",
       "pipeline": "text-to-image",
       "license": "other"
@@ -2207,7 +2238,7 @@
     "contentHash": "d108635bb7df",
     "meta": {
       "likes": 76,
-      "downloads": 6091,
+      "downloads": 6146,
       "repo": "Qwen/Qwen-Image-2.1-PE-I2I",
       "license": "other"
     }
@@ -2236,8 +2267,8 @@
     "importance": 70,
     "contentHash": "2deb903ef0b2",
     "meta": {
-      "likes": 79,
-      "downloads": 4719,
+      "likes": 80,
+      "downloads": 4803,
       "repo": "Qwen/Qwen-Image-2.1-PE-T2I",
       "pipeline": "text-to-image",
       "license": "other"
@@ -2294,7 +2325,7 @@
     "importance": 37,
     "contentHash": "2f3cd119e85f",
     "meta": {
-      "stars": 13,
+      "stars": 14,
       "repo": "QwenLM/Omnilingua-Bench",
       "language": "Python"
     }
@@ -2323,8 +2354,8 @@
     "importance": 80,
     "contentHash": "8adc2e24a56d",
     "meta": {
-      "likes": 3813,
-      "downloads": 291851,
+      "likes": 3818,
+      "downloads": 291277,
       "repo": "Qwen/Qwen-Image-2.1",
       "pipeline": "text-to-image",
       "license": "other"
@@ -2362,7 +2393,7 @@
     "importance": 45,
     "contentHash": "4548238eeeb7",
     "meta": {
-      "stars": 310,
+      "stars": 311,
       "repo": "QwenLM/Qwen-Live-Harness",
       "language": "TypeScript"
     }

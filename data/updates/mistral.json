@@ -1,5 +1,57 @@
 [
   {
+    "id": "df7978377c0c98a4",
+    "lab": "mistral",
+    "title": "Voxtral Transcribe 3: Under the hood.",
+    "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+    "sourceId": "mistral-news",
+    "sourceName": "Mistral News",
+    "sourceType": "rss",
+    "trust": "mirror",
+    "verified": true,
+    "publishedAt": "2026-12-01T12:00:23.000Z",
+    "firstSeenAt": "2026-12-02T02:57:04.851Z",
+    "updatedAt": "2026-12-01T12:00:23.000Z",
+    "excerpt": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+    "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 65,
+    "contentHash": "da47f6013968"
+  },
+  {
+    "id": "efc9b113e8035b62",
+    "lab": "mistral",
+    "title": "Mistral Vibe v3.2.0",
+    "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.0",
+    "sourceId": "mistral-vibe",
+    "sourceName": "GitHub · mistralai/mistral-vibe",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-01T11:00:49.000Z",
+    "firstSeenAt": "2026-12-02T02:57:04.851Z",
+    "updatedAt": "2026-12-01T11:00:49.000Z",
+    "excerpt": "Added Type @ to mention a plugin that is on: the agent then prefers that plugin's skills and tools for the request Plugins can declare the files they open ( opens in the ai.mistral.vibe extension); the CLI validates it instead of warning about an unknown field /hooks lists the hooks a session runs, grouped by the file that declares them (project, user or plugin), and adds, edits or deletes them without leaving Vibe…",
+    "summary": "Mistral AI shipped Mistral Vibe v3.2.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 45,
+    "contentHash": "09f476385111",
+    "meta": {
+      "version": "v3.2.0",
+      "semver": "minor",
+      "repo": "mistralai/mistral-vibe"
+    }
+  },
+  {
     "id": "4c2f3d837df99e55",
     "lab": "mistral",
     "title": "Introducing Mistral Multimodal Embed",
@@ -104,11 +156,11 @@
       "1B",
       "multimodal"
     ],
-    "importance": 72,
+    "importance": 74,
     "contentHash": "f6009eacb628",
     "meta": {
-      "likes": 117,
-      "downloads": 28,
+      "likes": 254,
+      "downloads": 932,
       "repo": "mistralai/Mistral-Multimodal-Embed-1B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
@@ -514,7 +566,7 @@
     "contentHash": "417d409580a4",
     "meta": {
       "likes": 47,
-      "downloads": 7737,
+      "downloads": 7399,
       "repo": "mistralai/Timestral-123M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -545,7 +597,7 @@
     "contentHash": "bb226bca6d6b",
     "meta": {
       "likes": 57,
-      "downloads": 18408,
+      "downloads": 18640,
       "repo": "mistralai/Timestral-28M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -576,7 +628,7 @@
     "contentHash": "fd4a807fe29b",
     "meta": {
       "likes": 97,
-      "downloads": 10248,
+      "downloads": 10355,
       "repo": "mistralai/Timestral-5M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -606,8 +658,8 @@
     "importance": 77,
     "contentHash": "c08e0cb0414f",
     "meta": {
-      "likes": 519,
-      "downloads": 26123,
+      "likes": 522,
+      "downloads": 25949,
       "repo": "mistralai/Timestral-209M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -665,7 +717,7 @@
     "contentHash": "c984e1dce577",
     "meta": {
       "likes": 30,
-      "downloads": 81,
+      "downloads": 82,
       "repo": "mistralai/LIDstral-Arabic",
       "pipeline": "text-classification",
       "license": "apache-2.0"
@@ -697,7 +749,7 @@
     "contentHash": "11354caaa84e",
     "meta": {
       "likes": 56,
-      "downloads": 2204,
+      "downloads": 2246,
       "repo": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
       "pipeline": "automatic-speech-recognition"
     }
@@ -780,8 +832,8 @@
     "importance": 80,
     "contentHash": "c4578af56c8a",
     "meta": {
-      "likes": 1696,
-      "downloads": 21945,
+      "likes": 1702,
+      "downloads": 21864,
       "repo": "mistralai/Mistral-Large-4-1T-A52B",
       "pipeline": "image-text-to-text",
       "license": "other"
