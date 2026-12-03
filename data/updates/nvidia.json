@@ -1,5 +1,53 @@
 [
   {
+    "id": "17808eda7307df18",
+    "lab": "nvidia",
+    "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+    "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T18:00:00.000Z",
+    "firstSeenAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-02T18:00:00.000Z",
+    "excerpt": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The... Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The CodonFM family of open RNA foundation models is expanding with two new 5-billion-parameter models…",
+    "summary": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "5B"
+    ],
+    "importance": 60,
+    "contentHash": "465ce0d0ebb7"
+  },
+  {
+    "id": "64cff47a11cc6efb",
+    "lab": "nvidia",
+    "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+    "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T15:10:00.000Z",
+    "firstSeenAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-02T15:10:00.000Z",
+    "excerpt": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding.... Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding. Fast decoding is essential for correcting errors as a quantum computer runs, making it a key…",
+    "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 30,
+    "contentHash": "82e3d88b6276"
+  },
+  {
     "id": "91fae2cb0a63160d",
     "lab": "nvidia",
     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
@@ -418,15 +466,15 @@
     "verified": true,
     "publishedAt": "2026-11-30T10:23:10.000Z",
     "firstSeenAt": "2026-12-02T02:57:04.851Z",
-    "updatedAt": "2026-11-30T10:23:10.000Z",
-    "excerpt": "[None][test] Reduce KV cache transceiver unit test launches and dupli…",
+    "updatedAt": "2026-12-03T02:35:54.193Z",
+    "excerpt": "Highlights Known Issues Serving with the default KV cache manager V2 may crash and stop serving all requests when a request outgrows the KV cache capacity with chunked prefill enabled. Large-vocabulary models such as GPT-OSS-120B may run out of memory at startup when served on a single 80 GB GPU with default settings. All deployments also keep less memory for the KV cache. Qwen3.5 MoE models may intermittently hang…",
     "summary": "NVIDIA shipped TensorRT-LLM v1.4.0 (minor release) on GitHub.",
     "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
     "summarySource": "template",
     "category": "developer",
     "tags": [],
     "importance": 40,
-    "contentHash": "c55171e8a90b",
+    "contentHash": "4646adc82ba4",
     "meta": {
       "version": "v1.4.0",
       "semver": "minor",
@@ -1092,11 +1140,11 @@
     "tags": [
       "4B"
     ],
-    "importance": 85,
+    "importance": 81,
     "contentHash": "f07de344f3a8",
     "meta": {
-      "likes": 287,
-      "downloads": 3105,
+      "likes": 97,
+      "downloads": 3355,
       "repo": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
       "pipeline": "text-generation",
       "license": "other"
@@ -1549,7 +1597,7 @@
     "contentHash": "440a22d35eed",
     "meta": {
       "likes": 27,
-      "downloads": 877,
+      "downloads": 889,
       "repo": "nvidia/MetricTrail",
       "license": "other"
     }
@@ -2007,7 +2055,7 @@
     "importance": 67,
     "contentHash": "acf22cf02be3",
     "meta": {
-      "likes": 142,
+      "likes": 139,
       "downloads": 0,
       "repo": "nvidia/MotionBricks",
       "pipeline": "robotics"
@@ -3051,11 +3099,11 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 64,
+    "importance": 63,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 48,
-      "downloads": 15048,
+      "likes": 45,
+      "downloads": 15107,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
     }
@@ -3252,11 +3300,11 @@
       "30B-A4B",
       "audio"
     ],
-    "importance": 75,
+    "importance": 74,
     "contentHash": "1bc2fd3b97e9",
     "meta": {
-      "likes": 2445,
-      "downloads": 73644,
+      "likes": 1005,
+      "downloads": 68818,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
       "pipeline": "automatic-speech-recognition",
       "license": "other"
@@ -3333,8 +3381,8 @@
     "importance": 69,
     "contentHash": "08356dcbd0c7",
     "meta": {
-      "likes": 220,
-      "downloads": 52998,
+      "likes": 219,
+      "downloads": 53596,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -3477,8 +3525,8 @@
     "importance": 64,
     "contentHash": "806c45ea6874",
     "meta": {
-      "likes": 57,
-      "downloads": 38886,
+      "likes": 55,
+      "downloads": 43717,
       "repo": "nvidia/RFD4-Proteina",
       "license": "bsd-3-clause"
     }
@@ -3529,8 +3577,8 @@
     "importance": 62,
     "contentHash": "08d671b3f14a",
     "meta": {
-      "likes": 28,
-      "downloads": 8145,
+      "likes": 27,
+      "downloads": 8098,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-DFlash",
       "pipeline": "text-generation",
       "license": "other"
@@ -3557,11 +3605,11 @@
     "tags": [
       "4B"
     ],
-    "importance": 75,
+    "importance": 73,
     "contentHash": "e0c973a81b2f",
     "meta": {
-      "likes": 1626,
-      "downloads": 197148,
+      "likes": 690,
+      "downloads": 201329,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
       "pipeline": "text-generation",
       "license": "other"

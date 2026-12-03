@@ -1,5 +1,78 @@
 [
   {
+    "id": "a43ac95b04d06e81",
+    "lab": "ibm",
+    "title": "First light brings High NA EUV research to Albany",
+    "url": "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T13:00:00.000Z",
+    "firstSeenAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-02T13:00:00.000Z",
+    "excerpt": "The next generation of semiconductor lithography has reached a major milestone in Albany.",
+    "summary": "The next generation of semiconductor lithography has reached a major milestone in Albany.",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [],
+    "importance": 40,
+    "contentHash": "3b6e74076dc1"
+  },
+  {
+    "id": "dad21382333ae2b2",
+    "lab": "ibm",
+    "title": "Docling v2.156.0",
+    "url": "https://github.com/docling-project/docling/releases/tag/v2.156.0",
+    "sourceId": "docling",
+    "sourceName": "GitHub · docling-project/docling",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T10:11:54.000Z",
+    "firstSeenAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-02T10:11:54.000Z",
+    "excerpt": "Feature Use Granite Docling V2 500m as default VLM preset ( #5693 ) ( d7d3c58 ) Fix mineru: Normalize equation delimiters before export ( #5223 ) ( 086c8d1 ) Adapt backends and ground truth to docling-core serializer improvements ( #5643 ) ( d84605b ) Performance vlm: Decode Granite Docling v2 on MLX with its MTP heads ( #5695 ) ( c3d7ba6 )",
+    "summary": "IBM shipped Docling v2.156.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 40,
+    "contentHash": "18f256acadfb",
+    "meta": {
+      "version": "v2.156.0",
+      "semver": "minor",
+      "repo": "docling-project/docling"
+    }
+  },
+  {
+    "id": "6b0b5b9eb6d9b124",
+    "lab": "ibm",
+    "title": "Writing quantum code with generative AI",
+    "url": "https://research.ibm.com/blog/ai-for-quantum-code",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T05:00:00.000Z",
+    "firstSeenAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-02T05:00:00.000Z",
+    "excerpt": "How IBM Quantum developers and researchers use generative AI to code, learn, and research—plus the guardrails that keep outputs trustworthy.",
+    "summary": "How IBM Quantum developers and researchers use generative AI to code, learn, and research—plus the guardrails that keep outputs trustworthy.",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [
+      "coding"
+    ],
+    "importance": 40,
+    "contentHash": "46acbc76abfe"
+  },
+  {
     "id": "29a5bfd09e56750e",
     "lab": "ibm",
     "title": "What Anthropic’s new research means for PQC",
@@ -202,8 +275,8 @@
     "importance": 70,
     "contentHash": "35644ac0db5b",
     "meta": {
-      "likes": 287,
-      "downloads": 602,
+      "likes": 333,
+      "downloads": 3088,
       "repo": "ibm-granite/granite-docling-v2-2b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -788,8 +861,8 @@
     "importance": 63,
     "contentHash": "b93874c89525",
     "meta": {
-      "likes": 36,
-      "downloads": 152,
+      "likes": 39,
+      "downloads": 324,
       "repo": "ibm-granite/granite-embedding-748m-vision-r2",
       "pipeline": "visual-document-retrieval",
       "license": "apache-2.0"
@@ -1285,7 +1358,7 @@
     "contentHash": "b3f73903e073",
     "meta": {
       "likes": 58,
-      "downloads": 4736,
+      "downloads": 4785,
       "repo": "ibm-granite/granite-switch-4.1-8b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1312,11 +1385,11 @@
     "tags": [
       "30B"
     ],
-    "importance": 64,
+    "importance": 63,
     "contentHash": "6f6f69225449",
     "meta": {
-      "likes": 48,
-      "downloads": 3605,
+      "likes": 46,
+      "downloads": 3504,
       "repo": "ibm-granite/granite-switch-4.1-30b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1344,11 +1417,11 @@
       "4B",
       "multimodal"
     ],
-    "importance": 63,
+    "importance": 64,
     "contentHash": "9f91b8b3c099",
     "meta": {
-      "likes": 42,
-      "downloads": 245,
+      "likes": 49,
+      "downloads": 608,
       "repo": "ibm-granite/granite-vision-5.0-4b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1561,8 +1634,8 @@
     "importance": 66,
     "contentHash": "a598e14a409a",
     "meta": {
-      "likes": 89,
-      "downloads": 14462,
+      "likes": 88,
+      "downloads": 14951,
       "repo": "ibm-granite/granite-speech-5.0-2b",
       "pipeline": "automatic-speech-recognition",
       "license": "apache-2.0"
@@ -1760,10 +1833,10 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 52,
+    "importance": 55,
     "contentHash": "ee37a599a15d",
     "meta": {
-      "likes": 1,
+      "likes": 3,
       "downloads": 0,
       "repo": "ibm-granite/ensemble-forecasting-with-ibm-granite-time-series"
     }
@@ -1793,7 +1866,7 @@
     "contentHash": "e90d15ccd854",
     "meta": {
       "likes": 20,
-      "downloads": 1897,
+      "downloads": 1972,
       "repo": "ibm-granite/granite-4.1-8b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1824,7 +1897,7 @@
     "contentHash": "4a790aae3abc",
     "meta": {
       "likes": 18,
-      "downloads": 3017,
+      "downloads": 3181,
       "repo": "ibm-granite/granite-4.1-3b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1875,7 +1948,7 @@
     "contentHash": "30e0f1167733",
     "meta": {
       "likes": 9,
-      "downloads": 279,
+      "downloads": 277,
       "repo": "ibm-granite/granite-timeseries-ensemble-r1",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"

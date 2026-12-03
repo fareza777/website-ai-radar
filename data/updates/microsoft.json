@@ -1,5 +1,30 @@
 [
   {
+    "id": "8e74481877e02ea8",
+    "lab": "microsoft",
+    "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+    "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026",
+    "sourceId": "azure-blog",
+    "sourceName": "Azure Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T17:00:00.000Z",
+    "firstSeenAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-02T17:00:00.000Z",
+    "excerpt": "Across industries, customers are rethinking where and how they run AI as it becomes part of their most essential operations. From government agencies and regulated industries to manufacturers and energy providers, organizations need the flexibility to bring AI closer to their data and operations while meeting requirements for security, control, and resilience. Customers need cloud and AI capabilities that can adapt…",
+    "summary": "Across industries, customers are rethinking where and how they run AI as it becomes part of their most essential operations.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "reasoning",
+      "safety"
+    ],
+    "importance": 50,
+    "contentHash": "2b001700ca54"
+  },
+  {
     "id": "c4edadac23ce7d8c",
     "lab": "microsoft",
     "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
@@ -42,11 +67,11 @@
     "tags": [
       "2.3B"
     ],
-    "importance": 71,
+    "importance": 68,
     "contentHash": "cb8c6a90fd37",
     "meta": {
-      "likes": 412,
-      "downloads": 9333,
+      "likes": 165,
+      "downloads": 9625,
       "repo": "microsoft/Aion-1.0-Instruct-2.3B",
       "pipeline": "text-generation",
       "license": "mit"
@@ -643,8 +668,8 @@
     "importance": 69,
     "contentHash": "55470560c200",
     "meta": {
-      "likes": 236,
-      "downloads": 6294,
+      "likes": 221,
+      "downloads": 6034,
       "repo": "microsoft/Mage-VL-Cowork",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1004,8 +1029,8 @@
     "importance": 63,
     "contentHash": "c7ac7f097f76",
     "meta": {
-      "likes": 39,
-      "downloads": 2259,
+      "likes": 37,
+      "downloads": 2270,
       "repo": "microsoft/Sentiment-Analysis-7B",
       "pipeline": "text-generation",
       "license": "mit"
@@ -1159,8 +1184,8 @@
     "importance": 62,
     "contentHash": "f2a424fdb314",
     "meta": {
-      "likes": 31,
-      "downloads": 1454,
+      "likes": 28,
+      "downloads": 1427,
       "repo": "microsoft/UserRepGen-4B",
       "pipeline": "text-generation",
       "license": "mit"
@@ -1445,8 +1470,8 @@
     "importance": 61,
     "contentHash": "99680487b517",
     "meta": {
-      "likes": 25,
-      "downloads": 2427,
+      "likes": 23,
+      "downloads": 2496,
       "repo": "microsoft/UserLM-2.0",
       "pipeline": "text-generation",
       "license": "mit"
@@ -1554,7 +1579,7 @@
     "importance": 64,
     "contentHash": "508a2d739bfa",
     "meta": {
-      "likes": 61,
+      "likes": 56,
       "downloads": 1130,
       "repo": "microsoft/AesCode-32B",
       "pipeline": "image-text-to-text",
@@ -1586,8 +1611,8 @@
     "importance": 65,
     "contentHash": "4f0bc4169b75",
     "meta": {
-      "likes": 81,
-      "downloads": 2138,
+      "likes": 76,
+      "downloads": 2210,
       "repo": "microsoft/AesCode-8B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1829,8 +1854,8 @@
     "importance": 68,
     "contentHash": "90524b3b0c7a",
     "meta": {
-      "likes": 193,
-      "downloads": 2069,
+      "likes": 187,
+      "downloads": 2055,
       "repo": "microsoft/FrogNano-4B-2609",
       "license": "apache-2.0"
     }

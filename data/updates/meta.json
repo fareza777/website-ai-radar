@@ -1,5 +1,36 @@
 [
   {
+    "id": "19ed1028180ccaf3",
+    "lab": "meta",
+    "title": "MobileLLM-R2-2.5B",
+    "url": "https://huggingface.co/facebook/MobileLLM-R2-2.5B",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-22T19:11:33.000Z",
+    "firstSeenAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-11-22T19:11:33.000Z",
+    "excerpt": "text-generation · license: fair-noncommercial-research-license",
+    "summary": "Meta AI published the MobileLLM-R2-2.5B model on Hugging Face for text generation (LLM). License: fair-noncommercial-research-license.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "2.5B"
+    ],
+    "importance": 63,
+    "contentHash": "68f5aedce0a0",
+    "meta": {
+      "likes": 10,
+      "downloads": 10,
+      "repo": "facebook/MobileLLM-R2-2.5B",
+      "pipeline": "text-generation",
+      "license": "fair-noncommercial-research-license"
+    }
+  },
+  {
     "id": "0f9be8abc3972160",
     "lab": "meta",
     "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
@@ -89,8 +120,8 @@
     "importance": 69,
     "contentHash": "59f174c51551",
     "meta": {
-      "likes": 60,
-      "downloads": 1097,
+      "likes": 50,
+      "downloads": 1118,
       "repo": "facebook/meta-encoder-v1",
       "pipeline": "feature-extraction"
     }
@@ -182,6 +213,34 @@
     "tags": [],
     "importance": 55,
     "contentHash": "4936bedde02c"
+  },
+  {
+    "id": "5d3b6264d5a7f6e0",
+    "lab": "meta",
+    "title": "SCALE4D",
+    "url": "https://huggingface.co/facebook/SCALE4D",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-06T22:44:32.000Z",
+    "firstSeenAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-11-06T22:44:32.000Z",
+    "excerpt": "license: cc-by-nc-4.0",
+    "summary": "Meta AI published the SCALE4D model on Hugging Face. License: cc-by-nc-4.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 64,
+    "contentHash": "ec09d97ca31d",
+    "meta": {
+      "likes": 11,
+      "downloads": 3,
+      "repo": "facebook/SCALE4D",
+      "license": "cc-by-nc-4.0"
+    }
   },
   {
     "id": "e1491c4239ea20a0",
@@ -480,8 +539,8 @@
     "importance": 68,
     "contentHash": "3f7811be5be5",
     "meta": {
-      "likes": 39,
-      "downloads": 83,
+      "likes": 38,
+      "downloads": 74,
       "repo": "facebook/meta-encoder",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"

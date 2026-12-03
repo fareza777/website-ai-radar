@@ -1,6 +1,91 @@
 {
-  "generatedAt": "2026-12-02T02:57:04.851Z",
+  "generatedAt": "2026-12-03T02:35:54.193Z",
   "stories": [
+    {
+      "id": "bef04c4cd1bf5227",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "entity": "Gemini 4 Live",
+      "labs": [
+        "google-deepmind"
+      ],
+      "official": 1,
+      "press": 11,
+      "outlets": [
+        "Crypto Briefing",
+        "TestingCatalog AI News",
+        "Ars Technica",
+        "Breakingthenews.net",
+        "Thurrott.com",
+        "The Tech Buzz",
+        "The American Bazaar",
+        "The Decoder",
+        "Unite.AI",
+        "9to5Google",
+        "VentureBeat",
+        "The Defiant",
+        "Android Authority",
+        "Startup Fortune",
+        "NewsCord"
+      ],
+      "firstAt": "2026-12-02T11:05:17.000Z",
+      "lastAt": "2026-12-02T23:20:45.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "lead": {
+        "kind": "official",
+        "id": "bef04c4cd1bf5227"
+      },
+      "importance": 100
+    },
+    {
+      "id": "7a06834cd28ce19f",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "entity": "GLM 5.4",
+      "labs": [
+        "zai",
+        "mistral"
+      ],
+      "official": 1,
+      "press": 5,
+      "outlets": [
+        "Online Tech Tips",
+        "Digg",
+        "Crypto Briefing",
+        "Superpower Daily",
+        "ChannelLife Australia"
+      ],
+      "firstAt": "2026-11-30T21:45:56.000Z",
+      "lastAt": "2026-12-03T00:43:00.000Z",
+      "url": "https://mistral.ai/news/glm-5-4",
+      "lead": {
+        "kind": "official",
+        "id": "7a06834cd28ce19f"
+      },
+      "importance": 98
+    },
+    {
+      "id": "cd9cee1b01543929",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "entity": "Gemini 4",
+      "labs": [
+        "google-deepmind"
+      ],
+      "official": 1,
+      "press": 4,
+      "outlets": [
+        "AI Magazine",
+        "RuntimeWire",
+        "Search Engine Roundtable",
+        "The Verge"
+      ],
+      "firstAt": "2026-11-30T11:26:15.000Z",
+      "lastAt": "2026-12-02T19:01:43.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
+      "lead": {
+        "kind": "official",
+        "id": "cd9cee1b01543929"
+      },
+      "importance": 96
+    },
     {
       "id": "f3f6304a8cca8254",
       "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
@@ -20,6 +105,48 @@
         "id": "f3f6304a8cca8254"
       },
       "importance": 85
+    },
+    {
+      "id": "dad086d7c4cb284b",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "entity": null,
+      "labs": [
+        "amazon",
+        "anthropic"
+      ],
+      "official": 2,
+      "press": 0,
+      "outlets": [],
+      "firstAt": "2026-12-01T16:00:00.000Z",
+      "lastAt": "2026-12-02T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "lead": {
+        "kind": "official",
+        "id": "dad086d7c4cb284b"
+      },
+      "importance": 80
+    },
+    {
+      "id": "e80673100088ff2d",
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "entity": "Nemotron 3.5 Super",
+      "labs": [
+        "nvidia"
+      ],
+      "official": 1,
+      "press": 1,
+      "outlets": [
+        "Yahoo Finance Singapore",
+        "TMCnet"
+      ],
+      "firstAt": "2026-11-30T17:00:00.000Z",
+      "lastAt": "2026-12-02T12:35:00.000Z",
+      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+      "lead": {
+        "kind": "official",
+        "id": "e80673100088ff2d"
+      },
+      "importance": 72
     },
     {
       "id": "zai:bdf692c9271d94",
@@ -111,6 +238,26 @@
       "importance": 68
     },
     {
+      "id": "574d73863e278ecf",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "entity": null,
+      "labs": [
+        "openai",
+        "amazon"
+      ],
+      "official": 1,
+      "press": 0,
+      "outlets": [],
+      "firstAt": "2026-12-01T16:30:00.000Z",
+      "lastAt": "2026-12-02T02:52:05.000Z",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "lead": {
+        "kind": "official",
+        "id": "574d73863e278ecf"
+      },
+      "importance": 65
+    },
+    {
       "id": "baidu:df7e6af558ae11",
       "title": "Baidu Opens ERNIE 5.5 Flash Preview Under Apache 2.0",
       "entity": "ERNIE 5.5 Flash",
@@ -148,12 +295,13 @@
         "nvidia"
       ],
       "official": 0,
-      "press": 8,
+      "press": 9,
       "outlets": [
         "CNBC",
         "Crypto Briefing",
         "Unite.AI",
         "Yahoo Finance",
+        "BigGo Finance",
         "The Defiant",
         "Briefs Finance",
         "Creative Strategies",
@@ -165,6 +313,34 @@
       "lead": {
         "kind": "press",
         "id": "nvidia:98827f4a213490"
+      },
+      "importance": 61
+    },
+    {
+      "id": "ibm:577c724c20cb8d",
+      "title": "IBM Releases Granite Docling V2 for Structured Document Conversion",
+      "entity": "Granite 2",
+      "labs": [
+        "ibm"
+      ],
+      "official": 0,
+      "press": 6,
+      "outlets": [
+        "explainx.ai",
+        "Wisevoter",
+        "RuntimeWire",
+        "Unite.AI",
+        "news.lavx.hu",
+        "Tech Times",
+        "Pasquale Pillitteri",
+        "MarkTechPost"
+      ],
+      "firstAt": "2026-11-30T00:00:00.000Z",
+      "lastAt": "2026-12-02T13:17:04.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2RHUV9DYU4tcVR3OWlqSDBlbFhQN0ppTnhLakRramtON3NKSW42WElKc0oxdTA2V1k3LXpBVzlnM0N5RF9XYnRtNGdxSUhzZnRnNlFyYmUwWGlJRFltc3RIU2dtMUUyS2RBRmpuNlQySk40UkZjbVk4bjRtdkhvby05ZEZXQkRtV1k4QzZCbV9ndw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "ibm:577c724c20cb8d"
       },
       "importance": 60
     },
@@ -197,31 +373,30 @@
       "importance": 60
     },
     {
-      "id": "ibm:3b6984b4bb5b81",
-      "title": "IBM Releases Granite Docling V2 for Structured Document Conversion",
-      "entity": "Granite 2",
+      "id": "xai:97005bec0b775f",
+      "title": "New Mexico sues Elon Musk, xAI over Grok explicit child images",
+      "entity": null,
       "labs": [
-        "ibm"
+        "xai"
       ],
       "official": 0,
-      "press": 6,
+      "press": 2,
       "outlets": [
-        "explainx.ai",
-        "Unite.AI",
-        "RuntimeWire",
-        "Wisevoter",
-        "news.lavx.hu",
-        "Tech Times",
-        "Pasquale Pillitteri"
+        "KOAT",
+        "Organ Mountain News",
+        "Yahoo",
+        "MLQ.ai",
+        "Operativ Məlumat Mərkəzi",
+        "Anadolu Ajansı"
       ],
-      "firstAt": "2026-11-30T00:00:00.000Z",
-      "lastAt": "2026-12-01T16:17:55.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2RHUV9DYU4tcVR3OWlqSDBlbFhQN0ppTnhLakRramtON3NKSW42WElKc0oxdTA2V1k3LXpBVzlnM0N5RF9XYnRtNGdxSUhzZnRnNlFyYmUwWGlJRFltc3RIU2dtMUUyS2RBRmpuNlQySk40UkZjbVk4bjRtdkhvby05ZEZXQkRtV1k4QzZCbV9ndw?oc=5",
+      "firstAt": "2026-12-01T18:37:12.000Z",
+      "lastAt": "2026-12-02T08:09:59.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ycW5OZTZoc2xpNE82aTBRTTU5YlRlWWpoRk1KQmJtRFV1X011M1B0SndpdFZhZUZyTUhxOWljZjdaNFV0VUhHYTV3b1dMU0FGbElITjEybzRrYTE1NUVBbWstZGg4V0dIUEx6VEY1VjlESGdGc3RqbTdMeG9DcVk?oc=5",
       "lead": {
         "kind": "press",
-        "id": "ibm:3b6984b4bb5b81"
+        "id": "xai:97005bec0b775f"
       },
-      "importance": 59
+      "importance": 58
     },
     {
       "id": "google-deepmind:be67ef342dd2a7",
@@ -247,6 +422,30 @@
         "id": "google-deepmind:be67ef342dd2a7"
       },
       "importance": 57
+    },
+    {
+      "id": "qwen:07c6be8fa95ffe",
+      "title": "Qwen Releases Qwen-Audio-3.1-Live: Voice Assistants Achieve Listening, Speaking, and Handling Tasks Simultaneously for the First Time",
+      "entity": "Qwen 3.1 Live",
+      "labs": [
+        "qwen"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "AIBase",
+        "Crypto Briefing",
+        "MLQ.ai",
+        "MarkTechPost"
+      ],
+      "firstAt": "2026-11-30T07:58:24.000Z",
+      "lastAt": "2026-12-02T13:42:13.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PMDhjWjFWTDhQSnAzN2x2dXdKZ0c0ZWpZWU9PQVVySXJEWEltQzRkWWxPamotVlRsWnVncHA2cGJ1bk5Mc3RFMDh3?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:07c6be8fa95ffe"
+      },
+      "importance": 56
     },
     {
       "id": "microsoft:bbbc00c49e3a0e",
@@ -340,42 +539,36 @@
         "id": "openai:ba4322098de37e"
       },
       "importance": 54
-    },
-    {
-      "id": "ai21:b85ebde374e793",
-      "title": "AI21 Labs - 2026 Funding Rounds & List of Investors",
-      "entity": null,
-      "labs": [
-        "ai21",
-        "bytedance"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "Tracxn"
-      ],
-      "firstAt": "2026-11-22T08:14:35.000Z",
-      "lastAt": "2026-11-24T15:59:51.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYTIwYmxaa1dRclZXRzFsZUc5dTVUVW5nSUlaazF0ZVdvNkZ4UklkS2pzUk5ySFFwSnJvU1FIM1BWNDdvV0ZJa3gtRERqYlhvWVB6SWswTElCVG9KN2l0eUI5N3p3eGwzVFRNMzdDN2lRdHE2Wmc5TVRvMkdudlpSV3JwT3FEYjVUSVp6bEstQ1ZvdjF5TmRsWWYzTnZSS2lTdFJCaDRLVERHaVRI?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "ai21:b85ebde374e793"
-      },
-      "importance": 52
     }
   ],
   "trending": {
     "entities": [
       {
+        "name": "Gemini 4 Live",
+        "count": 13,
+        "prev": 0,
+        "labs": [
+          "google-deepmind"
+        ]
+      },
+      {
         "name": "Nemotron 4",
-        "count": 8,
+        "count": 9,
         "prev": 0,
         "labs": []
       },
       {
-        "name": "GLM 5.5",
-        "count": 7,
-        "prev": 3,
+        "name": "GLM 5.4",
+        "count": 9,
+        "prev": 21,
+        "labs": [
+          "mistral"
+        ]
+      },
+      {
+        "name": "Granite 2",
+        "count": 6,
+        "prev": 0,
         "labs": []
       },
       {
@@ -385,38 +578,46 @@
         "labs": []
       },
       {
-        "name": "Granite 2",
-        "count": 5,
-        "prev": 0,
+        "name": "DeepSeek 4.1 Flash",
+        "count": 6,
+        "prev": 4,
         "labs": []
       },
       {
-        "name": "ERNIE 5.5 Flash",
+        "name": "GLM 5.5",
         "count": 5,
-        "prev": 10,
-        "labs": [
-          "baidu"
-        ]
-      },
-      {
-        "name": "GLM 5.4",
-        "count": 5,
-        "prev": 23,
+        "prev": 4,
         "labs": []
       },
       {
-        "name": "Gemini 4 Neon",
+        "name": "Gemini 4",
         "count": 5,
-        "prev": 33,
+        "prev": 5,
         "labs": [
           "google-deepmind"
         ]
       },
       {
         "name": "Qwen 3.1 Live",
-        "count": 3,
+        "count": 4,
         "prev": 0,
         "labs": []
+      },
+      {
+        "name": "ERNIE 5.5 Flash",
+        "count": 4,
+        "prev": 9,
+        "labs": [
+          "baidu"
+        ]
+      },
+      {
+        "name": "Nemotron 3.5 Super",
+        "count": 3,
+        "prev": 0,
+        "labs": [
+          "nvidia"
+        ]
       },
       {
         "name": "Mistral Large 4",
@@ -425,31 +626,30 @@
         "labs": []
       },
       {
-        "name": "Gemini 4",
+        "name": "Granite 4.2 3B",
         "count": 3,
         "prev": 4,
         "labs": []
       },
       {
-        "name": "DeepSeek 4.1 Flash",
+        "name": "Gemini 4 Neon",
         "count": 3,
-        "prev": 6,
+        "prev": 17,
         "labs": []
       }
     ],
     "topics": [
       {
         "name": "agents",
-        "count": 46,
-        "prev": 48,
+        "count": 49,
+        "prev": 38,
         "labs": [
           "anthropic",
           "openai",
-          "meta",
+          "google-deepmind",
           "mistral",
           "qwen",
           "cohere",
-          "google-deepmind",
           "amazon",
           "ibm",
           "nvidia"
@@ -457,15 +657,15 @@
       },
       {
         "name": "coding",
-        "count": 25,
-        "prev": 37,
+        "count": 31,
+        "prev": 29,
         "labs": [
           "anthropic",
           "openai",
+          "google-deepmind",
           "mistral",
           "qwen",
           "cohere",
-          "google-deepmind",
           "tencent",
           "amazon",
           "ibm",
@@ -474,20 +674,34 @@
       },
       {
         "name": "safety",
-        "count": 10,
-        "prev": 7,
+        "count": 13,
+        "prev": 3,
         "labs": [
           "anthropic",
           "openai",
+          "microsoft",
           "amazon",
           "ibm",
           "nvidia"
         ]
       },
       {
+        "name": "reasoning",
+        "count": 7,
+        "prev": 5,
+        "labs": [
+          "openai",
+          "mistral",
+          "qwen",
+          "microsoft",
+          "amazon",
+          "nvidia"
+        ]
+      },
+      {
         "name": "open-source",
         "count": 6,
-        "prev": 4,
+        "prev": 3,
         "labs": [
           "openai",
           "mistral",
@@ -498,11 +712,11 @@
       {
         "name": "multimodal",
         "count": 6,
-        "prev": 20,
+        "prev": 14,
         "labs": [
           "openai",
-          "mistral",
           "google-deepmind",
+          "mistral",
           "baidu",
           "tencent",
           "amazon",
@@ -511,26 +725,35 @@
         ]
       },
       {
-        "name": "reasoning",
-        "count": 4,
-        "prev": 5,
+        "name": "rag",
+        "count": 3,
+        "prev": 1,
         "labs": [
-          "openai",
+          "google-deepmind",
           "mistral",
-          "qwen",
-          "amazon",
+          "ibm",
           "nvidia"
         ]
       },
       {
-        "name": "rag",
-        "count": 3,
-        "prev": 2,
+        "name": "mcp",
+        "count": 2,
+        "prev": 10,
         "labs": [
+          "anthropic",
+          "openai",
           "mistral",
+          "amazon"
+        ]
+      },
+      {
+        "name": "audio",
+        "count": 2,
+        "prev": 4,
+        "labs": [
           "google-deepmind",
-          "ibm",
-          "nvidia"
+          "amazon",
+          "ibm"
         ]
       }
     ]
@@ -551,6 +774,31 @@
       "at": "2026-11-30T18:31:33.000Z"
     },
     {
+      "id": "ibm:577c724c20cb8d",
+      "lab": "ibm",
+      "title": "IBM Releases Granite Docling V2 for Structured Document Conversion",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2RHUV9DYU4tcVR3OWlqSDBlbFhQN0ppTnhLakRramtON3NKSW42WElKc0oxdTA2V1k3LXpBVzlnM0N5RF9XYnRtNGdxSUhzZnRnNlFyYmUwWGlJRFltc3RIU2dtMUUyS2RBRmpuNlQySk40UkZjbVk4bjRtdkhvby05ZEZXQkRtV1k4QzZCbV9ndw?oc=5",
+      "outlets": [
+        "Wisevoter",
+        "RuntimeWire",
+        "Unite.AI"
+      ],
+      "reports": 3,
+      "at": "2026-11-30T15:34:03.000Z"
+    },
+    {
+      "id": "openai:00a551a7f45734",
+      "lab": "openai",
+      "title": "OpenAI Rolls Out Its Always-On Agent, Dots, to More Users",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenhFZlI1YlRXNm1hQ3UxSlo5UHNySmZBZHNYeUtQYjRtaGJnbGU1RkFzZjB3UjBxbW44aXJlY0kwTk5KM19za0RMdVhpaU1Wek1YSnJ4LXozaVRwTUFFZDllaGdaeFJIanNGUmJ5SC01QUxpS2VoZEkzU0x6OF83ejZVQWVpdGpqcjZYdzI4b0VUcmhvMC1pWmNJTk1mMnFnSU94MElTME1Gdw?oc=5",
+      "outlets": [
+        "TechCrunch",
+        "Bloomberg.com"
+      ],
+      "reports": 2,
+      "at": "2026-12-02T14:30:17.000Z"
+    },
+    {
       "id": "bytedance:df1e78c2fb428f",
       "lab": "bytedance",
       "title": "ByteDance Launches Seed Audio 1.5 With Six-Minute Generation Limit",
@@ -563,16 +811,16 @@
       "at": "2026-12-01T07:22:19.000Z"
     },
     {
-      "id": "ibm:577c724c20cb8d",
-      "lab": "ibm",
-      "title": "IBM releases two open Granite Docling V2 models for structured document conversion",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82Z0RWRS1EbE9mXzVUNDVLanViZWRtUEJWVXViWVg4cnd5QS1nUzdGZHZibDRRRXpMOC1OMFJJaktCYmpjUDZRZENhTWxvYnpnVXRLcmlwSVNnOGVSRWR4S193YTl5NjJtLWpjaTFZUkI2em5URVdiamw5cUo0OVk?oc=5",
+      "id": "mistral:718be7faf7ba69",
+      "lab": "mistral",
+      "title": "Mistral releases Clipstral, a 1.2B open model for image, video and text search",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNmRCRDI0ejc2ZU0yd2R4dGJ2My1GbUw2UEZWVThhOHdBWnkwY0tPZzZ6U1ZnWHhjOGYya2FHeG5nUmJ4SVc0VUhWQ21RZ3lxWjJMd2haUzlGY2x1S08xSUFsY1lBTkNUbUExVjZTRVllLWVIZXVnaEVtX2FaNVdpaXEyUEtWdGVXY3Exb01DXzJwbWpSeEpqN0dGRXo?oc=5",
       "outlets": [
-        "Wisevoter",
-        "RuntimeWire"
+        "MLQ.ai",
+        "Kingy AI"
       ],
       "reports": 2,
-      "at": "2026-11-30T17:07:43.000Z"
+      "at": "2026-11-30T16:07:09.000Z"
     },
     {
       "id": "ibm:3b6984b4bb5b81",

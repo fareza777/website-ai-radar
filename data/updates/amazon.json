@@ -1,5 +1,59 @@
 [
   {
+    "id": "a174c4d6e5c6c750",
+    "lab": "amazon",
+    "title": "Strands Agents SDK python v1.69.0",
+    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.69.0",
+    "sourceId": "strands-agents",
+    "sourceName": "GitHub · strands-agents/sdk-python",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-03T00:21:22.000Z",
+    "firstSeenAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-03T00:21:22.000Z",
+    "excerpt": "python/v1.69.0 Auto-drafted from commits in python/v1.68.0..python/v1.69.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(site): rotate the announcement banner links and keep them readable on hover ( #6667 ) ( cc63f53 ) feat(models): add amazon.ergo-1.0 model info and harness effort levels…",
+    "summary": "Amazon shipped Strands Agents SDK python v1.69.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 40,
+    "contentHash": "f28095b1808b",
+    "meta": {
+      "version": "v1.69.0",
+      "semver": "minor",
+      "repo": "strands-agents/sdk-python",
+      "package": "python"
+    }
+  },
+  {
+    "id": "66fbb94d21c9aaa4",
+    "lab": "amazon",
+    "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T08:00:00.000Z",
+    "firstSeenAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-02T08:00:00.000Z",
+    "excerpt": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each…",
+    "summary": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "safety"
+    ],
+    "importance": 60,
+    "contentHash": "6640fe1a1d68"
+  },
+  {
     "id": "e24feb990cf2922b",
     "lab": "amazon",
     "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
@@ -6756,7 +6810,7 @@
     "contentHash": "f6b52138e9a2",
     "meta": {
       "likes": 16,
-      "downloads": 219,
+      "downloads": 220,
       "repo": "amazon/LAR-27B",
       "license": "apache-2.0"
     }
@@ -7816,7 +7870,7 @@
     "contentHash": "2462e1ba8e00",
     "meta": {
       "likes": 14,
-      "downloads": 677,
+      "downloads": 667,
       "repo": "amazon/ALoDLM-1.7B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
@@ -7847,7 +7901,7 @@
     "contentHash": "48b7b19078e5",
     "meta": {
       "likes": 66,
-      "downloads": 918,
+      "downloads": 886,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
