@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:00:28.832Z",
+  "generatedAt": "2026-12-04T22:35:25.019Z",
   "stories": [
     {
       "id": "bef04c4cd1bf5227",
@@ -145,6 +145,41 @@
       "importance": 74
     },
     {
+      "id": "qwen:90db2f2bf06b46",
+      "title": "Alibaba Releases Qwen4-35B-A3B Model for Local PCs",
+      "entity": "Qwen 4 35B",
+      "labs": [
+        "qwen"
+      ],
+      "official": 0,
+      "press": 10,
+      "outlets": [
+        "GitHub",
+        "AI Weekly",
+        "BigGo Finance",
+        "KuCoin",
+        "www.tokenpost.com",
+        "Wisevoter",
+        "The Standard (HK)",
+        "www.trendingtopics.eu",
+        "Digg",
+        "Pandaily",
+        "news.lavx.hu",
+        "SSBCrack",
+        "MLQ.ai",
+        "Online Tech Tips",
+        "Crypto Briefing"
+      ],
+      "firstAt": "2026-12-03T16:00:00.000Z",
+      "lastAt": "2026-12-04T18:38:34.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcmtqR1J1Vl9kWkJjMk1WOFIxbk4zWEkzX0ktOE9YaDZ1Y000YnlkRC1rRzRLbzY2X2dfM2tRbmVMQkpTSlpGclhfOHlPbFd1LUxkWl9ZWlBJQVcyeDdFQTNUR0pNc3FCTUVzQi1rTlloeWdLcHd3SU1jUkdZemdaTUFkdw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:90db2f2bf06b46"
+      },
+      "importance": 65
+    },
+    {
       "id": "5c2ffaef248a2a11",
       "title": "Joint statement on transition to post-quantum cryptography",
       "entity": null,
@@ -185,37 +220,6 @@
       "importance": 65
     },
     {
-      "id": "qwen:75bf5a5d244732",
-      "title": "Alibaba Releases Qwen4-35B-A3B Model for Local PCs",
-      "entity": "Qwen 4 35B",
-      "labs": [
-        "qwen"
-      ],
-      "official": 0,
-      "press": 8,
-      "outlets": [
-        "GitHub",
-        "AI Weekly",
-        "BigGo Finance",
-        "The Standard (HK)",
-        "www.tokenpost.com",
-        "Wisevoter",
-        "Pandaily",
-        "news.lavx.hu",
-        "KuCoin",
-        "SSBCrack",
-        "MLQ.ai"
-      ],
-      "firstAt": "2026-12-03T16:00:00.000Z",
-      "lastAt": "2026-12-04T08:41:59.000Z",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcmtqR1J1Vl9kWkJjMk1WOFIxbk4zWEkzX0ktOE9YaDZ1Y000YnlkRC1rRzRLbzY2X2dfM2tRbmVMQkpTSlpGclhfOHlPbFd1LUxkWl9ZWlBJQVcyeDdFQTNUR0pNc3FCTUVzQi1rTlloeWdLcHd3SU1jUkdZemdaTUFkdw?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "qwen:75bf5a5d244732"
-      },
-      "importance": 62
-    },
-    {
       "id": "nvidia:98827f4a213490",
       "title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
       "entity": "Nemotron 4",
@@ -250,10 +254,11 @@
       "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA)",
       "entity": "GLM 5.5",
       "labs": [
-        "zai"
+        "zai",
+        "moonshot"
       ],
       "official": 0,
-      "press": 7,
+      "press": 8,
       "outlets": [
         "Digg",
         "explainx.ai",
@@ -272,7 +277,35 @@
         "kind": "press",
         "id": "zai:2a975fb5249e38"
       },
-      "importance": 61
+      "importance": 62
+    },
+    {
+      "id": "google-deepmind:07ae5c75053ae1",
+      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
+      "entity": "Gemini 4 Neon",
+      "labs": [
+        "google-deepmind",
+        "qwen"
+      ],
+      "official": 0,
+      "press": 7,
+      "outlets": [
+        "Towards Data Science",
+        "LinkedIn",
+        "TechRadar",
+        "Seeking Alpha",
+        "9to5Google",
+        "VentureBeat",
+        "Search Engine Roundtable"
+      ],
+      "firstAt": "2026-11-30T13:14:31.000Z",
+      "lastAt": "2026-12-04T02:02:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "google-deepmind:07ae5c75053ae1"
+      },
+      "importance": 60
     },
     {
       "id": "ibm:577c724c20cb8d",
@@ -303,31 +336,80 @@
       "importance": 60
     },
     {
-      "id": "google-deepmind:07ae5c75053ae1",
-      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
-      "entity": "Gemini 4 Neon",
+      "id": "qwen:099718e126186d",
+      "title": "Qianwen Launches Qwen-Audio-3.1-Live Full-duplex Voice Model",
+      "entity": "Qwen 3.1 Live",
       "labs": [
-        "google-deepmind"
+        "qwen"
       ],
       "official": 0,
-      "press": 7,
+      "press": 5,
       "outlets": [
-        "Towards Data Science",
-        "LinkedIn",
-        "TechRadar",
-        "Seeking Alpha",
-        "9to5Google",
-        "VentureBeat",
-        "Search Engine Roundtable"
+        "AIBase",
+        "MarkTechPost",
+        "Dataconomy",
+        "Crypto Briefing",
+        "MLQ.ai",
+        "shattered.io"
       ],
-      "firstAt": "2026-11-30T13:14:31.000Z",
-      "lastAt": "2026-12-04T02:02:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
+      "firstAt": "2026-11-30T07:58:24.000Z",
+      "lastAt": "2026-12-03T10:03:52.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd3NHNUFMNS1TZDgwSnZqbE9pTkZBQ24ydjQ2UEVJTW5QSkRUYk42Qldwb3NWQ1hhR2pWclpFdV9qWi1kOUhHbDVERjcyenlIN3JnNmt1RHI1S2Z6cHI2UVN6MEgyV1ZuWkNlY2FqZlhJYzVVSFhHY1ZOMGlGUDdIYkpXUUotVG51Y3FhUGhKc0h3VUUwamxIM3FR?oc=5",
       "lead": {
         "kind": "press",
-        "id": "google-deepmind:07ae5c75053ae1"
+        "id": "qwen:099718e126186d"
       },
-      "importance": 59
+      "importance": 58
+    },
+    {
+      "id": "openai:78cc0e653146be",
+      "title": "‘We’ve fixed this now, so the same work will use more of your plan’s usage allowance’: OpenAI admits it made a mistake when launching GPT-6.2 — and now, paying ChatGPT users could hit their usage limits up to 40% faster",
+      "entity": "GPT 6.2",
+      "labs": [
+        "openai",
+        "baidu"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "TechRadar",
+        "MLQ.ai",
+        "Investing.com",
+        "Fortune"
+      ],
+      "firstAt": "2026-11-26T11:50:59.000Z",
+      "lastAt": "2026-12-04T20:04:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNa25Kbkt6cl9rTlExMXBrZ0FNXzBjMjM3RHY1UHdrWmxDajQ2cno0MmVGaHBuLXNQR0ppTUJISzB3NU92aTlrcEx0MmNwSDJTY1p6NXpueDlHZnN0OXBpNzRaMHJVV1FjeGNBMXBjSFZibks4aHdtTDNsNFJ5TUMzT1c2bjVUcHFTWU9FU1pIZGpxbXZJeGNDZTJLQ0xCTFhrekl6N3k1NjdQODhPNno5UGtORktVU3Q0Q0tCSV9qN2k4VUpuS21GY0FsbW5BWWtYdWdmbWhQLWcxd3FFR0l0R25PSE5Uc09FLVVSZ3VEdjlPVnVSZm1UTkE0RlFCbUwwaGpzQ21vU1NkVTRheWh6dlVzcks1OWZnVEcycHMwQTJDQmFJRXNqMlVpSWR5ZWMxVmRJVERkYmN1QzNfMVZ0S1l4bFVqY2FwLVl1QU56WWRUbXA2UVZ2bXZ4Rlhudm12TlZkN05lWHFYNUsyZXZPLTlaUjh5eHptNjJtMUpKSG9HRlZQRk1VTy1mbw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "openai:78cc0e653146be"
+      },
+      "importance": 57
+    },
+    {
+      "id": "mistral:259a50f86c083f",
+      "title": "Mistral releases Clipstral open multimodal embedding model",
+      "entity": null,
+      "labs": [
+        "mistral"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "TestingCatalog AI News",
+        "Pasquale Pillitteri",
+        "CASRAI",
+        "Dataconomy",
+        "Crypto Briefing"
+      ],
+      "firstAt": "2026-11-30T18:31:33.000Z",
+      "lastAt": "2026-12-04T16:09:20.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWszZ1c3YXRYTk9Ec0owTURoRXBzaE5VWHB0VkpXa3E2aks0NEpyOTdYQkR5cWkybmI3d1g0czRKb3FBRkVqLW50V3dxY2k1bWlUdUFRVWttUWwtRWZfV1UwNF9ycmRoX1B0cEF1M0lUSG16WmFRaVJRdjRNVkJRMExZNFc3bFo3WXkwV2dDRlh6RWRN?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "mistral:259a50f86c083f"
+      },
+      "importance": 57
     },
     {
       "id": "minimax:8e766a115a9f1c",
@@ -353,55 +435,6 @@
         "id": "minimax:8e766a115a9f1c"
       },
       "importance": 57
-    },
-    {
-      "id": "qwen:07c6be8fa95ffe",
-      "title": "Qwen Releases Qwen-Audio-3.1-Live: Voice Assistants Achieve Listening, Speaking, and Handling Tasks Simultaneously for the First Time",
-      "entity": "Qwen 3.1 Live",
-      "labs": [
-        "qwen"
-      ],
-      "official": 0,
-      "press": 5,
-      "outlets": [
-        "AIBase",
-        "Crypto Briefing",
-        "MLQ.ai",
-        "MarkTechPost",
-        "shattered.io"
-      ],
-      "firstAt": "2026-11-30T07:58:24.000Z",
-      "lastAt": "2026-12-03T10:03:52.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PMDhjWjFWTDhQSnAzN2x2dXdKZ0c0ZWpZWU9PQVVySXJEWEltQzRkWWxPamotVlRsWnVncHA2cGJ1bk5Mc3RFMDh3?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "qwen:07c6be8fa95ffe"
-      },
-      "importance": 57
-    },
-    {
-      "id": "openai:78cc0e653146be",
-      "title": "‘We’ve fixed this now, so the same work will use more of your plan’s usage allowance’: OpenAI admits it made a mistake when launching GPT-6.2 — and now, paying ChatGPT users could hit their usage limits up to 40% faster",
-      "entity": "GPT 6.2",
-      "labs": [
-        "openai",
-        "baidu"
-      ],
-      "official": 0,
-      "press": 3,
-      "outlets": [
-        "TechRadar",
-        "MLQ.ai",
-        "Investing.com"
-      ],
-      "firstAt": "2026-11-26T11:50:59.000Z",
-      "lastAt": "2026-12-04T02:40:57.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNa25Kbkt6cl9rTlExMXBrZ0FNXzBjMjM3RHY1UHdrWmxDajQ2cno0MmVGaHBuLXNQR0ppTUJISzB3NU92aTlrcEx0MmNwSDJTY1p6NXpueDlHZnN0OXBpNzRaMHJVV1FjeGNBMXBjSFZibks4aHdtTDNsNFJ5TUMzT1c2bjVUcHFTWU9FU1pIZGpxbXZJeGNDZTJLQ0xCTFhrekl6N3k1NjdQODhPNno5UGtORktVU3Q0Q0tCSV9qN2k4VUpuS21GY0FsbW5BWWtYdWdmbWhQLWcxd3FFR0l0R25PSE5Uc09FLVVSZ3VEdjlPVnVSZm1UTkE0RlFCbUwwaGpzQ21vU1NkVTRheWh6dlVzcks1OWZnVEcycHMwQTJDQmFJRXNqMlVpSWR5ZWMxVmRJVERkYmN1QzNfMVZ0S1l4bFVqY2FwLVl1QU56WWRUbXA2UVZ2bXZ4Rlhudm12TlZkN05lWHFYNUsyZXZPLTlaUjh5eHptNjJtMUpKSG9HRlZQRk1VTy1mbw?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "openai:78cc0e653146be"
-      },
-      "importance": 56
     },
     {
       "id": "meta:ff9b44f24ca0b9",
@@ -438,6 +471,14 @@
         ]
       },
       {
+        "name": "Qwen 4 35B",
+        "count": 12,
+        "prev": 0,
+        "labs": [
+          "qwen"
+        ]
+      },
+      {
         "name": "GLM 5.4",
         "count": 11,
         "prev": 22,
@@ -452,16 +493,14 @@
         "labs": []
       },
       {
-        "name": "Qwen 4 35B",
-        "count": 9,
+        "name": "Granite 5.0 4B",
+        "count": 8,
         "prev": 0,
-        "labs": [
-          "qwen"
-        ]
+        "labs": []
       },
       {
         "name": "Gemini 4 Neon",
-        "count": 7,
+        "count": 8,
         "prev": 7,
         "labs": []
       },
@@ -472,8 +511,8 @@
         "labs": []
       },
       {
-        "name": "Granite 5.0 4B",
-        "count": 6,
+        "name": "MiniMax 2.74",
+        "count": 5,
         "prev": 0,
         "labs": []
       },
@@ -484,9 +523,9 @@
         "labs": []
       },
       {
-        "name": "MiniMax 2.74",
-        "count": 4,
-        "prev": 0,
+        "name": "Granite 4.2 3B",
+        "count": 5,
+        "prev": 4,
         "labs": []
       },
       {
@@ -516,19 +555,13 @@
         "count": 3,
         "prev": 0,
         "labs": []
-      },
-      {
-        "name": "Nemotron 4 Open",
-        "count": 3,
-        "prev": 0,
-        "labs": []
       }
     ],
     "topics": [
       {
         "name": "agents",
-        "count": 57,
-        "prev": 22,
+        "count": 59,
+        "prev": 24,
         "labs": [
           "anthropic",
           "openai",
@@ -544,8 +577,8 @@
       },
       {
         "name": "coding",
-        "count": 34,
-        "prev": 24,
+        "count": 36,
+        "prev": 23,
         "labs": [
           "anthropic",
           "openai",
@@ -574,11 +607,13 @@
       },
       {
         "name": "multimodal",
-        "count": 9,
+        "count": 12,
         "prev": 10,
         "labs": [
+          "anthropic",
           "google-deepmind",
           "mistral",
+          "microsoft",
           "qwen",
           "baidu",
           "tencent",
@@ -590,19 +625,19 @@
       {
         "name": "reasoning",
         "count": 8,
-        "prev": 5,
+        "prev": 4,
         "labs": [
           "openai",
           "mistral",
-          "qwen",
           "microsoft",
+          "qwen",
           "amazon",
           "nvidia"
         ]
       },
       {
         "name": "open-source",
-        "count": 6,
+        "count": 7,
         "prev": 1,
         "labs": [
           "openai",
@@ -613,10 +648,12 @@
       },
       {
         "name": "rag",
-        "count": 3,
+        "count": 5,
         "prev": 0,
         "labs": [
+          "meta",
           "mistral",
+          "tencent",
           "ibm",
           "nvidia"
         ]
@@ -624,11 +661,10 @@
       {
         "name": "mcp",
         "count": 2,
-        "prev": 7,
+        "prev": 5,
         "labs": [
           "anthropic",
           "openai",
-          "mistral",
           "amazon"
         ]
       },
@@ -683,6 +719,18 @@
       ],
       "reports": 3,
       "at": "2026-12-03T14:19:03.000Z"
+    },
+    {
+      "id": "qwen:3f04b49476e316",
+      "lab": "qwen",
+      "title": "Alibaba Releases Qwen4 Open Model With Million Token Context",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13ck1XeXVKQ2R3Ukx2bHZzZWt6bkIwaEVZLWpQY1BzdldYSHVuNmtkZU5QQkhraTF5bzFwS19IbklXLXg2SEM4WGFHRVF1aUI3Z0trZkxDR0wta1FFYWNQcnNVM3NuZnJMN3c?oc=5",
+      "outlets": [
+        "SuaraGarut.ID",
+        "Superpower Daily"
+      ],
+      "reports": 2,
+      "at": "2026-12-04T08:48:46.000Z"
     },
     {
       "id": "minimax:68da0cae7c7479",

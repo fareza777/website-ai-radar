@@ -1,5 +1,64 @@
 [
   {
+    "id": "f77ee3d12f375441",
+    "lab": "anthropic",
+    "title": "Claude Agent SDK (Python) v0.2.190",
+    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190",
+    "sourceId": "anthropic-agent-sdk",
+    "sourceName": "GitHub · anthropics/claude-agent-sdk-python",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-04T20:32:18.000Z",
+    "firstSeenAt": "2026-12-04T22:35:25.019Z",
+    "updatedAt": "2026-12-04T20:32:18.000Z",
+    "excerpt": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.190/ pip install claude-agent-sdk==0.2.190",
+    "summary": "Anthropic shipped Claude Agent SDK (Python) v0.2.190 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 25,
+    "contentHash": "4c81efd3485c",
+    "meta": {
+      "version": "v0.2.190",
+      "semver": "patch",
+      "repo": "anthropics/claude-agent-sdk-python"
+    }
+  },
+  {
+    "id": "0efb5d25a0de3e04",
+    "lab": "anthropic",
+    "title": "Claude Code v2.1.337",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+    "sourceId": "anthropic-claude-code",
+    "sourceName": "GitHub · anthropics/claude-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-04T19:25:32.000Z",
+    "firstSeenAt": "2026-12-04T22:35:25.019Z",
+    "updatedAt": "2026-12-04T19:25:32.000Z",
+    "excerpt": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use it right away Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control…",
+    "summary": "Anthropic shipped Claude Code v2.1.337 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding",
+      "multimodal"
+    ],
+    "importance": 25,
+    "contentHash": "3f2973ec6ed5",
+    "meta": {
+      "version": "v2.1.337",
+      "semver": "patch",
+      "repo": "anthropics/claude-code"
+    }
+  },
+  {
     "id": "507ce3c342b927fc",
     "lab": "anthropic",
     "title": "Claude Code v2.1.336",
@@ -82,6 +141,30 @@
     ],
     "importance": 55,
     "contentHash": "ebf3cf031006"
+  },
+  {
+    "id": "c9303801001064ac",
+    "lab": "anthropic",
+    "title": "Containing AI agents with honeytokens",
+    "url": "https://anthropic.com/research/honeytokens",
+    "sourceId": "anthropic-claude-blog",
+    "sourceName": "Claude Blog",
+    "sourceType": "rss",
+    "trust": "mirror",
+    "verified": true,
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "firstSeenAt": "2026-12-04T22:35:25.019Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "excerpt": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+    "summary": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [
+      "agents"
+    ],
+    "importance": 45,
+    "contentHash": "bb237bedc2e2"
   },
   {
     "id": "4715764458e08bc1",
@@ -351,7 +434,7 @@
     "verified": true,
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T19:24:45.184Z",
-    "updatedAt": "2026-12-04T15:00:28.832Z",
+    "updatedAt": "2026-12-04T22:35:25.019Z",
     "excerpt": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
     "summary": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
     "benefit": "API/SDK change — check whether your integration needs an update or can use the new capability.",
@@ -1475,24 +1558,26 @@
   {
     "id": "ffe8a09e969fa29a",
     "lab": "anthropic",
-    "title": "Claude Fable 5.2 and Mythos 5.2",
+    "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
     "url": "https://anthropic.com/claude-fable-and-mythos-5-2",
-    "sourceId": "anthropic-claude-blog",
-    "sourceName": "Claude Blog",
+    "sourceId": "anthropic-news",
+    "sourceName": "Anthropic News",
     "sourceType": "rss",
     "trust": "mirror",
     "verified": true,
     "publishedAt": "2026-11-09T00:00:00.000Z",
     "firstSeenAt": "2026-11-09T22:30:13.875Z",
-    "updatedAt": "2026-12-04T15:00:28.832Z",
-    "excerpt": "Introducing Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges.",
-    "summary": "Introducing Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges.",
+    "updatedAt": "2026-12-04T22:35:25.019Z",
+    "excerpt": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+    "summary": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
     "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
     "summarySource": "template",
     "category": "model",
-    "tags": [],
+    "tags": [
+      "coding"
+    ],
     "importance": 80,
-    "contentHash": "1eee413b5534"
+    "contentHash": "3041c048c642"
   },
   {
     "id": "c4ba76b538d80400",
@@ -1659,7 +1744,7 @@
     "verified": true,
     "publishedAt": "2026-11-06T00:00:00.000Z",
     "firstSeenAt": "2026-11-07T00:58:58.459Z",
-    "updatedAt": "2026-12-04T15:00:28.832Z",
+    "updatedAt": "2026-12-04T22:35:25.019Z",
     "excerpt": "For Claude to learn from experience, it has to decide what's worth remembering before it knows what's next. Here's how \"dreaming\" helps it organize memory and correct mistakes.",
     "summary": "For Claude to learn from experience, it has to decide what's worth remembering before it knows what's next.",
     "benefit": "A new product capability you may be able to use right away, without code changes.",

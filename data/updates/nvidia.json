@@ -1,5 +1,49 @@
 [
   {
+    "id": "a7a57e128edf6834",
+    "lab": "nvidia",
+    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-04T17:49:23.000Z",
+    "firstSeenAt": "2026-12-04T22:35:25.019Z",
+    "updatedAt": "2026-12-04T17:49:23.000Z",
+    "excerpt": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,... When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint, precision, and inference engine, then tuning the key-value (KV) cache, batch sizes, NVIDIA CUDA graphs…",
+    "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 60,
+    "contentHash": "852d23cc3cf7"
+  },
+  {
+    "id": "0712a927f50d32ba",
+    "lab": "nvidia",
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-04T16:00:00.000Z",
+    "firstSeenAt": "2026-12-04T22:35:25.019Z",
+    "updatedAt": "2026-12-04T16:00:00.000Z",
+    "excerpt": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at... In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at scale? This post introduces Tensor Flop Utilization (TFU), a proxy for MFU that comes from GPU…",
+    "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 60,
+    "contentHash": "9b3f87d14b60"
+  },
+  {
     "id": "089844061e017c99",
     "lab": "nvidia",
     "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
@@ -225,17 +269,18 @@
     "verified": true,
     "publishedAt": "2026-12-01T19:40:00.000Z",
     "firstSeenAt": "2026-12-02T02:57:04.851Z",
-    "updatedAt": "2026-12-01T19:40:00.000Z",
-    "excerpt": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space... Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based…",
-    "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet.",
+    "updatedAt": "2026-12-04T22:35:25.019Z",
+    "excerpt": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,... The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand, growing satellite constellations collect more imagery, radar, and other sensor data. This creates new…",
+    "summary": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company.",
     "benefit": "A new product capability you may be able to use right away, without code changes.",
     "summarySource": "template",
     "category": "feature",
     "tags": [
-      "agents"
+      "agents",
+      "multimodal"
     ],
     "importance": 50,
-    "contentHash": "9148970868f4"
+    "contentHash": "de9cfbf99ccf"
   },
   {
     "id": "bc03e88ddc9c60d5",
@@ -3351,7 +3396,7 @@
     "importance": 74,
     "contentHash": "1bc2fd3b97e9",
     "meta": {
-      "likes": 1011,
+      "likes": 1014,
       "downloads": 65245,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
       "pipeline": "automatic-speech-recognition",

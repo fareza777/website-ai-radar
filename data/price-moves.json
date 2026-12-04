@@ -1,5 +1,97 @@
 [
   {
+    "id": "59c30a67e1639b8e",
+    "modelId": "ricursiveai/ripple-65b-preview",
+    "name": "Ricursive: Ripple 65B Preview",
+    "at": "2026-12-04T22:35:25.019Z",
+    "field": "prompt",
+    "from": 0.1,
+    "to": 0.2,
+    "change": 100
+  },
+  {
+    "id": "a82aa9f7af740bdf",
+    "modelId": "ricursiveai/ripple-65b-preview",
+    "name": "Ricursive: Ripple 65B Preview",
+    "at": "2026-12-04T22:35:25.019Z",
+    "field": "completion",
+    "from": 0.3,
+    "to": 0.6,
+    "change": 100
+  },
+  {
+    "id": "8af3712fd5db20b5",
+    "modelId": "reflection/beam-1.0-501b-a23b",
+    "name": "Reflection: Beam 1.0 501B A23B",
+    "at": "2026-12-04T22:35:25.019Z",
+    "field": "prompt",
+    "from": 0.25,
+    "to": 0.3,
+    "change": 20
+  },
+  {
+    "id": "0004e2acd8b032fe",
+    "modelId": "inclusionai/ling-3.1-flash",
+    "name": "inclusionAI: Ling 3.1 Flash",
+    "at": "2026-12-04T22:35:25.019Z",
+    "field": "prompt",
+    "from": 0.075,
+    "to": 0.3,
+    "change": 300
+  },
+  {
+    "id": "d07253b9ce37834d",
+    "modelId": "inclusionai/ling-3.1-flash",
+    "name": "inclusionAI: Ling 3.1 Flash",
+    "at": "2026-12-04T22:35:25.019Z",
+    "field": "completion",
+    "from": 0.225,
+    "to": 0.9,
+    "change": 300
+  },
+  {
+    "id": "c755b3512757532e",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-12-04T22:35:25.019Z",
+    "field": "prompt",
+    "from": 0.07,
+    "to": 0.06,
+    "change": -14.3
+  },
+  {
+    "id": "e2cfde9716736908",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-12-04T22:35:25.019Z",
+    "field": "completion",
+    "from": 0.2,
+    "to": 0.16,
+    "change": -20
+  },
+  {
+    "id": "5daef599f7a87aff",
+    "modelId": "sakana/sakana-namazu",
+    "name": "Sakana: Sakana Namazu",
+    "at": "2026-12-04T22:35:25.019Z",
+    "field": "prompt",
+    "from": 0.95,
+    "to": 1.9,
+    "change": 100
+  },
+  {
+    "id": "51697fab47cf4eee",
+    "modelId": "sakana/sakana-namazu",
+    "name": "Sakana: Sakana Namazu",
+    "at": "2026-12-04T22:35:25.019Z",
+    "field": "completion",
+    "from": 4,
+    "to": 6,
+    "change": 50
+  },
+  {
     "id": "ed6eb67201cbd961",
     "modelId": "xiaomi/mimo-v2.6-flash-mopd",
     "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
