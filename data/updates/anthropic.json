@@ -1,5 +1,35 @@
 [
   {
+    "id": "507ce3c342b927fc",
+    "lab": "anthropic",
+    "title": "Claude Code v2.1.336",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+    "sourceId": "anthropic-claude-code",
+    "sourceName": "GitHub · anthropics/claude-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-03T20:16:11.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-03T20:16:11.000Z",
+    "excerpt": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console Added identity provider sign-in…",
+    "summary": "Anthropic shipped Claude Code v2.1.336 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "81059dfa1fb4",
+    "meta": {
+      "version": "v2.1.336",
+      "semver": "patch",
+      "repo": "anthropics/claude-code"
+    }
+  },
+  {
     "id": "708d098abfccae7d",
     "lab": "anthropic",
     "title": "Claude Code v2.1.335",
@@ -28,6 +58,30 @@
       "semver": "patch",
       "repo": "anthropics/claude-code"
     }
+  },
+  {
+    "id": "baaa7814894e6ce1",
+    "lab": "anthropic",
+    "title": "Understanding the business value of Claude Code",
+    "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+    "sourceId": "anthropic-claude-blog",
+    "sourceName": "Claude Blog",
+    "sourceType": "rss",
+    "trust": "mirror",
+    "verified": true,
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "excerpt": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+    "summary": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "coding"
+    ],
+    "importance": 55,
+    "contentHash": "ebf3cf031006"
   },
   {
     "id": "4715764458e08bc1",
@@ -98,6 +152,28 @@
     ],
     "importance": 70,
     "contentHash": "6bb7fd547550"
+  },
+  {
+    "id": "5c2ffaef248a2a11",
+    "lab": "anthropic",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "sourceId": "anthropic-news",
+    "sourceName": "Anthropic News",
+    "sourceType": "rss",
+    "trust": "mirror",
+    "verified": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "excerpt": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Official feature update from Anthropic (Anthropic News).",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 55,
+    "contentHash": "04ce0cbd1fd3"
   },
   {
     "id": "33cf1593c0e6ab7d",
@@ -275,7 +351,7 @@
     "verified": true,
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T19:24:45.184Z",
-    "updatedAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-04T04:31:03.201Z",
     "excerpt": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
     "summary": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
     "benefit": "API/SDK change — check whether your integration needs an update or can use the new capability.",
@@ -1408,7 +1484,7 @@
     "verified": true,
     "publishedAt": "2026-11-09T00:00:00.000Z",
     "firstSeenAt": "2026-11-09T22:30:13.875Z",
-    "updatedAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-04T04:31:03.201Z",
     "excerpt": "Introducing Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges.",
     "summary": "Introducing Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges.",
     "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
@@ -1583,7 +1659,7 @@
     "verified": true,
     "publishedAt": "2026-11-06T00:00:00.000Z",
     "firstSeenAt": "2026-11-07T00:58:58.459Z",
-    "updatedAt": "2026-12-03T02:35:54.193Z",
+    "updatedAt": "2026-12-04T04:31:03.201Z",
     "excerpt": "For Claude to learn from experience, it has to decide what's worth remembering before it knows what's next. Here's how \"dreaming\" helps it organize memory and correct mistakes.",
     "summary": "For Claude to learn from experience, it has to decide what's worth remembering before it knows what's next.",
     "benefit": "A new product capability you may be able to use right away, without code changes.",

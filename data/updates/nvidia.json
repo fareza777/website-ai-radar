@@ -1,5 +1,53 @@
 [
   {
+    "id": "089844061e017c99",
+    "lab": "nvidia",
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+    "sourceId": "nvidia-blog",
+    "sourceName": "NVIDIA Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-03T16:00:33.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-03T16:00:33.000Z",
+    "excerpt": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare…",
+    "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a…",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents"
+    ],
+    "importance": 50,
+    "contentHash": "04a547f806f8"
+  },
+  {
+    "id": "b2feafecc37df9b8",
+    "lab": "nvidia",
+    "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+    "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-03T15:00:00.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-03T15:00:00.000Z",
+    "excerpt": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and... As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an extension of NVIDIA Alpamayo beyond passenger vehicles to…",
+    "summary": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and...",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "reasoning"
+    ],
+    "importance": 60,
+    "contentHash": "f5cedab18737"
+  },
+  {
     "id": "17808eda7307df18",
     "lab": "nvidia",
     "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
@@ -1144,7 +1192,7 @@
     "contentHash": "f07de344f3a8",
     "meta": {
       "likes": 97,
-      "downloads": 3355,
+      "downloads": 3566,
       "repo": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
       "pipeline": "text-generation",
       "license": "other"
@@ -1597,7 +1645,7 @@
     "contentHash": "440a22d35eed",
     "meta": {
       "likes": 27,
-      "downloads": 889,
+      "downloads": 911,
       "repo": "nvidia/MetricTrail",
       "license": "other"
     }
@@ -3103,7 +3151,7 @@
     "contentHash": "6c39ac2571f4",
     "meta": {
       "likes": 45,
-      "downloads": 15107,
+      "downloads": 15290,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
     }
@@ -3303,8 +3351,8 @@
     "importance": 74,
     "contentHash": "1bc2fd3b97e9",
     "meta": {
-      "likes": 1005,
-      "downloads": 68818,
+      "likes": 1011,
+      "downloads": 65245,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
       "pipeline": "automatic-speech-recognition",
       "license": "other"
@@ -3381,8 +3429,8 @@
     "importance": 69,
     "contentHash": "08356dcbd0c7",
     "meta": {
-      "likes": 219,
-      "downloads": 53596,
+      "likes": 221,
+      "downloads": 56853,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -3525,8 +3573,8 @@
     "importance": 64,
     "contentHash": "806c45ea6874",
     "meta": {
-      "likes": 55,
-      "downloads": 43717,
+      "likes": 56,
+      "downloads": 46319,
       "repo": "nvidia/RFD4-Proteina",
       "license": "bsd-3-clause"
     }
@@ -3578,7 +3626,7 @@
     "contentHash": "08d671b3f14a",
     "meta": {
       "likes": 27,
-      "downloads": 8098,
+      "downloads": 8189,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-DFlash",
       "pipeline": "text-generation",
       "license": "other"
@@ -3608,8 +3656,8 @@
     "importance": 73,
     "contentHash": "e0c973a81b2f",
     "meta": {
-      "likes": 690,
-      "downloads": 201329,
+      "likes": 695,
+      "downloads": 203206,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
       "pipeline": "text-generation",
       "license": "other"

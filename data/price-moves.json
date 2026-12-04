@@ -1,5 +1,137 @@
 [
   {
+    "id": "73d87a3275c7d1cc",
+    "modelId": "google/gemini-4-carbon",
+    "name": "Google: Gemini 4 Carbon",
+    "lab": "google-deepmind",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "prompt",
+    "from": 2,
+    "to": 4,
+    "change": 100
+  },
+  {
+    "id": "95a73d12b7bbdb7d",
+    "modelId": "google/gemini-4-carbon",
+    "name": "Google: Gemini 4 Carbon",
+    "lab": "google-deepmind",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "completion",
+    "from": 10,
+    "to": 20,
+    "change": 100
+  },
+  {
+    "id": "86360a7d471277ae",
+    "modelId": "google/gemini-4-argon",
+    "name": "Google: Gemini 4 Argon",
+    "lab": "google-deepmind",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "prompt",
+    "from": 2,
+    "to": 4,
+    "change": 100
+  },
+  {
+    "id": "304b8890c4730694",
+    "modelId": "google/gemini-4-argon",
+    "name": "Google: Gemini 4 Argon",
+    "lab": "google-deepmind",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "completion",
+    "from": 10,
+    "to": 20,
+    "change": 100
+  },
+  {
+    "id": "d22df9a7c9217598",
+    "modelId": "openai/gpt-5.6-sol-pro",
+    "name": "OpenAI: GPT-5.6 Sol Pro",
+    "lab": "openai",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "prompt",
+    "from": 4,
+    "to": 5,
+    "change": 25
+  },
+  {
+    "id": "ed21895b4737bfa1",
+    "modelId": "openai/gpt-5.6-sol-pro",
+    "name": "OpenAI: GPT-5.6 Sol Pro",
+    "lab": "openai",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "completion",
+    "from": 20,
+    "to": 30,
+    "change": 50
+  },
+  {
+    "id": "5afb1d87a71f45dd",
+    "modelId": "openai/gpt-5.6-sol",
+    "name": "OpenAI: GPT-5.6 Sol",
+    "lab": "openai",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "prompt",
+    "from": 4,
+    "to": 5,
+    "change": 25
+  },
+  {
+    "id": "cc5c1909f44c2f29",
+    "modelId": "openai/gpt-5.6-sol",
+    "name": "OpenAI: GPT-5.6 Sol",
+    "lab": "openai",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "completion",
+    "from": 20,
+    "to": 30,
+    "change": 50
+  },
+  {
+    "id": "5e6d917a49662b09",
+    "modelId": "qwen/qwen3.6-27b",
+    "name": "Qwen: Qwen3.6 27B",
+    "lab": "qwen",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "prompt",
+    "from": 0.32,
+    "to": 0.25,
+    "change": -21.9
+  },
+  {
+    "id": "5f5f92d29afc2e22",
+    "modelId": "qwen/qwen3.6-27b",
+    "name": "Qwen: Qwen3.6 27B",
+    "lab": "qwen",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "completion",
+    "from": 3.2,
+    "to": 2,
+    "change": -37.5
+  },
+  {
+    "id": "7db211bef61b82c0",
+    "modelId": "openai/gpt-oss-120b",
+    "name": "OpenAI: gpt-oss-120b",
+    "lab": "openai",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "prompt",
+    "from": 0.05,
+    "to": 0.03,
+    "change": -40
+  },
+  {
+    "id": "c34d4d8ff233f2cf",
+    "modelId": "openai/gpt-oss-120b",
+    "name": "OpenAI: gpt-oss-120b",
+    "lab": "openai",
+    "at": "2026-12-04T04:31:03.201Z",
+    "field": "completion",
+    "from": 0.25,
+    "to": 0.187,
+    "change": -25.2
+  },
+  {
     "id": "efc286c3deac3296",
     "modelId": "tencent/hy4-flash",
     "name": "Tencent: Hy4 flash",

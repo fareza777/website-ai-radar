@@ -1,5 +1,95 @@
 [
   {
+    "id": "f8fe0cb52c9e7f09",
+    "lab": "amazon",
+    "title": "Strands Agents SDK harness-python v0.7.0",
+    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/harness-python%2Fv0.7.0",
+    "sourceId": "strands-agents",
+    "sourceName": "GitHub · strands-agents/sdk-python",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-03T19:36:50.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-03T19:36:50.000Z",
+    "excerpt": "harness-python/v0.7.0 Auto-drafted from commits in harness-python/v0.6.0..harness-python/v0.7.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(ts): map Amazon and Mistral Bedrock families to small web_fetch summarizers ( #6708 ) ( 13fd4f9 ) feat(site): rotate the announcement banner links…",
+    "summary": "Amazon shipped Strands Agents SDK harness-python v0.7.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 40,
+    "contentHash": "9c1e0bf378b2",
+    "meta": {
+      "version": "v0.7.0",
+      "semver": "minor",
+      "repo": "strands-agents/sdk-python",
+      "package": "harness-python"
+    }
+  },
+  {
+    "id": "f2e5d114e347e4dd",
+    "lab": "amazon",
+    "title": "Strands Agents SDK harness-typescript v0.7.0",
+    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript%2Fv0.7.0",
+    "sourceId": "strands-agents",
+    "sourceName": "GitHub · strands-agents/sdk-python",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-03T19:36:32.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-03T19:36:32.000Z",
+    "excerpt": "harness-typescript/v0.7.0 Auto-drafted from commits in harness-typescript/v0.6.0..harness-typescript/v0.7.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(ts): map Amazon and Mistral Bedrock families to small web_fetch summarizers ( #6708 ) ( 13fd4f9 ) feat(site): rotate the announcement…",
+    "summary": "Amazon shipped Strands Agents SDK harness-typescript v0.7.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 40,
+    "contentHash": "0153b69a8132",
+    "meta": {
+      "version": "v0.7.0",
+      "semver": "minor",
+      "repo": "strands-agents/sdk-python",
+      "package": "harness-typescript"
+    }
+  },
+  {
+    "id": "5c6a6ccbbe28a41c",
+    "lab": "amazon",
+    "title": "Strands Agents SDK typescript v1.28.0",
+    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.28.0",
+    "sourceId": "strands-agents",
+    "sourceName": "GitHub · strands-agents/sdk-python",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-03T19:07:25.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-03T19:07:25.000Z",
+    "excerpt": "typescript/v1.28.0 Auto-drafted from commits in typescript/v1.27.0..typescript/v1.28.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(ts): map Amazon and Mistral Bedrock families to small web_fetch summarizers ( #6708 ) ( 13fd4f9 ) feat(site): rotate the announcement banner links and keep…",
+    "summary": "Amazon shipped Strands Agents SDK typescript v1.28.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 40,
+    "contentHash": "5eab964a17cd",
+    "meta": {
+      "version": "v1.28.0",
+      "semver": "minor",
+      "repo": "strands-agents/sdk-python",
+      "package": "typescript"
+    }
+  },
+  {
     "id": "a174c4d6e5c6c750",
     "lab": "amazon",
     "title": "Strands Agents SDK python v1.69.0",
@@ -6810,7 +6900,7 @@
     "contentHash": "f6b52138e9a2",
     "meta": {
       "likes": 16,
-      "downloads": 220,
+      "downloads": 230,
       "repo": "amazon/LAR-27B",
       "license": "apache-2.0"
     }
@@ -7870,7 +7960,7 @@
     "contentHash": "2462e1ba8e00",
     "meta": {
       "likes": 14,
-      "downloads": 667,
+      "downloads": 683,
       "repo": "amazon/ALoDLM-1.7B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
@@ -7901,7 +7991,7 @@
     "contentHash": "48b7b19078e5",
     "meta": {
       "likes": 66,
-      "downloads": 886,
+      "downloads": 894,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"

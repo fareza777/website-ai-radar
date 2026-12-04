@@ -1,5 +1,54 @@
 [
   {
+    "id": "2ad7e99334ce4673",
+    "lab": "mistral",
+    "title": "Mistral Vibe v3.2.1",
+    "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.1",
+    "sourceId": "mistral-vibe",
+    "sourceName": "GitHub · mistralai/mistral-vibe",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-03T17:54:07.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-03T17:54:07.000Z",
+    "excerpt": "Added Built-in herdr plugin, off by default: once turned on with enabled_plugins = [\"herdr\"] , herdr shows whether Vibe is working, waiting for you or idle, and resumes the session after a restart Unanswered tool approval prompts now time out automatically in Smart Approve mode (default 5 minutes, configurable via approval_timeout_seconds / VIBE_APPROVAL_TIMEOUT_SECONDS , 0 to disable), auto-denying immediately…",
+    "summary": "Mistral AI shipped Mistral Vibe v3.2.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 25,
+    "contentHash": "27b9a6aaf133",
+    "meta": {
+      "version": "v3.2.1",
+      "semver": "patch",
+      "repo": "mistralai/mistral-vibe"
+    }
+  },
+  {
+    "id": "e6feb77fd1b322cc",
+    "lab": "mistral",
+    "title": "Introducing Mistral Crash Dynamics.",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics",
+    "sourceId": "mistral-news",
+    "sourceName": "Mistral News",
+    "sourceType": "rss",
+    "trust": "mirror",
+    "verified": true,
+    "publishedAt": "2026-12-03T12:00:09.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-03T12:00:09.000Z",
+    "excerpt": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+    "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 70,
+    "contentHash": "77e1b08a1d90"
+  },
+  {
     "id": "feefa8d8203e0898",
     "lab": "mistral",
     "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
@@ -230,8 +279,8 @@
     "importance": 75,
     "contentHash": "f6009eacb628",
     "meta": {
-      "likes": 289,
-      "downloads": 3636,
+      "likes": 353,
+      "downloads": 5017,
       "repo": "mistralai/Mistral-Multimodal-Embed-1B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
@@ -637,7 +686,7 @@
     "contentHash": "417d409580a4",
     "meta": {
       "likes": 44,
-      "downloads": 6567,
+      "downloads": 6305,
       "repo": "mistralai/Timestral-123M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -667,8 +716,8 @@
     "importance": 69,
     "contentHash": "bb226bca6d6b",
     "meta": {
-      "likes": 54,
-      "downloads": 18808,
+      "likes": 55,
+      "downloads": 18859,
       "repo": "mistralai/Timestral-28M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -698,8 +747,8 @@
     "importance": 71,
     "contentHash": "fd4a807fe29b",
     "meta": {
-      "likes": 91,
-      "downloads": 10295,
+      "likes": 92,
+      "downloads": 10195,
       "repo": "mistralai/Timestral-5M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -726,11 +775,11 @@
     "tags": [
       "209M"
     ],
-    "importance": 76,
+    "importance": 77,
     "contentHash": "c08e0cb0414f",
     "meta": {
-      "likes": 485,
-      "downloads": 26031,
+      "likes": 487,
+      "downloads": 26084,
       "repo": "mistralai/Timestral-209M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -788,7 +837,7 @@
     "contentHash": "c984e1dce577",
     "meta": {
       "likes": 20,
-      "downloads": 83,
+      "downloads": 80,
       "repo": "mistralai/LIDstral-Arabic",
       "pipeline": "text-classification",
       "license": "apache-2.0"
@@ -819,8 +868,8 @@
     "importance": 69,
     "contentHash": "11354caaa84e",
     "meta": {
-      "likes": 55,
-      "downloads": 2401,
+      "likes": 56,
+      "downloads": 2599,
       "repo": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
       "pipeline": "automatic-speech-recognition"
     }
@@ -903,8 +952,8 @@
     "importance": 80,
     "contentHash": "c4578af56c8a",
     "meta": {
-      "likes": 1674,
-      "downloads": 21712,
+      "likes": 1675,
+      "downloads": 21151,
       "repo": "mistralai/Mistral-Large-4-1T-A52B",
       "pipeline": "image-text-to-text",
       "license": "other"

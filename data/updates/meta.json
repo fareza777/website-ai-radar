@@ -1,5 +1,29 @@
 [
   {
+    "id": "e2e4c1f1e6344863",
+    "lab": "meta",
+    "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+    "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+    "sourceId": "meta-eng",
+    "sourceName": "Engineering at Meta",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T18:00:15.000Z",
+    "firstSeenAt": "2026-12-04T04:31:03.201Z",
+    "updatedAt": "2026-12-02T18:00:15.000Z",
+    "excerpt": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly simple: Where you change the input matters, not just how much of it you change. The…",
+    "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher.",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [
+      "safety"
+    ],
+    "importance": 45,
+    "contentHash": "cdb801199692"
+  },
+  {
     "id": "19ed1028180ccaf3",
     "lab": "meta",
     "title": "MobileLLM-R2-2.5B",
@@ -20,11 +44,11 @@
     "tags": [
       "2.5B"
     ],
-    "importance": 63,
+    "importance": 64,
     "contentHash": "68f5aedce0a0",
     "meta": {
-      "likes": 10,
-      "downloads": 10,
+      "likes": 14,
+      "downloads": 178,
       "repo": "facebook/MobileLLM-R2-2.5B",
       "pipeline": "text-generation",
       "license": "fair-noncommercial-research-license"
@@ -120,8 +144,8 @@
     "importance": 69,
     "contentHash": "59f174c51551",
     "meta": {
-      "likes": 50,
-      "downloads": 1118,
+      "likes": 51,
+      "downloads": 1147,
       "repo": "facebook/meta-encoder-v1",
       "pipeline": "feature-extraction"
     }
@@ -236,7 +260,7 @@
     "importance": 64,
     "contentHash": "ec09d97ca31d",
     "meta": {
-      "likes": 11,
+      "likes": 12,
       "downloads": 3,
       "repo": "facebook/SCALE4D",
       "license": "cc-by-nc-4.0"
@@ -540,7 +564,7 @@
     "contentHash": "3f7811be5be5",
     "meta": {
       "likes": 38,
-      "downloads": 74,
+      "downloads": 72,
       "repo": "facebook/meta-encoder",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
