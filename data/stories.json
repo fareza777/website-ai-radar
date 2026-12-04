@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:31:03.201Z",
+  "generatedAt": "2026-12-04T15:00:28.832Z",
   "stories": [
     {
       "id": "bef04c4cd1bf5227",
@@ -11,19 +11,19 @@
       "official": 1,
       "press": 18,
       "outlets": [
-        "WeRSM",
-        "Crypto Briefing",
-        "TestingCatalog AI News",
-        "Ars Technica",
-        "Breakingthenews.net",
-        "Thurrott.com",
-        "The Tech Buzz",
-        "The American Bazaar",
-        "SiliconANGLE",
-        "TechRepublic",
         "Search Engine Roundtable",
+        "TestingCatalog AI News",
+        "Thurrott.com",
+        "Breakingthenews.net",
         "Dataconomy",
         "Howl.Link",
+        "Ars Technica",
+        "SiliconANGLE",
+        "TechRepublic",
+        "WeRSM",
+        "Crypto Briefing",
+        "The Tech Buzz",
+        "The American Bazaar",
         "The Decoder",
         "Unite.AI",
         "9to5Google",
@@ -56,9 +56,11 @@
         "mistral"
       ],
       "official": 1,
-      "press": 6,
+      "press": 8,
       "outlets": [
         "Online Tech Tips",
+        "FourWeekMBA",
+        "AAstocks",
         "Digg",
         "Crypto Briefing",
         "Superpower Daily",
@@ -98,26 +100,6 @@
         "id": "cd9cee1b01543929"
       },
       "importance": 94
-    },
-    {
-      "id": "f3f6304a8cca8254",
-      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "entity": null,
-      "labs": [
-        "amazon",
-        "anthropic"
-      ],
-      "official": 1,
-      "press": 0,
-      "outlets": [],
-      "firstAt": "2026-11-24T05:01:14.000Z",
-      "lastAt": "2026-11-24T05:01:14.000Z",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls",
-      "lead": {
-        "kind": "official",
-        "id": "f3f6304a8cca8254"
-      },
-      "importance": 85
     },
     {
       "id": "dad086d7c4cb284b",
@@ -203,6 +185,37 @@
       "importance": 65
     },
     {
+      "id": "qwen:75bf5a5d244732",
+      "title": "Alibaba Releases Qwen4-35B-A3B Model for Local PCs",
+      "entity": "Qwen 4 35B",
+      "labs": [
+        "qwen"
+      ],
+      "official": 0,
+      "press": 8,
+      "outlets": [
+        "GitHub",
+        "AI Weekly",
+        "BigGo Finance",
+        "The Standard (HK)",
+        "www.tokenpost.com",
+        "Wisevoter",
+        "Pandaily",
+        "news.lavx.hu",
+        "KuCoin",
+        "SSBCrack",
+        "MLQ.ai"
+      ],
+      "firstAt": "2026-12-03T16:00:00.000Z",
+      "lastAt": "2026-12-04T08:41:59.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcmtqR1J1Vl9kWkJjMk1WOFIxbk4zWEkzX0ktOE9YaDZ1Y000YnlkRC1rRzRLbzY2X2dfM2tRbmVMQkpTSlpGclhfOHlPbFd1LUxkWl9ZWlBJQVcyeDdFQTNUR0pNc3FCTUVzQi1rTlloeWdLcHd3SU1jUkdZemdaTUFkdw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:75bf5a5d244732"
+      },
+      "importance": 62
+    },
+    {
       "id": "nvidia:98827f4a213490",
       "title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
       "entity": "Nemotron 4",
@@ -233,6 +246,35 @@
       "importance": 62
     },
     {
+      "id": "zai:2a975fb5249e38",
+      "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA)",
+      "entity": "GLM 5.5",
+      "labs": [
+        "zai"
+      ],
+      "official": 0,
+      "press": 7,
+      "outlets": [
+        "Digg",
+        "explainx.ai",
+        "Seeking Alpha",
+        "TradingView",
+        "IndexBox",
+        "Pasquale Pillitteri",
+        "Startup Fortune",
+        "Dealroom",
+        "shattered.io"
+      ],
+      "firstAt": "2026-11-25T15:31:49.000Z",
+      "lastAt": "2026-11-27T06:59:22.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVNJd0hUUjVtdnRKOFJSWXJIZ3M5RDNwUEJtT3hFdnM4RmRTaGJCZGJ1dFlYNnMwZm5ZRE9kajRKUnF1Z1NxMjdNMzRQdWdVUW9VWW5IUGN6WHpCSGZnX3hudmtWUk1sWFJMQ1VPSlp0bmZIM3hyOTJma094Q1djdU1WWGNmVlVwZThXS1ZLT1FvcmttVzB6eWZDSS1Xc2NSdThzdEprRWM?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "zai:2a975fb5249e38"
+      },
+      "importance": 61
+    },
+    {
       "id": "ibm:577c724c20cb8d",
       "title": "IBM Releases Granite Docling V2 for Structured Document Conversion",
       "entity": "Granite 2",
@@ -261,110 +303,54 @@
       "importance": 60
     },
     {
-      "id": "baidu:f9bbf909aeb5f9",
-      "title": "Baidu publishes ERNIE 5.5 Flash Preview weights under Apache 2.0",
-      "entity": "ERNIE 5.5 Flash",
-      "labs": [
-        "baidu"
-      ],
-      "official": 0,
-      "press": 5,
-      "outlets": [
-        "BigGo Finance",
-        "Superpower Daily",
-        "MLQ.ai",
-        "Wisevoter",
-        "AIBase",
-        "TechNode",
-        "OrcaRouter",
-        "HackerNoon"
-      ],
-      "firstAt": "2026-11-24T09:12:21.000Z",
-      "lastAt": "2026-11-30T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkR3c1czMHFKNFZrSVV4Q1hKd0daYzhKcng2VlZqcTlNR1lPS05wcF82NERFZkFkLXNtdGo5YXNGUjBPNlVxbTYxb0paOWN4MmQ3enp2Y2tHQUFXbUdJdk5NT3hhcnNtckFVNmw4cGNnR0hTakRnNTZvYmhoMDBxS0dXN0FNQkVRU1lNOUpiYlBoNWJYQlNlRElGTUxkNjA?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "baidu:f9bbf909aeb5f9"
-      },
-      "importance": 60
-    },
-    {
-      "id": "zai:1a0b8076a4d6a2",
-      "title": "Distilling US AI models gets harder as Z.ai's GLM-5.5 slips and Moonshot turns to Google and Meta models, Reuters reports",
-      "entity": "GLM 5.5",
-      "labs": [
-        "zai"
-      ],
-      "official": 0,
-      "press": 7,
-      "outlets": [
-        "Digg",
-        "explainx.ai",
-        "Seeking Alpha",
-        "IndexBox",
-        "Pasquale Pillitteri",
-        "Startup Fortune",
-        "Dealroom",
-        "shattered.io"
-      ],
-      "firstAt": "2026-11-25T15:31:49.000Z",
-      "lastAt": "2026-11-27T06:59:22.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdnNFSzJzYXNkV1JnRUJtVzhoN1dfNVFVcFVIZE81TzFXazFOcHdIaHhYSTdXSHZnR0tNVTRkc3lRcjhFUWNmQVlrVlJ2eVB0czMtd1o5YU5KU1oyVDU5YWEtX0hyY0ctWjRZck4wM01yRVYxTEhVQUsySG5YNFJ1YVJYYXJsOHVQaEVRNC04VVgydE92TE9hS19jckRDNVJDdW5UNFhMdUJ3VW9sZGxlRjFVN3FKLUkxY0tCMG1sTGVjODFjcndXVVFkZHUySUotYUFzMlE5LXFmVDVIS2pMdFIzaFBJUFM2aFE?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "zai:1a0b8076a4d6a2"
-      },
-      "importance": 60
-    },
-    {
-      "id": "xai:97005bec0b775f",
-      "title": "New Mexico sues Elon Musk, xAI over Grok explicit child images",
-      "entity": null,
-      "labs": [
-        "xai"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "KOAT",
-        "Organ Mountain News",
-        "Yahoo",
-        "MLQ.ai",
-        "Operativ Məlumat Mərkəzi",
-        "Anadolu Ajansı",
-        "WANE 15"
-      ],
-      "firstAt": "2026-12-01T18:37:12.000Z",
-      "lastAt": "2026-12-01T21:59:17.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ycW5OZTZoc2xpNE82aTBRTTU5YlRlWWpoRk1KQmJtRFV1X011M1B0SndpdFZhZUZyTUhxOWljZjdaNFV0VUhHYTV3b1dMU0FGbElITjEybzRrYTE1NUVBbWstZGg4V0dIUEx6VEY1VjlESGdGc3RqbTdMeG9DcVk?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "xai:97005bec0b775f"
-      },
-      "importance": 59
-    },
-    {
-      "id": "google-deepmind:315bf1f3747a73",
-      "title": "Inside Its Own Tool, Gemini 4 Neon Jumped to 39% While GPT-6.2 Sol Fell to 8.3%",
+      "id": "google-deepmind:07ae5c75053ae1",
+      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
       "entity": "Gemini 4 Neon",
       "labs": [
         "google-deepmind"
       ],
       "official": 0,
-      "press": 5,
+      "press": 7,
       "outlets": [
         "Towards Data Science",
         "LinkedIn",
         "TechRadar",
+        "Seeking Alpha",
         "9to5Google",
+        "VentureBeat",
         "Search Engine Roundtable"
       ],
       "firstAt": "2026-11-30T13:14:31.000Z",
       "lastAt": "2026-12-04T02:02:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYldxaVQ1c2JLam4zSnl2dkh1U1hxWDF6Mkx0NURIZWJDNUxPQmZKMndBTnpYNUNoRlRzTmxwN2NXUUF5NXluUGl0ckxNM2c2U2pNTFVIMTF2SElHSjRnTEZYbFJSZExDYkFOUmlIT0hIOC12QkZ6T3Bua01JdzFKSl9Qa0Mza0xPLTg5MzBMd19ob0dQZ0JSbGp4Yw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
       "lead": {
         "kind": "press",
-        "id": "google-deepmind:315bf1f3747a73"
+        "id": "google-deepmind:07ae5c75053ae1"
+      },
+      "importance": 59
+    },
+    {
+      "id": "minimax:8e766a115a9f1c",
+      "title": "MiniMax launches 2.74 trillion parameter M4 and says it needs less HBM",
+      "entity": "MiniMax 2.74",
+      "labs": [
+        "minimax",
+        "deepseek"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "Startup Fortune",
+        "Howl.Link",
+        "TrendForce",
+        "AI Magazine"
+      ],
+      "firstAt": "2026-12-03T16:32:39.000Z",
+      "lastAt": "2026-12-04T14:21:07.000Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOekNiSVpYemlQVDU4ZEIyVnJySThJSEJKOEF2TWZsb3E2dGlONXkzM2R1Z1hvMzhYSmN6My1zekNGUklWVFFaTGdJOGRIVUdFYTVhV0huQllvZzFYUE1sRFpqUGVGMGdhbVVWZjgtc01GOHYwb0pzaWZ3NnhQOEd6VWxGUXVndkdRMXU4STlRTFVmUGtMOWtPVkRNQTYtZw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "minimax:8e766a115a9f1c"
       },
       "importance": 57
     },
@@ -394,6 +380,30 @@
       "importance": 57
     },
     {
+      "id": "openai:78cc0e653146be",
+      "title": "‘We’ve fixed this now, so the same work will use more of your plan’s usage allowance’: OpenAI admits it made a mistake when launching GPT-6.2 — and now, paying ChatGPT users could hit their usage limits up to 40% faster",
+      "entity": "GPT 6.2",
+      "labs": [
+        "openai",
+        "baidu"
+      ],
+      "official": 0,
+      "press": 3,
+      "outlets": [
+        "TechRadar",
+        "MLQ.ai",
+        "Investing.com"
+      ],
+      "firstAt": "2026-11-26T11:50:59.000Z",
+      "lastAt": "2026-12-04T02:40:57.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNa25Kbkt6cl9rTlExMXBrZ0FNXzBjMjM3RHY1UHdrWmxDajQ2cno0MmVGaHBuLXNQR0ppTUJISzB3NU92aTlrcEx0MmNwSDJTY1p6NXpueDlHZnN0OXBpNzRaMHJVV1FjeGNBMXBjSFZibks4aHdtTDNsNFJ5TUMzT1c2bjVUcHFTWU9FU1pIZGpxbXZJeGNDZTJLQ0xCTFhrekl6N3k1NjdQODhPNno5UGtORktVU3Q0Q0tCSV9qN2k4VUpuS21GY0FsbW5BWWtYdWdmbWhQLWcxd3FFR0l0R25PSE5Uc09FLVVSZ3VEdjlPVnVSZm1UTkE0RlFCbUwwaGpzQ21vU1NkVTRheWh6dlVzcks1OWZnVEcycHMwQTJDQmFJRXNqMlVpSWR5ZWMxVmRJVERkYmN1QzNfMVZ0S1l4bFVqY2FwLVl1QU56WWRUbXA2UVZ2bXZ4Rlhudm12TlZkN05lWHFYNUsyZXZPLTlaUjh5eHptNjJtMUpKSG9HRlZQRk1VTy1mbw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "openai:78cc0e653146be"
+      },
+      "importance": 56
+    },
+    {
       "id": "meta:ff9b44f24ca0b9",
       "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than standard model, runs up to 54% faster than llama.cpp",
       "entity": "Qwen 3 Billion",
@@ -415,52 +425,6 @@
         "id": "meta:ff9b44f24ca0b9"
       },
       "importance": 54
-    },
-    {
-      "id": "openai:78cc0e653146be",
-      "title": "‘We’ve fixed this now, so the same work will use more of your plan’s usage allowance’: OpenAI admits it made a mistake when launching GPT-6.2 — and now, paying ChatGPT users could hit their usage limits up to 40% faster",
-      "entity": "GPT 6.2",
-      "labs": [
-        "openai",
-        "baidu"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "TechRadar",
-        "MLQ.ai"
-      ],
-      "firstAt": "2026-11-26T11:50:59.000Z",
-      "lastAt": "2026-11-29T14:48:45.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNa25Kbkt6cl9rTlExMXBrZ0FNXzBjMjM3RHY1UHdrWmxDajQ2cno0MmVGaHBuLXNQR0ppTUJISzB3NU92aTlrcEx0MmNwSDJTY1p6NXpueDlHZnN0OXBpNzRaMHJVV1FjeGNBMXBjSFZibks4aHdtTDNsNFJ5TUMzT1c2bjVUcHFTWU9FU1pIZGpxbXZJeGNDZTJLQ0xCTFhrekl6N3k1NjdQODhPNno5UGtORktVU3Q0Q0tCSV9qN2k4VUpuS21GY0FsbW5BWWtYdWdmbWhQLWcxd3FFR0l0R25PSE5Uc09FLVVSZ3VEdjlPVnVSZm1UTkE0RlFCbUwwaGpzQ21vU1NkVTRheWh6dlVzcks1OWZnVEcycHMwQTJDQmFJRXNqMlVpSWR5ZWMxVmRJVERkYmN1QzNfMVZ0S1l4bFVqY2FwLVl1QU56WWRUbXA2UVZ2bXZ4Rlhudm12TlZkN05lWHFYNUsyZXZPLTlaUjh5eHptNjJtMUpKSG9HRlZQRk1VTy1mbw?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "openai:78cc0e653146be"
-      },
-      "importance": 54
-    },
-    {
-      "id": "openai:ba4322098de37e",
-      "title": "Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release",
-      "entity": null,
-      "labs": [
-        "openai",
-        "anthropic"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "Axios",
-        "Yahoo Tech"
-      ],
-      "firstAt": "2026-11-24T10:45:05.000Z",
-      "lastAt": "2026-11-24T11:52:21.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGpSZlAweVFqNzNxRXZtZGpEUW5obEpRZ2pMaGluSU9mZUp1cXdtOW96SjNzQTdJanNlazlnZVd6V25JUFl5bUpNTWxyazhXQ2VLOV8xRE01akQxOHg3UE1ickNhNjhOd0xNdGpLOE5TRjBOSVBXN193WHc1X3E3aGdMS1Y0UEVZTE9ZTTlwYnVKT0xEUzRjWnp3?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "openai:ba4322098de37e"
-      },
-      "importance": 54
     }
   ],
   "trending": {
@@ -474,18 +438,32 @@
         ]
       },
       {
+        "name": "GLM 5.4",
+        "count": 11,
+        "prev": 22,
+        "labs": [
+          "mistral"
+        ]
+      },
+      {
         "name": "Nemotron 4",
         "count": 10,
         "prev": 0,
         "labs": []
       },
       {
-        "name": "GLM 5.4",
-        "count": 8,
-        "prev": 23,
+        "name": "Qwen 4 35B",
+        "count": 9,
+        "prev": 0,
         "labs": [
-          "mistral"
+          "qwen"
         ]
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "count": 7,
+        "prev": 7,
+        "labs": []
       },
       {
         "name": "Granite 2",
@@ -506,9 +484,9 @@
         "labs": []
       },
       {
-        "name": "Gemini 4 Neon",
-        "count": 5,
-        "prev": 8,
+        "name": "MiniMax 2.74",
+        "count": 4,
+        "prev": 0,
         "labs": []
       },
       {
@@ -522,7 +500,7 @@
       {
         "name": "DeepSeek 4.1 Flash",
         "count": 4,
-        "prev": 5,
+        "prev": 3,
         "labs": []
       },
       {
@@ -544,32 +522,20 @@
         "count": 3,
         "prev": 0,
         "labs": []
-      },
-      {
-        "name": "DeepSeek 4.1 Pro",
-        "count": 3,
-        "prev": 3,
-        "labs": []
-      },
-      {
-        "name": "Granite 4.2 3B",
-        "count": 3,
-        "prev": 4,
-        "labs": []
       }
     ],
     "topics": [
       {
         "name": "agents",
         "count": 57,
-        "prev": 23,
+        "prev": 22,
         "labs": [
           "anthropic",
           "openai",
           "google-deepmind",
           "mistral",
-          "qwen",
           "cohere",
+          "qwen",
           "tencent",
           "amazon",
           "ibm",
@@ -609,7 +575,7 @@
       {
         "name": "multimodal",
         "count": 9,
-        "prev": 11,
+        "prev": 10,
         "labs": [
           "google-deepmind",
           "mistral",
@@ -658,7 +624,7 @@
       {
         "name": "mcp",
         "count": 2,
-        "prev": 8,
+        "prev": 7,
         "labs": [
           "anthropic",
           "openai",
@@ -693,6 +659,19 @@
       "at": "2026-12-03T14:03:06.000Z"
     },
     {
+      "id": "deepseek:17251a4bba8d28",
+      "lab": "deepseek",
+      "title": "DeepSeek May Limit Open-Weight AI Releases",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzBUbmxhNUtuVGktOXdqRXJmckFSSnRHd2RtTk9ockxJSDRkSkltUTFxQ1JOSmdXYzdfYUxfNVpRVHdyMGR2eFkxMHIzVE9adGxjMFhqNEJWcDBUcmVScDZ6amR4Rkp0c19xLVNlbmR6MWZKQjJtVTZwSTVOZEVyeF81TWUyem1hVHFPa3N4VmhRZw?oc=5",
+      "outlets": [
+        "Briefs Finance",
+        "The Defiant",
+        "Technology Org"
+      ],
+      "reports": 3,
+      "at": "2026-12-03T21:42:00.000Z"
+    },
+    {
       "id": "mistral:26863f72ebebeb",
       "lab": "mistral",
       "title": "Mistral AI Introduces Crashtral for Full-Vehicle Crash Simulation",
@@ -704,6 +683,18 @@
       ],
       "reports": 3,
       "at": "2026-12-03T14:19:03.000Z"
+    },
+    {
+      "id": "minimax:68da0cae7c7479",
+      "lab": "minimax",
+      "title": "China’s MiniMax surges after release of new M4 AI model",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZW93N3hYNnNabWJXanBvMDM3ajQ5MGk0UDdqOVllQTJqTU44blVNaGd0bjV2cWQyaU1fUDBmZVB6cl9sRFlvR0IwSkZ5QVFuQmdDNHVfS3Jjc1BPbU1ueFRreXRJX0VNVlVSUWdBOXZrNTZkeTBTTVhzXzBlMldDT3FCeUxVUWNiQ2FqVTZ2MzFuSVpOUmxhdEl5dHQyWkxSMTJqSHcxSVRXUEtqZlhiVQ?oc=5",
+      "outlets": [
+        "Investing.com",
+        "Yahoo Finance"
+      ],
+      "reports": 2,
+      "at": "2026-12-04T03:33:45.000Z"
     },
     {
       "id": "moonshot:44e81b0e4ec904",
@@ -718,6 +709,18 @@
       "at": "2026-12-04T02:41:28.000Z"
     },
     {
+      "id": "minimax:00e91328d12d14",
+      "lab": "minimax",
+      "title": "MiniMax Unveils New AI Model Built to Run on Chinese Chips",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5",
+      "outlets": [
+        "Bloomberg.com",
+        "mediasat.info"
+      ],
+      "reports": 2,
+      "at": "2026-12-04T02:10:00.000Z"
+    },
+    {
       "id": "minimax:b9321bd406aeca",
       "lab": "minimax",
       "title": "MiniMax unveils M4 AI model engineered for domestic chips",
@@ -728,6 +731,18 @@
       ],
       "reports": 2,
       "at": "2026-12-03T17:14:49.000Z"
+    },
+    {
+      "id": "deepseek:27f8b932de40c1",
+      "lab": "deepseek",
+      "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
+      "outlets": [
+        "Reuters",
+        "Crypto Briefing"
+      ],
+      "reports": 2,
+      "at": "2026-12-03T15:24:11.000Z"
     },
     {
       "id": "minimax:8c386d2c8d6f97",
@@ -754,40 +769,16 @@
       "at": "2026-12-02T14:30:17.000Z"
     },
     {
-      "id": "mistral:7a3470d6478f59",
-      "lab": "mistral",
-      "title": "Mistral Releases Clipstral for AI Image and Video Search",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SYXdScnVLTkw0WVFnS0N3aXgwOGJ0eGwyVHhzdDE3M3czQmtmYTlocS1JejVyc3NFbWtlckR6SGNhOXRkNmZ1Q3FhU1p5Ml90MmpKU0N3Q1VXeTFKNzNBcnFwcDlsQUJUbFFad1ExYw?oc=5",
+      "id": "google-deepmind:99bf92c662c4ab",
+      "lab": "google-deepmind",
+      "title": "Google DeepMind Releases CellGemma for Drug Screening",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM3F2OVVjbDN0cHRWLU5vZzhRcXN5UlFnRU9iNGtJVFpHTU1ZWWFWSzluZktIMHdZMWZsSGV5c3o4VGQ3QzV6S184VW1JMmlwRUNpeHVFS2xoWmMxbmx2RE1OWHZ3cWMyZWF6LXYtdkg0d3QtU2hUVWp2U1FhRkxhVHNUVUdHc1NWMW9Ed0ZBU2E?oc=5",
       "outlets": [
-        "NeoTeo",
-        "Kingy AI"
+        "MarkTechPost",
+        "The Defiant"
       ],
       "reports": 2,
-      "at": "2026-12-02T06:56:21.000Z"
-    },
-    {
-      "id": "ibm:cd5efbbf12d3e7",
-      "lab": "ibm",
-      "title": "IBM Releases Open AI Models To Turn PDFs Into Structured Data",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWTRtU0FpdlZDSE1odnlKSkxPTGV4c2tpTndHcUtkTXJ0VkpxN3VNS2xSRVFDSFE2b2Z2elFUaXBiN0xDYmZfUDhjbnRXNTBEU0ktNnN6Y09UZGZITGNmRzlRYUp6ZlkwODVLLVlaODcxenNTSWpEMWh3aktCMnVrU0JSMTlMeFQybURlYUZmZ0IyZDE1QXc?oc=5",
-      "outlets": [
-        "Dataconomy",
-        "Channel Insider"
-      ],
-      "reports": 2,
-      "at": "2026-12-01T10:54:47.000Z"
-    },
-    {
-      "id": "bytedance:df1e78c2fb428f",
-      "lab": "bytedance",
-      "title": "ByteDance Launches Seed Audio 1.5 With Six-Minute Generation Limit",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ueVhNSmpFVDVqejRhN09pS01GN2pqQVMwSWdQQktuY3BZYlpySzhUNWtlMjRaQ3UwcHhybWh3MXpyeFdKbUxJc2hkU0dWVDgxM19DaENVSXYzMWM?oc=5",
-      "outlets": [
-        "NeoTeo",
-        "www.tokenpost.com"
-      ],
-      "reports": 2,
-      "at": "2026-12-01T07:22:19.000Z"
+      "at": "2026-12-01T23:18:18.000Z"
     }
   ]
 }

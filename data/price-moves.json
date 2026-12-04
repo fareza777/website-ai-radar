@@ -1,5 +1,58 @@
 [
   {
+    "id": "ed6eb67201cbd961",
+    "modelId": "xiaomi/mimo-v2.6-flash-mopd",
+    "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+    "at": "2026-12-04T15:00:28.832Z",
+    "field": "prompt",
+    "from": 0.5,
+    "to": 0.25,
+    "change": -50
+  },
+  {
+    "id": "f319f72fa6aef555",
+    "modelId": "xiaomi/mimo-v2.6-flash-mopd",
+    "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+    "at": "2026-12-04T15:00:28.832Z",
+    "field": "completion",
+    "from": 1,
+    "to": 0.5,
+    "change": -50
+  },
+  {
+    "id": "7e42146f76dd6af9",
+    "modelId": "moonshotai/kimi-k2.5",
+    "name": "MoonshotAI: Kimi K2.5",
+    "lab": "moonshot",
+    "at": "2026-12-04T15:00:28.832Z",
+    "field": "prompt",
+    "from": 0.6,
+    "to": 0.5,
+    "change": -16.7
+  },
+  {
+    "id": "58d1cb1abcfab4a9",
+    "modelId": "moonshotai/kimi-k2.5",
+    "name": "MoonshotAI: Kimi K2.5",
+    "lab": "moonshot",
+    "at": "2026-12-04T15:00:28.832Z",
+    "field": "completion",
+    "from": 3,
+    "to": 2.5,
+    "change": -16.7
+  },
+  {
+    "id": "5ac05611c2360cce",
+    "modelId": "deepseek/deepseek-r1-0528",
+    "name": "DeepSeek: R1 0528",
+    "lab": "deepseek",
+    "at": "2026-12-04T15:00:28.832Z",
+    "field": "completion",
+    "from": 2.18,
+    "to": 2.15,
+    "change": -1.4
+  },
+  {
     "id": "73d87a3275c7d1cc",
     "modelId": "google/gemini-4-carbon",
     "name": "Google: Gemini 4 Carbon",
