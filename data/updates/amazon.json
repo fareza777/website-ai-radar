@@ -536,6 +536,35 @@
     }
   },
   {
+    "id": "6d7db704e6e1accd",
+    "lab": "amazon",
+    "title": "chronos-3-base",
+    "url": "https://huggingface.co/amazon/chronos-3-base",
+    "sourceId": "amazon-hf",
+    "sourceName": "Hugging Face · amazon",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-30T12:28:21.000Z",
+    "firstSeenAt": "2026-12-05T07:59:40.369Z",
+    "updatedAt": "2026-11-30T12:28:21.000Z",
+    "excerpt": "time-series-forecasting · license: apache-2.0",
+    "summary": "Amazon published the chronos-3-base model on Hugging Face for time-series forecasting. License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 56,
+    "contentHash": "3f35f6e5664e",
+    "meta": {
+      "likes": 5,
+      "downloads": 8,
+      "repo": "amazon/chronos-3-base",
+      "pipeline": "time-series-forecasting",
+      "license": "apache-2.0"
+    }
+  },
+  {
     "id": "f3bee7db7ea18b7f",
     "lab": "amazon",
     "title": "New features for AWS Quick include Kiro integration and a shared license",
@@ -6956,7 +6985,7 @@
     "contentHash": "f6b52138e9a2",
     "meta": {
       "likes": 16,
-      "downloads": 230,
+      "downloads": 231,
       "repo": "amazon/LAR-27B",
       "license": "apache-2.0"
     }
@@ -8016,7 +8045,7 @@
     "contentHash": "2462e1ba8e00",
     "meta": {
       "likes": 14,
-      "downloads": 683,
+      "downloads": 700,
       "repo": "amazon/ALoDLM-1.7B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
@@ -8047,7 +8076,7 @@
     "contentHash": "48b7b19078e5",
     "meta": {
       "likes": 66,
-      "downloads": 894,
+      "downloads": 897,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
