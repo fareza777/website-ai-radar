@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-06",
+    "generatedAt": "2026-12-05T18:08:39.413Z",
+    "stats": {
+      "updates24h": 7,
+      "labsActive24h": 5,
+      "updates7d": 147,
+      "newModels7d": 39
+    },
+    "source": "template",
+    "headline": "7 updates from 5 AI labs in the last 24 hours · 39 model releases this week.",
+    "bullets": [
+      {
+        "text": "Anthropic: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "itemId": "cf520d8e4c137954",
+        "lab": "anthropic"
+      },
+      {
+        "text": "IBM: A lightweight way to steer AI models carries a hidden cost",
+        "itemId": "79a95c80b18207d8",
+        "lab": "ibm"
+      },
+      {
+        "text": "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "itemId": "819f28e69b8a52d5",
+        "lab": "openai"
+      },
+      {
+        "text": "Meta AI: Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+        "itemId": "2188180bade550f5",
+        "lab": "meta"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "generatedAt": "2026-12-05T07:59:40.369Z",
     "stats": {
@@ -1067,50 +1101,6 @@
         "text": "NVIDIA: Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs",
         "itemId": "6ce9fe52db65d87a",
         "lab": "nvidia"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "generatedAt": "2026-11-06T11:05:12.287Z",
-    "stats": {
-      "updates24h": 21,
-      "labsActive24h": 9,
-      "updates7d": 126,
-      "newModels7d": 24
-    },
-    "source": "template",
-    "headline": "21 updates from 9 AI labs in the last 24 hours · 24 model releases this week.",
-    "bullets": [
-      {
-        "text": "ByteDance Seed: Qwen3-30B-A3B-MoE-SAE",
-        "itemId": "9c5ca6b71a827505",
-        "lab": "bytedance"
-      },
-      {
-        "text": "Amazon: Announcing Web Answer on Amazon Bedrock AgentCore",
-        "itemId": "11c19e26e3d8fe80",
-        "lab": "amazon"
-      },
-      {
-        "text": "Google DeepMind: Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-        "itemId": "d7e9e3e89ee778d6",
-        "lab": "google-deepmind"
-      },
-      {
-        "text": "IBM: ORNL, IBM, AMD launch co-design platform for QEC",
-        "itemId": "c55f685449204d1c",
-        "lab": "ibm"
-      },
-      {
-        "text": "Mistral AI: Le Chonk brings the brains. Studio puts it to work.",
-        "itemId": "1184d3a025fd9d05",
-        "lab": "mistral"
-      },
-      {
-        "text": "Google DeepMind: Google GenAI SDK (Python) v3.0.0",
-        "itemId": "f6d3226a90fa9d2c",
-        "lab": "google-deepmind"
       }
     ]
   }

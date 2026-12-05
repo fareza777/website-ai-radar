@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:59:40.369Z",
+  "generatedAt": "2026-12-05T18:08:39.413Z",
   "stories": [
     {
       "id": "bef04c4cd1bf5227",
@@ -87,20 +87,21 @@
         "google-deepmind"
       ],
       "official": 1,
-      "press": 3,
+      "press": 4,
       "outlets": [
         "AI Magazine",
         "RuntimeWire",
-        "The Verge"
+        "The Verge",
+        "The Decoder"
       ],
       "firstAt": "2026-11-30T11:26:15.000Z",
-      "lastAt": "2026-12-02T19:01:43.000Z",
+      "lastAt": "2026-12-05T16:07:52.000Z",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
       "lead": {
         "kind": "official",
         "id": "cd9cee1b01543929"
       },
-      "importance": 94
+      "importance": 96
     },
     {
       "id": "dad086d7c4cb284b",
@@ -121,6 +122,26 @@
         "id": "dad086d7c4cb284b"
       },
       "importance": 80
+    },
+    {
+      "id": "cf520d8e4c137954",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "entity": null,
+      "labs": [
+        "anthropic",
+        "openai"
+      ],
+      "official": 2,
+      "press": 0,
+      "outlets": [],
+      "firstAt": "2026-12-05T00:00:00.000Z",
+      "lastAt": "2026-12-05T09:00:00.000Z",
+      "url": "https://anthropic.com/news/joint-statement-cryptography",
+      "lead": {
+        "kind": "official",
+        "id": "cf520d8e4c137954"
+      },
+      "importance": 75
     },
     {
       "id": "e80673100088ff2d",
@@ -261,9 +282,8 @@
         "moonshot"
       ],
       "official": 0,
-      "press": 8,
+      "press": 7,
       "outlets": [
-        "Digg",
         "explainx.ai",
         "Seeking Alpha",
         "TradingView",
@@ -273,41 +293,12 @@
         "Dealroom",
         "shattered.io"
       ],
-      "firstAt": "2026-11-25T15:31:49.000Z",
+      "firstAt": "2026-11-26T00:00:00.000Z",
       "lastAt": "2026-11-27T06:59:22.000Z",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVNJd0hUUjVtdnRKOFJSWXJIZ3M5RDNwUEJtT3hFdnM4RmRTaGJCZGJ1dFlYNnMwZm5ZRE9kajRKUnF1Z1NxMjdNMzRQdWdVUW9VWW5IUGN6WHpCSGZnX3hudmtWUk1sWFJMQ1VPSlp0bmZIM3hyOTJma094Q1djdU1WWGNmVlVwZThXS1ZLT1FvcmttVzB6eWZDSS1Xc2NSdThzdEprRWM?oc=5",
       "lead": {
         "kind": "press",
         "id": "zai:2a975fb5249e38"
-      },
-      "importance": 62
-    },
-    {
-      "id": "xai:97005bec0b775f",
-      "title": "New Mexico sues Elon Musk, xAI over Grok explicit child images",
-      "entity": null,
-      "labs": [
-        "xai"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "KOAT",
-        "Organ Mountain News",
-        "Yahoo",
-        "MLQ.ai",
-        "Operativ Məlumat Mərkəzi",
-        "A News",
-        "Anadolu Ajansı",
-        "YourCentralValley.com",
-        "Digital Watch Observatory"
-      ],
-      "firstAt": "2026-12-01T18:37:12.000Z",
-      "lastAt": "2026-12-01T21:59:17.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ycW5OZTZoc2xpNE82aTBRTTU5YlRlWWpoRk1KQmJtRFV1X011M1B0SndpdFZhZUZyTUhxOWljZjdaNFV0VUhHYTV3b1dMU0FGbElITjEybzRrYTE1NUVBbWstZGg4V0dIUEx6VEY1VjlESGdGc3RqbTdMeG9DcVk?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "xai:97005bec0b775f"
       },
       "importance": 61
     },
@@ -366,6 +357,33 @@
         "id": "ibm:577c724c20cb8d"
       },
       "importance": 60
+    },
+    {
+      "id": "minimax:09215087db008e",
+      "title": "MiniMax unveils 2.74T M4 model built for Huawei Ascend chips",
+      "entity": "MiniMax 2.74",
+      "labs": [
+        "minimax",
+        "deepseek"
+      ],
+      "official": 0,
+      "press": 5,
+      "outlets": [
+        "Startup Fortune",
+        "Quartz",
+        "AI Weekly",
+        "Howl.Link",
+        "TrendForce",
+        "AI Magazine"
+      ],
+      "firstAt": "2026-12-03T16:32:39.000Z",
+      "lastAt": "2026-12-04T14:21:07.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmNsOEg5RVRzOVBVdTFlU081bmZwYmNRdS1mWnFpaWt6SlF0QUhKSXd4aHNxQmllejJVd3VmTURfOXVSeFdTcnFXcXFxUVJ5aWRfZ080Uk1abWJZcUZJNGRQaXcwZmo2NEdsU3dIVHBlR0liV2RXQ2VlU1Z6QkllQ3AzaG9kTnhBMlFINFlqbw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "minimax:09215087db008e"
+      },
+      "importance": 59
     },
     {
       "id": "qwen:099718e126186d",
@@ -444,31 +462,6 @@
       "importance": 57
     },
     {
-      "id": "minimax:8e766a115a9f1c",
-      "title": "MiniMax launches 2.74 trillion parameter M4 and says it needs less HBM",
-      "entity": "MiniMax 2.74",
-      "labs": [
-        "minimax",
-        "deepseek"
-      ],
-      "official": 0,
-      "press": 4,
-      "outlets": [
-        "Startup Fortune",
-        "Howl.Link",
-        "TrendForce",
-        "AI Magazine"
-      ],
-      "firstAt": "2026-12-03T16:32:39.000Z",
-      "lastAt": "2026-12-04T14:21:07.000Z",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOekNiSVpYemlQVDU4ZEIyVnJySThJSEJKOEF2TWZsb3E2dGlONXkzM2R1Z1hvMzhYSmN6My1zekNGUklWVFFaTGdJOGRIVUdFYTVhV0huQllvZzFYUE1sRFpqUGVGMGdhbVVWZjgtc01GOHYwb0pzaWZ3NnhQOEd6VWxGUXVndkdRMXU4STlRTFVmUGtMOWtPVkRNQTYtZw?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "minimax:8e766a115a9f1c"
-      },
-      "importance": 57
-    },
-    {
       "id": "qwen:91d806add11d69",
       "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
       "entity": "Qwen 3.8 27B",
@@ -489,30 +482,6 @@
       "lead": {
         "kind": "press",
         "id": "qwen:91d806add11d69"
-      },
-      "importance": 56
-    },
-    {
-      "id": "qwen:593fb3df8b44ae",
-      "title": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model",
-      "entity": null,
-      "labs": [
-        "qwen",
-        "meta"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "Crypto Briefing",
-        "www.tokenpost.com",
-        "Wisevoter"
-      ],
-      "firstAt": "2026-11-29T16:05:46.000Z",
-      "lastAt": "2026-11-29T16:11:55.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kbTZLNzVvejVTTEdiTkRMQ3U1S0ZJQ2treHpGRjV2SGxBSmNsZEttd1RYOXhaYzRCSFBfUlIzQ1VMcTlrbHItLVZIdDlXTjlTWEN6WWNaeVc4bkJRbUVyM0czanI1S0kzeG9FQ1Vod1ZBUDZmUHlXZWRR?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "qwen:593fb3df8b44ae"
       },
       "importance": 56
     },
@@ -585,14 +554,14 @@
         "labs": []
       },
       {
-        "name": "Granite 2",
+        "name": "MiniMax 2.74",
         "count": 6,
         "prev": 0,
         "labs": []
       },
       {
-        "name": "MiniMax 2.74",
-        "count": 5,
+        "name": "Granite 2",
+        "count": 6,
         "prev": 0,
         "labs": []
       },
@@ -603,18 +572,18 @@
         "labs": []
       },
       {
-        "name": "Granite 4.2 3B",
-        "count": 5,
-        "prev": 4,
-        "labs": []
-      },
-      {
         "name": "Gemini 4",
-        "count": 4,
+        "count": 5,
         "prev": 3,
         "labs": [
           "google-deepmind"
         ]
+      },
+      {
+        "name": "Granite 4.2 3B",
+        "count": 5,
+        "prev": 4,
+        "labs": []
       },
       {
         "name": "DeepSeek 4.1 Flash",
@@ -640,12 +609,12 @@
     "topics": [
       {
         "name": "agents",
-        "count": 56,
-        "prev": 25,
+        "count": 55,
+        "prev": 26,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "qwen",
           "mistral",
           "cohere",
@@ -657,12 +626,12 @@
       },
       {
         "name": "coding",
-        "count": 36,
-        "prev": 23,
+        "count": 33,
+        "prev": 26,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "qwen",
           "mistral",
           "tencent",
@@ -694,8 +663,8 @@
           "google-deepmind",
           "qwen",
           "mistral",
-          "baidu",
           "microsoft",
+          "baidu",
           "tencent",
           "amazon",
           "ibm",
@@ -761,6 +730,21 @@
   },
   "unconfirmed": [
     {
+      "id": "mistral:ad48f1ce00a7d6",
+      "lab": "mistral",
+      "title": "Mistral unveils new AI model for car crash simulation",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2RodzhEQkRfY29hVFhnNHNMNk0zQ2NyMm15STRFLXlCbnNDZ2JzM2l3RnctQkd6TXRfTk52Qy1IdGVwajZ2NW9LNGFLX0lJT0pRcEJ2TkhQdkJvQUVCeldaaG8zMnc1U2lJUHp6R0hMZ01kOWlSMGozOXJ3RjJ6WHNpQlRtTHpoOHVNX0tLNVQwREdxNkRwQ2RkYkVCaFk?oc=5",
+      "outlets": [
+        "MarkTechPost",
+        "Crypto Briefing",
+        "CNA",
+        "Reuters",
+        "UA.NEWS"
+      ],
+      "reports": 5,
+      "at": "2026-12-03T14:03:06.000Z"
+    },
+    {
       "id": "deepseek:17251a4bba8d28",
       "lab": "deepseek",
       "title": "DeepSeek May Limit Open-Weight AI Releases",
@@ -815,19 +799,6 @@
       "at": "2026-12-03T14:19:03.000Z"
     },
     {
-      "id": "mistral:ad48f1ce00a7d6",
-      "lab": "mistral",
-      "title": "Mistral unveils new AI model for car crash simulation",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2RodzhEQkRfY29hVFhnNHNMNk0zQ2NyMm15STRFLXlCbnNDZ2JzM2l3RnctQkd6TXRfTk52Qy1IdGVwajZ2NW9LNGFLX0lJT0pRcEJ2TkhQdkJvQUVCeldaaG8zMnc1U2lJUHp6R0hMZ01kOWlSMGozOXJ3RjJ6WHNpQlRtTHpoOHVNX0tLNVQwREdxNkRwQ2RkYkVCaFk?oc=5",
-      "outlets": [
-        "MarkTechPost",
-        "Crypto Briefing",
-        "CNA"
-      ],
-      "reports": 3,
-      "at": "2026-12-03T14:03:06.000Z"
-    },
-    {
       "id": "minimax:68da0cae7c7479",
       "lab": "minimax",
       "title": "China’s MiniMax surges after release of new M4 AI model",
@@ -876,6 +847,18 @@
       "at": "2026-12-03T17:14:49.000Z"
     },
     {
+      "id": "minimax:09215087db008e",
+      "lab": "minimax",
+      "title": "MiniMax unveils 2.74T M4 model built for Huawei Ascend chips",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmNsOEg5RVRzOVBVdTFlU081bmZwYmNRdS1mWnFpaWt6SlF0QUhKSXd4aHNxQmllejJVd3VmTURfOXVSeFdTcnFXcXFxUVJ5aWRfZ080Uk1abWJZcUZJNGRQaXcwZmo2NEdsU3dIVHBlR0liV2RXQ2VlU1Z6QkllQ3AzaG9kTnhBMlFINFlqbw?oc=5",
+      "outlets": [
+        "Quartz",
+        "AI Weekly"
+      ],
+      "reports": 2,
+      "at": "2026-12-03T17:04:41.000Z"
+    },
+    {
       "id": "deepseek:27f8b932de40c1",
       "lab": "deepseek",
       "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
@@ -898,18 +881,6 @@
       ],
       "reports": 2,
       "at": "2026-12-03T13:18:41.000Z"
-    },
-    {
-      "id": "openai:00a551a7f45734",
-      "lab": "openai",
-      "title": "OpenAI Rolls Out Its Always-On Agent, Dots, to More Users",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenhFZlI1YlRXNm1hQ3UxSlo5UHNySmZBZHNYeUtQYjRtaGJnbGU1RkFzZjB3UjBxbW44aXJlY0kwTk5KM19za0RMdVhpaU1Wek1YSnJ4LXozaVRwTUFFZDllaGdaeFJIanNGUmJ5SC01QUxpS2VoZEkzU0x6OF83ejZVQWVpdGpqcjZYdzI4b0VUcmhvMC1pWmNJTk1mMnFnSU94MElTME1Gdw?oc=5",
-      "outlets": [
-        "TechCrunch",
-        "Bloomberg.com"
-      ],
-      "reports": 2,
-      "at": "2026-12-02T14:30:17.000Z"
     }
   ]
 }
