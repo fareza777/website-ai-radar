@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:13:28.127Z",
+  "generatedAt": "2026-12-06T07:48:08.710Z",
   "stories": [
     {
       "id": "7a06834cd28ce19f",
@@ -11,7 +11,7 @@
         "amazon"
       ],
       "official": 2,
-      "press": 8,
+      "press": 9,
       "outlets": [
         "Online Tech Tips",
         "FourWeekMBA",
@@ -26,7 +26,7 @@
         "finance.biggo.com"
       ],
       "firstAt": "2026-11-30T21:45:56.000Z",
-      "lastAt": "2026-12-04T21:43:00.000Z",
+      "lastAt": "2026-12-05T23:23:15.000Z",
       "url": "https://mistral.ai/news/glm-5-4",
       "lead": {
         "kind": "official",
@@ -88,22 +88,23 @@
         "google-deepmind"
       ],
       "official": 1,
-      "press": 5,
+      "press": 6,
       "outlets": [
         "AI Magazine",
         "RuntimeWire",
         "The Verge",
         "Crypto Briefing",
-        "The Decoder"
+        "The Decoder",
+        "shattered.io"
       ],
       "firstAt": "2026-11-30T11:26:15.000Z",
-      "lastAt": "2026-12-05T16:07:52.000Z",
+      "lastAt": "2026-12-06T05:14:04.000Z",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
       "lead": {
         "kind": "official",
         "id": "cd9cee1b01543929"
       },
-      "importance": 97
+      "importance": 98
     },
     {
       "id": "dad086d7c4cb284b",
@@ -246,6 +247,37 @@
       "importance": 65
     },
     {
+      "id": "google-deepmind:07ae5c75053ae1",
+      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
+      "entity": "Gemini 4 Neon",
+      "labs": [
+        "google-deepmind",
+        "qwen"
+      ],
+      "official": 0,
+      "press": 10,
+      "outlets": [
+        "Towards Data Science",
+        "LinkedIn",
+        "TechRadar",
+        "Seeking Alpha",
+        "9to5Google",
+        "VentureBeat",
+        "Search Engine Roundtable",
+        "Chrome Unboxed",
+        "Dataconomy",
+        "shattered.io"
+      ],
+      "firstAt": "2026-11-30T13:14:31.000Z",
+      "lastAt": "2026-12-06T05:13:30.000Z",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "google-deepmind:07ae5c75053ae1"
+      },
+      "importance": 62
+    },
+    {
       "id": "nvidia:98827f4a213490",
       "title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
       "entity": "Nemotron 4",
@@ -276,32 +308,34 @@
       "importance": 62
     },
     {
-      "id": "google-deepmind:07ae5c75053ae1",
-      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
-      "entity": "Gemini 4 Neon",
+      "id": "xai:97005bec0b775f",
+      "title": "New Mexico sues Elon Musk, xAI over Grok explicit child images",
+      "entity": null,
       "labs": [
-        "google-deepmind",
-        "qwen"
+        "xai"
       ],
       "official": 0,
-      "press": 8,
+      "press": 2,
       "outlets": [
-        "Towards Data Science",
-        "LinkedIn",
-        "TechRadar",
-        "Seeking Alpha",
-        "9to5Google",
-        "VentureBeat",
-        "Search Engine Roundtable"
+        "KOAT",
+        "Organ Mountain News",
+        "Yahoo",
+        "MLQ.ai",
+        "Operativ Məlumat Mərkəzi",
+        "A News",
+        "Anadolu Ajansı",
+        "The Express Tribune",
+        "BorderReport",
+        "Digital Watch Observatory"
       ],
-      "firstAt": "2026-11-30T13:14:31.000Z",
-      "lastAt": "2026-12-05T01:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
+      "firstAt": "2026-12-01T18:37:12.000Z",
+      "lastAt": "2026-12-01T21:59:17.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ycW5OZTZoc2xpNE82aTBRTTU5YlRlWWpoRk1KQmJtRFV1X011M1B0SndpdFZhZUZyTUhxOWljZjdaNFV0VUhHYTV3b1dMU0FGbElITjEybzRrYTE1NUVBbWstZGg4V0dIUEx6VEY1VjlESGdGc3RqbTdMeG9DcVk?oc=5",
       "lead": {
         "kind": "press",
-        "id": "google-deepmind:07ae5c75053ae1"
+        "id": "xai:97005bec0b775f"
       },
-      "importance": 60
+      "importance": 62
     },
     {
       "id": "ibm:577c724c20cb8d",
@@ -439,6 +473,31 @@
       "importance": 58
     },
     {
+      "id": "qwen:91d806add11d69",
+      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "entity": "Qwen 3.8 27B",
+      "labs": [
+        "qwen"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "The Decoder",
+        "Crypto Briefing",
+        "www.tokenpost.com",
+        "KarloBag.eu",
+        "shattered.io"
+      ],
+      "firstAt": "2026-12-04T17:12:56.000Z",
+      "lastAt": "2026-12-06T06:34:38.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLTVybzZWa0xkSnBZVjFnOW8waXM5LS01VUhDNUV3UFR3UG9BVTNxRVZjanUtNVpYNmZRVDM4cFJFQXVYQ3dLcmRsNWI5YXhRWUlNMXVQWWdiRzlILTRsNU1XZ0U1TG9nek9TWi1zYmRkUWpCN1RjZzBUY2JlMEU1N0RBXy1VMGhGdTBRMA?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:91d806add11d69"
+      },
+      "importance": 57
+    },
+    {
       "id": "mistral:259a50f86c083f",
       "title": "Mistral releases Clipstral open multimodal embedding model",
       "entity": null,
@@ -462,30 +521,6 @@
         "id": "mistral:259a50f86c083f"
       },
       "importance": 57
-    },
-    {
-      "id": "qwen:91d806add11d69",
-      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-      "entity": "Qwen 3.8 27B",
-      "labs": [
-        "qwen"
-      ],
-      "official": 0,
-      "press": 3,
-      "outlets": [
-        "The Decoder",
-        "Crypto Briefing",
-        "www.tokenpost.com",
-        "KarloBag.eu"
-      ],
-      "firstAt": "2026-12-04T17:12:56.000Z",
-      "lastAt": "2026-12-05T06:20:18.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLTVybzZWa0xkSnBZVjFnOW8waXM5LS01VUhDNUV3UFR3UG9BVTNxRVZjanUtNVpYNmZRVDM4cFJFQXVYQ3dLcmRsNWI5YXhRWUlNMXVQWWdiRzlILTRsNU1XZ0U1TG9nek9TWi1zYmRkUWpCN1RjZzBUY2JlMEU1N0RBXy1VMGhGdTBRMA?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "qwen:91d806add11d69"
-      },
-      "importance": 56
     },
     {
       "id": "meta:ff9b44f24ca0b9",
@@ -531,12 +566,18 @@
       },
       {
         "name": "GLM 5.4",
-        "count": 13,
+        "count": 14,
         "prev": 23,
         "labs": [
           "mistral",
           "amazon"
         ]
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "count": 11,
+        "prev": 7,
+        "labs": []
       },
       {
         "name": "Nemotron 4",
@@ -551,10 +592,12 @@
         "labs": []
       },
       {
-        "name": "Gemini 4 Neon",
-        "count": 9,
-        "prev": 7,
-        "labs": []
+        "name": "Gemini 4",
+        "count": 7,
+        "prev": 3,
+        "labs": [
+          "google-deepmind"
+        ]
       },
       {
         "name": "MiniMax 2.74",
@@ -569,14 +612,6 @@
         "labs": []
       },
       {
-        "name": "Gemini 4",
-        "count": 6,
-        "prev": 3,
-        "labs": [
-          "google-deepmind"
-        ]
-      },
-      {
         "name": "Qwen 3.1 Live",
         "count": 5,
         "prev": 0,
@@ -586,6 +621,12 @@
         "name": "Granite 4.2 3B",
         "count": 5,
         "prev": 4,
+        "labs": []
+      },
+      {
+        "name": "Qwen 3.8 27B",
+        "count": 4,
+        "prev": 0,
         "labs": []
       },
       {
@@ -601,19 +642,13 @@
         "labs": [
           "nvidia"
         ]
-      },
-      {
-        "name": "Qwen 3.8 27B",
-        "count": 3,
-        "prev": 0,
-        "labs": []
       }
     ],
     "topics": [
       {
         "name": "agents",
         "count": 55,
-        "prev": 25,
+        "prev": 26,
         "labs": [
           "anthropic",
           "openai",
