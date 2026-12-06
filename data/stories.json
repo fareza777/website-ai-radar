@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-05T18:08:39.413Z",
+  "generatedAt": "2026-12-06T00:13:28.127Z",
   "stories": [
+    {
+      "id": "7a06834cd28ce19f",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "entity": "GLM 5.4",
+      "labs": [
+        "zai",
+        "mistral",
+        "amazon"
+      ],
+      "official": 2,
+      "press": 8,
+      "outlets": [
+        "Online Tech Tips",
+        "FourWeekMBA",
+        "AAstocks",
+        "Digg",
+        "Crypto Briefing",
+        "Superpower Daily",
+        "ChannelLife Australia",
+        "SecurityBrief Australia",
+        "IT Brief Australia",
+        "CFOtech Australia",
+        "finance.biggo.com"
+      ],
+      "firstAt": "2026-11-30T21:45:56.000Z",
+      "lastAt": "2026-12-04T21:43:00.000Z",
+      "url": "https://mistral.ai/news/glm-5-4",
+      "lead": {
+        "kind": "official",
+        "id": "7a06834cd28ce19f"
+      },
+      "importance": 100
+    },
     {
       "id": "bef04c4cd1bf5227",
       "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
@@ -48,38 +81,6 @@
       "importance": 100
     },
     {
-      "id": "7a06834cd28ce19f",
-      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-      "entity": "GLM 5.4",
-      "labs": [
-        "zai",
-        "mistral"
-      ],
-      "official": 1,
-      "press": 8,
-      "outlets": [
-        "Online Tech Tips",
-        "FourWeekMBA",
-        "AAstocks",
-        "Digg",
-        "Crypto Briefing",
-        "Superpower Daily",
-        "ChannelLife Australia",
-        "SecurityBrief Australia",
-        "IT Brief Australia",
-        "CFOtech Australia",
-        "finance.biggo.com"
-      ],
-      "firstAt": "2026-11-30T21:45:56.000Z",
-      "lastAt": "2026-12-03T08:05:00.000Z",
-      "url": "https://mistral.ai/news/glm-5-4",
-      "lead": {
-        "kind": "official",
-        "id": "7a06834cd28ce19f"
-      },
-      "importance": 100
-    },
-    {
       "id": "cd9cee1b01543929",
       "title": "See what 14 builders are making with Gemini 4 models",
       "entity": "Gemini 4",
@@ -87,11 +88,12 @@
         "google-deepmind"
       ],
       "official": 1,
-      "press": 4,
+      "press": 5,
       "outlets": [
         "AI Magazine",
         "RuntimeWire",
         "The Verge",
+        "Crypto Briefing",
         "The Decoder"
       ],
       "firstAt": "2026-11-30T11:26:15.000Z",
@@ -101,7 +103,7 @@
         "kind": "official",
         "id": "cd9cee1b01543929"
       },
-      "importance": 96
+      "importance": 97
     },
     {
       "id": "dad086d7c4cb284b",
@@ -135,7 +137,7 @@
       "press": 0,
       "outlets": [],
       "firstAt": "2026-12-05T00:00:00.000Z",
-      "lastAt": "2026-12-05T09:00:00.000Z",
+      "lastAt": "2026-12-05T17:35:04.000Z",
       "url": "https://anthropic.com/news/joint-statement-cryptography",
       "lead": {
         "kind": "official",
@@ -274,35 +276,6 @@
       "importance": 62
     },
     {
-      "id": "zai:2a975fb5249e38",
-      "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA)",
-      "entity": "GLM 5.5",
-      "labs": [
-        "zai",
-        "moonshot"
-      ],
-      "official": 0,
-      "press": 7,
-      "outlets": [
-        "explainx.ai",
-        "Seeking Alpha",
-        "TradingView",
-        "IndexBox",
-        "Pasquale Pillitteri",
-        "Startup Fortune",
-        "Dealroom",
-        "shattered.io"
-      ],
-      "firstAt": "2026-11-26T00:00:00.000Z",
-      "lastAt": "2026-11-27T06:59:22.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVNJd0hUUjVtdnRKOFJSWXJIZ3M5RDNwUEJtT3hFdnM4RmRTaGJCZGJ1dFlYNnMwZm5ZRE9kajRKUnF1Z1NxMjdNMzRQdWdVUW9VWW5IUGN6WHpCSGZnX3hudmtWUk1sWFJMQ1VPSlp0bmZIM3hyOTJma094Q1djdU1WWGNmVlVwZThXS1ZLT1FvcmttVzB6eWZDSS1Xc2NSdThzdEprRWM?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "zai:2a975fb5249e38"
-      },
-      "importance": 61
-    },
-    {
       "id": "google-deepmind:07ae5c75053ae1",
       "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
       "entity": "Gemini 4 Neon",
@@ -359,6 +332,34 @@
       "importance": 60
     },
     {
+      "id": "zai:2a975fb5249e38",
+      "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA)",
+      "entity": "GLM 5.5",
+      "labs": [
+        "zai",
+        "moonshot"
+      ],
+      "official": 0,
+      "press": 6,
+      "outlets": [
+        "Seeking Alpha",
+        "TradingView",
+        "IndexBox",
+        "Pasquale Pillitteri",
+        "Startup Fortune",
+        "Dealroom",
+        "shattered.io"
+      ],
+      "firstAt": "2026-11-26T11:31:37.000Z",
+      "lastAt": "2026-11-27T06:59:22.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVNJd0hUUjVtdnRKOFJSWXJIZ3M5RDNwUEJtT3hFdnM4RmRTaGJCZGJ1dFlYNnMwZm5ZRE9kajRKUnF1Z1NxMjdNMzRQdWdVUW9VWW5IUGN6WHpCSGZnX3hudmtWUk1sWFJMQ1VPSlp0bmZIM3hyOTJma094Q1djdU1WWGNmVlVwZThXS1ZLT1FvcmttVzB6eWZDSS1Xc2NSdThzdEprRWM?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "zai:2a975fb5249e38"
+      },
+      "importance": 60
+    },
+    {
       "id": "minimax:09215087db008e",
       "title": "MiniMax unveils 2.74T M4 model built for Huawei Ascend chips",
       "entity": "MiniMax 2.74",
@@ -386,6 +387,32 @@
       "importance": 59
     },
     {
+      "id": "openai:55b28150868dc8",
+      "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+      "entity": "GPT 6.2",
+      "labs": [
+        "openai",
+        "baidu"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "TechRadar",
+        "MLQ.ai",
+        "Investing.com",
+        "Yahoo Finance",
+        "Fortune"
+      ],
+      "firstAt": "2026-11-26T11:50:59.000Z",
+      "lastAt": "2026-12-04T20:04:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelgySXJMVnBseEFxenU2VGg2Q3dUNmdiN3JNRDdxWTBFeFR1dFBUVFRONFJVeXhDcWF4RlBpc3NwMVI3MHBhc2NMenFzTWY5OU9qRV80UU42NWEtOEJGUmFRVW1RQXlTNXdCS1BDU0JrY0RaZTl5d2l1ZkJKTE93aDV0VzMyRlZvek9DMlpfU1hIbjU0U1Vwb3ZsdWRfWDRyXzA5WGY4Yl8wVTJUckM0WVR0aE5QT3RZZGNfUHB3?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "openai:55b28150868dc8"
+      },
+      "importance": 58
+    },
+    {
       "id": "qwen:099718e126186d",
       "title": "Qianwen Launches Qwen-Audio-3.1-Live Full-duplex Voice Model",
       "entity": "Qwen 3.1 Live",
@@ -410,31 +437,6 @@
         "id": "qwen:099718e126186d"
       },
       "importance": 58
-    },
-    {
-      "id": "openai:78cc0e653146be",
-      "title": "‘We’ve fixed this now, so the same work will use more of your plan’s usage allowance’: OpenAI admits it made a mistake when launching GPT-6.2 — and now, paying ChatGPT users could hit their usage limits up to 40% faster",
-      "entity": "GPT 6.2",
-      "labs": [
-        "openai",
-        "baidu"
-      ],
-      "official": 0,
-      "press": 4,
-      "outlets": [
-        "TechRadar",
-        "MLQ.ai",
-        "Investing.com",
-        "Fortune"
-      ],
-      "firstAt": "2026-11-26T11:50:59.000Z",
-      "lastAt": "2026-12-04T20:04:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNa25Kbkt6cl9rTlExMXBrZ0FNXzBjMjM3RHY1UHdrWmxDajQ2cno0MmVGaHBuLXNQR0ppTUJISzB3NU92aTlrcEx0MmNwSDJTY1p6NXpueDlHZnN0OXBpNzRaMHJVV1FjeGNBMXBjSFZibks4aHdtTDNsNFJ5TUMzT1c2bjVUcHFTWU9FU1pIZGpxbXZJeGNDZTJLQ0xCTFhrekl6N3k1NjdQODhPNno5UGtORktVU3Q0Q0tCSV9qN2k4VUpuS21GY0FsbW5BWWtYdWdmbWhQLWcxd3FFR0l0R25PSE5Uc09FLVVSZ3VEdjlPVnVSZm1UTkE0RlFCbUwwaGpzQ21vU1NkVTRheWh6dlVzcks1OWZnVEcycHMwQTJDQmFJRXNqMlVpSWR5ZWMxVmRJVERkYmN1QzNfMVZ0S1l4bFVqY2FwLVl1QU56WWRUbXA2UVZ2bXZ4Rlhudm12TlZkN05lWHFYNUsyZXZPLTlaUjh5eHptNjJtMUpKSG9HRlZQRk1VTy1mbw?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "openai:78cc0e653146be"
-      },
-      "importance": 57
     },
     {
       "id": "mistral:259a50f86c083f",
@@ -529,10 +531,11 @@
       },
       {
         "name": "GLM 5.4",
-        "count": 12,
+        "count": 13,
         "prev": 23,
         "labs": [
-          "mistral"
+          "mistral",
+          "amazon"
         ]
       },
       {
@@ -566,18 +569,18 @@
         "labs": []
       },
       {
-        "name": "Qwen 3.1 Live",
-        "count": 5,
-        "prev": 0,
-        "labs": []
-      },
-      {
         "name": "Gemini 4",
-        "count": 5,
+        "count": 6,
         "prev": 3,
         "labs": [
           "google-deepmind"
         ]
+      },
+      {
+        "name": "Qwen 3.1 Live",
+        "count": 5,
+        "prev": 0,
+        "labs": []
       },
       {
         "name": "Granite 4.2 3B",
@@ -610,13 +613,13 @@
       {
         "name": "agents",
         "count": 55,
-        "prev": 26,
+        "prev": 25,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
-          "qwen",
+          "google-deepmind",
           "mistral",
+          "qwen",
           "cohere",
           "tencent",
           "amazon",
@@ -626,14 +629,14 @@
       },
       {
         "name": "coding",
-        "count": 33,
+        "count": 34,
         "prev": 26,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
-          "qwen",
+          "google-deepmind",
           "mistral",
+          "qwen",
           "tencent",
           "amazon",
           "ibm",
@@ -642,7 +645,7 @@
       },
       {
         "name": "safety",
-        "count": 15,
+        "count": 16,
         "prev": 3,
         "labs": [
           "anthropic",
@@ -656,15 +659,15 @@
       },
       {
         "name": "multimodal",
-        "count": 12,
+        "count": 13,
         "prev": 10,
         "labs": [
           "anthropic",
           "google-deepmind",
-          "qwen",
           "mistral",
-          "microsoft",
+          "qwen",
           "baidu",
+          "microsoft",
           "tencent",
           "amazon",
           "ibm",
@@ -677,8 +680,8 @@
         "prev": 4,
         "labs": [
           "openai",
-          "qwen",
           "mistral",
+          "qwen",
           "microsoft",
           "amazon",
           "nvidia"

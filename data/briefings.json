@@ -1,35 +1,45 @@
 [
   {
     "date": "2026-12-06",
-    "generatedAt": "2026-12-05T18:08:39.413Z",
+    "generatedAt": "2026-12-06T00:13:28.127Z",
     "stats": {
-      "updates24h": 7,
-      "labsActive24h": 5,
-      "updates7d": 147,
-      "newModels7d": 39
+      "updates24h": 1,
+      "labsActive24h": 1,
+      "updates7d": 149,
+      "newModels7d": 41
     },
     "source": "template",
-    "headline": "7 updates from 5 AI labs in the last 24 hours · 39 model releases this week.",
+    "headline": "A quiet day — here are the highlights from the last 72 hours across 13 labs.",
     "bullets": [
+      {
+        "text": "Alibaba Qwen: Qwen4-35B-A3B",
+        "itemId": "d7c31a933606cbdf",
+        "lab": "qwen"
+      },
+      {
+        "text": "Amazon: GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+        "itemId": "9c4c9e1f38403113",
+        "lab": "amazon"
+      },
+      {
+        "text": "MiniMax: MiniMax-M4",
+        "itemId": "386f9e1a00807ab0",
+        "lab": "minimax"
+      },
+      {
+        "text": "Google DeepMind: Introducing mid-conversation instructions in the Gemini API",
+        "itemId": "36c7f1e7a273fa44",
+        "lab": "google-deepmind"
+      },
+      {
+        "text": "Mistral AI: Introducing Mistral Crash Dynamics.",
+        "itemId": "e6feb77fd1b322cc",
+        "lab": "mistral"
+      },
       {
         "text": "Anthropic: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "itemId": "cf520d8e4c137954",
         "lab": "anthropic"
-      },
-      {
-        "text": "IBM: A lightweight way to steer AI models carries a hidden cost",
-        "itemId": "79a95c80b18207d8",
-        "lab": "ibm"
-      },
-      {
-        "text": "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "itemId": "819f28e69b8a52d5",
-        "lab": "openai"
-      },
-      {
-        "text": "Meta AI: Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-        "itemId": "2188180bade550f5",
-        "lab": "meta"
       }
     ]
   },

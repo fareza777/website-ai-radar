@@ -1,5 +1,31 @@
 [
   {
+    "id": "9c4c9e1f38403113",
+    "lab": "amazon",
+    "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-04T21:43:00.000Z",
+    "firstSeenAt": "2026-12-06T00:13:28.127Z",
+    "updatedAt": "2026-12-04T21:43:00.000Z",
+    "excerpt": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security and compliance posture of AWS. GLM 5.4 is Z.ai's first model built on a Loop Transformer architecture. It runs 28 layers…",
+    "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "coding",
+      "multimodal",
+      "safety"
+    ],
+    "importance": 75,
+    "contentHash": "284fc9f80636"
+  },
+  {
     "id": "9bdb82e83661fe2f",
     "lab": "amazon",
     "title": "Strands Agents SDK harness-cli v0.7.0",
@@ -536,6 +562,35 @@
     }
   },
   {
+    "id": "ca530e6b57246163",
+    "lab": "amazon",
+    "title": "chronos-3-large",
+    "url": "https://huggingface.co/amazon/chronos-3-large",
+    "sourceId": "amazon-hf",
+    "sourceName": "Hugging Face · amazon",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-30T13:43:18.000Z",
+    "firstSeenAt": "2026-12-06T00:13:28.127Z",
+    "updatedAt": "2026-11-30T13:43:18.000Z",
+    "excerpt": "time-series-forecasting · license: apache-2.0",
+    "summary": "Amazon published the chronos-3-large model on Hugging Face for time-series forecasting. License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 56,
+    "contentHash": "7dbe048af3ac",
+    "meta": {
+      "likes": 5,
+      "downloads": 51,
+      "repo": "amazon/chronos-3-large",
+      "pipeline": "time-series-forecasting",
+      "license": "apache-2.0"
+    }
+  },
+  {
     "id": "6d7db704e6e1accd",
     "lab": "amazon",
     "title": "chronos-3-base",
@@ -554,10 +609,10 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 59,
+    "importance": 61,
     "contentHash": "3f35f6e5664e",
     "meta": {
-      "likes": 13,
+      "likes": 21,
       "downloads": 106,
       "repo": "amazon/chronos-3-base",
       "pipeline": "time-series-forecasting",

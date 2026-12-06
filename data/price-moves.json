@@ -1,5 +1,69 @@
 [
   {
+    "id": "24099a030831ce6d",
+    "modelId": "tencent/hy4",
+    "name": "Tencent: Hy4",
+    "lab": "tencent",
+    "at": "2026-12-06T00:13:28.127Z",
+    "field": "prompt",
+    "from": 0.417,
+    "to": 0.834,
+    "change": 100
+  },
+  {
+    "id": "1b37eb4fe7fa3b94",
+    "modelId": "tencent/hy4",
+    "name": "Tencent: Hy4",
+    "lab": "tencent",
+    "at": "2026-12-06T00:13:28.127Z",
+    "field": "completion",
+    "from": 1.2505,
+    "to": 2.501,
+    "change": 100
+  },
+  {
+    "id": "bd637a30b4e5abe9",
+    "modelId": "openai/gpt-oss-120b",
+    "name": "OpenAI: gpt-oss-120b",
+    "lab": "openai",
+    "at": "2026-12-06T00:13:28.127Z",
+    "field": "prompt",
+    "from": 0.03,
+    "to": 0.09,
+    "change": 200
+  },
+  {
+    "id": "cd1b02293905c2cf",
+    "modelId": "openai/gpt-oss-120b",
+    "name": "OpenAI: gpt-oss-120b",
+    "lab": "openai",
+    "at": "2026-12-06T00:13:28.127Z",
+    "field": "completion",
+    "from": 0.187,
+    "to": 0.36,
+    "change": 92.5
+  },
+  {
+    "id": "e644711193fd2ea4",
+    "modelId": "gryphe/mythomax-l2-13b",
+    "name": "MythoMax 13B",
+    "at": "2026-12-06T00:13:28.127Z",
+    "field": "prompt",
+    "from": 0.3,
+    "to": 0.08,
+    "change": -73.3
+  },
+  {
+    "id": "266e2a32105691b5",
+    "modelId": "gryphe/mythomax-l2-13b",
+    "name": "MythoMax 13B",
+    "at": "2026-12-06T00:13:28.127Z",
+    "field": "completion",
+    "from": 0.5,
+    "to": 0.11,
+    "change": -78
+  },
+  {
     "id": "852fb02fd55e3646",
     "modelId": "deepseek/deepseek-v4-pro-0813",
     "name": "DeepSeek: DeepSeek V4 Pro 0813",
