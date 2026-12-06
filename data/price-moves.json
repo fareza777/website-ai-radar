@@ -1,5 +1,60 @@
 [
   {
+    "id": "b36b57e4299b37ba",
+    "modelId": "moonshotai/kimi-k3.1-pro",
+    "name": "MoonshotAI: Kimi K3.1 Pro",
+    "lab": "moonshot",
+    "at": "2026-12-06T17:58:35.973Z",
+    "field": "completion",
+    "from": 8.8,
+    "to": 8.1,
+    "change": -8
+  },
+  {
+    "id": "a205a7b29707225c",
+    "modelId": "deepseek/deepseek-v4-flash-0731",
+    "name": "DeepSeek: DeepSeek V4 Flash 0731",
+    "lab": "deepseek",
+    "at": "2026-12-06T17:58:35.973Z",
+    "field": "prompt",
+    "from": 0.0458,
+    "to": 0.06,
+    "change": 31
+  },
+  {
+    "id": "6839bf7631365486",
+    "modelId": "deepseek/deepseek-v4-flash-0731",
+    "name": "DeepSeek: DeepSeek V4 Flash 0731",
+    "lab": "deepseek",
+    "at": "2026-12-06T17:58:35.973Z",
+    "field": "completion",
+    "from": 0.27,
+    "to": 0.18,
+    "change": -33.3
+  },
+  {
+    "id": "b0e0a1d3ef8043d7",
+    "modelId": "deepseek/deepseek-chat",
+    "name": "DeepSeek: DeepSeek V3",
+    "lab": "deepseek",
+    "at": "2026-12-06T17:58:35.973Z",
+    "field": "prompt",
+    "from": 0.2574,
+    "to": 0.32,
+    "change": 24.3
+  },
+  {
+    "id": "a13966c9943f11b9",
+    "modelId": "deepseek/deepseek-chat",
+    "name": "DeepSeek: DeepSeek V3",
+    "lab": "deepseek",
+    "at": "2026-12-06T17:58:35.973Z",
+    "field": "completion",
+    "from": 1.0287,
+    "to": 0.89,
+    "change": -13.5
+  },
+  {
     "id": "04515cd9b4dd9f32",
     "modelId": "openai/gpt-oss-20b",
     "name": "OpenAI: gpt-oss-20b",

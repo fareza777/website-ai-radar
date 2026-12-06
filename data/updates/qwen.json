@@ -1,5 +1,98 @@
 [
   {
+    "id": "ab03312e78909ffb",
+    "lab": "qwen",
+    "title": "Qwen Code desktop v0.29.5",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.5",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-06T15:40:03.000Z",
+    "firstSeenAt": "2026-12-06T17:58:35.973Z",
+    "updatedAt": "2026-12-06T15:40:03.000Z",
+    "excerpt": "What's Changed fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in #18678 feat(managed-agent): Expose Session Skills in the public API by @doudouOUC in #18674 ci(visuals): route trusted PR captures to the persistent fleet by @wenshao in #18673 feat(managed-agent): Store holder requests for pull-held Sessions (P1.2) by @doudouOUC in #18684…",
+    "summary": "Alibaba Qwen shipped Qwen Code desktop v0.29.5 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "210857718a94",
+    "meta": {
+      "version": "v0.29.5",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "desktop"
+    }
+  },
+  {
+    "id": "2bd15cf1ab3ea06f",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.46",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.46",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-06T15:36:43.000Z",
+    "firstSeenAt": "2026-12-06T17:58:35.973Z",
+    "updatedAt": "2026-12-06T15:36:43.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.29.5 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.4 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI 0.29.3 , built from the v0.29.3 source tag. The package was published to npm by the original release run . This GitHub release…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.46 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "5768b32e5d8f",
+    "meta": {
+      "version": "v0.1.46",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
+    "id": "7a2b1010ef7b120e",
+    "lab": "qwen",
+    "title": "Qwen Code v0.29.5",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-06T15:14:00.000Z",
+    "firstSeenAt": "2026-12-06T17:58:35.973Z",
+    "updatedAt": "2026-12-06T15:14:00.000Z",
+    "excerpt": "Highlights Session-scoped JavaScript REPL Tool Mode shares one QuickJS runtime across calls in the same live session. ( #18997 ) Opt-in confined Shell profile for Hosted Agent Sessions isolates commands with read-only images, private temp storage, and no networking. ( #18155 ) Managed Agent extension packages can declare per-server MCP trust, gated by a fail-closed operator policy; MCP definitions accept description…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.29.5 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding",
+      "multimodal",
+      "mcp"
+    ],
+    "importance": 25,
+    "contentHash": "85c022e4e921",
+    "meta": {
+      "version": "v0.29.5",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "fb0e7324f9363257",
     "lab": "qwen",
     "title": "Qwen Code sdk-typescript v0.1.45",
@@ -143,8 +236,8 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 5378,
-      "downloads": 63617,
+      "likes": 5683,
+      "downloads": 102783,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -2270,8 +2363,8 @@
     "importance": 79,
     "contentHash": "ba989c597179",
     "meta": {
-      "likes": 1107,
-      "downloads": 30207,
+      "likes": 1108,
+      "downloads": 30731,
       "repo": "Qwen/Qwen-Image-2.1-Turbo",
       "pipeline": "text-to-image",
       "license": "other"
@@ -2419,7 +2512,7 @@
     "contentHash": "d108635bb7df",
     "meta": {
       "likes": 73,
-      "downloads": 6413,
+      "downloads": 6496,
       "repo": "Qwen/Qwen-Image-2.1-PE-I2I",
       "license": "other"
     }
@@ -2449,7 +2542,7 @@
     "contentHash": "2deb903ef0b2",
     "meta": {
       "likes": 73,
-      "downloads": 5464,
+      "downloads": 5605,
       "repo": "Qwen/Qwen-Image-2.1-PE-T2I",
       "pipeline": "text-to-image",
       "license": "other"
@@ -2535,8 +2628,8 @@
     "importance": 80,
     "contentHash": "8adc2e24a56d",
     "meta": {
-      "likes": 3731,
-      "downloads": 293364,
+      "likes": 3735,
+      "downloads": 295249,
       "repo": "Qwen/Qwen-Image-2.1",
       "pipeline": "text-to-image",
       "license": "other"

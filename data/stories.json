@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:48:08.710Z",
+  "generatedAt": "2026-12-06T17:58:35.973Z",
   "stories": [
     {
       "id": "7a06834cd28ce19f",
@@ -255,7 +255,7 @@
         "qwen"
       ],
       "official": 0,
-      "press": 10,
+      "press": 11,
       "outlets": [
         "Towards Data Science",
         "LinkedIn",
@@ -265,17 +265,18 @@
         "VentureBeat",
         "Search Engine Roundtable",
         "Chrome Unboxed",
+        "AI Weekly",
         "Dataconomy",
         "shattered.io"
       ],
       "firstAt": "2026-11-30T13:14:31.000Z",
-      "lastAt": "2026-12-06T05:13:30.000Z",
+      "lastAt": "2026-12-06T14:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
       "lead": {
         "kind": "press",
         "id": "google-deepmind:07ae5c75053ae1"
       },
-      "importance": 62
+      "importance": 63
     },
     {
       "id": "nvidia:98827f4a213490",
@@ -308,36 +309,6 @@
       "importance": 62
     },
     {
-      "id": "xai:97005bec0b775f",
-      "title": "New Mexico sues Elon Musk, xAI over Grok explicit child images",
-      "entity": null,
-      "labs": [
-        "xai"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "KOAT",
-        "Organ Mountain News",
-        "Yahoo",
-        "MLQ.ai",
-        "Operativ Məlumat Mərkəzi",
-        "A News",
-        "Anadolu Ajansı",
-        "The Express Tribune",
-        "BorderReport",
-        "Digital Watch Observatory"
-      ],
-      "firstAt": "2026-12-01T18:37:12.000Z",
-      "lastAt": "2026-12-01T21:59:17.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ycW5OZTZoc2xpNE82aTBRTTU5YlRlWWpoRk1KQmJtRFV1X011M1B0SndpdFZhZUZyTUhxOWljZjdaNFV0VUhHYTV3b1dMU0FGbElITjEybzRrYTE1NUVBbWstZGg4V0dIUEx6VEY1VjlESGdGc3RqbTdMeG9DcVk?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "xai:97005bec0b775f"
-      },
-      "importance": 62
-    },
-    {
       "id": "ibm:577c724c20cb8d",
       "title": "IBM Releases Granite Docling V2 for Structured Document Conversion",
       "entity": "Granite 2",
@@ -362,34 +333,6 @@
       "lead": {
         "kind": "press",
         "id": "ibm:577c724c20cb8d"
-      },
-      "importance": 60
-    },
-    {
-      "id": "zai:2a975fb5249e38",
-      "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA)",
-      "entity": "GLM 5.5",
-      "labs": [
-        "zai",
-        "moonshot"
-      ],
-      "official": 0,
-      "press": 6,
-      "outlets": [
-        "Seeking Alpha",
-        "TradingView",
-        "IndexBox",
-        "Pasquale Pillitteri",
-        "Startup Fortune",
-        "Dealroom",
-        "shattered.io"
-      ],
-      "firstAt": "2026-11-26T11:31:37.000Z",
-      "lastAt": "2026-11-27T06:59:22.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVNJd0hUUjVtdnRKOFJSWXJIZ3M5RDNwUEJtT3hFdnM4RmRTaGJCZGJ1dFlYNnMwZm5ZRE9kajRKUnF1Z1NxMjdNMzRQdWdVUW9VWW5IUGN6WHpCSGZnX3hudmtWUk1sWFJMQ1VPSlp0bmZIM3hyOTJma094Q1djdU1WWGNmVlVwZThXS1ZLT1FvcmttVzB6eWZDSS1Xc2NSdThzdEprRWM?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "zai:2a975fb5249e38"
       },
       "importance": 60
     },
@@ -419,32 +362,6 @@
         "id": "minimax:09215087db008e"
       },
       "importance": 59
-    },
-    {
-      "id": "openai:55b28150868dc8",
-      "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
-      "entity": "GPT 6.2",
-      "labs": [
-        "openai",
-        "baidu"
-      ],
-      "official": 0,
-      "press": 4,
-      "outlets": [
-        "TechRadar",
-        "MLQ.ai",
-        "Investing.com",
-        "Yahoo Finance",
-        "Fortune"
-      ],
-      "firstAt": "2026-11-26T11:50:59.000Z",
-      "lastAt": "2026-12-04T20:04:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelgySXJMVnBseEFxenU2VGg2Q3dUNmdiN3JNRDdxWTBFeFR1dFBUVFRONFJVeXhDcWF4RlBpc3NwMVI3MHBhc2NMenFzTWY5OU9qRV80UU42NWEtOEJGUmFRVW1RQXlTNXdCS1BDU0JrY0RaZTl5d2l1ZkJKTE93aDV0VzMyRlZvek9DMlpfU1hIbjU0U1Vwb3ZsdWRfWDRyXzA5WGY4Yl8wVTJUckM0WVR0aE5QT3RZZGNfUHB3?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "openai:55b28150868dc8"
-      },
-      "importance": 58
     },
     {
       "id": "qwen:099718e126186d",
@@ -498,6 +415,31 @@
       "importance": 57
     },
     {
+      "id": "openai:55b28150868dc8",
+      "title": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+      "entity": "GPT 6.2",
+      "labs": [
+        "baidu",
+        "openai"
+      ],
+      "official": 0,
+      "press": 3,
+      "outlets": [
+        "MLQ.ai",
+        "Investing.com",
+        "Yahoo Finance",
+        "Fortune"
+      ],
+      "firstAt": "2026-11-29T14:48:45.000Z",
+      "lastAt": "2026-12-04T20:04:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelgySXJMVnBseEFxenU2VGg2Q3dUNmdiN3JNRDdxWTBFeFR1dFBUVFRONFJVeXhDcWF4RlBpc3NwMVI3MHBhc2NMenFzTWY5OU9qRV80UU42NWEtOEJGUmFRVW1RQXlTNXdCS1BDU0JrY0RaZTl5d2l1ZkJKTE93aDV0VzMyRlZvek9DMlpfU1hIbjU0U1Vwb3ZsdWRfWDRyXzA5WGY4Yl8wVTJUckM0WVR0aE5QT3RZZGNfUHB3?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "openai:55b28150868dc8"
+      },
+      "importance": 57
+    },
+    {
       "id": "mistral:259a50f86c083f",
       "title": "Mistral releases Clipstral open multimodal embedding model",
       "entity": null,
@@ -519,6 +461,31 @@
       "lead": {
         "kind": "press",
         "id": "mistral:259a50f86c083f"
+      },
+      "importance": 57
+    },
+    {
+      "id": "zai:1a0b8076a4d6a2",
+      "title": "Distilling US AI models gets harder as Z.ai's GLM-5.5 slips and Moonshot turns to Google and Meta models, Reuters reports",
+      "entity": "GLM 5.5",
+      "labs": [
+        "zai",
+        "moonshot"
+      ],
+      "official": 0,
+      "press": 3,
+      "outlets": [
+        "Pasquale Pillitteri",
+        "Startup Fortune",
+        "Dealroom",
+        "shattered.io"
+      ],
+      "firstAt": "2026-11-26T22:40:48.000Z",
+      "lastAt": "2026-11-27T06:59:22.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdnNFSzJzYXNkV1JnRUJtVzhoN1dfNVFVcFVIZE81TzFXazFOcHdIaHhYSTdXSHZnR0tNVTRkc3lRcjhFUWNmQVlrVlJ2eVB0czMtd1o5YU5KU1oyVDU5YWEtX0hyY0ctWjRZck4wM01yRVYxTEhVQUsySG5YNFJ1YVJYYXJsOHVQaEVRNC04VVgydE92TE9hS19jckRDNVJDdW5UNFhMdUJ3VW9sZGxlRjFVN3FKLUkxY0tCMG1sTGVjODFjcndXVVFkZHUySUotYUFzMlE5LXFmVDVIS2pMdFIzaFBJUFM2aFE?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "zai:1a0b8076a4d6a2"
       },
       "importance": 57
     },
@@ -566,7 +533,7 @@
       },
       {
         "name": "GLM 5.4",
-        "count": 14,
+        "count": 13,
         "prev": 23,
         "labs": [
           "mistral",
@@ -575,7 +542,7 @@
       },
       {
         "name": "Gemini 4 Neon",
-        "count": 11,
+        "count": 12,
         "prev": 7,
         "labs": []
       },
@@ -594,7 +561,7 @@
       {
         "name": "Gemini 4",
         "count": 7,
-        "prev": 3,
+        "prev": 2,
         "labs": [
           "google-deepmind"
         ]
@@ -620,7 +587,7 @@
       {
         "name": "Granite 4.2 3B",
         "count": 5,
-        "prev": 4,
+        "prev": 3,
         "labs": []
       },
       {
@@ -630,9 +597,9 @@
         "labs": []
       },
       {
-        "name": "DeepSeek 4.1 Flash",
+        "name": "Qwen 4",
         "count": 4,
-        "prev": 4,
+        "prev": 1,
         "labs": []
       },
       {
@@ -647,15 +614,15 @@
     "topics": [
       {
         "name": "agents",
-        "count": 55,
-        "prev": 26,
+        "count": 51,
+        "prev": 31,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "mistral",
-          "qwen",
           "cohere",
+          "qwen",
           "tencent",
           "amazon",
           "ibm",
@@ -664,12 +631,12 @@
       },
       {
         "name": "coding",
-        "count": 34,
+        "count": 35,
         "prev": 26,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "mistral",
           "qwen",
           "tencent",
@@ -695,14 +662,14 @@
       {
         "name": "multimodal",
         "count": 13,
-        "prev": 10,
+        "prev": 11,
         "labs": [
           "anthropic",
           "google-deepmind",
           "mistral",
+          "microsoft",
           "qwen",
           "baidu",
-          "microsoft",
           "tencent",
           "amazon",
           "ibm",
@@ -712,12 +679,12 @@
       {
         "name": "reasoning",
         "count": 8,
-        "prev": 4,
+        "prev": 3,
         "labs": [
           "openai",
           "mistral",
-          "qwen",
           "microsoft",
+          "qwen",
           "amazon",
           "nvidia"
         ]
@@ -747,11 +714,12 @@
       },
       {
         "name": "mcp",
-        "count": 2,
+        "count": 3,
         "prev": 5,
         "labs": [
           "anthropic",
           "openai",
+          "qwen",
           "amazon"
         ]
       },
@@ -768,21 +736,6 @@
   },
   "unconfirmed": [
     {
-      "id": "mistral:ad48f1ce00a7d6",
-      "lab": "mistral",
-      "title": "Mistral unveils new AI model for car crash simulation",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2RodzhEQkRfY29hVFhnNHNMNk0zQ2NyMm15STRFLXlCbnNDZ2JzM2l3RnctQkd6TXRfTk52Qy1IdGVwajZ2NW9LNGFLX0lJT0pRcEJ2TkhQdkJvQUVCeldaaG8zMnc1U2lJUHp6R0hMZ01kOWlSMGozOXJ3RjJ6WHNpQlRtTHpoOHVNX0tLNVQwREdxNkRwQ2RkYkVCaFk?oc=5",
-      "outlets": [
-        "MarkTechPost",
-        "Crypto Briefing",
-        "CNA",
-        "Reuters",
-        "UA.NEWS"
-      ],
-      "reports": 5,
-      "at": "2026-12-03T14:03:06.000Z"
-    },
-    {
       "id": "deepseek:17251a4bba8d28",
       "lab": "deepseek",
       "title": "DeepSeek May Limit Open-Weight AI Releases",
@@ -795,20 +748,6 @@
       ],
       "reports": 4,
       "at": "2026-12-03T21:42:00.000Z"
-    },
-    {
-      "id": "mistral:6083fd5773f733",
-      "lab": "mistral",
-      "title": "Mistral unveils new AI model for car crash simulation",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2RodzhEQkRfY29hVFhnNHNMNk0zQ2NyMm15STRFLXlCbnNDZ2JzM2l3RnctQkd6TXRfTk52Qy1IdGVwajZ2NW9LNGFLX0lJT0pRcEJ2TkhQdkJvQUVCeldaaG8zMnc1U2lJUHp6R0hMZ01kOWlSMGozOXJ3RjJ6WHNpQlRtTHpoOHVNX0tLNVQwREdxNkRwQ2RkYkVCaFk?oc=5",
-      "outlets": [
-        "Reuters",
-        "Crypto Briefing",
-        "CNA",
-        "UA.NEWS"
-      ],
-      "reports": 4,
-      "at": "2026-12-03T14:03:06.000Z"
     },
     {
       "id": "qwen:3f04b49476e316",
@@ -824,17 +763,16 @@
       "at": "2026-12-04T08:48:46.000Z"
     },
     {
-      "id": "mistral:26863f72ebebeb",
-      "lab": "mistral",
-      "title": "Mistral AI Introduces Crashtral for Full-Vehicle Crash Simulation",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMV9yNzNZRWI5cXRwSFlNYVo1S3R2eWhKbk9SYlJNLWVFVGVpSUJIRS1Nb2l3d3dSRDdEbVhYY3c1cjQ3enREOC01MDlZdG1jb2NrbHdYTzdWalFONkF4aVVkbm4tT2pVaW5yZ2lFaUMzM3J5dlZLV0tIREFpcUpLWDIzR19wNjN4NGVuU2htaXU?oc=5",
+      "id": "zai:802547db9b539f",
+      "lab": "zai",
+      "title": "Z.AI Co., Ltd. (O5C.F) Latest Press Releases & Corporate News - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZM3AwLUtJeEVsbWZNNVBTYk1BRW1EQmZmWDlSdDNSOGhmWFhZZEZaN1M1SzRrZGxzbDdBb2lGSTZBM0hHbGNyaUU3WnM0cDhJSFJlcTVoQXB5QzZXQ0RaMi1xZ2RfUFE?oc=5",
       "outlets": [
-        "Unite.AI",
-        "The Defiant",
-        "CASRAI"
+        "Yahoo! Finance Canada",
+        "Yahoo Finance Australia"
       ],
-      "reports": 3,
-      "at": "2026-12-03T14:19:03.000Z"
+      "reports": 2,
+      "at": "2026-12-05T22:09:21.000Z"
     },
     {
       "id": "minimax:68da0cae7c7479",
@@ -871,54 +809,6 @@
       ],
       "reports": 2,
       "at": "2026-12-04T02:10:00.000Z"
-    },
-    {
-      "id": "minimax:b9321bd406aeca",
-      "lab": "minimax",
-      "title": "MiniMax unveils M4 AI model engineered for domestic chips",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkV5MFFUdVdzeVJUYzVUS1A3NXp2dzdsZGRSZUNsQ1ZOVktSTzNXNjN3emZqT2tMT2t5ckI5MDZ1QlZLUnRaN3ZQNHlvLUdEVS1nMWhVVWY2cW9IWFdWek1fNXhOaS1zZ25hYkFNZlg0ekF6cFhmaU5VNnNtYy1XODRrRU50TEZLZU1iTnplVk9JSE1BMFpBWjJ5bmpraUVmLWpuaUtJUUwyZFBXbXJZUk13LVE?oc=5",
-      "outlets": [
-        "Investing.com",
-        "Briefs Finance"
-      ],
-      "reports": 2,
-      "at": "2026-12-03T17:14:49.000Z"
-    },
-    {
-      "id": "minimax:09215087db008e",
-      "lab": "minimax",
-      "title": "MiniMax unveils 2.74T M4 model built for Huawei Ascend chips",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmNsOEg5RVRzOVBVdTFlU081bmZwYmNRdS1mWnFpaWt6SlF0QUhKSXd4aHNxQmllejJVd3VmTURfOXVSeFdTcnFXcXFxUVJ5aWRfZ080Uk1abWJZcUZJNGRQaXcwZmo2NEdsU3dIVHBlR0liV2RXQ2VlU1Z6QkllQ3AzaG9kTnhBMlFINFlqbw?oc=5",
-      "outlets": [
-        "Quartz",
-        "AI Weekly"
-      ],
-      "reports": 2,
-      "at": "2026-12-03T17:04:41.000Z"
-    },
-    {
-      "id": "deepseek:27f8b932de40c1",
-      "lab": "deepseek",
-      "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
-      "outlets": [
-        "Reuters",
-        "Crypto Briefing"
-      ],
-      "reports": 2,
-      "at": "2026-12-03T15:24:11.000Z"
-    },
-    {
-      "id": "minimax:8c386d2c8d6f97",
-      "lab": "minimax",
-      "title": "MiniMax rolls out M4 model across its API and paid plans",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Bbi05RjlISlRzVnlab2taU2hNelEtVWpSWlpTbVg2ZGJnN1Via25za1VNZzJicWZuQThKSFRHNWpKWTlIYW9kcEl5WEluU2VXYlVKR1BTM0c1cFVybW8wb2dYY1U?oc=5",
-      "outlets": [
-        "Dataconomy",
-        "Crypto Briefing"
-      ],
-      "reports": 2,
-      "at": "2026-12-03T13:18:41.000Z"
     }
   ]
 }

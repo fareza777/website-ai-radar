@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-07",
+    "generatedAt": "2026-12-06T17:58:35.973Z",
+    "stats": {
+      "updates24h": 3,
+      "labsActive24h": 1,
+      "updates7d": 145,
+      "newModels7d": 40
+    },
+    "source": "template",
+    "headline": "3 updates from 1 AI labs in the last 24 hours · 40 model releases this week.",
+    "bullets": [
+      {
+        "text": "Alibaba Qwen: Qwen Code desktop v0.29.5",
+        "itemId": "ab03312e78909ffb",
+        "lab": "qwen"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code sdk-typescript v0.1.46",
+        "itemId": "2bd15cf1ab3ea06f",
+        "lab": "qwen"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "generatedAt": "2026-12-06T07:48:08.710Z",
     "stats": {
@@ -1082,35 +1106,6 @@
         "text": "IBM: Docling v2.149.0",
         "itemId": "25dca4e5c6ef7482",
         "lab": "ibm"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-07",
-    "generatedAt": "2026-11-07T10:24:40.073Z",
-    "stats": {
-      "updates24h": 15,
-      "labsActive24h": 5,
-      "updates7d": 123,
-      "newModels7d": 22
-    },
-    "source": "template",
-    "headline": "15 updates from 5 AI labs in the last 24 hours · 22 model releases this week.",
-    "bullets": [
-      {
-        "text": "Amazon: Kimi K3.1 Pro (Highspeed) now available on Amazon Bedrock",
-        "itemId": "317a771eb37310f5",
-        "lab": "amazon"
-      },
-      {
-        "text": "Amazon: Agent Registry is now generally available in AWS GovCloud (US-West) Region",
-        "itemId": "e14a5e738593836d",
-        "lab": "amazon"
-      },
-      {
-        "text": "NVIDIA: Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs",
-        "itemId": "6ce9fe52db65d87a",
-        "lab": "nvidia"
       }
     ]
   }
