@@ -1,11 +1,40 @@
 [
   {
+    "id": "d2bec29511143c12",
+    "lab": "google-deepmind",
+    "title": "Gemini CLI v0.72.1",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+    "sourceId": "gemini-cli",
+    "sourceName": "GitHub · google-gemini/gemini-cli",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-07T09:17:40.000Z",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z",
+    "updatedAt": "2026-12-07T09:17:40.000Z",
+    "excerpt": "What's Changed fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in #30593 Full Changelog : v0.72.0...v0.72.1",
+    "summary": "Google DeepMind shipped Gemini CLI v0.72.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "6e0764f5914c",
+    "meta": {
+      "version": "v0.72.1",
+      "semver": "patch",
+      "repo": "google-gemini/gemini-cli"
+    }
+  },
+  {
     "id": "36c7f1e7a273fa44",
     "lab": "google-deepmind",
     "title": "Introducing mid-conversation instructions in the Gemini API",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-    "sourceId": "google-dev-blog",
-    "sourceName": "Google Blog · Developers",
+    "sourceId": "google-ai-blog",
+    "sourceName": "Google Blog · AI",
     "sourceType": "rss",
     "trust": "official",
     "verified": true,
@@ -237,11 +266,11 @@
       "26B-A4B",
       "multimodal"
     ],
-    "importance": 76,
+    "importance": 77,
     "contentHash": "9ca5a1d1c7b8",
     "meta": {
-      "likes": 455,
-      "downloads": 5446,
+      "likes": 521,
+      "downloads": 6562,
       "repo": "google/medgemma-2-26B-A4B-it",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -268,11 +297,11 @@
     "tags": [
       "4B"
     ],
-    "importance": 75,
+    "importance": 76,
     "contentHash": "d3cd788f150b",
     "meta": {
-      "likes": 314,
-      "downloads": 4575,
+      "likes": 379,
+      "downloads": 5849,
       "repo": "google/medgemma-2-E4B-it",
       "pipeline": "any-to-any",
       "license": "other"
@@ -283,8 +312,8 @@
     "lab": "google-deepmind",
     "title": "How agents are reshaping software engineering",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-    "sourceId": "google-dev-blog",
-    "sourceName": "Google Blog · Developers",
+    "sourceId": "google-ai-blog",
+    "sourceName": "Google Blog · AI",
     "sourceType": "rss",
     "trust": "official",
     "verified": true,
@@ -530,8 +559,8 @@
     "lab": "google-deepmind",
     "title": "Introducing Tool Retrieval in the Gemini API",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-    "sourceId": "google-dev-blog",
-    "sourceName": "Google Blog · Developers",
+    "sourceId": "google-ai-blog",
+    "sourceName": "Google Blog · AI",
     "sourceType": "rss",
     "trust": "official",
     "verified": true,
@@ -1024,8 +1053,8 @@
     "lab": "google-deepmind",
     "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
-    "sourceId": "google-dev-blog",
-    "sourceName": "Google Blog · Developers",
+    "sourceId": "google-ai-blog",
+    "sourceName": "Google Blog · AI",
     "sourceType": "rss",
     "trust": "official",
     "verified": true,
@@ -1442,8 +1471,8 @@
     "lab": "google-deepmind",
     "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
-    "sourceId": "google-dev-blog",
-    "sourceName": "Google Blog · Developers",
+    "sourceId": "google-ai-blog",
+    "sourceName": "Google Blog · AI",
     "sourceType": "rss",
     "trust": "official",
     "verified": true,
@@ -2353,11 +2382,11 @@
     "tags": [
       "4B"
     ],
-    "importance": 77,
+    "importance": 78,
     "contentHash": "e41b93941a5f",
     "meta": {
-      "likes": 626,
-      "downloads": 14517,
+      "likes": 681,
+      "downloads": 16530,
       "repo": "google/cellgemma-e4b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2726,8 +2755,8 @@
     "importance": 80,
     "contentHash": "66048f001a44",
     "meta": {
-      "likes": 3294,
-      "downloads": 396959,
+      "likes": 3300,
+      "downloads": 377981,
       "repo": "google/embeddinggemma-2",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"

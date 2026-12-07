@@ -1,5 +1,129 @@
 [
   {
+    "id": "09592ed6a95927e3",
+    "lab": "cohere",
+    "title": "cohere-transcribe-2.0-nano-vllm",
+    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm",
+    "sourceId": "cohere-hf",
+    "sourceName": "Hugging Face · CohereLabs",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-04T16:26:34.000Z",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z",
+    "updatedAt": "2026-12-04T16:26:34.000Z",
+    "excerpt": "automatic-speech-recognition · license: apache-2.0",
+    "summary": "Cohere published the cohere-transcribe-2.0-nano-vllm model on Hugging Face for speech recognition (ASR). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "audio"
+    ],
+    "importance": 50,
+    "contentHash": "3ddc39ed5927",
+    "meta": {
+      "likes": 0,
+      "downloads": 5,
+      "repo": "CohereLabs/cohere-transcribe-2.0-nano-vllm",
+      "pipeline": "automatic-speech-recognition",
+      "license": "apache-2.0"
+    }
+  },
+  {
+    "id": "f255c42db214acaf",
+    "lab": "cohere",
+    "title": "cohere-transcribe-2.0-vllm",
+    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm",
+    "sourceId": "cohere-hf",
+    "sourceName": "Hugging Face · CohereLabs",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-04T16:26:29.000Z",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z",
+    "updatedAt": "2026-12-04T16:26:29.000Z",
+    "excerpt": "automatic-speech-recognition · license: apache-2.0",
+    "summary": "Cohere published the cohere-transcribe-2.0-vllm model on Hugging Face for speech recognition (ASR). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "audio"
+    ],
+    "importance": 50,
+    "contentHash": "cdf7274d1f44",
+    "meta": {
+      "likes": 0,
+      "downloads": 6,
+      "repo": "CohereLabs/cohere-transcribe-2.0-vllm",
+      "pipeline": "automatic-speech-recognition",
+      "license": "apache-2.0"
+    }
+  },
+  {
+    "id": "27161809fe456d22",
+    "lab": "cohere",
+    "title": "cohere-transcribe-2.0-nano",
+    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+    "sourceId": "cohere-hf",
+    "sourceName": "Hugging Face · CohereLabs",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-04T16:26:26.000Z",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z",
+    "updatedAt": "2026-12-04T16:26:26.000Z",
+    "excerpt": "automatic-speech-recognition · license: apache-2.0",
+    "summary": "Cohere published the cohere-transcribe-2.0-nano model on Hugging Face for speech recognition (ASR). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "audio"
+    ],
+    "importance": 54,
+    "contentHash": "878d467fe488",
+    "meta": {
+      "likes": 2,
+      "downloads": 8,
+      "repo": "CohereLabs/cohere-transcribe-2.0-nano",
+      "pipeline": "automatic-speech-recognition",
+      "license": "apache-2.0"
+    }
+  },
+  {
+    "id": "efa3ee19f2b544e1",
+    "lab": "cohere",
+    "title": "cohere-transcribe-2.0",
+    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "sourceId": "cohere-hf",
+    "sourceName": "Hugging Face · CohereLabs",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-04T16:26:20.000Z",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z",
+    "updatedAt": "2026-12-04T16:26:20.000Z",
+    "excerpt": "automatic-speech-recognition · license: apache-2.0",
+    "summary": "Cohere published the cohere-transcribe-2.0 model on Hugging Face for speech recognition (ASR). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "audio"
+    ],
+    "importance": 55,
+    "contentHash": "fe19a5a98c3e",
+    "meta": {
+      "likes": 3,
+      "downloads": 8,
+      "repo": "CohereLabs/cohere-transcribe-2.0",
+      "pipeline": "automatic-speech-recognition",
+      "license": "apache-2.0"
+    }
+  },
+  {
     "id": "d98813a9d1f40700",
     "lab": "cohere",
     "title": "Sovereign AI in Germany",
@@ -1057,7 +1181,7 @@
     "contentHash": "42dc17fd37b3",
     "meta": {
       "likes": 5,
-      "downloads": 91,
+      "downloads": 92,
       "repo": "CohereLabs/tiny-aya-base-32K",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"

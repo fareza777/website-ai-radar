@@ -1,12 +1,88 @@
 [
   {
+    "id": "2612.04464",
+    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "url": "https://huggingface.co/papers/2612.04464",
+    "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a…",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "submittedAt": "2026-12-07T00:00:00.000Z",
+    "upvotes": 63,
+    "org": "secondact-ai",
+    "githubRepo": "https://github.com/SecondAct-AI/ORGWorld",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z"
+  },
+  {
+    "id": "2612.07395",
+    "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+    "url": "https://huggingface.co/papers/2612.07395",
+    "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is…",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "submittedAt": "2026-12-07T00:00:00.000Z",
+    "upvotes": 42,
+    "org": "minimaxai",
+    "lab": "minimax",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z"
+  },
+  {
+    "id": "2612.07890",
+    "title": "CodeV: Taming Video Generation via Agentic Coding",
+    "url": "https://huggingface.co/papers/2612.07890",
+    "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we…",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "submittedAt": "2026-12-07T00:00:00.000Z",
+    "upvotes": 34,
+    "org": "tencent",
+    "lab": "tencent",
+    "githubRepo": "https://github.com/robingg1/CodeV",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z"
+  },
+  {
+    "id": "2612.05783",
+    "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+    "url": "https://huggingface.co/papers/2612.05783",
+    "summary": "Diffusion post-training typically relies on teacher scores or intermediate predictions, which are inaccessible for black-box generators and constrain the student to the teacher's distribution. Direct fine-tuning supervises forward-noised data, leaving the model's sampling states unsupervised. We propose Data-aligned Rollout Distribution Matching (DaRo), with supervision signals derived solely from target images…",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "submittedAt": "2026-12-07T00:00:00.000Z",
+    "upvotes": 15,
+    "org": "tencent",
+    "lab": "tencent",
+    "githubRepo": "https://github.com/baojudezeze/DaRo",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z"
+  },
+  {
+    "id": "2612.07271",
+    "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+    "url": "https://huggingface.co/papers/2612.07271",
+    "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of…",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "submittedAt": "2026-12-07T00:00:00.000Z",
+    "upvotes": 15,
+    "org": "qwen",
+    "lab": "qwen",
+    "githubRepo": "https://github.com/Tongyi-MAI/MobileWorld-Safety",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z"
+  },
+  {
+    "id": "2611.33165",
+    "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
+    "url": "https://huggingface.co/papers/2611.33165",
+    "summary": "AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to a formal library. Existing evaluations often provide isolated theorem statements in settings where much of this supporting theory is already…",
+    "publishedAt": "2026-10-04T00:00:00.000Z",
+    "submittedAt": "2026-12-07T00:00:00.000Z",
+    "upvotes": 5,
+    "org": "meta",
+    "lab": "meta",
+    "githubRepo": "https://github.com/facebookresearch/autoformbench",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z"
+  },
+  {
     "id": "2611.41659",
     "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
     "url": "https://huggingface.co/papers/2611.41659",
     "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most…",
     "publishedAt": "2026-11-30T00:00:00.000Z",
     "submittedAt": "2026-12-04T00:00:00.000Z",
-    "upvotes": 275,
+    "upvotes": 281,
     "org": "opendatalab",
     "githubRepo": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
     "firstSeenAt": "2026-12-04T15:00:28.832Z"
@@ -18,7 +94,7 @@
     "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We…",
     "publishedAt": "2026-12-01T00:00:00.000Z",
     "submittedAt": "2026-12-04T00:00:00.000Z",
-    "upvotes": 237,
+    "upvotes": 238,
     "org": null,
     "githubRepo": "https://github.com/r1234chen/PuzzleMixEscape",
     "firstSeenAt": "2026-12-04T15:00:28.832Z"
@@ -30,7 +106,7 @@
     "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each…",
     "publishedAt": "2026-12-02T00:00:00.000Z",
     "submittedAt": "2026-12-04T00:00:00.000Z",
-    "upvotes": 131,
+    "upvotes": 135,
     "org": "zgcagi",
     "githubRepo": "https://github.com/zgcagi/Recurloop",
     "firstSeenAt": "2026-12-04T15:00:28.832Z"
@@ -42,7 +118,7 @@
     "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved…",
     "publishedAt": "2026-12-03T00:00:00.000Z",
     "submittedAt": "2026-12-04T00:00:00.000Z",
-    "upvotes": 103,
+    "upvotes": 109,
     "org": "naver-ai",
     "githubRepo": "https://github.com/naver-ai/seoul-world-model-2",
     "firstSeenAt": "2026-12-04T15:00:28.832Z"
@@ -54,7 +130,7 @@
     "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning…",
     "publishedAt": "2026-12-03T00:00:00.000Z",
     "submittedAt": "2026-12-04T00:00:00.000Z",
-    "upvotes": 81,
+    "upvotes": 85,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-04T15:00:28.832Z"
@@ -66,7 +142,7 @@
     "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address…",
     "publishedAt": "2026-12-03T00:00:00.000Z",
     "submittedAt": "2026-12-04T00:00:00.000Z",
-    "upvotes": 50,
+    "upvotes": 52,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-04T15:00:28.832Z"
@@ -78,11 +154,23 @@
     "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does…",
     "publishedAt": "2026-12-02T00:00:00.000Z",
     "submittedAt": "2026-12-04T00:00:00.000Z",
-    "upvotes": 47,
+    "upvotes": 48,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/NVlabs/USDCraft",
     "firstSeenAt": "2026-12-04T04:31:03.201Z"
+  },
+  {
+    "id": "2612.04357",
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "url": "https://huggingface.co/papers/2612.04357",
+    "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The…",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "submittedAt": "2026-12-04T00:00:00.000Z",
+    "upvotes": 44,
+    "org": "kaist-ai",
+    "githubRepo": "https://github.com/yanghyeonseo/GPL",
+    "firstSeenAt": "2026-12-06T17:58:35.973Z"
   },
   {
     "id": "2612.05163",
@@ -96,16 +184,15 @@
     "firstSeenAt": "2026-12-06T17:58:35.973Z"
   },
   {
-    "id": "2612.04357",
-    "title": "Grounded Policy Learning for Computer Use Agents",
-    "url": "https://huggingface.co/papers/2612.04357",
-    "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The…",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "id": "2612.06137",
+    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+    "url": "https://huggingface.co/papers/2612.06137",
+    "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A…",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
     "submittedAt": "2026-12-04T00:00:00.000Z",
-    "upvotes": 42,
-    "org": "kaist-ai",
-    "githubRepo": "https://github.com/yanghyeonseo/GPL",
-    "firstSeenAt": "2026-12-06T17:58:35.973Z"
+    "upvotes": 41,
+    "org": "sparkshieldlab",
+    "firstSeenAt": "2026-12-07T13:46:28.137Z"
   },
   {
     "id": "2612.05675",
@@ -127,7 +214,7 @@
     "summary": "Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation. Vision-language-action (VLA) and world-action (WAM) models are the opposite: they execute fast, smooth control on trained tasks, yet fail under domain shifts…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-12-04T00:00:00.000Z",
-    "upvotes": 9,
+    "upvotes": 11,
     "org": "google",
     "lab": "google-deepmind",
     "githubRepo": "https://github.com/google-research/x-as-policies",
@@ -164,7 +251,7 @@
     "summary": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and…",
     "publishedAt": "2026-12-02T00:00:00.000Z",
     "submittedAt": "2026-12-03T00:00:00.000Z",
-    "upvotes": 110,
+    "upvotes": 111,
     "org": "ernie-research",
     "githubRepo": "https://github.com/ernie-research/Beers",
     "firstSeenAt": "2026-12-04T04:31:03.201Z"
@@ -176,7 +263,7 @@
     "summary": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For…",
     "publishedAt": "2026-12-01T00:00:00.000Z",
     "submittedAt": "2026-12-03T00:00:00.000Z",
-    "upvotes": 87,
+    "upvotes": 93,
     "org": "tencent",
     "lab": "tencent",
     "githubRepo": "https://github.com/WeChatCV/WeGen2",
@@ -189,7 +276,7 @@
     "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same…",
     "publishedAt": "2026-12-02T00:00:00.000Z",
     "submittedAt": "2026-12-03T00:00:00.000Z",
-    "upvotes": 72,
+    "upvotes": 73,
     "org": "kaist-ai",
     "githubRepo": "https://github.com/cvlab-kaist/Quartet4D",
     "firstSeenAt": "2026-12-04T04:31:03.201Z"
@@ -201,7 +288,7 @@
     "summary": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL…",
     "publishedAt": "2026-12-02T00:00:00.000Z",
     "submittedAt": "2026-12-03T00:00:00.000Z",
-    "upvotes": 64,
+    "upvotes": 65,
     "org": "tencent-texch",
     "githubRepo": "https://github.com/Tencent-TEXCH/DiffusionPOND",
     "firstSeenAt": "2026-12-04T04:31:03.201Z"
@@ -215,7 +302,6 @@
     "submittedAt": "2026-12-03T00:00:00.000Z",
     "upvotes": 59,
     "org": "pekinguniversity",
-    "githubRepo": "https://github.com/OpenDCAI/GameFactory-3A",
     "firstSeenAt": "2026-12-04T04:31:03.201Z"
   },
   {
@@ -225,7 +311,7 @@
     "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning…",
     "publishedAt": "2026-12-01T00:00:00.000Z",
     "submittedAt": "2026-12-03T00:00:00.000Z",
-    "upvotes": 49,
+    "upvotes": 50,
     "org": "molinx-ai",
     "githubRepo": "https://github.com/molinx-ai/Neso",
     "firstSeenAt": "2026-12-04T04:31:03.201Z"
@@ -249,7 +335,7 @@
     "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared…",
     "publishedAt": "2026-12-02T00:00:00.000Z",
     "submittedAt": "2026-12-03T00:00:00.000Z",
-    "upvotes": 44,
+    "upvotes": 45,
     "org": "kaist-ai",
     "githubRepo": "https://github.com/cvlab-kaist/WAMderer",
     "firstSeenAt": "2026-12-04T04:31:03.201Z"
@@ -261,7 +347,7 @@
     "summary": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models. However, current…",
     "publishedAt": "2026-12-01T00:00:00.000Z",
     "submittedAt": "2026-12-03T00:00:00.000Z",
-    "upvotes": 43,
+    "upvotes": 45,
     "org": "alibabatongyilab",
     "githubRepo": "https://github.com/PrevisWorld/PrevisWorld",
     "firstSeenAt": "2026-12-04T15:00:28.832Z"
@@ -273,9 +359,10 @@
     "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in advance. As the policy improves, its remaining failure modes and learning needs change, while a fixed…",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "submittedAt": "2026-12-03T00:00:00.000Z",
-    "upvotes": 38,
+    "upvotes": 39,
     "org": "meta",
     "lab": "meta",
+    "githubRepo": "https://github.com/Litong-Liu/MemRSI",
     "firstSeenAt": "2026-12-04T04:31:03.201Z"
   },
   {
@@ -298,7 +385,7 @@
     "summary": "Explicit finite-element analysis is the main tool for assessing crash safety in vehicle development. Simulations reduce the need for physical crash tests, but they remain expensive. A single full-vehicle run takes hours or days on hundreds to thousands of CPU cores, and tens of thousands of virtual crash tests are needed before a new vehicle reaches production. AI models that approximate the solver output in seconds…",
     "publishedAt": "2026-12-02T00:00:00.000Z",
     "submittedAt": "2026-12-03T00:00:00.000Z",
-    "upvotes": 9,
+    "upvotes": 10,
     "org": "mistralai",
     "lab": "mistral",
     "firstSeenAt": "2026-12-04T04:31:03.201Z"
@@ -359,7 +446,7 @@
     "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed…",
     "publishedAt": "2026-12-01T00:00:00.000Z",
     "submittedAt": "2026-12-02T00:00:00.000Z",
-    "upvotes": 185,
+    "upvotes": 190,
     "org": "microsoftresearch",
     "githubRepo": "https://github.com/microsoft/FreeHand",
     "firstSeenAt": "2026-12-03T02:35:54.193Z"
@@ -383,7 +470,7 @@
     "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis…",
     "publishedAt": "2026-11-30T00:00:00.000Z",
     "submittedAt": "2026-12-02T00:00:00.000Z",
-    "upvotes": 99,
+    "upvotes": 100,
     "org": "microsoftresearch",
     "githubRepo": "https://github.com/microsoft/EnvOpt",
     "firstSeenAt": "2026-12-03T02:35:54.193Z"
@@ -395,7 +482,7 @@
     "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that…",
     "publishedAt": "2026-12-01T00:00:00.000Z",
     "submittedAt": "2026-12-02T00:00:00.000Z",
-    "upvotes": 71,
+    "upvotes": 72,
     "org": "microsoftresearch",
     "githubRepo": "https://github.com/microsoft/EvalOpt",
     "firstSeenAt": "2026-12-03T02:35:54.193Z"
@@ -407,7 +494,7 @@
     "summary": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system…",
     "publishedAt": "2026-12-01T00:00:00.000Z",
     "submittedAt": "2026-12-02T00:00:00.000Z",
-    "upvotes": 59,
+    "upvotes": 61,
     "org": "shanghai-ai-laboratory",
     "githubRepo": "https://github.com/InternLM/Sage-Interaction",
     "firstSeenAt": "2026-12-03T02:35:54.193Z"
@@ -431,7 +518,7 @@
     "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a…",
     "publishedAt": "2026-12-01T00:00:00.000Z",
     "submittedAt": "2026-12-02T00:00:00.000Z",
-    "upvotes": 53,
+    "upvotes": 55,
     "org": "shanghai-ai-laboratory",
     "githubRepo": "https://github.com/uni-medical/Sage-Med-Harness",
     "firstSeenAt": "2026-12-03T02:35:54.193Z"
@@ -492,7 +579,7 @@
     "summary": "Lane-level maps provide foundational structured road information for navigation, intelligent driving, and intelligent transportation systems. Understanding road-scene semantics from structural and contextual cues is essential for reliable lane-level map updating, yet remains challenging in production due to occlusions, ambiguous lane markings, temporary obstacles, and viewpoint changes, while downstream workflows…",
     "publishedAt": "2026-11-24T00:00:00.000Z",
     "submittedAt": "2026-12-02T00:00:00.000Z",
-    "upvotes": 1,
+    "upvotes": 2,
     "org": "baidu",
     "lab": "baidu",
     "githubRepo": "https://github.com/eadst/IAAI-2027-RoadState-VLM",
@@ -517,7 +604,7 @@
     "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with…",
     "publishedAt": "2026-11-30T00:00:00.000Z",
     "submittedAt": "2026-12-01T00:00:00.000Z",
-    "upvotes": 113,
+    "upvotes": 114,
     "org": "shanghai-ai-laboratory",
     "firstSeenAt": "2026-12-03T02:35:54.193Z"
   },
@@ -528,7 +615,7 @@
     "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what…",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "submittedAt": "2026-12-01T00:00:00.000Z",
-    "upvotes": 110,
+    "upvotes": 111,
     "org": "shanghai-ai-laboratory",
     "githubRepo": "https://github.com/datamllab/LoopTitan",
     "firstSeenAt": "2026-12-02T02:57:04.851Z"
@@ -540,7 +627,7 @@
     "summary": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as agents execute tasks. To address this limitation, we introduce Skill-Venus, an agent-oriented skill…",
     "publishedAt": "2026-11-27T00:00:00.000Z",
     "submittedAt": "2026-12-01T00:00:00.000Z",
-    "upvotes": 94,
+    "upvotes": 95,
     "org": "inclusionai",
     "githubRepo": "https://github.com/inclusionAI/Skill-Venus",
     "firstSeenAt": "2026-12-02T02:57:04.851Z"
@@ -648,7 +735,7 @@
     "summary": "Weight-space programming (WSP) asks a frontier language model to improve another network by editing its weights directly, with no gradients and no training loop. Its headline demonstration raised a small language model's math score several-fold, but the gain came mostly from removing reasoning loops. We test what the idea can and cannot do on a harder target: a vision-language model on six document and reasoning…",
     "publishedAt": "2026-11-29T00:00:00.000Z",
     "submittedAt": "2026-12-01T00:00:00.000Z",
-    "upvotes": 45,
+    "upvotes": 46,
     "org": "misraj",
     "githubRepo": "https://github.com/misraj-ai/wsp-vlm",
     "firstSeenAt": "2026-12-03T02:35:54.193Z"
@@ -721,7 +808,7 @@
     "summary": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework…",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "submittedAt": "2026-12-01T00:00:00.000Z",
-    "upvotes": 28,
+    "upvotes": 29,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/real2worlds2real/real2worlds2real",
