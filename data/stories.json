@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:58:35.973Z",
+  "generatedAt": "2026-12-07T00:21:26.617Z",
   "stories": [
     {
       "id": "7a06834cd28ce19f",
@@ -423,7 +423,7 @@
         "openai"
       ],
       "official": 0,
-      "press": 3,
+      "press": 4,
       "outlets": [
         "MLQ.ai",
         "Investing.com",
@@ -465,29 +465,52 @@
       "importance": 57
     },
     {
+      "id": "qwen:3e34292ad25303",
+      "title": "Qwen4 opens up: Alibaba releases model with open weights",
+      "entity": "Qwen 4",
+      "labs": [
+        "qwen"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "heise online",
+        "Kingy AI",
+        "Notebookcheck",
+        "BigGo Finance"
+      ],
+      "firstAt": "2026-12-04T13:13:00.000Z",
+      "lastAt": "2026-12-05T15:55:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakMxejRpNGVXVEI5TEMxQ3JUTC1IWC04cFBMTnRUTzFHN2Flcm5ZVXlTZE1pSThiSG1LcTRKYTUyYVNXSWFrN1JsN1FIU3IwZUFRMDBNSlo0MFFqZUoyUTNvUDN1R01BOVExeEhnakdOZS1XcURrRzJEbmxGUkJoejVVN3hjVzF5enRXeDJQd2ZxLVpMTmwzSUpnMDdBaG8?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:3e34292ad25303"
+      },
+      "importance": 56
+    },
+    {
       "id": "zai:1a0b8076a4d6a2",
       "title": "Distilling US AI models gets harder as Z.ai's GLM-5.5 slips and Moonshot turns to Google and Meta models, Reuters reports",
-      "entity": "GLM 5.5",
+      "entity": "GLM 5.5 Reportedly",
       "labs": [
         "zai",
         "moonshot"
       ],
       "official": 0,
-      "press": 3,
+      "press": 2,
       "outlets": [
-        "Pasquale Pillitteri",
         "Startup Fortune",
         "Dealroom",
         "shattered.io"
       ],
-      "firstAt": "2026-11-26T22:40:48.000Z",
+      "firstAt": "2026-11-27T00:27:06.000Z",
       "lastAt": "2026-11-27T06:59:22.000Z",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdnNFSzJzYXNkV1JnRUJtVzhoN1dfNVFVcFVIZE81TzFXazFOcHdIaHhYSTdXSHZnR0tNVTRkc3lRcjhFUWNmQVlrVlJ2eVB0czMtd1o5YU5KU1oyVDU5YWEtX0hyY0ctWjRZck4wM01yRVYxTEhVQUsySG5YNFJ1YVJYYXJsOHVQaEVRNC04VVgydE92TE9hS19jckRDNVJDdW5UNFhMdUJ3VW9sZGxlRjFVN3FKLUkxY0tCMG1sTGVjODFjcndXVVFkZHUySUotYUFzMlE5LXFmVDVIS2pMdFIzaFBJUFM2aFE?oc=5",
       "lead": {
         "kind": "press",
         "id": "zai:1a0b8076a4d6a2"
       },
-      "importance": 57
+      "importance": 56
     },
     {
       "id": "meta:ff9b44f24ca0b9",
@@ -573,15 +596,21 @@
         "labs": []
       },
       {
-        "name": "Granite 2",
-        "count": 6,
+        "name": "Qwen 3.1 Live",
+        "count": 5,
         "prev": 0,
         "labs": []
       },
       {
-        "name": "Qwen 3.1 Live",
+        "name": "Qwen 4",
         "count": 5,
-        "prev": 0,
+        "prev": 1,
+        "labs": []
+      },
+      {
+        "name": "Granite 2",
+        "count": 5,
+        "prev": 1,
         "labs": []
       },
       {
@@ -597,12 +626,6 @@
         "labs": []
       },
       {
-        "name": "Qwen 4",
-        "count": 4,
-        "prev": 1,
-        "labs": []
-      },
-      {
         "name": "Nemotron 3.5 Super",
         "count": 3,
         "prev": 0,
@@ -614,47 +637,47 @@
     "topics": [
       {
         "name": "agents",
-        "count": 51,
-        "prev": 31,
+        "count": 47,
+        "prev": 33,
         "labs": [
           "anthropic",
           "google-deepmind",
           "openai",
           "mistral",
           "cohere",
+          "amazon",
           "qwen",
           "tencent",
-          "amazon",
           "ibm",
           "nvidia"
         ]
       },
       {
         "name": "coding",
-        "count": 35,
+        "count": 33,
         "prev": 26,
         "labs": [
           "anthropic",
           "google-deepmind",
           "openai",
           "mistral",
+          "amazon",
           "qwen",
           "tencent",
-          "amazon",
           "ibm",
           "nvidia"
         ]
       },
       {
         "name": "safety",
-        "count": 16,
+        "count": 14,
         "prev": 3,
         "labs": [
           "anthropic",
           "openai",
           "meta",
-          "microsoft",
           "amazon",
+          "microsoft",
           "ibm",
           "nvidia"
         ]
@@ -667,11 +690,11 @@
           "anthropic",
           "google-deepmind",
           "mistral",
-          "microsoft",
-          "qwen",
           "baidu",
-          "tencent",
           "amazon",
+          "qwen",
+          "microsoft",
+          "tencent",
           "ibm",
           "nvidia"
         ]
@@ -683,9 +706,9 @@
         "labs": [
           "openai",
           "mistral",
-          "microsoft",
-          "qwen",
           "amazon",
+          "qwen",
+          "microsoft",
           "nvidia"
         ]
       },
@@ -719,8 +742,8 @@
         "labs": [
           "anthropic",
           "openai",
-          "qwen",
-          "amazon"
+          "amazon",
+          "qwen"
         ]
       },
       {
@@ -735,20 +758,6 @@
     ]
   },
   "unconfirmed": [
-    {
-      "id": "deepseek:17251a4bba8d28",
-      "lab": "deepseek",
-      "title": "DeepSeek May Limit Open-Weight AI Releases",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzBUbmxhNUtuVGktOXdqRXJmckFSSnRHd2RtTk9ockxJSDRkSkltUTFxQ1JOSmdXYzdfYUxfNVpRVHdyMGR2eFkxMHIzVE9adGxjMFhqNEJWcDBUcmVScDZ6amR4Rkp0c19xLVNlbmR6MWZKQjJtVTZwSTVOZEVyeF81TWUyem1hVHFPa3N4VmhRZw?oc=5",
-      "outlets": [
-        "Briefs Finance",
-        "The Defiant",
-        "Technology Org",
-        "BankInfoSecurity"
-      ],
-      "reports": 4,
-      "at": "2026-12-03T21:42:00.000Z"
-    },
     {
       "id": "qwen:3f04b49476e316",
       "lab": "qwen",

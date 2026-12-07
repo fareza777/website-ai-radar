@@ -789,6 +789,37 @@
     "contentHash": "90205fda58a3"
   },
   {
+    "id": "dbd0ecaa8592590a",
+    "lab": "nvidia",
+    "title": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "sourceId": "nvidia-hf",
+    "sourceName": "Hugging Face · nvidia",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-18T20:44:14.000Z",
+    "firstSeenAt": "2026-12-07T00:21:26.617Z",
+    "updatedAt": "2026-11-18T20:44:14.000Z",
+    "excerpt": "text-generation · license: other",
+    "summary": "NVIDIA published the NVIDIA-Nemotron-3.5-Bolt-E2B-2GB model on Hugging Face for text generation (LLM). License: other.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "2B"
+    ],
+    "importance": 61,
+    "contentHash": "5f3a9011b8be",
+    "meta": {
+      "likes": 26,
+      "downloads": 2149,
+      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "pipeline": "text-generation",
+      "license": "other"
+    }
+  },
+  {
     "id": "a18e97945e0f0f1e",
     "lab": "nvidia",
     "title": "Build Training-Ready Physical AI Datasets with Two Prompts in NVIDIA Cosmos",
@@ -3224,7 +3255,7 @@
     "importance": 64,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 48,
+      "likes": 49,
       "downloads": 15497,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
