@@ -1,5 +1,29 @@
 [
   {
+    "id": "c04126a69788601a",
+    "lab": "nvidia",
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+    "sourceId": "nvidia-blog",
+    "sourceName": "NVIDIA Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-08T16:12:03.000Z",
+    "firstSeenAt": "2026-12-08T18:43:42.171Z",
+    "updatedAt": "2026-12-08T16:12:03.000Z",
+    "excerpt": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following global…",
+    "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents"
+    ],
+    "importance": 60,
+    "contentHash": "817118d4deb5"
+  },
+  {
     "id": "cda57030a0e50e9f",
     "lab": "nvidia",
     "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
@@ -566,8 +590,8 @@
     "importance": 63,
     "contentHash": "effdeb029636",
     "meta": {
-      "likes": 39,
-      "downloads": 738,
+      "likes": 45,
+      "downloads": 904,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
       "license": "other"
@@ -831,11 +855,11 @@
     "tags": [
       "2B"
     ],
-    "importance": 63,
+    "importance": 64,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 47,
-      "downloads": 5031,
+      "likes": 54,
+      "downloads": 11709,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
       "license": "other"
@@ -1165,8 +1189,8 @@
     "verified": true,
     "publishedAt": "2026-11-16T16:00:00.000Z",
     "firstSeenAt": "2026-11-16T19:41:52.882Z",
-    "updatedAt": "2026-11-16T16:00:00.000Z",
-    "excerpt": "As AI agents tackle increasingly complex workflows, reducing time-to-train is critical for rapidly iterating on both models and the agents they power. MLPerf... As AI agents tackle increasingly complex workflows, reducing time-to-train is critical for rapidly iterating on both models and the agents they power. MLPerf Training v6.1 marks the debut of the NVIDIA Vera Rubin architecture, and these early results…",
+    "updatedAt": "2026-12-08T18:43:42.171Z",
+    "excerpt": "As AI agents tackle increasingly complex workflows, reducing time-to-train is critical for rapidly iterating on both models and the agents they power. MLPerf... Source",
     "summary": "As AI agents tackle increasingly complex workflows, reducing time-to-train is critical for rapidly iterating on both models and the agents they power.",
     "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
     "summarySource": "template",
@@ -1175,7 +1199,7 @@
       "agents"
     ],
     "importance": 60,
-    "contentHash": "b009e75dea1f"
+    "contentHash": "c5776aa199c6"
   },
   {
     "id": "46b48e728e810800",
@@ -1319,7 +1343,7 @@
     "contentHash": "f07de344f3a8",
     "meta": {
       "likes": 98,
-      "downloads": 4230,
+      "downloads": 4396,
       "repo": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
       "pipeline": "text-generation",
       "license": "other"
@@ -1772,7 +1796,7 @@
     "contentHash": "440a22d35eed",
     "meta": {
       "likes": 27,
-      "downloads": 740,
+      "downloads": 702,
       "repo": "nvidia/MetricTrail",
       "license": "other"
     }
@@ -2230,7 +2254,7 @@
     "importance": 67,
     "contentHash": "acf22cf02be3",
     "meta": {
-      "likes": 139,
+      "likes": 140,
       "downloads": 0,
       "repo": "nvidia/MotionBricks",
       "pipeline": "robotics"
@@ -3277,8 +3301,8 @@
     "importance": 64,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 56,
-      "downloads": 15746,
+      "likes": 58,
+      "downloads": 15955,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
     }
@@ -3478,8 +3502,8 @@
     "importance": 74,
     "contentHash": "1bc2fd3b97e9",
     "meta": {
-      "likes": 1025,
-      "downloads": 50541,
+      "likes": 1028,
+      "downloads": 51350,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
       "pipeline": "automatic-speech-recognition",
       "license": "other"
@@ -3557,7 +3581,7 @@
     "contentHash": "08356dcbd0c7",
     "meta": {
       "likes": 222,
-      "downloads": 70282,
+      "downloads": 70583,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -3701,7 +3725,7 @@
     "contentHash": "806c45ea6874",
     "meta": {
       "likes": 57,
-      "downloads": 45088,
+      "downloads": 45104,
       "repo": "nvidia/RFD4-Proteina",
       "license": "bsd-3-clause"
     }

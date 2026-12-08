@@ -1,5 +1,76 @@
 [
   {
+    "id": "ff0eeef4a7aa997f",
+    "lab": "ibm",
+    "title": "Making 3D nanostack transistors the future of chip scaling",
+    "url": "https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-08T13:00:00.000Z",
+    "firstSeenAt": "2026-12-08T18:43:42.171Z",
+    "updatedAt": "2026-12-08T13:00:00.000Z",
+    "excerpt": "IBM’s nanostack transistor architecture builds chips up, not out. We and our strategic partners are circumventing Moore’s law for next-gen silicon.",
+    "summary": "IBM’s nanostack transistor architecture builds chips up, not out.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 50,
+    "contentHash": "648280729bdb"
+  },
+  {
+    "id": "2b5f8f8d18dd29ff",
+    "lab": "ibm",
+    "title": "How icephobic surface coatings keep machines running",
+    "url": "https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-08T07:00:00.000Z",
+    "firstSeenAt": "2026-12-08T18:43:42.171Z",
+    "updatedAt": "2026-12-08T07:00:00.000Z",
+    "excerpt": "Materials that protect against ice are more effective and durable than ever, opening up new use cases.",
+    "summary": "Materials that protect against ice are more effective and durable than ever, opening up new use cases.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 50,
+    "contentHash": "ac6febd94d6b"
+  },
+  {
+    "id": "c8dc382bb110997d",
+    "lab": "ibm",
+    "title": "Docling v2.157.0",
+    "url": "https://github.com/docling-project/docling/releases/tag/v2.157.0",
+    "sourceId": "docling",
+    "sourceName": "GitHub · docling-project/docling",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-08T06:31:58.000Z",
+    "firstSeenAt": "2026-12-08T18:43:42.171Z",
+    "updatedAt": "2026-12-08T06:31:58.000Z",
+    "excerpt": "Feature forms: Key form fields with a trained classifier ( #5712 ) ( dd1a6ec ) xml: Add wikitext xml backend ( #5536 ) ( c58d312 ) xlsx: Render elapsed-time number formats ( #5647 ) ( 673cfc7 ) Fix docx,xlsx,pptx: Keep every level of multi-level chart categories ( #5683 ) ( a0bd015 ) msword: Load .docm, .dotx and .dotm instead of failing before extraction ( #5652 ) ( 63524cc ) csv: Accept any separator named by the…",
+    "summary": "IBM shipped Docling v2.157.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 40,
+    "contentHash": "d98f7ea3eeaf",
+    "meta": {
+      "version": "v2.157.0",
+      "semver": "minor",
+      "repo": "docling-project/docling"
+    }
+  },
+  {
     "id": "79373afa462af77f",
     "lab": "ibm",
     "title": "Dynamic short convolutions: a new primitive for transformers",
@@ -363,8 +434,8 @@
     "importance": 73,
     "contentHash": "35644ac0db5b",
     "meta": {
-      "likes": 774,
-      "downloads": 15436,
+      "likes": 795,
+      "downloads": 17648,
       "repo": "ibm-granite/granite-docling-v2-2b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -950,7 +1021,7 @@
     "contentHash": "b93874c89525",
     "meta": {
       "likes": 83,
-      "downloads": 830,
+      "downloads": 895,
       "repo": "ibm-granite/granite-embedding-748m-vision-r2",
       "pipeline": "visual-document-retrieval",
       "license": "apache-2.0"
@@ -1446,7 +1517,7 @@
     "contentHash": "b3f73903e073",
     "meta": {
       "likes": 60,
-      "downloads": 4983,
+      "downloads": 4853,
       "repo": "ibm-granite/granite-switch-4.1-8b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1477,7 +1548,7 @@
     "contentHash": "6f6f69225449",
     "meta": {
       "likes": 47,
-      "downloads": 3132,
+      "downloads": 3101,
       "repo": "ibm-granite/granite-switch-4.1-30b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1508,8 +1579,8 @@
     "importance": 66,
     "contentHash": "9f91b8b3c099",
     "meta": {
-      "likes": 88,
-      "downloads": 2346,
+      "likes": 89,
+      "downloads": 2528,
       "repo": "ibm-granite/granite-vision-5.0-4b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1723,7 +1794,7 @@
     "contentHash": "a598e14a409a",
     "meta": {
       "likes": 89,
-      "downloads": 19024,
+      "downloads": 19742,
       "repo": "ibm-granite/granite-speech-5.0-2b",
       "pipeline": "automatic-speech-recognition",
       "license": "apache-2.0"
@@ -1924,7 +1995,7 @@
     "importance": 59,
     "contentHash": "ee37a599a15d",
     "meta": {
-      "likes": 13,
+      "likes": 14,
       "downloads": 0,
       "repo": "ibm-granite/ensemble-forecasting-with-ibm-granite-time-series"
     }
@@ -1954,7 +2025,7 @@
     "contentHash": "e90d15ccd854",
     "meta": {
       "likes": 20,
-      "downloads": 2338,
+      "downloads": 2415,
       "repo": "ibm-granite/granite-4.1-8b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1985,7 +2056,7 @@
     "contentHash": "4a790aae3abc",
     "meta": {
       "likes": 18,
-      "downloads": 3932,
+      "downloads": 4035,
       "repo": "ibm-granite/granite-4.1-3b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2036,7 +2107,7 @@
     "contentHash": "30e0f1167733",
     "meta": {
       "likes": 9,
-      "downloads": 292,
+      "downloads": 288,
       "repo": "ibm-granite/granite-timeseries-ensemble-r1",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"

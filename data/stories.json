@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:28:40.153Z",
+  "generatedAt": "2026-12-08T18:43:42.171Z",
   "stories": [
     {
       "id": "7a06834cd28ce19f",
@@ -8,6 +8,7 @@
       "labs": [
         "zai",
         "mistral",
+        "baidu",
         "amazon"
       ],
       "official": 2,
@@ -89,23 +90,24 @@
         "google-deepmind"
       ],
       "official": 1,
-      "press": 6,
+      "press": 7,
       "outlets": [
         "AI Magazine",
         "RuntimeWire",
         "The Verge",
         "Crypto Briefing",
         "The Decoder",
-        "shattered.io"
+        "shattered.io",
+        "Legora"
       ],
       "firstAt": "2026-11-30T11:26:15.000Z",
-      "lastAt": "2026-12-06T05:14:04.000Z",
+      "lastAt": "2026-12-08T00:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
       "lead": {
         "kind": "official",
         "id": "cd9cee1b01543929"
       },
-      "importance": 98
+      "importance": 99
     },
     {
       "id": "dad086d7c4cb284b",
@@ -178,7 +180,7 @@
         "qwen"
       ],
       "official": 0,
-      "press": 14,
+      "press": 15,
       "outlets": [
         "GitHub",
         "AI Weekly",
@@ -197,10 +199,11 @@
         "Online Tech Tips",
         "Crypto Briefing",
         "Wccftech",
-        "Technology Org"
+        "eWeek",
+        "Yahoo Finance"
       ],
       "firstAt": "2026-12-03T16:00:00.000Z",
-      "lastAt": "2026-12-07T13:38:00.000Z",
+      "lastAt": "2026-12-08T15:12:37.000Z",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcmtqR1J1Vl9kWkJjMk1WOFIxbk4zWEkzX0ktOE9YaDZ1Y000YnlkRC1rRzRLbzY2X2dfM2tRbmVMQkpTSlpGclhfOHlPbFd1LUxkWl9ZWlBJQVcyeDdFQTNUR0pNc3FCTUVzQi1rTlloeWdLcHd3SU1jUkdZemdaTUFkdw?oc=5",
       "lead": {
         "kind": "press",
@@ -257,7 +260,7 @@
         "qwen"
       ],
       "official": 0,
-      "press": 13,
+      "press": 14,
       "outlets": [
         "Towards Data Science",
         "LinkedIn",
@@ -270,16 +273,17 @@
         "AI Weekly",
         "Dataconomy",
         "shattered.io",
-        "XDA"
+        "XDA",
+        "Android Authority"
       ],
       "firstAt": "2026-11-30T13:14:31.000Z",
-      "lastAt": "2026-12-07T15:07:12.000Z",
+      "lastAt": "2026-12-08T12:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
       "lead": {
         "kind": "press",
         "id": "google-deepmind:07ae5c75053ae1"
       },
-      "importance": 63
+      "importance": 64
     },
     {
       "id": "nvidia:98827f4a213490",
@@ -310,6 +314,35 @@
         "id": "nvidia:98827f4a213490"
       },
       "importance": 62
+    },
+    {
+      "id": "qwen:3e34292ad25303",
+      "title": "Qwen4 opens up: Alibaba releases model with open weights",
+      "entity": "Qwen 4",
+      "labs": [
+        "qwen"
+      ],
+      "official": 0,
+      "press": 7,
+      "outlets": [
+        "heise online",
+        "The Defiant",
+        "Technology Org",
+        "Superpower Daily",
+        "Kingy AI",
+        "Notebookcheck",
+        "shattered.io",
+        "BigGo Finance",
+        "Tom's Hardware"
+      ],
+      "firstAt": "2026-12-04T13:13:00.000Z",
+      "lastAt": "2026-12-08T13:30:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakMxejRpNGVXVEI5TEMxQ3JUTC1IWC04cFBMTnRUTzFHN2Flcm5ZVXlTZE1pSThiSG1LcTRKYTUyYVNXSWFrN1JsN1FIU3IwZUFRMDBNSlo0MFFqZUoyUTNvUDN1R01BOVExeEhnakdOZS1XcURrRzJEbmxGUkJoejVVN3hjVzF5enRXeDJQd2ZxLVpMTmwzSUpnMDdBaG8?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:3e34292ad25303"
+      },
+      "importance": 61
     },
     {
       "id": "ibm:577c724c20cb8d",
@@ -365,32 +398,6 @@
         "id": "minimax:09215087db008e"
       },
       "importance": 59
-    },
-    {
-      "id": "qwen:3e34292ad25303",
-      "title": "Qwen4 opens up: Alibaba releases model with open weights",
-      "entity": "Qwen 4",
-      "labs": [
-        "qwen"
-      ],
-      "official": 0,
-      "press": 5,
-      "outlets": [
-        "heise online",
-        "The Defiant",
-        "Kingy AI",
-        "Notebookcheck",
-        "shattered.io",
-        "BigGo Finance"
-      ],
-      "firstAt": "2026-12-04T13:13:00.000Z",
-      "lastAt": "2026-12-05T15:55:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakMxejRpNGVXVEI5TEMxQ3JUTC1IWC04cFBMTnRUTzFHN2Flcm5ZVXlTZE1pSThiSG1LcTRKYTUyYVNXSWFrN1JsN1FIU3IwZUFRMDBNSlo0MFFqZUoyUTNvUDN1R01BOVExeEhnakdOZS1XcURrRzJEbmxGUkJoejVVN3hjVzF5enRXeDJQd2ZxLVpMTmwzSUpnMDdBaG8?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "qwen:3e34292ad25303"
-      },
-      "importance": 58
     },
     {
       "id": "qwen:099718e126186d",
@@ -492,53 +499,6 @@
         "id": "mistral:259a50f86c083f"
       },
       "importance": 57
-    },
-    {
-      "id": "zai:ae9744cc715d5d",
-      "title": "Z.AI Tokenized bStocks Price History and Historical Data",
-      "entity": null,
-      "labs": [
-        "zai"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "CoinMarketCap",
-        "CryptoRank",
-        "TradingView",
-        "CryptoDaily"
-      ],
-      "firstAt": "2026-12-01T06:55:23.000Z",
-      "lastAt": "2026-12-04T11:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUhtS1VKZ3Y5YWkyZjllckFteXNCd3ozMHVucnM3Q1o2blhRc3pHXzFmNm9Fd0RhYUdMX2V5X2dkd1Z6Y1I2RlNMX3hEQlctdXRqbzVUU1lONWphOVRlRjh1UGp1TWVKQmhHYXAyaHBDekJZb1lDQmhqUThjR1R4WA?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "zai:ae9744cc715d5d"
-      },
-      "importance": 56
-    },
-    {
-      "id": "meta:ff9b44f24ca0b9",
-      "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than standard model, runs up to 54% faster than llama.cpp",
-      "entity": "Qwen 3 Billion",
-      "labs": [
-        "meta",
-        "qwen"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "Tom's Hardware",
-        "Dataconomy"
-      ],
-      "firstAt": "2026-11-28T12:00:00.000Z",
-      "lastAt": "2026-11-30T10:11:25.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNdTRaOWlVMWExNUNmbG5PWFowU0JxZzM0ZGFMOTM0MFgwcjgyczd5clZCc1ZaSTJjVG1kRGNKRGlOSTFLZHVySGlnamNyTnVzNU1NQ25OTlVLalBfWWwxVXJ6VGdEZ1RSTXRqNzVaam1obUdTcUhpQU5tUjVFMEFQdll5dVM1eHBIX25xenB0OC00OTd0VGRPOTdqR3R5bWsxRlNyZnNiV2ZHekpnSlFITHRwOVc0eFJVY0FWRkZBV0J6b05saGhuWVg3SXFVc1dMT19JZFVVZzlPSjdDa0w3MHpfNC1pS21ubE1uZTNIMDFIMUtSUWN2eHA1T0F2MmlRVW1pRUNxRlVpRXh4WmdSOS1seThBaHN2bXZzUkNfbGZkdkJPd3RhTUV3LTc0cS1UdFF0UHY1ZFdOVnZ3X1dWMEl0MTFvTXE4SzhhcVVFUlJRX0VxcVBOaGx4SQ?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "meta:ff9b44f24ca0b9"
-      },
-      "importance": 54
     }
   ],
   "trending": {
@@ -553,7 +513,7 @@
       },
       {
         "name": "Qwen 4 35B",
-        "count": 17,
+        "count": 18,
         "prev": 0,
         "labs": [
           "qwen"
@@ -562,22 +522,22 @@
       {
         "name": "Gemini 4 Neon",
         "count": 13,
-        "prev": 5,
+        "prev": 4,
         "labs": []
       },
       {
         "name": "GLM 5.4",
-        "count": 12,
-        "prev": 7,
+        "count": 13,
+        "prev": 5,
         "labs": [
           "mistral",
           "amazon"
         ]
       },
       {
-        "name": "Nemotron 4",
-        "count": 10,
-        "prev": 0,
+        "name": "Qwen 4",
+        "count": 8,
+        "prev": 1,
         "labs": []
       },
       {
@@ -587,14 +547,8 @@
         "labs": []
       },
       {
-        "name": "Qwen 4",
-        "count": 6,
-        "prev": 1,
-        "labs": []
-      },
-      {
         "name": "Gemini 4",
-        "count": 5,
+        "count": 6,
         "prev": 3,
         "labs": [
           "google-deepmind"
@@ -607,49 +561,43 @@
         "labs": []
       },
       {
-        "name": "Nemotron 4 Super",
-        "count": 4,
-        "prev": 0,
-        "labs": []
-      },
-      {
-        "name": "Granite 4.2 3B",
-        "count": 4,
-        "prev": 2,
-        "labs": []
-      },
-      {
         "name": "Claude Opus 5.5",
         "count": 3,
         "prev": 0,
         "labs": []
       },
       {
-        "name": "Nemotron 4 Open",
+        "name": "GPT 6.2",
         "count": 3,
-        "prev": 0,
+        "prev": 2,
         "labs": []
       },
       {
-        "name": "DeepSeek 4.1 Pro",
+        "name": "Granite 4.2 3B",
         "count": 3,
-        "prev": 1,
+        "prev": 3,
+        "labs": []
+      },
+      {
+        "name": "Granite 5.0 4B",
+        "count": 3,
+        "prev": 6,
         "labs": []
       }
     ],
     "topics": [
       {
         "name": "agents",
-        "count": 48,
-        "prev": 33,
+        "count": 40,
+        "prev": 45,
         "labs": [
           "anthropic",
           "google-deepmind",
-          "openai",
           "meta",
           "mistral",
-          "cohere",
           "qwen",
+          "cohere",
+          "openai",
           "tencent",
           "amazon",
           "ibm",
@@ -658,14 +606,14 @@
       },
       {
         "name": "coding",
-        "count": 39,
-        "prev": 20,
+        "count": 38,
+        "prev": 23,
         "labs": [
           "anthropic",
           "google-deepmind",
-          "openai",
           "mistral",
           "qwen",
+          "openai",
           "tencent",
           "amazon",
           "ibm",
@@ -673,23 +621,9 @@
         ]
       },
       {
-        "name": "safety",
-        "count": 14,
-        "prev": 4,
-        "labs": [
-          "anthropic",
-          "openai",
-          "meta",
-          "microsoft",
-          "amazon",
-          "ibm",
-          "nvidia"
-        ]
-      },
-      {
         "name": "multimodal",
-        "count": 13,
-        "prev": 9,
+        "count": 14,
+        "prev": 8,
         "labs": [
           "anthropic",
           "google-deepmind",
@@ -703,26 +637,16 @@
         ]
       },
       {
-        "name": "reasoning",
-        "count": 8,
-        "prev": 2,
+        "name": "safety",
+        "count": 9,
+        "prev": 9,
         "labs": [
+          "anthropic",
+          "meta",
           "openai",
-          "mistral",
-          "qwen",
           "microsoft",
           "amazon",
-          "nvidia"
-        ]
-      },
-      {
-        "name": "open-source",
-        "count": 8,
-        "prev": 1,
-        "labs": [
-          "mistral",
-          "cohere",
-          "amazon",
+          "ibm",
           "nvidia"
         ]
       },
@@ -736,13 +660,26 @@
         ]
       },
       {
+        "name": "reasoning",
+        "count": 6,
+        "prev": 3,
+        "labs": [
+          "mistral",
+          "qwen",
+          "openai",
+          "microsoft",
+          "amazon",
+          "nvidia"
+        ]
+      },
+      {
         "name": "mcp",
         "count": 3,
         "prev": 1,
         "labs": [
           "anthropic",
-          "openai",
-          "qwen"
+          "qwen",
+          "openai"
         ]
       },
       {
@@ -755,6 +692,17 @@
           "cohere",
           "tencent",
           "ibm",
+          "nvidia"
+        ]
+      },
+      {
+        "name": "open-source",
+        "count": 3,
+        "prev": 6,
+        "labs": [
+          "mistral",
+          "cohere",
+          "amazon",
           "nvidia"
         ]
       }
