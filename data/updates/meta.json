@@ -1,5 +1,29 @@
 [
   {
+    "id": "00192d15d834b903",
+    "lab": "meta",
+    "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta",
+    "sourceId": "meta-eng",
+    "sourceName": "Engineering at Meta",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-07T17:00:57.000Z",
+    "firstSeenAt": "2026-12-08T04:28:40.153Z",
+    "updatedAt": "2026-12-07T17:00:57.000Z",
+    "excerpt": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one team launch a model with twice…",
+    "summary": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet.",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 35,
+    "contentHash": "498f360f981b"
+  },
+  {
     "id": "2188180bade550f5",
     "lab": "meta",
     "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
@@ -46,6 +70,34 @@
     ],
     "importance": 45,
     "contentHash": "cdb801199692"
+  },
+  {
+    "id": "ae858e62ee709dd2",
+    "lab": "meta",
+    "title": "loopmap",
+    "url": "https://huggingface.co/facebook/loopmap",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T13:13:40.000Z",
+    "firstSeenAt": "2026-12-08T04:28:40.153Z",
+    "updatedAt": "2026-12-02T13:13:40.000Z",
+    "excerpt": "license: other",
+    "summary": "Meta AI published the loopmap model on Hugging Face. License: other.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 65,
+    "contentHash": "ab003ca9be90",
+    "meta": {
+      "likes": 19,
+      "downloads": 2,
+      "repo": "facebook/loopmap",
+      "license": "other"
+    }
   },
   {
     "id": "19ed1028180ccaf3",

@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-08",
+    "generatedAt": "2026-12-08T04:28:40.153Z",
+    "stats": {
+      "updates24h": 27,
+      "labsActive24h": 7,
+      "updates7d": 150,
+      "newModels7d": 43
+    },
+    "source": "template",
+    "headline": "27 updates from 7 AI labs in the last 24 hours · 43 model releases this week.",
+    "bullets": [
+      {
+        "text": "Amazon: Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+        "itemId": "d081aecc0d0f2cbd",
+        "lab": "amazon"
+      },
+      {
+        "text": "Amazon: Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+        "itemId": "948897cc862bb7ae",
+        "lab": "amazon"
+      },
+      {
+        "text": "NVIDIA: NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+        "itemId": "cda57030a0e50e9f",
+        "lab": "nvidia"
+      },
+      {
+        "text": "IBM: Dynamic short convolutions: a new primitive for transformers",
+        "itemId": "79373afa462af77f",
+        "lab": "ibm"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "generatedAt": "2026-12-07T13:46:28.137Z",
     "stats": {
@@ -1082,40 +1116,6 @@
         "text": "NVIDIA: Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA",
         "itemId": "51bc8200bfc724aa",
         "lab": "nvidia"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "generatedAt": "2026-11-08T13:39:13.707Z",
-    "stats": {
-      "updates24h": 5,
-      "labsActive24h": 3,
-      "updates7d": 126,
-      "newModels7d": 23
-    },
-    "source": "template",
-    "headline": "5 updates from 3 AI labs in the last 24 hours · 23 model releases this week.",
-    "bullets": [
-      {
-        "text": "Tencent: Qwen3.8-27B-DSpine-b16",
-        "itemId": "233409616a1b4211",
-        "lab": "tencent"
-      },
-      {
-        "text": "Alibaba Qwen: Qwen Code desktop v0.27.0",
-        "itemId": "45fdd6a9888163e1",
-        "lab": "qwen"
-      },
-      {
-        "text": "Alibaba Qwen: Qwen Code v0.27.0",
-        "itemId": "5162469ebe994e51",
-        "lab": "qwen"
-      },
-      {
-        "text": "IBM: Docling v2.149.0",
-        "itemId": "25dca4e5c6ef7482",
-        "lab": "ibm"
       }
     ]
   }
