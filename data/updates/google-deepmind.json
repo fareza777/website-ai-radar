@@ -1,5 +1,34 @@
 [
   {
+    "id": "e9e349308af577ff",
+    "lab": "google-deepmind",
+    "title": "Gemini CLI v0.73.0",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+    "sourceId": "gemini-cli",
+    "sourceName": "GitHub · google-gemini/gemini-cli",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-08T22:45:44.000Z",
+    "firstSeenAt": "2026-12-09T05:54:42.765Z",
+    "updatedAt": "2026-12-08T22:45:44.000Z",
+    "excerpt": "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in #30390 fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in #30448 fix(core): inspect shell wrapper variants…",
+    "summary": "Google DeepMind shipped Gemini CLI v0.73.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 45,
+    "contentHash": "59032b244d9d",
+    "meta": {
+      "version": "v0.73.0",
+      "semver": "minor",
+      "repo": "google-gemini/gemini-cli"
+    }
+  },
+  {
     "id": "5356b7cf09b61cde",
     "lab": "google-deepmind",
     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -119,6 +148,37 @@
     "tags": [],
     "importance": 45,
     "contentHash": "6238d256cfc0"
+  },
+  {
+    "id": "e3773e5db6a60d4c",
+    "lab": "google-deepmind",
+    "title": "magenta-realtime-3",
+    "url": "https://huggingface.co/google/magenta-realtime-3",
+    "sourceId": "google-hf",
+    "sourceName": "Hugging Face · google",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-07T16:20:48.000Z",
+    "firstSeenAt": "2026-12-09T05:54:42.765Z",
+    "updatedAt": "2026-12-07T16:20:48.000Z",
+    "excerpt": "audio-to-audio · license: cc-by-4.0",
+    "summary": "Google DeepMind published the magenta-realtime-3 model on Hugging Face for audio to audio. License: cc-by-4.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "audio"
+    ],
+    "importance": 69,
+    "contentHash": "a07527767a41",
+    "meta": {
+      "likes": 51,
+      "downloads": 15,
+      "repo": "google/magenta-realtime-3",
+      "pipeline": "audio-to-audio",
+      "license": "cc-by-4.0"
+    }
   },
   {
     "id": "d2bec29511143c12",
@@ -390,7 +450,7 @@
     "importance": 77,
     "contentHash": "9ca5a1d1c7b8",
     "meta": {
-      "likes": 563,
+      "likes": 643,
       "downloads": 7729,
       "repo": "google/medgemma-2-26B-A4B-it",
       "pipeline": "image-text-to-text",
@@ -418,10 +478,10 @@
     "tags": [
       "4B"
     ],
-    "importance": 76,
+    "importance": 77,
     "contentHash": "d3cd788f150b",
     "meta": {
-      "likes": 441,
+      "likes": 527,
       "downloads": 6873,
       "repo": "google/medgemma-2-E4B-it",
       "pipeline": "any-to-any",
@@ -2506,7 +2566,7 @@
     "importance": 78,
     "contentHash": "e41b93941a5f",
     "meta": {
-      "likes": 705,
+      "likes": 764,
       "downloads": 18170,
       "repo": "google/cellgemma-e4b",
       "pipeline": "text-generation",
@@ -2876,7 +2936,7 @@
     "importance": 80,
     "contentHash": "66048f001a44",
     "meta": {
-      "likes": 3313,
+      "likes": 3317,
       "downloads": 362417,
       "repo": "google/embeddinggemma-2",
       "pipeline": "feature-extraction",

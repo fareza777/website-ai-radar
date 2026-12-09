@@ -24,6 +24,31 @@
     "contentHash": "817118d4deb5"
   },
   {
+    "id": "0fa1d5748c694c16",
+    "lab": "nvidia",
+    "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+    "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-08T15:33:42.000Z",
+    "firstSeenAt": "2026-12-09T05:54:42.765Z",
+    "updatedAt": "2026-12-08T15:33:42.000Z",
+    "excerpt": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these... Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these agents means keeping individual sessions responsive while sustaining high total throughput. Amazon…",
+    "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 50,
+    "contentHash": "fdefe869a29c"
+  },
+  {
     "id": "cda57030a0e50e9f",
     "lab": "nvidia",
     "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
@@ -587,10 +612,10 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 63,
+    "importance": 65,
     "contentHash": "effdeb029636",
     "meta": {
-      "likes": 45,
+      "likes": 75,
       "downloads": 904,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
@@ -855,10 +880,10 @@
     "tags": [
       "2B"
     ],
-    "importance": 64,
+    "importance": 65,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 54,
+      "likes": 84,
       "downloads": 11709,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
@@ -3502,7 +3527,7 @@
     "importance": 74,
     "contentHash": "1bc2fd3b97e9",
     "meta": {
-      "likes": 1028,
+      "likes": 1030,
       "downloads": 51350,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
       "pipeline": "automatic-speech-recognition",

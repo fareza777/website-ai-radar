@@ -1,5 +1,30 @@
 [
   {
+    "id": "9bf174e0440515a4",
+    "lab": "amazon",
+    "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+    "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-08T19:17:05.000Z",
+    "firstSeenAt": "2026-12-09T05:54:42.765Z",
+    "updatedAt": "2026-12-08T19:17:05.000Z",
+    "excerpt": "AI agents are most useful when they can act: run shell commands, write and run code, call APIs, and modify the systems they work on. The same abilities make them hard to trust. An agent that is wrong or compromised can read files it was not meant to see, send data to hosts it was not meant to reach, or grab a credential and use it elsewhere. Containing an agent means setting boundaries that hold even when the agent…",
+    "summary": "AI agents are most useful when they can act: run shell commands, write and run code, call APIs, and modify the systems they work on.",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 30,
+    "contentHash": "56c0960b0f6e"
+  },
+  {
     "id": "d081aecc0d0f2cbd",
     "lab": "amazon",
     "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
@@ -962,7 +987,7 @@
     "importance": 60,
     "contentHash": "7dbe048af3ac",
     "meta": {
-      "likes": 18,
+      "likes": 19,
       "downloads": 1540,
       "repo": "amazon/chronos-3-large",
       "pipeline": "time-series-forecasting",
@@ -988,10 +1013,10 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 64,
+    "importance": 65,
     "contentHash": "3f35f6e5664e",
     "meta": {
-      "likes": 49,
+      "likes": 79,
       "downloads": 3427,
       "repo": "amazon/chronos-3-base",
       "pipeline": "time-series-forecasting",
@@ -8509,7 +8534,7 @@
     "importance": 65,
     "contentHash": "48b7b19078e5",
     "meta": {
-      "likes": 66,
+      "likes": 67,
       "downloads": 914,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",

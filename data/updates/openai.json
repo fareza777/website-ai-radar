@@ -1,5 +1,59 @@
 [
   {
+    "id": "81d4384605be2a52",
+    "lab": "openai",
+    "title": "Codex CLI rust v0.175.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+    "sourceId": "openai-codex",
+    "sourceName": "GitHub · openai/codex",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-09T01:56:07.000Z",
+    "firstSeenAt": "2026-12-09T05:54:42.765Z",
+    "updatedAt": "2026-12-09T01:56:07.000Z",
+    "excerpt": "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 ) Set tui.max_conversation_width in config.toml to limit the width of conversations and the prompt box on wide terminals. ( #65216 ) Configure Unicode…",
+    "summary": "OpenAI shipped Codex CLI rust v0.175.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 45,
+    "contentHash": "fe761f2857fc",
+    "meta": {
+      "version": "v0.175.0",
+      "semver": "minor",
+      "repo": "openai/codex",
+      "package": "rust"
+    }
+  },
+  {
+    "id": "32a73805d6620782",
+    "lab": "openai",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News (RSS)",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-08T18:00:00.000Z",
+    "firstSeenAt": "2026-12-09T05:54:42.765Z",
+    "updatedAt": "2026-12-08T18:00:00.000Z",
+    "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "coding"
+    ],
+    "importance": 55,
+    "contentHash": "6314deddacc0"
+  },
+  {
     "id": "cc87b25e86111816",
     "lab": "openai",
     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
