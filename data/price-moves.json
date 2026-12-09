@@ -1,5 +1,80 @@
 [
   {
+    "id": "b2baf9becfd54b14",
+    "modelId": "thinkingmachines/inkling-2-mini:tee",
+    "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+    "at": "2026-12-09T21:18:22.444Z",
+    "field": "prompt",
+    "from": 0.025,
+    "to": 0.0241,
+    "change": -3.6
+  },
+  {
+    "id": "910fc420d7992a8c",
+    "modelId": "thinkingmachines/inkling-2-mini:tee",
+    "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+    "at": "2026-12-09T21:18:22.444Z",
+    "field": "completion",
+    "from": 0.1,
+    "to": 0.0965,
+    "change": -3.5
+  },
+  {
+    "id": "c690ed84a17d0e9b",
+    "modelId": "qwen/qwen3.8-flash",
+    "name": "Qwen: Qwen3.8 Flash",
+    "lab": "qwen",
+    "at": "2026-12-09T21:18:22.444Z",
+    "field": "prompt",
+    "from": 0.15,
+    "to": 0.113,
+    "change": -24.7
+  },
+  {
+    "id": "e18f36ee6029c1b9",
+    "modelId": "qwen/qwen3.8-flash",
+    "name": "Qwen: Qwen3.8 Flash",
+    "lab": "qwen",
+    "at": "2026-12-09T21:18:22.444Z",
+    "field": "completion",
+    "from": 0.47,
+    "to": 0.382,
+    "change": -18.7
+  },
+  {
+    "id": "27362f1e10c5fb13",
+    "modelId": "qwen/qwen3.7-plus",
+    "name": "Qwen: Qwen3.7 Plus",
+    "lab": "qwen",
+    "at": "2026-12-09T21:18:22.444Z",
+    "field": "prompt",
+    "from": 0.32,
+    "to": 0.2208,
+    "change": -31
+  },
+  {
+    "id": "3736f8c66b5fd012",
+    "modelId": "qwen/qwen3.7-plus",
+    "name": "Qwen: Qwen3.7 Plus",
+    "lab": "qwen",
+    "at": "2026-12-09T21:18:22.444Z",
+    "field": "completion",
+    "from": 1.28,
+    "to": 0.8808,
+    "change": -31.2
+  },
+  {
+    "id": "83af2cb53cad64da",
+    "modelId": "qwen/qwen3.6-27b",
+    "name": "Qwen: Qwen3.6 27B",
+    "lab": "qwen",
+    "at": "2026-12-09T21:18:22.444Z",
+    "field": "completion",
+    "from": 2,
+    "to": 2.43,
+    "change": 21.5
+  },
+  {
     "id": "2a4ded3f2788f6ae",
     "modelId": "openai/gpt-5.6-sol",
     "name": "OpenAI: GPT-5.6 Sol",

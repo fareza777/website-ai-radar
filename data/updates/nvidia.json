@@ -1,5 +1,32 @@
 [
   {
+    "id": "2c548cee97772fec",
+    "lab": "nvidia",
+    "title": "TensorRT-LLM v1.4.0",
+    "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6",
+    "sourceId": "tensorrt-llm",
+    "sourceName": "GitHub · NVIDIA/TensorRT-LLM",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-09T15:19:16.000Z",
+    "firstSeenAt": "2026-12-09T21:18:22.444Z",
+    "updatedAt": "2026-12-09T15:19:16.000Z",
+    "excerpt": "Highlights Known Issues Serving with the default KV cache manager V2 may crash and stop serving all requests when a request outgrows the KV cache capacity with chunked prefill enabled. Large-vocabulary models such as GPT-OSS-120B may run out of memory at startup when served on a single 80 GB GPU with default settings. All deployments also keep less memory for the KV cache. Kimi K3 may lose accuracy when served with…",
+    "summary": "NVIDIA shipped TensorRT-LLM v1.4.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 40,
+    "contentHash": "5e3486610f24",
+    "meta": {
+      "version": "v1.4.0",
+      "semver": "minor",
+      "repo": "NVIDIA/TensorRT-LLM"
+    }
+  },
+  {
     "id": "c04126a69788601a",
     "lab": "nvidia",
     "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -615,8 +642,8 @@
     "importance": 65,
     "contentHash": "effdeb029636",
     "meta": {
-      "likes": 75,
-      "downloads": 904,
+      "likes": 76,
+      "downloads": 1093,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
       "license": "other"
@@ -880,11 +907,11 @@
     "tags": [
       "2B"
     ],
-    "importance": 65,
+    "importance": 66,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 84,
-      "downloads": 11709,
+      "likes": 87,
+      "downloads": 16170,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
       "license": "other"
@@ -1368,7 +1395,7 @@
     "contentHash": "f07de344f3a8",
     "meta": {
       "likes": 98,
-      "downloads": 4396,
+      "downloads": 4664,
       "repo": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
       "pipeline": "text-generation",
       "license": "other"
@@ -1821,7 +1848,7 @@
     "contentHash": "440a22d35eed",
     "meta": {
       "likes": 27,
-      "downloads": 702,
+      "downloads": 647,
       "repo": "nvidia/MetricTrail",
       "license": "other"
     }
@@ -3327,7 +3354,7 @@
     "contentHash": "6c39ac2571f4",
     "meta": {
       "likes": 58,
-      "downloads": 15955,
+      "downloads": 16114,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
     }
@@ -3527,8 +3554,8 @@
     "importance": 74,
     "contentHash": "1bc2fd3b97e9",
     "meta": {
-      "likes": 1030,
-      "downloads": 51350,
+      "likes": 1032,
+      "downloads": 53082,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
       "pipeline": "automatic-speech-recognition",
       "license": "other"
@@ -3605,8 +3632,8 @@
     "importance": 69,
     "contentHash": "08356dcbd0c7",
     "meta": {
-      "likes": 222,
-      "downloads": 70583,
+      "likes": 223,
+      "downloads": 70738,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -3750,7 +3777,7 @@
     "contentHash": "806c45ea6874",
     "meta": {
       "likes": 57,
-      "downloads": 45104,
+      "downloads": 44487,
       "repo": "nvidia/RFD4-Proteina",
       "license": "bsd-3-clause"
     }

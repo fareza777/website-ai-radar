@@ -1,5 +1,64 @@
 [
   {
+    "id": "3f63f5675de396e1",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.49",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-09T17:45:50.000Z",
+    "firstSeenAt": "2026-12-09T21:18:22.444Z",
+    "updatedAt": "2026-12-09T17:45:50.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.29.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.7 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.49 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "83a15b12e65b",
+    "meta": {
+      "version": "v0.1.49",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
+    "id": "491263717f56b9a5",
+    "lab": "qwen",
+    "title": "Qwen Code v0.29.8",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-09T17:13:51.000Z",
+    "firstSeenAt": "2026-12-09T21:18:22.444Z",
+    "updatedAt": "2026-12-09T17:13:51.000Z",
+    "excerpt": "Highlights Web Shell PR badges and session details now show unresolved review thread counts, merge readiness, and draft state without extra GitHub API requests. ( #19564 ) PR watch views add failure backoff, rate-limit circuit breaking, and cross-workspace deduplication, cutting repeated queries for unreachable PRs by over 98%. ( #19593 ) Workspaces can install and run different versions of the same extension…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.29.8 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "9744e64218eb",
+    "meta": {
+      "version": "v0.29.8",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "df342249ac77f610",
     "lab": "qwen",
     "title": "Qwen Code sdk-typescript v0.1.48",
@@ -386,8 +445,8 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 7106,
-      "downloads": 155467,
+      "likes": 7447,
+      "downloads": 185717,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -2513,8 +2572,8 @@
     "importance": 79,
     "contentHash": "ba989c597179",
     "meta": {
-      "likes": 1113,
-      "downloads": 30676,
+      "likes": 1115,
+      "downloads": 30648,
       "repo": "Qwen/Qwen-Image-2.1-Turbo",
       "pipeline": "text-to-image",
       "license": "other"
@@ -2661,8 +2720,8 @@
     "importance": 70,
     "contentHash": "d108635bb7df",
     "meta": {
-      "likes": 73,
-      "downloads": 6769,
+      "likes": 74,
+      "downloads": 6955,
       "repo": "Qwen/Qwen-Image-2.1-PE-I2I",
       "license": "other"
     }
@@ -2692,7 +2751,7 @@
     "contentHash": "2deb903ef0b2",
     "meta": {
       "likes": 73,
-      "downloads": 5912,
+      "downloads": 6031,
       "repo": "Qwen/Qwen-Image-2.1-PE-T2I",
       "pipeline": "text-to-image",
       "license": "other"
@@ -2778,8 +2837,8 @@
     "importance": 80,
     "contentHash": "8adc2e24a56d",
     "meta": {
-      "likes": 3755,
-      "downloads": 303501,
+      "likes": 3759,
+      "downloads": 308241,
       "repo": "Qwen/Qwen-Image-2.1",
       "pipeline": "text-to-image",
       "license": "other"

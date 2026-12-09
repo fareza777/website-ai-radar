@@ -1,5 +1,34 @@
 [
   {
+    "id": "c385675cf4ce12f9",
+    "lab": "mistral",
+    "title": "Mistral Vibe v3.2.2",
+    "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.2",
+    "sourceId": "mistral-vibe",
+    "sourceName": "GitHub · mistralai/mistral-vibe",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-09T15:32:39.000Z",
+    "firstSeenAt": "2026-12-09T21:18:22.444Z",
+    "updatedAt": "2026-12-09T15:32:39.000Z",
+    "excerpt": "Added Highlight recommended options in ask_user_question via an optional recommended flag on choices Show optional per-question context below the prompt in ask_user_question . Added /logout slash command and vibe logout CLI subcommand to sign out of Mistral Vibe and clear stored credentials PageUp/PageDown page the conversation, and Ctrl+Home/End (or Home/End on an empty prompt) jump to its top or bottom /compact…",
+    "summary": "Mistral AI shipped Mistral Vibe v3.2.2 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "a4ea90579b38",
+    "meta": {
+      "version": "v3.2.2",
+      "semver": "patch",
+      "repo": "mistralai/mistral-vibe"
+    }
+  },
+  {
     "id": "2ad7e99334ce4673",
     "lab": "mistral",
     "title": "Mistral Vibe v3.2.1",
@@ -279,8 +308,8 @@
     "importance": 78,
     "contentHash": "f6009eacb628",
     "meta": {
-      "likes": 824,
-      "downloads": 9009,
+      "likes": 856,
+      "downloads": 10785,
       "repo": "mistralai/Mistral-Multimodal-Embed-1B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
@@ -686,7 +715,7 @@
     "contentHash": "417d409580a4",
     "meta": {
       "likes": 44,
-      "downloads": 6445,
+      "downloads": 6482,
       "repo": "mistralai/Timestral-123M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -717,7 +746,7 @@
     "contentHash": "bb226bca6d6b",
     "meta": {
       "likes": 56,
-      "downloads": 18720,
+      "downloads": 18601,
       "repo": "mistralai/Timestral-28M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -748,7 +777,7 @@
     "contentHash": "fd4a807fe29b",
     "meta": {
       "likes": 93,
-      "downloads": 10016,
+      "downloads": 9891,
       "repo": "mistralai/Timestral-5M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -779,7 +808,7 @@
     "contentHash": "c08e0cb0414f",
     "meta": {
       "likes": 489,
-      "downloads": 26837,
+      "downloads": 26219,
       "repo": "mistralai/Timestral-209M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -837,7 +866,7 @@
     "contentHash": "c984e1dce577",
     "meta": {
       "likes": 20,
-      "downloads": 120,
+      "downloads": 125,
       "repo": "mistralai/LIDstral-Arabic",
       "pipeline": "text-classification",
       "license": "apache-2.0"
@@ -869,7 +898,7 @@
     "contentHash": "11354caaa84e",
     "meta": {
       "likes": 57,
-      "downloads": 3254,
+      "downloads": 3393,
       "repo": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
       "pipeline": "automatic-speech-recognition"
     }
@@ -952,8 +981,8 @@
     "importance": 80,
     "contentHash": "c4578af56c8a",
     "meta": {
-      "likes": 1681,
-      "downloads": 22307,
+      "likes": 1680,
+      "downloads": 93529,
       "repo": "mistralai/Mistral-Large-4-1T-A52B",
       "pipeline": "image-text-to-text",
       "license": "other"

@@ -1,5 +1,54 @@
 [
   {
+    "id": "5f4904d937a4793f",
+    "lab": "amazon",
+    "title": "Enable safe agentic payments through your agent with AgentCore payments",
+    "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-09T17:59:42.000Z",
+    "firstSeenAt": "2026-12-09T21:18:22.444Z",
+    "updatedAt": "2026-12-09T17:59:42.000Z",
+    "excerpt": "As agentic commerce gains momentum merchants are adding AI agents to their sites and apps to help their customers to look for a flight, a concert ticket, or a pair of running shoes. Many work with consulting partners and ISVs to build them. Today, however, most agentic shopping solutions stop at discovery. Buyers then have to navigate to separate part of the website or app to complete the purchase. Merchants want to…",
+    "summary": "As agentic commerce gains momentum merchants are adding AI agents to their sites and apps to help their customers to look for a flight, a concert ticket, or a pair of running shoes.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents"
+    ],
+    "importance": 50,
+    "contentHash": "2c5a03a737f9"
+  },
+  {
+    "id": "d51a8aa4f9d56e6f",
+    "lab": "amazon",
+    "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+    "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-09T17:59:36.000Z",
+    "firstSeenAt": "2026-12-09T21:18:22.444Z",
+    "updatedAt": "2026-12-09T17:59:36.000Z",
+    "excerpt": "Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce. AgentCore payments has been generally available since August for agents that pay for APIs, Model Context Protocol (MCP) servers and content. Now merchants, software companies and their partners can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal and…",
+    "summary": "Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents",
+      "mcp"
+    ],
+    "importance": 60,
+    "contentHash": "58dfe4d3b2bf"
+  },
+  {
     "id": "9bf174e0440515a4",
     "lab": "amazon",
     "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
@@ -984,11 +1033,11 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 60,
+    "importance": 61,
     "contentHash": "7dbe048af3ac",
     "meta": {
-      "likes": 19,
-      "downloads": 1540,
+      "likes": 20,
+      "downloads": 2255,
       "repo": "amazon/chronos-3-large",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -1016,8 +1065,8 @@
     "importance": 65,
     "contentHash": "3f35f6e5664e",
     "meta": {
-      "likes": 79,
-      "downloads": 3427,
+      "likes": 81,
+      "downloads": 4797,
       "repo": "amazon/chronos-3-base",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -7444,7 +7493,7 @@
     "contentHash": "f6b52138e9a2",
     "meta": {
       "likes": 16,
-      "downloads": 240,
+      "downloads": 237,
       "repo": "amazon/LAR-27B",
       "license": "apache-2.0"
     }
@@ -8504,7 +8553,7 @@
     "contentHash": "2462e1ba8e00",
     "meta": {
       "likes": 14,
-      "downloads": 721,
+      "downloads": 694,
       "repo": "amazon/ALoDLM-1.7B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
@@ -8535,7 +8584,7 @@
     "contentHash": "48b7b19078e5",
     "meta": {
       "likes": 67,
-      "downloads": 914,
+      "downloads": 897,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
