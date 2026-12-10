@@ -1,5 +1,82 @@
 [
   {
+    "id": "309d0c9ecfc1484b",
+    "lab": "google-deepmind",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-10T13:59:25.000Z",
+    "firstSeenAt": "2026-12-10T14:34:37.207Z",
+    "updatedAt": "2026-12-10T13:59:25.000Z",
+    "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 55,
+    "contentHash": "68e4be545a99"
+  },
+  {
+    "id": "d0ad842f94328c50",
+    "lab": "google-deepmind",
+    "title": "Google GenAI SDK (Python) v3.9.0",
+    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
+    "sourceId": "google-genai-sdk",
+    "sourceName": "GitHub · googleapis/python-genai",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-09T23:51:27.000Z",
+    "firstSeenAt": "2026-12-10T14:34:37.207Z",
+    "updatedAt": "2026-12-09T23:51:27.000Z",
+    "excerpt": "3.9.0 (2026-12-09) Features Add language_code to AudioTranscription and WordInfo ( 21d0dbd ) Expose Agent.environment , Agent.environment_id , and AgentEnvironment in the GenAI SDKs ( acd9695 ) Expose cache_control on GenerateContentConfig ( 9a23587 ) interactions: Add request-level cache_control (mode = off) support ( 6db8e6d ) Update discovery doc ( b33942f ) Bug Fixes sdk: Automatically redact sensitive fields in…",
+    "summary": "Google DeepMind shipped Google GenAI SDK (Python) v3.9.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "audio"
+    ],
+    "importance": 45,
+    "contentHash": "83a9584d8807",
+    "meta": {
+      "version": "v3.9.0",
+      "semver": "minor",
+      "repo": "googleapis/python-genai"
+    }
+  },
+  {
+    "id": "14fd495f21ac0df8",
+    "lab": "google-deepmind",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "sourceId": "google-ai-blog",
+    "sourceName": "Google Blog · AI",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-09T22:30:00.000Z",
+    "firstSeenAt": "2026-12-10T14:34:37.207Z",
+    "updatedAt": "2026-12-09T22:30:00.000Z",
+    "excerpt": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 65,
+    "contentHash": "cd50d6fded6e"
+  },
+  {
     "id": "756019390af2caae",
     "lab": "google-deepmind",
     "title": "We’re co-designing an AI research assistant for policymakers.",
@@ -192,11 +269,11 @@
     "tags": [
       "audio"
     ],
-    "importance": 73,
+    "importance": 74,
     "contentHash": "a07527767a41",
     "meta": {
-      "likes": 156,
-      "downloads": 1660,
+      "likes": 252,
+      "downloads": 4556,
       "repo": "google/magenta-realtime-3",
       "pipeline": "audio-to-audio",
       "license": "cc-by-4.0"
@@ -472,8 +549,8 @@
     "importance": 78,
     "contentHash": "9ca5a1d1c7b8",
     "meta": {
-      "likes": 717,
-      "downloads": 9070,
+      "likes": 786,
+      "downloads": 9906,
       "repo": "google/medgemma-2-26B-A4B-it",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -500,11 +577,11 @@
     "tags": [
       "4B"
     ],
-    "importance": 77,
+    "importance": 78,
     "contentHash": "d3cd788f150b",
     "meta": {
-      "likes": 596,
-      "downloads": 8424,
+      "likes": 667,
+      "downloads": 9886,
       "repo": "google/medgemma-2-E4B-it",
       "pipeline": "any-to-any",
       "license": "other"
@@ -2588,8 +2665,8 @@
     "importance": 78,
     "contentHash": "e41b93941a5f",
     "meta": {
-      "likes": 809,
-      "downloads": 20024,
+      "likes": 858,
+      "downloads": 21443,
       "repo": "google/cellgemma-e4b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2958,8 +3035,8 @@
     "importance": 80,
     "contentHash": "66048f001a44",
     "meta": {
-      "likes": 3325,
-      "downloads": 347901,
+      "likes": 3330,
+      "downloads": 336033,
       "repo": "google/embeddinggemma-2",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"

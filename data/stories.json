@@ -1,6 +1,35 @@
 {
-  "generatedAt": "2026-12-09T21:18:22.444Z",
+  "generatedAt": "2026-12-10T14:34:37.207Z",
   "stories": [
+    {
+      "id": "cd9cee1b01543929",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "entity": "Gemini 4",
+      "labs": [
+        "google-deepmind"
+      ],
+      "official": 1,
+      "press": 10,
+      "outlets": [
+        "The Verge",
+        "Crypto Briefing",
+        "The Decoder",
+        "shattered.io",
+        "Legora",
+        "AI Magazine",
+        "9to5Google",
+        "Unite.AI",
+        "Android Authority"
+      ],
+      "firstAt": "2026-12-02T17:00:00.000Z",
+      "lastAt": "2026-12-10T08:17:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
+      "lead": {
+        "kind": "official",
+        "id": "cd9cee1b01543929"
+      },
+      "importance": 100
+    },
     {
       "id": "7a06834cd28ce19f",
       "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
@@ -12,7 +41,7 @@
         "amazon"
       ],
       "official": 2,
-      "press": 9,
+      "press": 11,
       "outlets": [
         "Online Tech Tips",
         "FourWeekMBA",
@@ -24,10 +53,11 @@
         "SecurityBrief Australia",
         "IT Brief Australia",
         "CFOtech Australia",
-        "finance.biggo.com"
+        "finance.biggo.com",
+        "OrcaRouter"
       ],
       "firstAt": "2026-11-30T21:45:56.000Z",
-      "lastAt": "2026-12-05T23:23:15.000Z",
+      "lastAt": "2026-12-09T15:14:37.000Z",
       "url": "https://mistral.ai/news/glm-5-4",
       "lead": {
         "kind": "official",
@@ -82,33 +112,6 @@
         "id": "bef04c4cd1bf5227"
       },
       "importance": 100
-    },
-    {
-      "id": "cd9cee1b01543929",
-      "title": "See what 14 builders are making with Gemini 4 models",
-      "entity": "Gemini 4",
-      "labs": [
-        "google-deepmind"
-      ],
-      "official": 1,
-      "press": 8,
-      "outlets": [
-        "AI Magazine",
-        "RuntimeWire",
-        "The Verge",
-        "Crypto Briefing",
-        "The Decoder",
-        "shattered.io",
-        "Legora"
-      ],
-      "firstAt": "2026-11-30T11:26:15.000Z",
-      "lastAt": "2026-12-08T18:17:57.000Z",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
-      "lead": {
-        "kind": "official",
-        "id": "cd9cee1b01543929"
-      },
-      "importance": 99
     },
     {
       "id": "dad086d7c4cb284b",
@@ -174,6 +177,47 @@
       "importance": 74
     },
     {
+      "id": "nvidia:c01b774381711f",
+      "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+      "entity": null,
+      "labs": [
+        "nvidia"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "The Independent",
+        "ABC11 News",
+        "Al Jazeera",
+        "NBC Bay Area",
+        "Canon City Daily Record",
+        "myMotherLode.com",
+        "AP News",
+        "CBC",
+        "Korea JoongAng Daily",
+        "The San Joaquin Valley Sun",
+        "6abc Philadelphia",
+        "WHAS11",
+        "KMVT",
+        "MyNorthwest.com",
+        "WINK News - Southwest Florida",
+        "WDHN",
+        "ABC30 Fresno",
+        "Mainline Media News",
+        "Charleston Gazette-Mail",
+        "FOX40",
+        "Lowell Sun"
+      ],
+      "firstAt": "2026-12-08T13:31:19.000Z",
+      "lastAt": "2026-12-08T13:31:19.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbHRkQjNkemJuMm5Lb2VmRWVrc1FHSG5VejcxX25BanZUc282SnV5OUx4a2ZBNmNuUERqejViNUc4Y0szaWU2dzZjbEE0WWpVVGFTNk0xR29SbE0tNGVndklSdTlfLS02SjJ4aUdUM19PdmVfZHoya3pDRk1jZEduWVVyOVlEQzVGTTlWUXY1YUNFTmppdFo2MW0wcjIyeXYwNXQycThPVy1fR0hyejFDVkxmMzViVkk1cGJwNU1qUVNSNHFrY1FiWUczaUV3ZGkxUkJENUpUMlNEQUtWNzluOEh5RWlRQQ?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "nvidia:c01b774381711f"
+      },
+      "importance": 67
+    },
+    {
       "id": "qwen:90db2f2bf06b46",
       "title": "Alibaba Releases Qwen4-35B-A3B Model for Local PCs",
       "entity": "Qwen 4 35B",
@@ -213,42 +257,6 @@
       "importance": 66
     },
     {
-      "id": "nvidia:c01b774381711f",
-      "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
-      "entity": null,
-      "labs": [
-        "nvidia"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "The Independent",
-        "ABC11 News",
-        "Al Jazeera",
-        "NBC Bay Area",
-        "Canon City Daily Record",
-        "myMotherLode.com",
-        "AP News",
-        "CBC",
-        "Korea JoongAng Daily",
-        "The San Joaquin Valley Sun",
-        "6abc Philadelphia",
-        "WHAS11",
-        "KMVT",
-        "MyNorthwest.com",
-        "WINK News - Southwest Florida",
-        "WDHN"
-      ],
-      "firstAt": "2026-12-08T13:31:19.000Z",
-      "lastAt": "2026-12-08T13:31:19.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbHRkQjNkemJuMm5Lb2VmRWVrc1FHSG5VejcxX25BanZUc282SnV5OUx4a2ZBNmNuUERqejViNUc4Y0szaWU2dzZjbEE0WWpVVGFTNk0xR29SbE0tNGVndklSdTlfLS02SjJ4aUdUM19PdmVfZHoya3pDRk1jZEduWVVyOVlEQzVGTTlWUXY1YUNFTmppdFo2MW0wcjIyeXYwNXQycThPVy1fR0hyejFDVkxmMzViVkk1cGJwNU1qUVNSNHFrY1FiWUczaUV3ZGkxUkJENUpUMlNEQUtWNzluOEh5RWlRQQ?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "nvidia:c01b774381711f"
-      },
-      "importance": 65
-    },
-    {
       "id": "google-deepmind:07ae5c75053ae1",
       "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
       "entity": "Gemini 4 Neon",
@@ -257,9 +265,8 @@
         "qwen"
       ],
       "official": 0,
-      "press": 16,
+      "press": 15,
       "outlets": [
-        "Towards Data Science",
         "LinkedIn",
         "TechRadar",
         "Seeking Alpha",
@@ -275,7 +282,7 @@
         "XDA",
         "Android Authority"
       ],
-      "firstAt": "2026-11-30T13:14:31.000Z",
+      "firstAt": "2026-12-01T14:23:21.000Z",
       "lastAt": "2026-12-08T12:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
       "lead": {
@@ -384,34 +391,6 @@
       "importance": 61
     },
     {
-      "id": "ibm:577c724c20cb8d",
-      "title": "IBM Releases Granite Docling V2 for Structured Document Conversion",
-      "entity": "Granite 2",
-      "labs": [
-        "ibm"
-      ],
-      "official": 0,
-      "press": 6,
-      "outlets": [
-        "explainx.ai",
-        "Wisevoter",
-        "RuntimeWire",
-        "Unite.AI",
-        "news.lavx.hu",
-        "Tech Times",
-        "Pasquale Pillitteri",
-        "MarkTechPost"
-      ],
-      "firstAt": "2026-11-30T00:00:00.000Z",
-      "lastAt": "2026-12-02T13:17:04.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2RHUV9DYU4tcVR3OWlqSDBlbFhQN0ppTnhLakRramtON3NKSW42WElKc0oxdTA2V1k3LXpBVzlnM0N5RF9XYnRtNGdxSUhzZnRnNlFyYmUwWGlJRFltc3RIU2dtMUUyS2RBRmpuNlQySk40UkZjbVk4bjRtdkhvby05ZEZXQkRtV1k4QzZCbV9ndw?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "ibm:577c724c20cb8d"
-      },
-      "importance": 60
-    },
-    {
       "id": "minimax:09215087db008e",
       "title": "MiniMax unveils 2.74T M4 model built for Huawei Ascend chips",
       "entity": "MiniMax 2.74",
@@ -439,30 +418,31 @@
       "importance": 59
     },
     {
-      "id": "qwen:099718e126186d",
-      "title": "Qianwen Launches Qwen-Audio-3.1-Live Full-duplex Voice Model",
-      "entity": "Qwen 3.1 Live",
+      "id": "ibm:577c724c20cb8d",
+      "title": "IBM Releases Granite Docling V2 for Structured Document Conversion",
+      "entity": "Granite 2",
       "labs": [
-        "qwen"
+        "ibm"
       ],
       "official": 0,
       "press": 5,
       "outlets": [
-        "AIBase",
-        "MarkTechPost",
-        "Dataconomy",
-        "Crypto Briefing",
-        "MLQ.ai",
-        "shattered.io"
+        "Wisevoter",
+        "RuntimeWire",
+        "Unite.AI",
+        "news.lavx.hu",
+        "Tech Times",
+        "Pasquale Pillitteri",
+        "MarkTechPost"
       ],
-      "firstAt": "2026-11-30T07:58:24.000Z",
-      "lastAt": "2026-12-03T10:03:52.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd3NHNUFMNS1TZDgwSnZqbE9pTkZBQ24ydjQ2UEVJTW5QSkRUYk42Qldwb3NWQ1hhR2pWclpFdV9qWi1kOUhHbDVERjcyenlIN3JnNmt1RHI1S2Z6cHI2UVN6MEgyV1ZuWkNlY2FqZlhJYzVVSFhHY1ZOMGlGUDdIYkpXUUotVG51Y3FhUGhKc0h3VUUwamxIM3FR?oc=5",
+      "firstAt": "2026-11-30T15:34:03.000Z",
+      "lastAt": "2026-12-02T13:17:04.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2RHUV9DYU4tcVR3OWlqSDBlbFhQN0ppTnhLakRramtON3NKSW42WElKc0oxdTA2V1k3LXpBVzlnM0N5RF9XYnRtNGdxSUhzZnRnNlFyYmUwWGlJRFltc3RIU2dtMUUyS2RBRmpuNlQySk40UkZjbVk4bjRtdkhvby05ZEZXQkRtV1k4QzZCbV9ndw?oc=5",
       "lead": {
         "kind": "press",
-        "id": "qwen:099718e126186d"
+        "id": "ibm:577c724c20cb8d"
       },
-      "importance": 58
+      "importance": 59
     },
     {
       "id": "qwen:91d806add11d69",
@@ -515,6 +495,30 @@
       "importance": 57
     },
     {
+      "id": "moonshot:48af68a8431e95",
+      "title": "UK AI Security Institute says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on offensive cyber ranges for $42 per solve",
+      "entity": "Claude 5",
+      "labs": [
+        "moonshot"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "MLQ.ai",
+        "Pasquale Pillitteri",
+        "Wisevoter",
+        "www.tokenpost.com"
+      ],
+      "firstAt": "2026-12-08T17:37:07.000Z",
+      "lastAt": "2026-12-10T04:28:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFI3OWpsVFJSS3Y3MlhKSFJ5NVR4V2lhNFdDc3Fsb3licFdOYVp4T2tqV3dLTEw1NUd3MmNKTDRDeVVMWnZRWnI1ZVE2Mjl4Qk82b1pic3pJNmNIT0hXM1hjdGFRQ2ZNMTdnRjI5V3A3el9oWWoxNG83X05ScFMwc3pIaE8zTC16Q2RIUkV4Tm5VdC1VNHBXX1hia1lKLTJORFg1MDAxS3phTk94cncyQ3NJZ2dZNG5idHRfck5vZE9RcUdIck1KUUZKeWZWdVBrZ21tUjYtc2lGdw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "moonshot:48af68a8431e95"
+      },
+      "importance": 56
+    },
+    {
       "id": "google-deepmind:cea3cbe08c36cb",
       "title": "Google doubles rates for Gemini 4 Carbon and Argon APIs",
       "entity": "Gemini 4 Carbon",
@@ -544,10 +548,11 @@
       "entity": null,
       "labs": [
         "qwen",
-        "bytedance"
+        "bytedance",
+        "ibm"
       ],
       "official": 0,
-      "press": 2,
+      "press": 3,
       "outlets": [
         "أراجيك - Arageek"
       ],
@@ -558,44 +563,35 @@
         "kind": "press",
         "id": "qwen:df486128590953"
       },
-      "importance": 52
+      "importance": 54
     }
   ],
   "trending": {
     "entities": [
       {
         "name": "Qwen 4 35B",
-        "count": 18,
-        "prev": 0,
+        "count": 17,
+        "prev": 1,
         "labs": [
           "qwen"
         ]
       },
       {
         "name": "Gemini 4 Neon",
-        "count": 14,
-        "prev": 3,
+        "count": 12,
+        "prev": 5,
         "labs": []
       },
       {
         "name": "Qwen 4",
         "count": 8,
-        "prev": 1,
+        "prev": 0,
         "labs": []
       },
       {
-        "name": "GLM 5.4",
-        "count": 7,
-        "prev": 10,
-        "labs": [
-          "mistral",
-          "amazon"
-        ]
-      },
-      {
-        "name": "Gemini 4 Live",
-        "count": 7,
-        "prev": 15,
+        "name": "Gemini 4",
+        "count": 8,
+        "prev": 5,
         "labs": [
           "google-deepmind"
         ]
@@ -608,21 +604,28 @@
       },
       {
         "name": "Gemini 4 Carbon",
-        "count": 5,
+        "count": 6,
         "prev": 1,
         "labs": []
       },
       {
-        "name": "Gemini 4",
-        "count": 5,
-        "prev": 4,
+        "name": "GLM 5.4",
+        "count": 6,
+        "prev": 12,
         "labs": [
-          "google-deepmind"
+          "mistral",
+          "amazon"
         ]
       },
       {
         "name": "Qwen 3.8 27B",
         "count": 4,
+        "prev": 0,
+        "labs": []
+      },
+      {
+        "name": "Claude 5",
+        "count": 3,
         "prev": 0,
         "labs": []
       },
@@ -641,13 +644,7 @@
       {
         "name": "GPT 6.2",
         "count": 3,
-        "prev": 2,
-        "labs": []
-      },
-      {
-        "name": "Granite 4.2 3B",
-        "count": 3,
-        "prev": 2,
+        "prev": 1,
         "labs": []
       },
       {
@@ -655,20 +652,30 @@
         "count": 3,
         "prev": 6,
         "labs": []
+      },
+      {
+        "name": "Gemini 4 Live",
+        "count": 3,
+        "prev": 19,
+        "labs": [
+          "google-deepmind"
+        ]
       }
     ],
     "topics": [
       {
-        "name": "coding",
-        "count": 41,
-        "prev": 32,
+        "name": "agents",
+        "count": 40,
+        "prev": 53,
         "labs": [
           "anthropic",
           "openai",
           "google-deepmind",
           "meta",
           "mistral",
+          "cohere",
           "qwen",
+          "microsoft",
           "tencent",
           "amazon",
           "ibm",
@@ -676,9 +683,9 @@
         ]
       },
       {
-        "name": "agents",
+        "name": "coding",
         "count": 38,
-        "prev": 51,
+        "prev": 33,
         "labs": [
           "anthropic",
           "openai",
@@ -686,7 +693,6 @@
           "meta",
           "mistral",
           "qwen",
-          "cohere",
           "tencent",
           "amazon",
           "ibm",
@@ -695,12 +701,11 @@
       },
       {
         "name": "multimodal",
-        "count": 11,
-        "prev": 9,
+        "count": 9,
+        "prev": 10,
         "labs": [
           "anthropic",
           "google-deepmind",
-          "meta",
           "mistral",
           "qwen",
           "microsoft",
@@ -713,7 +718,7 @@
       {
         "name": "audio",
         "count": 7,
-        "prev": 1,
+        "prev": 2,
         "labs": [
           "google-deepmind",
           "cohere"
@@ -721,8 +726,8 @@
       },
       {
         "name": "mcp",
-        "count": 4,
-        "prev": 1,
+        "count": 3,
+        "prev": 2,
         "labs": [
           "anthropic",
           "openai",
@@ -731,29 +736,15 @@
         ]
       },
       {
-        "name": "safety",
+        "name": "rag",
         "count": 3,
-        "prev": 14,
+        "prev": 4,
         "labs": [
-          "anthropic",
-          "openai",
           "meta",
-          "microsoft",
-          "amazon",
-          "ibm",
-          "nvidia"
-        ]
-      },
-      {
-        "name": "reasoning",
-        "count": 3,
-        "prev": 7,
-        "labs": [
-          "openai",
           "mistral",
-          "qwen",
-          "microsoft",
-          "amazon",
+          "cohere",
+          "tencent",
+          "ibm",
           "nvidia"
         ]
       },
@@ -769,21 +760,48 @@
         ]
       },
       {
-        "name": "rag",
+        "name": "safety",
         "count": 2,
-        "prev": 4,
+        "prev": 15,
         "labs": [
+          "anthropic",
+          "openai",
           "meta",
-          "mistral",
-          "cohere",
-          "tencent",
+          "microsoft",
+          "amazon",
           "ibm",
+          "nvidia"
+        ]
+      },
+      {
+        "name": "reasoning",
+        "count": 2,
+        "prev": 8,
+        "labs": [
+          "openai",
+          "mistral",
+          "qwen",
+          "microsoft",
+          "amazon",
           "nvidia"
         ]
       }
     ]
   },
   "unconfirmed": [
+    {
+      "id": "minimax:9a0c52d2112863",
+      "lab": "minimax",
+      "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWktZTMyWUE4MjJQX05VdEh4ZGxMVjl4bmN0WlRGWUd5TGFkWUJvbkg3QXpHeGpyWXN0Q2tLTDRKVE1jRndiczNGQWxDUl9SNzhBRUtvS2c4N2xZV2h0QUtORm12OW92ZkRoeVJmUUp5SWlaY29hQXFmeGstUW1neUVtbWV2cVR1cnV3Z0NoaUFVaTkwSHRmb3Q3c0g3M0JZNmwtelhFRU5oLTA?oc=5",
+      "outlets": [
+        "TechNode",
+        "Mezha.net",
+        "KarloBag.eu"
+      ],
+      "reports": 3,
+      "at": "2026-12-08T06:15:48.000Z"
+    },
     {
       "id": "google-deepmind:5306b19878c6c0",
       "lab": "google-deepmind",
@@ -795,18 +813,6 @@
       ],
       "reports": 2,
       "at": "2026-12-09T14:30:00.000Z"
-    },
-    {
-      "id": "minimax:9a0c52d2112863",
-      "lab": "minimax",
-      "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWktZTMyWUE4MjJQX05VdEh4ZGxMVjl4bmN0WlRGWUd5TGFkWUJvbkg3QXpHeGpyWXN0Q2tLTDRKVE1jRndiczNGQWxDUl9SNzhBRUtvS2c4N2xZV2h0QUtORm12OW92ZkRoeVJmUUp5SWlaY29hQXFmeGstUW1neUVtbWV2cVR1cnV3Z0NoaUFVaTkwSHRmb3Q3c0g3M0JZNmwtelhFRU5oLTA?oc=5",
-      "outlets": [
-        "TechNode",
-        "Mezha.net"
-      ],
-      "reports": 2,
-      "at": "2026-12-08T06:15:48.000Z"
     }
   ]
 }

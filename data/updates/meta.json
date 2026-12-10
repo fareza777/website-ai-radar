@@ -11,8 +11,8 @@
     "verified": true,
     "publishedAt": "2026-12-09T18:45:05.000Z",
     "firstSeenAt": "2026-12-09T21:18:22.444Z",
-    "updatedAt": "2026-12-09T18:45:05.000Z",
-    "excerpt": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses . On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii from Meta’s Wearables team to discuss the software side of battery life for smart glasses. How do you create reliable power metrics for AI glasses that can bisect regressions, guide engineers towards power-efficient code…",
+    "updatedAt": "2026-12-10T14:34:37.207Z",
+    "excerpt": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses . On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses. How do you create reliable power metrics for AI glasses that can bisect regressions, guide engineers towards power-efficient code, and ultimately build a…",
     "summary": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses .",
     "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
     "summarySource": "template",
@@ -21,7 +21,7 @@
       "coding"
     ],
     "importance": 35,
-    "contentHash": "4b6cb7c39f71"
+    "contentHash": "3875fe04ca75"
   },
   {
     "id": "00192d15d834b903",
@@ -114,11 +114,11 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 71,
+    "importance": 73,
     "contentHash": "bf4003e35c1e",
     "meta": {
-      "likes": 95,
-      "downloads": 47,
+      "likes": 197,
+      "downloads": 8085,
       "repo": "facebook/universal-brain-base",
       "license": "cc-by-nc-4.0"
     }
@@ -142,11 +142,11 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 71,
+    "importance": 72,
     "contentHash": "ab003ca9be90",
     "meta": {
-      "likes": 110,
-      "downloads": 1642,
+      "likes": 124,
+      "downloads": 1959,
       "repo": "facebook/loopmap",
       "license": "other"
     }
@@ -172,10 +172,10 @@
     "tags": [
       "multimodal"
     ],
-    "importance": 66,
+    "importance": 71,
     "contentHash": "ff913f7032c6",
     "meta": {
-      "likes": 25,
+      "likes": 99,
       "downloads": 0,
       "repo": "facebook/grog3d",
       "pipeline": "image-to-3d",
@@ -207,7 +207,7 @@
     "contentHash": "68f5aedce0a0",
     "meta": {
       "likes": 21,
-      "downloads": 237,
+      "downloads": 247,
       "repo": "facebook/MobileLLM-R2-2.5B",
       "pipeline": "text-generation",
       "license": "fair-noncommercial-research-license"
@@ -304,7 +304,7 @@
     "contentHash": "59f174c51551",
     "meta": {
       "likes": 51,
-      "downloads": 1266,
+      "downloads": 1303,
       "repo": "facebook/meta-encoder-v1",
       "pipeline": "feature-extraction"
     }
