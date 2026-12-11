@@ -1,5 +1,69 @@
 [
   {
+    "id": "7c2fddde2262a0da",
+    "modelId": "thinkingmachines/inkling",
+    "name": "Thinking Machines: Inkling",
+    "at": "2026-12-11T07:39:43.358Z",
+    "field": "prompt",
+    "from": 1,
+    "to": 1.25,
+    "change": 25
+  },
+  {
+    "id": "27a4f438917b1cc4",
+    "modelId": "thinkingmachines/inkling",
+    "name": "Thinking Machines: Inkling",
+    "at": "2026-12-11T07:39:43.358Z",
+    "field": "completion",
+    "from": 4.05,
+    "to": 5.0625,
+    "change": 25
+  },
+  {
+    "id": "0cfaec497dbcf041",
+    "modelId": "z-ai/glm-5.1",
+    "name": "Z.ai: GLM 5.1",
+    "lab": "zai",
+    "at": "2026-12-11T07:39:43.358Z",
+    "field": "prompt",
+    "from": 1.4,
+    "to": 0.9394,
+    "change": -32.9
+  },
+  {
+    "id": "36f59c6f38c23b99",
+    "modelId": "z-ai/glm-5.1",
+    "name": "Z.ai: GLM 5.1",
+    "lab": "zai",
+    "at": "2026-12-11T07:39:43.358Z",
+    "field": "completion",
+    "from": 4.4,
+    "to": 2.9524,
+    "change": -32.9
+  },
+  {
+    "id": "dc8a69cc34da60b0",
+    "modelId": "qwen/qwen3-235b-a22b-2507",
+    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "lab": "qwen",
+    "at": "2026-12-11T07:39:43.358Z",
+    "field": "prompt",
+    "from": 0.14,
+    "to": 0.09,
+    "change": -35.7
+  },
+  {
+    "id": "83e9022036c8be37",
+    "modelId": "qwen/qwen3-235b-a22b-2507",
+    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "lab": "qwen",
+    "at": "2026-12-11T07:39:43.358Z",
+    "field": "completion",
+    "from": 0.8,
+    "to": 0.55,
+    "change": -31.2
+  },
+  {
     "id": "ba8aaf43f6943334",
     "modelId": "qwen/qwen4-35b-a3b",
     "name": "Qwen: Qwen4 35B A3B",

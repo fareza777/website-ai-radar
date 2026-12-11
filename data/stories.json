@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-10T14:34:37.207Z",
+  "generatedAt": "2026-12-11T07:39:43.358Z",
   "stories": [
+    {
+      "id": "7a06834cd28ce19f",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "entity": "GLM 5.4",
+      "labs": [
+        "mistral",
+        "zai",
+        "baidu",
+        "amazon"
+      ],
+      "official": 2,
+      "press": 13,
+      "outlets": [
+        "Digg",
+        "FourWeekMBA",
+        "AAstocks",
+        "Crypto Briefing",
+        "Superpower Daily",
+        "ChannelLife Australia",
+        "SecurityBrief Australia",
+        "IT Brief Australia",
+        "CFOtech Australia",
+        "OrcaRouter",
+        "finance.biggo.com",
+        "Wisevoter"
+      ],
+      "firstAt": "2026-12-02T05:19:19.000Z",
+      "lastAt": "2026-12-11T02:14:00.000Z",
+      "url": "https://mistral.ai/news/glm-5-4",
+      "lead": {
+        "kind": "official",
+        "id": "7a06834cd28ce19f"
+      },
+      "importance": 100
+    },
     {
       "id": "cd9cee1b01543929",
       "title": "See what 14 builders are making with Gemini 4 models",
@@ -9,59 +44,26 @@
         "google-deepmind"
       ],
       "official": 1,
-      "press": 10,
+      "press": 12,
       "outlets": [
         "The Verge",
         "Crypto Briefing",
+        "The Times of India",
         "The Decoder",
         "shattered.io",
         "Legora",
         "AI Magazine",
         "9to5Google",
         "Unite.AI",
-        "Android Authority"
+        "Android Authority",
+        "Small Business Trends"
       ],
       "firstAt": "2026-12-02T17:00:00.000Z",
-      "lastAt": "2026-12-10T08:17:00.000Z",
+      "lastAt": "2026-12-10T19:31:01.000Z",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
       "lead": {
         "kind": "official",
         "id": "cd9cee1b01543929"
-      },
-      "importance": 100
-    },
-    {
-      "id": "7a06834cd28ce19f",
-      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-      "entity": "GLM 5.4",
-      "labs": [
-        "zai",
-        "mistral",
-        "baidu",
-        "amazon"
-      ],
-      "official": 2,
-      "press": 11,
-      "outlets": [
-        "Online Tech Tips",
-        "FourWeekMBA",
-        "AAstocks",
-        "Digg",
-        "Crypto Briefing",
-        "Superpower Daily",
-        "ChannelLife Australia",
-        "SecurityBrief Australia",
-        "IT Brief Australia",
-        "CFOtech Australia",
-        "finance.biggo.com",
-        "OrcaRouter"
-      ],
-      "firstAt": "2026-11-30T21:45:56.000Z",
-      "lastAt": "2026-12-09T15:14:37.000Z",
-      "url": "https://mistral.ai/news/glm-5-4",
-      "lead": {
-        "kind": "official",
-        "id": "7a06834cd28ce19f"
       },
       "importance": 100
     },
@@ -154,29 +156,6 @@
       "importance": 75
     },
     {
-      "id": "e80673100088ff2d",
-      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-      "entity": "Nemotron 3.5 Super",
-      "labs": [
-        "nvidia"
-      ],
-      "official": 1,
-      "press": 1,
-      "outlets": [
-        "Yahoo Finance Singapore",
-        "TMCnet",
-        "Yahoo Finance"
-      ],
-      "firstAt": "2026-11-30T17:00:00.000Z",
-      "lastAt": "2026-12-02T12:35:00.000Z",
-      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
-      "lead": {
-        "kind": "official",
-        "id": "e80673100088ff2d"
-      },
-      "importance": 74
-    },
-    {
       "id": "nvidia:c01b774381711f",
       "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
       "entity": null,
@@ -206,7 +185,8 @@
         "Mainline Media News",
         "Charleston Gazette-Mail",
         "FOX40",
-        "Lowell Sun"
+        "Lowell Sun",
+        "ABC7 Los Angeles"
       ],
       "firstAt": "2026-12-08T13:31:19.000Z",
       "lastAt": "2026-12-08T13:31:19.000Z",
@@ -215,7 +195,7 @@
         "kind": "press",
         "id": "nvidia:c01b774381711f"
       },
-      "importance": 67
+      "importance": 68
     },
     {
       "id": "qwen:90db2f2bf06b46",
@@ -332,6 +312,36 @@
       "importance": 65
     },
     {
+      "id": "qwen:3e34292ad25303",
+      "title": "Qwen4 opens up: Alibaba releases model with open weights",
+      "entity": "Qwen 4",
+      "labs": [
+        "qwen"
+      ],
+      "official": 0,
+      "press": 8,
+      "outlets": [
+        "heise online",
+        "The Defiant",
+        "Technology Org",
+        "Superpower Daily",
+        "Kingy AI",
+        "Notebookcheck",
+        "shattered.io",
+        "BigGo Finance",
+        "Tom's Hardware",
+        "igor´sLAB"
+      ],
+      "firstAt": "2026-12-04T13:13:00.000Z",
+      "lastAt": "2026-12-10T05:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakMxejRpNGVXVEI5TEMxQ3JUTC1IWC04cFBMTnRUTzFHN2Flcm5ZVXlTZE1pSThiSG1LcTRKYTUyYVNXSWFrN1JsN1FIU3IwZUFRMDBNSlo0MFFqZUoyUTNvUDN1R01BOVExeEhnakdOZS1XcURrRzJEbmxGUkJoejVVN3hjVzF5enRXeDJQd2ZxLVpMTmwzSUpnMDdBaG8?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:3e34292ad25303"
+      },
+      "importance": 62
+    },
+    {
       "id": "nvidia:98827f4a213490",
       "title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
       "entity": "Nemotron 4",
@@ -362,33 +372,32 @@
       "importance": 62
     },
     {
-      "id": "qwen:3e34292ad25303",
-      "title": "Qwen4 opens up: Alibaba releases model with open weights",
-      "entity": "Qwen 4",
+      "id": "deepseek:e41ead5479aed9",
+      "title": "DeepSeek aims for IPO valuation of 250 billion",
+      "entity": null,
       "labs": [
-        "qwen"
+        "deepseek"
       ],
       "official": 0,
-      "press": 7,
+      "press": 2,
       "outlets": [
-        "heise online",
-        "The Defiant",
-        "Technology Org",
-        "Superpower Daily",
-        "Kingy AI",
-        "Notebookcheck",
-        "shattered.io",
-        "BigGo Finance",
-        "Tom's Hardware"
+        "Bloomberg.com",
+        "Techzine Global",
+        "24/7 Wall St.",
+        "Yahoo Finance",
+        "Modern Diplomacy",
+        "Quartz",
+        "PYMNTS.com",
+        "Proactive financial news"
       ],
-      "firstAt": "2026-12-04T13:13:00.000Z",
-      "lastAt": "2026-12-08T13:30:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakMxejRpNGVXVEI5TEMxQ3JUTC1IWC04cFBMTnRUTzFHN2Flcm5ZVXlTZE1pSThiSG1LcTRKYTUyYVNXSWFrN1JsN1FIU3IwZUFRMDBNSlo0MFFqZUoyUTNvUDN1R01BOVExeEhnakdOZS1XcURrRzJEbmxGUkJoejVVN3hjVzF5enRXeDJQd2ZxLVpMTmwzSUpnMDdBaG8?oc=5",
+      "firstAt": "2026-12-10T10:10:28.000Z",
+      "lastAt": "2026-12-10T11:21:44.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOelN4cVZhSVZFRlVWRXQxZGRHODA5bFU5R1pPQTh6V3RxRWlJRVJEcUVSSm5hNl9EWGs1cURoazc3WERjQS10cjlWeEFFMnJBaElJTW5aUXNKRU1IYXVaMWJIRUVZaVl0LVItQzZXWTAtdmUySzM0MUlYOXY5MXQ5cklPODBvTDMyT2tFZldrTENtaHhraUZyOA?oc=5",
       "lead": {
         "kind": "press",
-        "id": "qwen:3e34292ad25303"
+        "id": "deepseek:e41ead5479aed9"
       },
-      "importance": 61
+      "importance": 60
     },
     {
       "id": "minimax:09215087db008e",
@@ -418,33 +427,6 @@
       "importance": 59
     },
     {
-      "id": "ibm:577c724c20cb8d",
-      "title": "IBM Releases Granite Docling V2 for Structured Document Conversion",
-      "entity": "Granite 2",
-      "labs": [
-        "ibm"
-      ],
-      "official": 0,
-      "press": 5,
-      "outlets": [
-        "Wisevoter",
-        "RuntimeWire",
-        "Unite.AI",
-        "news.lavx.hu",
-        "Tech Times",
-        "Pasquale Pillitteri",
-        "MarkTechPost"
-      ],
-      "firstAt": "2026-11-30T15:34:03.000Z",
-      "lastAt": "2026-12-02T13:17:04.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2RHUV9DYU4tcVR3OWlqSDBlbFhQN0ppTnhLakRramtON3NKSW42WElKc0oxdTA2V1k3LXpBVzlnM0N5RF9XYnRtNGdxSUhzZnRnNlFyYmUwWGlJRFltc3RIU2dtMUUyS2RBRmpuNlQySk40UkZjbVk4bjRtdkhvby05ZEZXQkRtV1k4QzZCbV9ndw?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "ibm:577c724c20cb8d"
-      },
-      "importance": 59
-    },
-    {
       "id": "qwen:91d806add11d69",
       "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
       "entity": "Qwen 3.8 27B",
@@ -466,31 +448,6 @@
       "lead": {
         "kind": "press",
         "id": "qwen:91d806add11d69"
-      },
-      "importance": 57
-    },
-    {
-      "id": "mistral:259a50f86c083f",
-      "title": "Mistral releases Clipstral open multimodal embedding model",
-      "entity": null,
-      "labs": [
-        "mistral"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "TestingCatalog AI News",
-        "Pasquale Pillitteri",
-        "CASRAI",
-        "Dataconomy",
-        "Crypto Briefing"
-      ],
-      "firstAt": "2026-11-30T18:31:33.000Z",
-      "lastAt": "2026-12-04T16:09:20.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWszZ1c3YXRYTk9Ec0owTURoRXBzaE5VWHB0VkpXa3E2aks0NEpyOTdYQkR5cWkybmI3d1g0czRKb3FBRkVqLW50V3dxY2k1bWlUdUFRVWttUWwtRWZfV1UwNF9ycmRoX1B0cEF1M0lUSG16WmFRaVJRdjRNVkJRMExZNFc3bFo3WXkwV2dDRlh6RWRN?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "mistral:259a50f86c083f"
       },
       "importance": 57
     },
@@ -549,10 +506,11 @@
       "labs": [
         "qwen",
         "bytedance",
-        "ibm"
+        "ibm",
+        "mistral"
       ],
       "official": 0,
-      "press": 3,
+      "press": 4,
       "outlets": [
         "أراجيك - Arageek"
       ],
@@ -563,59 +521,53 @@
         "kind": "press",
         "id": "qwen:df486128590953"
       },
-      "importance": 54
+      "importance": 56
     }
   ],
   "trending": {
     "entities": [
       {
-        "name": "Qwen 4 35B",
-        "count": 17,
-        "prev": 1,
-        "labs": [
-          "qwen"
-        ]
-      },
-      {
-        "name": "Gemini 4 Neon",
-        "count": 12,
-        "prev": 5,
-        "labs": []
-      },
-      {
-        "name": "Qwen 4",
-        "count": 8,
-        "prev": 0,
-        "labs": []
-      },
-      {
         "name": "Gemini 4",
-        "count": 8,
+        "count": 10,
         "prev": 5,
         "labs": [
           "google-deepmind"
         ]
       },
       {
-        "name": "MiniMax 2.74",
-        "count": 6,
+        "name": "Qwen 4",
+        "count": 9,
         "prev": 0,
         "labs": []
       },
       {
-        "name": "Gemini 4 Carbon",
-        "count": 6,
-        "prev": 1,
+        "name": "Gemini 4 Neon",
+        "count": 9,
+        "prev": 8,
         "labs": []
+      },
+      {
+        "name": "Qwen 4 35B",
+        "count": 9,
+        "prev": 9,
+        "labs": [
+          "qwen"
+        ]
       },
       {
         "name": "GLM 5.4",
         "count": 6,
-        "prev": 12,
+        "prev": 15,
         "labs": [
           "mistral",
           "amazon"
         ]
+      },
+      {
+        "name": "Gemini 4 Carbon",
+        "count": 5,
+        "prev": 2,
+        "labs": []
       },
       {
         "name": "Qwen 3.8 27B",
@@ -630,43 +582,17 @@
         "labs": []
       },
       {
-        "name": "Claude Opus 5.5",
+        "name": "MiniMax 2.74",
         "count": 3,
-        "prev": 0,
+        "prev": 3,
         "labs": []
-      },
-      {
-        "name": "DeepSeek 4.1 Pro",
-        "count": 3,
-        "prev": 1,
-        "labs": []
-      },
-      {
-        "name": "GPT 6.2",
-        "count": 3,
-        "prev": 1,
-        "labs": []
-      },
-      {
-        "name": "Granite 5.0 4B",
-        "count": 3,
-        "prev": 6,
-        "labs": []
-      },
-      {
-        "name": "Gemini 4 Live",
-        "count": 3,
-        "prev": 19,
-        "labs": [
-          "google-deepmind"
-        ]
       }
     ],
     "topics": [
       {
         "name": "agents",
-        "count": 40,
-        "prev": 53,
+        "count": 44,
+        "prev": 59,
         "labs": [
           "anthropic",
           "openai",
@@ -674,8 +600,8 @@
           "meta",
           "mistral",
           "cohere",
-          "qwen",
           "microsoft",
+          "qwen",
           "tencent",
           "amazon",
           "ibm",
@@ -684,8 +610,8 @@
       },
       {
         "name": "coding",
-        "count": 38,
-        "prev": 33,
+        "count": 43,
+        "prev": 36,
         "labs": [
           "anthropic",
           "openai",
@@ -700,28 +626,56 @@
         ]
       },
       {
+        "name": "audio",
+        "count": 10,
+        "prev": 2,
+        "labs": [
+          "google-deepmind",
+          "cohere",
+          "ibm"
+        ]
+      },
+      {
         "name": "multimodal",
-        "count": 9,
-        "prev": 10,
+        "count": 7,
+        "prev": 12,
         "labs": [
           "anthropic",
           "google-deepmind",
           "mistral",
-          "qwen",
           "microsoft",
           "baidu",
+          "qwen",
           "amazon",
           "ibm",
           "nvidia"
         ]
       },
       {
-        "name": "audio",
-        "count": 7,
-        "prev": 2,
+        "name": "rag",
+        "count": 5,
+        "prev": 4,
         "labs": [
-          "google-deepmind",
-          "cohere"
+          "meta",
+          "mistral",
+          "cohere",
+          "tencent",
+          "ibm",
+          "nvidia"
+        ]
+      },
+      {
+        "name": "safety",
+        "count": 4,
+        "prev": 15,
+        "labs": [
+          "anthropic",
+          "openai",
+          "meta",
+          "microsoft",
+          "amazon",
+          "ibm",
+          "nvidia"
         ]
       },
       {
@@ -736,19 +690,6 @@
         ]
       },
       {
-        "name": "rag",
-        "count": 3,
-        "prev": 4,
-        "labs": [
-          "meta",
-          "mistral",
-          "cohere",
-          "tencent",
-          "ibm",
-          "nvidia"
-        ]
-      },
-      {
         "name": "open-source",
         "count": 3,
         "prev": 6,
@@ -758,50 +699,10 @@
           "amazon",
           "nvidia"
         ]
-      },
-      {
-        "name": "safety",
-        "count": 2,
-        "prev": 15,
-        "labs": [
-          "anthropic",
-          "openai",
-          "meta",
-          "microsoft",
-          "amazon",
-          "ibm",
-          "nvidia"
-        ]
-      },
-      {
-        "name": "reasoning",
-        "count": 2,
-        "prev": 8,
-        "labs": [
-          "openai",
-          "mistral",
-          "qwen",
-          "microsoft",
-          "amazon",
-          "nvidia"
-        ]
       }
     ]
   },
   "unconfirmed": [
-    {
-      "id": "minimax:9a0c52d2112863",
-      "lab": "minimax",
-      "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWktZTMyWUE4MjJQX05VdEh4ZGxMVjl4bmN0WlRGWUd5TGFkWUJvbkg3QXpHeGpyWXN0Q2tLTDRKVE1jRndiczNGQWxDUl9SNzhBRUtvS2c4N2xZV2h0QUtORm12OW92ZkRoeVJmUUp5SWlaY29hQXFmeGstUW1neUVtbWV2cVR1cnV3Z0NoaUFVaTkwSHRmb3Q3c0g3M0JZNmwtelhFRU5oLTA?oc=5",
-      "outlets": [
-        "TechNode",
-        "Mezha.net",
-        "KarloBag.eu"
-      ],
-      "reports": 3,
-      "at": "2026-12-08T06:15:48.000Z"
-    },
     {
       "id": "google-deepmind:5306b19878c6c0",
       "lab": "google-deepmind",
@@ -813,6 +714,18 @@
       ],
       "reports": 2,
       "at": "2026-12-09T14:30:00.000Z"
+    },
+    {
+      "id": "bytedance:63a13c1422b5bc",
+      "lab": "bytedance",
+      "title": "ByteDance launches biggest overhaul in years, CEO Liang Rubo takes charge of AI models",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLVpXaGt1LWdXOTNxR2N2MWdSZ1o1cWt0ZnpCVWhoMTBhMU5ObGgtbG5OS09KQkJDUnBCMmoteFV0djQ1dDF4cjNuWVZGbUt2Y1QyMHRBNnA1RnZsTEZhZmNYRzlJV1F0M1kwcDlCdkxPLUgtYzdtWEVBb1JEdlczWkFscmJ6RGNSR3Z6OFkwNld6RDdqZDE1NzhaaTBUeF9JaTdMdGtfOUtQSE9VdnhYWHp6TGN6amgyS3gxcjV2cGk4VWtaV1JVRzlzM25QOThyVXp1Y3EzQQ?oc=5",
+      "outlets": [
+        "Quartz",
+        "联合早报"
+      ],
+      "reports": 2,
+      "at": "2026-12-09T05:54:04.000Z"
     }
   ]
 }

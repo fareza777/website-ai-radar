@@ -1,5 +1,30 @@
 [
   {
+    "id": "6437dd862207468c",
+    "lab": "nvidia",
+    "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+    "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "firstSeenAt": "2026-12-11T07:39:43.358Z",
+    "updatedAt": "2026-12-10T17:00:00.000Z",
+    "excerpt": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can... AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can stay hidden until GPU work begins. The NVIDIA OptiX Toolkit provides , strict Google Mock-based tests…",
+    "summary": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature.",
+    "benefit": "API/SDK change — check whether your integration needs an update or can use the new capability.",
+    "summarySource": "template",
+    "category": "api",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 50,
+    "contentHash": "f4c98fc9a2a1"
+  },
+  {
     "id": "2c548cee97772fec",
     "lab": "nvidia",
     "title": "TensorRT-LLM v1.4.0",
@@ -642,7 +667,7 @@
     "importance": 65,
     "contentHash": "effdeb029636",
     "meta": {
-      "likes": 76,
+      "likes": 77,
       "downloads": 1266,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
@@ -910,7 +935,7 @@
     "importance": 66,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 93,
+      "likes": 99,
       "downloads": 20476,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
@@ -3353,7 +3378,7 @@
     "importance": 64,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 60,
+      "likes": 61,
       "downloads": 16153,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
@@ -3554,7 +3579,7 @@
     "importance": 74,
     "contentHash": "1bc2fd3b97e9",
     "meta": {
-      "likes": 1033,
+      "likes": 1035,
       "downloads": 55396,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
       "pipeline": "automatic-speech-recognition",
