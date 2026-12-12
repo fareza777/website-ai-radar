@@ -1,5 +1,82 @@
 [
   {
+    "id": "ad347d78bdf85b34",
+    "modelId": "tencent/hy4",
+    "name": "Tencent: Hy4",
+    "lab": "tencent",
+    "at": "2026-12-12T18:29:52.338Z",
+    "field": "prompt",
+    "from": 0.834,
+    "to": 0.417,
+    "change": -50
+  },
+  {
+    "id": "8433481e39577f31",
+    "modelId": "tencent/hy4",
+    "name": "Tencent: Hy4",
+    "lab": "tencent",
+    "at": "2026-12-12T18:29:52.338Z",
+    "field": "completion",
+    "from": 2.501,
+    "to": 1.2505,
+    "change": -50
+  },
+  {
+    "id": "a072f31a003bfe34",
+    "modelId": "deepseek/deepseek-v4-pro-0813",
+    "name": "DeepSeek: DeepSeek V4 Pro 0813",
+    "lab": "deepseek",
+    "at": "2026-12-12T18:29:52.338Z",
+    "field": "prompt",
+    "from": 0.1307,
+    "to": 0.55,
+    "change": 320.8
+  },
+  {
+    "id": "ef9ec442004f0efb",
+    "modelId": "deepseek/deepseek-v4-pro-0813",
+    "name": "DeepSeek: DeepSeek V4 Pro 0813",
+    "lab": "deepseek",
+    "at": "2026-12-12T18:29:52.338Z",
+    "field": "completion",
+    "from": 4.4,
+    "to": 2,
+    "change": -54.5
+  },
+  {
+    "id": "54403bc0424ad317",
+    "modelId": "qwen/qwen3.5-397b-a17b",
+    "name": "Qwen: Qwen3.5 397B A17B",
+    "lab": "qwen",
+    "at": "2026-12-12T18:29:52.338Z",
+    "field": "prompt",
+    "from": 0.5,
+    "to": 0.45,
+    "change": -10
+  },
+  {
+    "id": "a64b4a9dbf5b0b69",
+    "modelId": "qwen/qwen3.5-397b-a17b",
+    "name": "Qwen: Qwen3.5 397B A17B",
+    "lab": "qwen",
+    "at": "2026-12-12T18:29:52.338Z",
+    "field": "completion",
+    "from": 3.6,
+    "to": 3,
+    "change": -16.7
+  },
+  {
+    "id": "cb22186578f988e6",
+    "modelId": "qwen/qwen3-next-80b-a3b-instruct",
+    "name": "Qwen: Qwen3 Next 80B A3B Instruct",
+    "lab": "qwen",
+    "at": "2026-12-12T18:29:52.338Z",
+    "field": "prompt",
+    "from": 0.1,
+    "to": 0.09,
+    "change": -10
+  },
+  {
     "id": "d790a7fb16419896",
     "modelId": "deepseek/deepseek-v4.1-flash-1017",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
