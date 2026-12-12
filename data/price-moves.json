@@ -1,5 +1,49 @@
 [
   {
+    "id": "d790a7fb16419896",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "lab": "deepseek",
+    "at": "2026-12-12T02:35:10.769Z",
+    "field": "prompt",
+    "from": 0.02,
+    "to": 0.045,
+    "change": 125
+  },
+  {
+    "id": "ab69282ab1aeee20",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "lab": "deepseek",
+    "at": "2026-12-12T02:35:10.769Z",
+    "field": "completion",
+    "from": 0.2,
+    "to": 0.25,
+    "change": 25
+  },
+  {
+    "id": "5ed0c4db2f7d5032",
+    "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
+    "name": "NVIDIA: Nemotron 3 Ultra",
+    "lab": "nvidia",
+    "at": "2026-12-12T02:35:10.769Z",
+    "field": "prompt",
+    "from": 0.5,
+    "to": 0.3,
+    "change": -40
+  },
+  {
+    "id": "323ac36c1a81d40b",
+    "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
+    "name": "NVIDIA: Nemotron 3 Ultra",
+    "lab": "nvidia",
+    "at": "2026-12-12T02:35:10.769Z",
+    "field": "completion",
+    "from": 2.15,
+    "to": 1.2,
+    "change": -44.2
+  },
+  {
     "id": "7c2fddde2262a0da",
     "modelId": "thinkingmachines/inkling",
     "name": "Thinking Machines: Inkling",

@@ -1,5 +1,54 @@
 [
   {
+    "id": "debdc3ad23511ee8",
+    "lab": "amazon",
+    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-11T18:54:00.000Z",
+    "firstSeenAt": "2026-12-12T02:35:10.769Z",
+    "updatedAt": "2026-12-11T18:54:00.000Z",
+    "excerpt": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax…",
+    "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "coding",
+      "multimodal"
+    ],
+    "importance": 75,
+    "contentHash": "8a29a2b8e08e"
+  },
+  {
+    "id": "4763bfe7d1fae129",
+    "lab": "amazon",
+    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-11T16:12:47.000Z",
+    "firstSeenAt": "2026-12-12T02:35:10.769Z",
+    "updatedAt": "2026-12-11T16:12:47.000Z",
+    "excerpt": "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock . Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data. Teams that build agents write and run the agent loop, sandboxing infrastructure, and the session state management around them. Claude Managed Agents for Amazon Bedrock provides that loop and…",
+    "summary": "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock .",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents"
+    ],
+    "importance": 65,
+    "contentHash": "1842c19ef196"
+  },
+  {
     "id": "a3d134d1bc0435d8",
     "lab": "amazon",
     "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
@@ -1196,11 +1245,11 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 56,
+    "importance": 57,
     "contentHash": "afbb4ed9195d",
     "meta": {
-      "likes": 5,
-      "downloads": 15493,
+      "likes": 6,
+      "downloads": 16353,
       "repo": "amazon/chronos-3-mini",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -1228,8 +1277,8 @@
     "importance": 61,
     "contentHash": "7dbe048af3ac",
     "meta": {
-      "likes": 25,
-      "downloads": 3046,
+      "likes": 26,
+      "downloads": 3888,
       "repo": "amazon/chronos-3-large",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -1254,11 +1303,11 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 65,
+    "importance": 66,
     "contentHash": "3f35f6e5664e",
     "meta": {
-      "likes": 83,
-      "downloads": 6501,
+      "likes": 86,
+      "downloads": 7624,
       "repo": "amazon/chronos-3-base",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -7685,7 +7734,7 @@
     "contentHash": "f6b52138e9a2",
     "meta": {
       "likes": 16,
-      "downloads": 236,
+      "downloads": 226,
       "repo": "amazon/LAR-27B",
       "license": "apache-2.0"
     }
@@ -8745,7 +8794,7 @@
     "contentHash": "2462e1ba8e00",
     "meta": {
       "likes": 14,
-      "downloads": 686,
+      "downloads": 681,
       "repo": "amazon/ALoDLM-1.7B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
@@ -8776,7 +8825,7 @@
     "contentHash": "48b7b19078e5",
     "meta": {
       "likes": 67,
-      "downloads": 885,
+      "downloads": 870,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"

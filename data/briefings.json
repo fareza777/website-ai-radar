@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-12",
+    "generatedAt": "2026-12-12T02:35:10.769Z",
+    "stats": {
+      "updates24h": 12,
+      "labsActive24h": 6,
+      "updates7d": 131,
+      "newModels7d": 27
+    },
+    "source": "template",
+    "headline": "12 updates from 6 AI labs in the last 24 hours · 27 model releases this week.",
+    "bullets": [
+      {
+        "text": "Amazon: OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+        "itemId": "debdc3ad23511ee8",
+        "lab": "amazon"
+      },
+      {
+        "text": "OpenAI: Introducing GPT‑6.3 Astra",
+        "itemId": "a0beaac744c1327e",
+        "lab": "openai"
+      },
+      {
+        "text": "Amazon: Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+        "itemId": "4763bfe7d1fae129",
+        "lab": "amazon"
+      },
+      {
+        "text": "Google DeepMind: Easing power grid congestion",
+        "itemId": "dd771960aa9cfc89",
+        "lab": "google-deepmind"
+      },
+      {
+        "text": "NVIDIA: Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+        "itemId": "611cdd5f0a05a50b",
+        "lab": "nvidia"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "generatedAt": "2026-12-11T07:39:43.358Z",
     "stats": {
@@ -1087,50 +1126,6 @@
         "text": "OpenAI: Gondola doubles revenue as its team builds more with Codex",
         "itemId": "90d79223706ea3ab",
         "lab": "openai"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "generatedAt": "2026-11-12T11:27:52.026Z",
-    "stats": {
-      "updates24h": 24,
-      "labsActive24h": 6,
-      "updates7d": 153,
-      "newModels7d": 38
-    },
-    "source": "template",
-    "headline": "24 updates from 6 AI labs in the last 24 hours · 38 model releases this week.",
-    "bullets": [
-      {
-        "text": "Amazon: Ornith-1.0-9B and Ornith-1.0-35B models now available on Amazon SageMaker JumpStart",
-        "itemId": "f3cf1418c9269a8d",
-        "lab": "amazon"
-      },
-      {
-        "text": "Amazon: DeepSeek-V4-Pro, DeepSeek-V4-Flash, and DeepSeek-V4.1-Flash models now available on Amazon SageMaker JumpStart",
-        "itemId": "2a6900735adaed7f",
-        "lab": "amazon"
-      },
-      {
-        "text": "Meta AI: Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
-        "itemId": "2b28b84b904e42b5",
-        "lab": "meta"
-      },
-      {
-        "text": "Meta AI: meta-encoder-v1",
-        "itemId": "b95791744e5c9319",
-        "lab": "meta"
-      },
-      {
-        "text": "OpenAI: Gilbert + Tobin rethinks the business of law with AI",
-        "itemId": "f28f90d2895a812c",
-        "lab": "openai"
-      },
-      {
-        "text": "Google DeepMind: Gemini Decisions API: Fast, calibrated multimodal decisions",
-        "itemId": "cce714811b519a82",
-        "lab": "google-deepmind"
       }
     ]
   }

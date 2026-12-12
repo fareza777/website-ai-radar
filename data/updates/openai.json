@@ -1,5 +1,88 @@
 [
   {
+    "id": "9b95591301a431cd",
+    "lab": "openai",
+    "title": "Codex CLI rust v0.177.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+    "sourceId": "openai-codex",
+    "sourceName": "GitHub · openai/codex",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-11T23:28:18.000Z",
+    "firstSeenAt": "2026-12-12T02:35:10.769Z",
+    "updatedAt": "2026-12-11T23:28:18.000Z",
+    "excerpt": "New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. ( #67276 ) Changelog Full Changelog: rust-v0.177.1...rust-v0.177.3",
+    "summary": "OpenAI shipped Codex CLI rust v0.177.3 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding",
+      "reasoning"
+    ],
+    "importance": 25,
+    "contentHash": "9aa3315c70f7",
+    "meta": {
+      "version": "v0.177.3",
+      "semver": "patch",
+      "repo": "openai/codex",
+      "package": "rust"
+    }
+  },
+  {
+    "id": "7ac0faaa72f5065c",
+    "lab": "openai",
+    "title": "Codex CLI rust v0.177.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+    "sourceId": "openai-codex",
+    "sourceName": "GitHub · openai/codex",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-11T19:32:44.000Z",
+    "firstSeenAt": "2026-12-12T02:35:10.769Z",
+    "updatedAt": "2026-12-11T19:32:44.000Z",
+    "excerpt": "Release 0.177.2",
+    "summary": "OpenAI shipped Codex CLI rust v0.177.2 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "975bc3714a88",
+    "meta": {
+      "version": "v0.177.2",
+      "semver": "patch",
+      "repo": "openai/codex",
+      "package": "rust"
+    }
+  },
+  {
+    "id": "a0beaac744c1327e",
+    "lab": "openai",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News (RSS)",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-11T19:00:00.000Z",
+    "firstSeenAt": "2026-12-12T02:35:10.769Z",
+    "updatedAt": "2026-12-11T19:00:00.000Z",
+    "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 70,
+    "contentHash": "84bc0df4a18c"
+  },
+  {
     "id": "b18e8171c05cdb6a",
     "lab": "openai",
     "title": "Codex CLI rust v0.177.1",
@@ -88,6 +171,53 @@
       "repo": "openai/codex",
       "package": "rust"
     }
+  },
+  {
+    "id": "e9e709dd7903baff",
+    "lab": "openai",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News (RSS)",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "firstSeenAt": "2026-12-12T02:35:10.769Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 80,
+    "contentHash": "94eff1e1e113"
+  },
+  {
+    "id": "20e84929397229ed",
+    "lab": "openai",
+    "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
+    "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
+    "sourceId": "openai-dev",
+    "sourceName": "OpenAI Developer Blog",
+    "sourceType": "rss",
+    "trust": "mirror",
+    "verified": true,
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "firstSeenAt": "2026-12-12T02:35:10.769Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "excerpt": "How we used Audio Understanding to evaluate pronunciation, regional accents, and dialect consistency while refining custom voices for multilingual agents.",
+    "summary": "How we used Audio Understanding to evaluate pronunciation, regional accents, and dialect consistency while refining custom voices for multilingual agents.",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [
+      "agents",
+      "audio"
+    ],
+    "importance": 45,
+    "contentHash": "108adee8e11a"
   },
   {
     "id": "6038bf24f14a4bd6",
@@ -1729,7 +1859,7 @@
   {
     "id": "e683d40fba103b5f",
     "lab": "openai",
-    "title": "The Silent Consensus",
+    "title": "The silent consensus",
     "url": "https://openai.com/index/the-silent-consensus",
     "sourceId": "openai-news",
     "sourceName": "OpenAI News (RSS)",
@@ -1738,7 +1868,7 @@
     "verified": true,
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "firstSeenAt": "2026-11-18T20:40:41.755Z",
-    "updatedAt": "2026-11-18T00:00:00.000Z",
+    "updatedAt": "2026-12-12T02:35:10.769Z",
     "excerpt": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
     "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
     "benefit": "A new product capability you may be able to use right away, without code changes.",
@@ -1746,7 +1876,7 @@
     "category": "feature",
     "tags": [],
     "importance": 55,
-    "contentHash": "9f78d1632abc"
+    "contentHash": "7dd06693a6d9"
   },
   {
     "id": "c27881577845a8ee",
