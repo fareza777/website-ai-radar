@@ -6,7 +6,7 @@
     "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 128,
+    "upvotes": 131,
     "org": "halley-lab",
     "githubRepo": "https://github.com/Halley-Lab/Awesome-3D-Coding",
     "firstSeenAt": "2026-12-12T02:35:10.769Z"
@@ -30,22 +30,9 @@
     "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 86,
+    "upvotes": 87,
     "org": "nationaluniversityofsingapore",
     "githubRepo": "https://github.com/muzishen/Awesome-Latent-Knowledge",
-    "firstSeenAt": "2026-12-11T07:39:43.358Z"
-  },
-  {
-    "id": "2612.15631",
-    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-    "url": "https://huggingface.co/papers/2612.15631",
-    "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different…",
-    "publishedAt": "2026-12-09T00:00:00.000Z",
-    "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 56,
-    "org": "qwen",
-    "lab": "qwen",
-    "githubRepo": "https://github.com/QwenLM/Qwen-SVG",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
   },
   {
@@ -55,8 +42,21 @@
     "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 52,
+    "upvotes": 64,
     "org": "dagroup-pku",
+    "firstSeenAt": "2026-12-11T07:39:43.358Z"
+  },
+  {
+    "id": "2612.15631",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "url": "https://huggingface.co/papers/2612.15631",
+    "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different…",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "submittedAt": "2026-12-11T00:00:00.000Z",
+    "upvotes": 60,
+    "org": "qwen",
+    "lab": "qwen",
+    "githubRepo": "https://github.com/QwenLM/Qwen-SVG",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
   },
   {
@@ -101,7 +101,7 @@
     "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 3,
+    "upvotes": 4,
     "org": "amazon",
     "lab": "amazon",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
@@ -113,7 +113,7 @@
     "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 0,
+    "upvotes": 1,
     "org": "tencent",
     "lab": "tencent",
     "githubRepo": "https://github.com/hanyangyu1021/Steer-S1",
@@ -186,7 +186,7 @@
     "summary": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-10T00:00:00.000Z",
-    "upvotes": 40,
+    "upvotes": 42,
     "org": "mindlab-research",
     "firstSeenAt": "2026-12-12T02:35:10.769Z"
   },
@@ -526,7 +526,7 @@
     "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software…",
     "publishedAt": "2026-12-07T00:00:00.000Z",
     "submittedAt": "2026-12-08T00:00:00.000Z",
-    "upvotes": 24,
+    "upvotes": 25,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/NVlabs/nanolize",
@@ -3668,87 +3668,5 @@
     "org": "bytedance-seed",
     "lab": "bytedance",
     "firstSeenAt": "2026-10-30T10:10:53.380Z"
-  },
-  {
-    "id": "2610.35201",
-    "title": "DTCA: Denoising Token Credit Assignment for Reinforcement Learning in Diffusion Language Models",
-    "url": "https://huggingface.co/papers/2610.35201",
-    "summary": "Diffusion language models (DLMs) generate text through iterative denoising, enabling bidirectional context modeling and parallel token refinement. Recent studies have applied reinforcement learning (RL) to DLMs and improved their reasoning performance. However, the iterative denoising process makes credit assignment more challenging, as final outcome rewards provide limited information about how different tokens…",
-    "publishedAt": "2026-10-26T00:00:00.000Z",
-    "submittedAt": "2026-10-29T00:00:00.000Z",
-    "upvotes": 256,
-    "org": "omniai-zju",
-    "githubRepo": "https://github.com/ZJU-OmniAI/DTCA",
-    "firstSeenAt": "2026-10-29T10:08:49.449Z"
-  },
-  {
-    "id": "2610.32749",
-    "title": "Efficient Streaming Audio-Visual Target Speaker Extraction for Real-World Acoustic Scenes",
-    "url": "https://huggingface.co/papers/2610.32749",
-    "summary": "Streaming audio-visual target speaker extraction (AVTSE) is essential for latency-sensitive applications. However, current causal systems face two coupled gaps. First, standard benchmarks fix the number of speakers at two and ignore the near-/far-field interference, reverberation, and sudden noise of real scenes. Second, high-performance causal architectures are too heavy for edge deployment. Lightweight…",
-    "publishedAt": "2026-10-23T00:00:00.000Z",
-    "submittedAt": "2026-10-29T00:00:00.000Z",
-    "upvotes": 227,
-    "org": "thu-ml",
-    "githubRepo": "https://github.com/JusperLee/Falcon",
-    "firstSeenAt": "2026-10-29T10:08:49.449Z"
-  },
-  {
-    "id": "2610.35684",
-    "title": "OmniShowcase: Omnidirectional Subject-Consistent Video Generation from Multi-View Images",
-    "url": "https://huggingface.co/papers/2610.35684",
-    "summary": "Generating videos of a specific subject from a few reference images remains challenging when the camera reveals surfaces that are not visible in the input. Early subject-to-video (S2V) methods condition on a single reference image and must therefore infer the subject's unseen appearance and geometry as the viewpoint changes. To address this limitation, recent methods extend S2V to multiple reference views, providing…",
-    "publishedAt": "2026-10-26T00:00:00.000Z",
-    "submittedAt": "2026-10-29T00:00:00.000Z",
-    "upvotes": 142,
-    "org": "kaist-ai",
-    "githubRepo": "https://github.com/justin4ai/OmniShowcase",
-    "firstSeenAt": "2026-10-29T18:32:11.922Z"
-  },
-  {
-    "id": "2610.37230",
-    "title": "TAO: Tool-Aware Joint Scheduling for LLM-Based Agentic Serving",
-    "url": "https://huggingface.co/papers/2610.37230",
-    "summary": "Agentic services alternate between model inference on clustered GPUs and external tools on distributed CPUs. In this scenario, existing systems (1) overlook tool-return readiness in service evaluation, wasting limited resources, and (2) use heuristic strategies to decide admission and placement on GPUs, resulting in suboptimal scheduling decisions. To bridge this gap, we present TAO, a tool-aware joint scheduling…",
-    "publishedAt": "2026-10-27T00:00:00.000Z",
-    "submittedAt": "2026-10-29T00:00:00.000Z",
-    "upvotes": 96,
-    "org": "aior-research",
-    "firstSeenAt": "2026-10-31T05:55:30.561Z"
-  },
-  {
-    "id": "2610.31670",
-    "title": "Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success",
-    "url": "https://huggingface.co/papers/2610.31670",
-    "summary": "Robot foundation models are typically evaluated through costly closed-loop rollouts, motivating low-cost offline proxies for model capability. The Platonic Representation Hypothesis (PRH) suggests that as representations improve, modalities such as vision and language converge toward a shared statistical model of reality. We ask whether motion trajectories form another such modality: as embodied models become more…",
-    "publishedAt": "2026-10-23T00:00:00.000Z",
-    "submittedAt": "2026-10-29T00:00:00.000Z",
-    "upvotes": 56,
-    "org": "riceuniversity",
-    "githubRepo": "https://github.com/yunfeixie233/sensorimotor-alignment",
-    "firstSeenAt": "2026-10-31T12:44:47.503Z"
-  },
-  {
-    "id": "2601.15351",
-    "title": "OmniSpectra: A Unified Foundation Model for Universal Spectra Representation Learning",
-    "url": "https://huggingface.co/papers/2601.15351",
-    "summary": "Standard sequence models encode position by token rank rather than physical coordinate, typically forcing practitioners to destructively resample continuous physical signals such as spectra observed across heterogeneous instruments. We identify this coordinate mismatch as a structural limitation in cross-instrument representation learning, and propose OmniSpectra, a wavelength-native foundation model for spectral…",
-    "publishedAt": "2026-10-23T00:00:00.000Z",
-    "submittedAt": "2026-10-29T00:00:00.000Z",
-    "upvotes": 44,
-    "org": null,
-    "firstSeenAt": "2026-11-01T22:10:15.829Z"
-  },
-  {
-    "id": "2610.34186",
-    "title": "HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience",
-    "url": "https://huggingface.co/papers/2610.34186",
-    "summary": "Extending Vision-Language-Action models (VLAs) to humanoid robots requires coordinated whole-body control and diverse demonstrations that are costly to collect in real-world scenarios. Although egocentric human demonstrations provide a complementary source of task experience, differences in visual embodiment and missing robot proprioception complicate transfer to humanoid policies. To address these challenges, we…",
-    "publishedAt": "2026-10-25T00:00:00.000Z",
-    "submittedAt": "2026-10-29T00:00:00.000Z",
-    "upvotes": 44,
-    "org": null,
-    "githubRepo": "https://github.com/yliu-cs/HuGe",
-    "firstSeenAt": "2026-11-02T00:02:39.418Z"
   }
 ]

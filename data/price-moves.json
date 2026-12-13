@@ -1,5 +1,166 @@
 [
   {
+    "id": "93db4e1e32a31564",
+    "modelId": "thinkingmachines/inkling-2-small",
+    "name": "Thinking Machines: Inkling 2 Small",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "prompt",
+    "from": 0.15,
+    "to": 0.3,
+    "change": 100
+  },
+  {
+    "id": "1ffd599cc0621d62",
+    "modelId": "thinkingmachines/inkling-2-small",
+    "name": "Thinking Machines: Inkling 2 Small",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "completion",
+    "from": 0.5,
+    "to": 1,
+    "change": 100
+  },
+  {
+    "id": "f31ba570f55e56d7",
+    "modelId": "qwen/qwen3.8-flash",
+    "name": "Qwen: Qwen3.8 Flash",
+    "lab": "qwen",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "prompt",
+    "from": 0.113,
+    "to": 0.15,
+    "change": 32.7
+  },
+  {
+    "id": "02899c94441c2cf6",
+    "modelId": "qwen/qwen3.8-flash",
+    "name": "Qwen: Qwen3.8 Flash",
+    "lab": "qwen",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "completion",
+    "from": 0.382,
+    "to": 0.47,
+    "change": 23
+  },
+  {
+    "id": "ed77cf3dc29e3abf",
+    "modelId": "z-ai/glm-5.3-flash",
+    "name": "Z.ai: GLM 5.3 Flash",
+    "lab": "zai",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "prompt",
+    "from": 0.15,
+    "to": 0.074,
+    "change": -50.7
+  },
+  {
+    "id": "6e8de2496189b0f6",
+    "modelId": "z-ai/glm-5.3-flash",
+    "name": "Z.ai: GLM 5.3 Flash",
+    "lab": "zai",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "completion",
+    "from": 0.5,
+    "to": 0.24,
+    "change": -52
+  },
+  {
+    "id": "733f4177b3d2f3ec",
+    "modelId": "qwen/qwen3.8-27b:tee",
+    "name": "Qwen: Qwen3.8 27B (TEE)",
+    "lab": "qwen",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "prompt",
+    "from": 0.034,
+    "to": 0.06,
+    "change": 76.5
+  },
+  {
+    "id": "d97ef2c11768dd64",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "prompt",
+    "from": 0.06,
+    "to": 0.05,
+    "change": -16.7
+  },
+  {
+    "id": "3a5804b71e55e4b5",
+    "modelId": "thinkingmachines/inkling",
+    "name": "Thinking Machines: Inkling",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "prompt",
+    "from": 1.25,
+    "to": 1.2,
+    "change": -4
+  },
+  {
+    "id": "7dc5de60778e95f6",
+    "modelId": "thinkingmachines/inkling",
+    "name": "Thinking Machines: Inkling",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "completion",
+    "from": 5.0625,
+    "to": 5,
+    "change": -1.2
+  },
+  {
+    "id": "0b7afd3d6d707a97",
+    "modelId": "moonshotai/kimi-k2.6",
+    "name": "MoonshotAI: Kimi K2.6",
+    "lab": "moonshot",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "prompt",
+    "from": 0.95,
+    "to": 0.65,
+    "change": -31.6
+  },
+  {
+    "id": "c060b7ef28f98e2d",
+    "modelId": "moonshotai/kimi-k2.6",
+    "name": "MoonshotAI: Kimi K2.6",
+    "lab": "moonshot",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "completion",
+    "from": 4,
+    "to": 3.41,
+    "change": -14.7
+  },
+  {
+    "id": "9a50fc39ee828e89",
+    "modelId": "google/gemma-4-26b-a4b-it",
+    "name": "Google: Gemma 4 26B A4B ",
+    "lab": "google-deepmind",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "completion",
+    "from": 0.225,
+    "to": 0.2025,
+    "change": -10
+  },
+  {
+    "id": "6c0f543af1d27877",
+    "modelId": "google/gemma-4-26b-a4b-it:tee",
+    "name": "Google: Gemma 4 26B A4B  (TEE)",
+    "lab": "google-deepmind",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "prompt",
+    "from": 0.045,
+    "to": 0.032,
+    "change": -28.9
+  },
+  {
+    "id": "5faa2c2f5ff9a152",
+    "modelId": "google/gemma-4-26b-a4b-it:tee",
+    "name": "Google: Gemma 4 26B A4B  (TEE)",
+    "lab": "google-deepmind",
+    "at": "2026-12-13T09:09:26.504Z",
+    "field": "completion",
+    "from": 0.165,
+    "to": 0.117,
+    "change": -29.1
+  },
+  {
     "id": "ad347d78bdf85b34",
     "modelId": "tencent/hy4",
     "name": "Tencent: Hy4",

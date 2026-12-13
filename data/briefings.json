@@ -1,16 +1,21 @@
 [
   {
     "date": "2026-12-13",
-    "generatedAt": "2026-12-12T18:29:52.338Z",
+    "generatedAt": "2026-12-13T09:09:26.504Z",
     "stats": {
-      "updates24h": 9,
-      "labsActive24h": 5,
-      "updates7d": 132,
+      "updates24h": 1,
+      "labsActive24h": 1,
+      "updates7d": 133,
       "newModels7d": 27
     },
     "source": "template",
-    "headline": "9 updates from 5 AI labs in the last 24 hours · 27 model releases this week.",
+    "headline": "A quiet day — here are the highlights from the last 72 hours across 10 labs.",
     "bullets": [
+      {
+        "text": "OpenAI: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "itemId": "e9e709dd7903baff",
+        "lab": "openai"
+      },
       {
         "text": "Amazon: OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
         "itemId": "debdc3ad23511ee8",
@@ -22,24 +27,19 @@
         "lab": "openai"
       },
       {
-        "text": "NVIDIA: Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
-        "itemId": "611cdd5f0a05a50b",
-        "lab": "nvidia"
+        "text": "Amazon: Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+        "itemId": "4763bfe7d1fae129",
+        "lab": "amazon"
       },
       {
-        "text": "Alibaba Qwen: Qwen Code desktop v0.29.10",
-        "itemId": "0fd1224c3f40b4cf",
-        "lab": "qwen"
+        "text": "Google DeepMind: Accurate, robust transcription for real-world audio",
+        "itemId": "943cb21e642c292e",
+        "lab": "google-deepmind"
       },
       {
-        "text": "Alibaba Qwen: Qwen Code sdk-typescript v0.1.51",
-        "itemId": "e5aa9c33cac9977d",
-        "lab": "qwen"
-      },
-      {
-        "text": "OpenAI: Codex CLI rust v0.177.3",
-        "itemId": "9b95591301a431cd",
-        "lab": "openai"
+        "text": "Google DeepMind: Easing power grid congestion",
+        "itemId": "dd771960aa9cfc89",
+        "lab": "google-deepmind"
       }
     ]
   },
