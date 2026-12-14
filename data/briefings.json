@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-14",
+    "generatedAt": "2026-12-14T01:05:07.856Z",
+    "stats": {
+      "updates24h": 3,
+      "labsActive24h": 1,
+      "updates7d": 130,
+      "newModels7d": 25
+    },
+    "source": "template",
+    "headline": "3 updates from 1 AI labs in the last 24 hours · 25 model releases this week.",
+    "bullets": [
+      {
+        "text": "Alibaba Qwen: Qwen Code desktop v0.30.0",
+        "itemId": "35b5fc5e701e9ecb",
+        "lab": "qwen"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code v0.30.0",
+        "itemId": "8f9aa9c7feae62be",
+        "lab": "qwen"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "generatedAt": "2026-12-13T09:09:26.504Z",
     "stats": {
@@ -1087,45 +1111,6 @@
         "text": "Alibaba Qwen: Qwen Code sdk-typescript v0.1.34",
         "itemId": "3490ad7ee1940631",
         "lab": "qwen"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-14",
-    "generatedAt": "2026-11-14T10:38:13.666Z",
-    "stats": {
-      "updates24h": 15,
-      "labsActive24h": 7,
-      "updates7d": 173,
-      "newModels7d": 45
-    },
-    "source": "template",
-    "headline": "15 updates from 7 AI labs in the last 24 hours · 45 model releases this week.",
-    "bullets": [
-      {
-        "text": "NVIDIA: When One GPU Isn’t Enough: Serving GLM-5.3 Across Two NVIDIA DGX Stations with vLLM",
-        "itemId": "8f2daa11c5051ada",
-        "lab": "nvidia"
-      },
-      {
-        "text": "Amazon: Grok 4.7 now available on Kiro in AWS GovCloud (US)",
-        "itemId": "134ab56ca337ce36",
-        "lab": "amazon"
-      },
-      {
-        "text": "OpenAI: Introducing ChatGPT Wallet",
-        "itemId": "5bf4951adbe9698d",
-        "lab": "openai"
-      },
-      {
-        "text": "Amazon: Route coding agent requests to the right model on Amazon Bedrock with NVIDIA NeMo Switchyard",
-        "itemId": "94d8e8d36570e022",
-        "lab": "amazon"
-      },
-      {
-        "text": "Google DeepMind: Claim your Google Cloud Credits in Google AI Studio",
-        "itemId": "17e30fb78274e3b8",
-        "lab": "google-deepmind"
       }
     ]
   }

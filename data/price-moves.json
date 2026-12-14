@@ -1,5 +1,71 @@
 [
   {
+    "id": "43124b742ee0c7b9",
+    "modelId": "amazon/ergo-1.0:tee",
+    "name": "Amazon Ergo (TEE)",
+    "lab": "amazon",
+    "at": "2026-12-14T01:05:07.856Z",
+    "field": "prompt",
+    "from": 0.765,
+    "to": 0.6375,
+    "change": -16.7
+  },
+  {
+    "id": "6a8ce2396ea6b030",
+    "modelId": "amazon/ergo-1.0:tee",
+    "name": "Amazon Ergo (TEE)",
+    "lab": "amazon",
+    "at": "2026-12-14T01:05:07.856Z",
+    "field": "completion",
+    "from": 2.385,
+    "to": 1.9875,
+    "change": -16.7
+  },
+  {
+    "id": "3c4c42943ea2e73f",
+    "modelId": "moonshotai/kimi-k3",
+    "name": "MoonshotAI: Kimi K3",
+    "lab": "moonshot",
+    "at": "2026-12-14T01:05:07.856Z",
+    "field": "prompt",
+    "from": 0.192,
+    "to": 1.5,
+    "change": 681.3
+  },
+  {
+    "id": "aa98ffbd05497985",
+    "modelId": "moonshotai/kimi-k3",
+    "name": "MoonshotAI: Kimi K3",
+    "lab": "moonshot",
+    "at": "2026-12-14T01:05:07.856Z",
+    "field": "completion",
+    "from": 15.9,
+    "to": 7.5,
+    "change": -52.8
+  },
+  {
+    "id": "aed32684612e36e6",
+    "modelId": "qwen/qwen3.6-35b-a3b",
+    "name": "Qwen: Qwen3.6 35B A3B",
+    "lab": "qwen",
+    "at": "2026-12-14T01:05:07.856Z",
+    "field": "prompt",
+    "from": 0.1,
+    "to": 0.12,
+    "change": 20
+  },
+  {
+    "id": "c40dc833295ab9e0",
+    "modelId": "qwen/qwen3.6-35b-a3b",
+    "name": "Qwen: Qwen3.6 35B A3B",
+    "lab": "qwen",
+    "at": "2026-12-14T01:05:07.856Z",
+    "field": "completion",
+    "from": 0.89,
+    "to": 0.9,
+    "change": 1.1
+  },
+  {
     "id": "93db4e1e32a31564",
     "modelId": "thinkingmachines/inkling-2-small",
     "name": "Thinking Machines: Inkling 2 Small",

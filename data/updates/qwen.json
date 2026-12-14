@@ -1,5 +1,94 @@
 [
   {
+    "id": "35b5fc5e701e9ecb",
+    "lab": "qwen",
+    "title": "Qwen Code desktop v0.30.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.0",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-13T20:01:25.000Z",
+    "firstSeenAt": "2026-12-14T01:05:07.856Z",
+    "updatedAt": "2026-12-13T20:01:25.000Z",
+    "excerpt": "What's Changed test: retry web-shell smoke boots and pin the in-band retraction assertion by @yiliang114 in #20061 ci(release): reconcile assigned and merged-PR-linked stale failure issues by @yiliang114 in #19952 feat(web-shell): add on-demand AI title generation to sidebar rename by @wenshao in #19845 fix(core,cli,sdk): distinguish unavailable native scanner causes in daemon status by @wenshao in #19867…",
+    "summary": "Alibaba Qwen shipped Qwen Code desktop v0.30.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 45,
+    "contentHash": "19892f6be528",
+    "meta": {
+      "version": "v0.30.0",
+      "semver": "minor",
+      "repo": "QwenLM/qwen-code",
+      "package": "desktop"
+    }
+  },
+  {
+    "id": "664c4c56f5256a52",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.52",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.52",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-13T19:42:07.000Z",
+    "firstSeenAt": "2026-12-14T01:05:07.856Z",
+    "updatedAt": "2026-12-13T19:42:07.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.30.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.10 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.52 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "002c3ee43bb3",
+    "meta": {
+      "version": "v0.1.52",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
+    "id": "8f9aa9c7feae62be",
+    "lab": "qwen",
+    "title": "Qwen Code v0.30.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-13T19:23:19.000Z",
+    "firstSeenAt": "2026-12-14T01:05:07.856Z",
+    "updatedAt": "2026-12-13T19:23:19.000Z",
+    "excerpt": "Highlights Web Shell sidebar rename adds an on-demand AI title generation button that fills the draft for review without overwriting existing titles. ( #19845 ) Hooks gain persistent per-hook disabling, session-scoped circuit breaking with recovery, and read-only health diagnosis via status surfaces. ( #19955 ) qwen serve shards active sessions across multiple ACP child processes, defaulting to 8 sessions per child…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.30.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 45,
+    "contentHash": "7d6903000629",
+    "meta": {
+      "version": "v0.30.0",
+      "semver": "minor",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "0fd1224c3f40b4cf",
     "lab": "qwen",
     "title": "Qwen Code desktop v0.29.10",
@@ -320,7 +409,7 @@
     "importance": 50,
     "contentHash": "420a76dac066",
     "meta": {
-      "stars": 3000,
+      "stars": 3104,
       "repo": "QwenLM/Qwen-SVG"
     }
   },
@@ -651,8 +740,8 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 9016,
-      "downloads": 269386,
+      "likes": 9293,
+      "downloads": 290818,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -2778,8 +2867,8 @@
     "importance": 79,
     "contentHash": "ba989c597179",
     "meta": {
-      "likes": 1120,
-      "downloads": 31341,
+      "likes": 1121,
+      "downloads": 31766,
       "repo": "Qwen/Qwen-Image-2.1-Turbo",
       "pipeline": "text-to-image",
       "license": "other"
@@ -2927,7 +3016,7 @@
     "contentHash": "d108635bb7df",
     "meta": {
       "likes": 74,
-      "downloads": 7551,
+      "downloads": 7522,
       "repo": "Qwen/Qwen-Image-2.1-PE-I2I",
       "license": "other"
     }
@@ -2957,7 +3046,7 @@
     "contentHash": "2deb903ef0b2",
     "meta": {
       "likes": 74,
-      "downloads": 6232,
+      "downloads": 6219,
       "repo": "Qwen/Qwen-Image-2.1-PE-T2I",
       "pipeline": "text-to-image",
       "license": "other"
