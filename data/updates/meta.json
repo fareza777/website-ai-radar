@@ -1,5 +1,29 @@
 [
   {
+    "id": "05d8df10861dbb50",
+    "lab": "meta",
+    "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+    "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery",
+    "sourceId": "meta-eng",
+    "sourceName": "Engineering at Meta",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-14T17:00:41.000Z",
+    "firstSeenAt": "2026-12-14T19:34:43.958Z",
+    "updatedAt": "2026-12-14T17:00:41.000Z",
+    "excerpt": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bringing the AI-assisted techniques proven in security…",
+    "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against.",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "safety"
+    ],
+    "importance": 35,
+    "contentHash": "ed26e39ceb6d"
+  },
+  {
     "id": "fd3f518af19edfde",
     "lab": "meta",
     "title": "Battery Life Engineering for AI Glasses",
@@ -117,8 +141,8 @@
     "importance": 76,
     "contentHash": "bf4003e35c1e",
     "meta": {
-      "likes": 373,
-      "downloads": 35262,
+      "likes": 391,
+      "downloads": 41037,
       "repo": "facebook/universal-brain-base",
       "license": "cc-by-nc-4.0"
     }
@@ -145,8 +169,8 @@
     "importance": 74,
     "contentHash": "ab003ca9be90",
     "meta": {
-      "likes": 245,
-      "downloads": 2715,
+      "likes": 260,
+      "downloads": 2934,
       "repo": "facebook/loopmap",
       "license": "other"
     }
@@ -175,8 +199,8 @@
     "importance": 75,
     "contentHash": "ff913f7032c6",
     "meta": {
-      "likes": 285,
-      "downloads": 572,
+      "likes": 297,
+      "downloads": 674,
       "repo": "facebook/grog3d",
       "pipeline": "image-to-3d",
       "license": "fair-noncommercial-research-license"
@@ -207,7 +231,7 @@
     "contentHash": "68f5aedce0a0",
     "meta": {
       "likes": 25,
-      "downloads": 260,
+      "downloads": 263,
       "repo": "facebook/MobileLLM-R2-2.5B",
       "pipeline": "text-generation",
       "license": "fair-noncommercial-research-license"
@@ -304,7 +328,7 @@
     "contentHash": "59f174c51551",
     "meta": {
       "likes": 53,
-      "downloads": 1217,
+      "downloads": 1134,
       "repo": "facebook/meta-encoder-v1",
       "pipeline": "feature-extraction"
     }
@@ -723,7 +747,7 @@
     "contentHash": "3f7811be5be5",
     "meta": {
       "likes": 38,
-      "downloads": 61,
+      "downloads": 62,
       "repo": "facebook/meta-encoder",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"

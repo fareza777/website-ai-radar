@@ -1,5 +1,30 @@
 [
   {
+    "id": "886889efae632426",
+    "lab": "amazon",
+    "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+    "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-14T18:44:07.000Z",
+    "firstSeenAt": "2026-12-14T19:34:43.958Z",
+    "updatedAt": "2026-12-14T18:44:07.000Z",
+    "excerpt": "At re:Invent 2026, agents were at the center of the conversation. In his keynote , AWS CEO Matt Garman called agents the new super users of AWS. He spent much of his time on what keeps them from moving past the pilot stage: cost, trust and security. Those challenges start with AI cost. Inference is growing fast and spend is spread across teams and accounts. Many teams use their most capable model for everything…",
+    "summary": "At re:Invent 2026, agents were at the center of the conversation.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents",
+      "safety"
+    ],
+    "importance": 45,
+    "contentHash": "5650b55e7a65"
+  },
+  {
     "id": "debdc3ad23511ee8",
     "lab": "amazon",
     "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
@@ -1249,7 +1274,7 @@
     "contentHash": "afbb4ed9195d",
     "meta": {
       "likes": 6,
-      "downloads": 17573,
+      "downloads": 18078,
       "repo": "amazon/chronos-3-mini",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -1277,8 +1302,8 @@
     "importance": 62,
     "contentHash": "7dbe048af3ac",
     "meta": {
-      "likes": 28,
-      "downloads": 4845,
+      "likes": 29,
+      "downloads": 5502,
       "repo": "amazon/chronos-3-large",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -1306,8 +1331,8 @@
     "importance": 66,
     "contentHash": "3f35f6e5664e",
     "meta": {
-      "likes": 91,
-      "downloads": 9196,
+      "likes": 92,
+      "downloads": 9806,
       "repo": "amazon/chronos-3-base",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -1749,7 +1774,7 @@
     "contentHash": "d8bb331b76d0",
     "meta": {
       "likes": 5,
-      "downloads": 12329,
+      "downloads": 12705,
       "repo": "amazon/chronos-3-tiny",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -7763,7 +7788,7 @@
     "contentHash": "f6b52138e9a2",
     "meta": {
       "likes": 16,
-      "downloads": 216,
+      "downloads": 219,
       "repo": "amazon/LAR-27B",
       "license": "apache-2.0"
     }
@@ -8823,7 +8848,7 @@
     "contentHash": "2462e1ba8e00",
     "meta": {
       "likes": 14,
-      "downloads": 677,
+      "downloads": 679,
       "repo": "amazon/ALoDLM-1.7B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
@@ -8854,7 +8879,7 @@
     "contentHash": "48b7b19078e5",
     "meta": {
       "likes": 67,
-      "downloads": 856,
+      "downloads": 843,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"

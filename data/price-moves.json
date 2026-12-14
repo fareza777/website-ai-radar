@@ -1,5 +1,71 @@
 [
   {
+    "id": "03e7d626df8337f4",
+    "modelId": "qwen/qwen4-35b-a3b:tee",
+    "name": "Qwen: Qwen4 35B A3B (TEE)",
+    "lab": "qwen",
+    "at": "2026-12-14T19:34:43.958Z",
+    "field": "prompt",
+    "from": 0.039,
+    "to": 0.029,
+    "change": -25.6
+  },
+  {
+    "id": "acf07795bd954dfd",
+    "modelId": "qwen/qwen4-35b-a3b:tee",
+    "name": "Qwen: Qwen4 35B A3B (TEE)",
+    "lab": "qwen",
+    "at": "2026-12-14T19:34:43.958Z",
+    "field": "completion",
+    "from": 0.29,
+    "to": 0.175,
+    "change": -39.7
+  },
+  {
+    "id": "a41a808a8d40ec72",
+    "modelId": "z-ai/glm-5.2",
+    "name": "Z.ai: GLM 5.2",
+    "lab": "zai",
+    "at": "2026-12-14T19:34:43.958Z",
+    "field": "prompt",
+    "from": 0.007,
+    "to": 0.62,
+    "change": 8757.1
+  },
+  {
+    "id": "f1fe9c2c334f1c65",
+    "modelId": "z-ai/glm-5.2",
+    "name": "Z.ai: GLM 5.2",
+    "lab": "zai",
+    "at": "2026-12-14T19:34:43.958Z",
+    "field": "completion",
+    "from": 5.8,
+    "to": 2.42,
+    "change": -58.3
+  },
+  {
+    "id": "a52c9e03722e54b1",
+    "modelId": "qwen/qwen3-vl-235b-a22b-instruct",
+    "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+    "lab": "qwen",
+    "at": "2026-12-14T19:34:43.958Z",
+    "field": "prompt",
+    "from": 0.21,
+    "to": 0.2,
+    "change": -4.8
+  },
+  {
+    "id": "7eea6b49441ec932",
+    "modelId": "qwen/qwen3-vl-235b-a22b-instruct",
+    "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+    "lab": "qwen",
+    "at": "2026-12-14T19:34:43.958Z",
+    "field": "completion",
+    "from": 1.9,
+    "to": 0.88,
+    "change": -53.7
+  },
+  {
     "id": "43124b742ee0c7b9",
     "modelId": "amazon/ergo-1.0:tee",
     "name": "Amazon Ergo (TEE)",

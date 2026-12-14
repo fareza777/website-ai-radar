@@ -1,5 +1,36 @@
 [
   {
+    "id": "6dd2adaed7878f54",
+    "lab": "deepseek",
+    "title": "DeepSeek-V4.1-Flash-1214",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "sourceId": "deepseek-hf",
+    "sourceName": "Hugging Face · deepseek-ai",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-12T15:40:56.000Z",
+    "firstSeenAt": "2026-12-14T19:34:43.958Z",
+    "updatedAt": "2026-12-12T15:40:56.000Z",
+    "excerpt": "image-text-to-text · license: mit",
+    "summary": "DeepSeek published the DeepSeek-V4.1-Flash-1214 model on Hugging Face for multimodal (image + text). License: mit.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "multimodal"
+    ],
+    "importance": 95,
+    "contentHash": "98d5912d5b08",
+    "meta": {
+      "likes": 1670,
+      "downloads": 0,
+      "repo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "pipeline": "image-text-to-text",
+      "license": "mit"
+    }
+  },
+  {
     "id": "58ea50c2ec63bc31",
     "lab": "deepseek",
     "title": "chat-demo",
@@ -21,7 +52,7 @@
     "importance": 50,
     "contentHash": "b1c2b6e9f288",
     "meta": {
-      "stars": 5767,
+      "stars": 5784,
       "repo": "deepseek-ai/chat-demo",
       "language": "TypeScript"
     }
@@ -50,7 +81,7 @@
     "importance": 50,
     "contentHash": "a3a27b7ae0d7",
     "meta": {
-      "stars": 25466,
+      "stars": 25499,
       "repo": "deepseek-ai/dsh-superagent-prototype",
       "language": "TypeScript"
     }
@@ -79,8 +110,8 @@
     "importance": 95,
     "contentHash": "18a9fc6b6c59",
     "meta": {
-      "likes": 5909,
-      "downloads": 508849,
+      "likes": 5929,
+      "downloads": 489595,
       "repo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "pipeline": "image-text-to-text",
       "license": "mit"
@@ -108,7 +139,7 @@
     "importance": 50,
     "contentHash": "c663d29416f8",
     "meta": {
-      "stars": 28025,
+      "stars": 28052,
       "repo": "deepseek-ai/DeepInfer",
       "language": "Python"
     }
@@ -189,7 +220,7 @@
     "importance": 45,
     "contentHash": "d60cf6092ab0",
     "meta": {
-      "stars": 378,
+      "stars": 382,
       "repo": "deepseek-ai/DeepEP-Ascend",
       "language": "C++"
     }
@@ -216,7 +247,7 @@
     "importance": 47,
     "contentHash": "d367bf8845c2",
     "meta": {
-      "stars": 687,
+      "stars": 689,
       "repo": "deepseek-ai/DeepGEMM-Ascend",
       "language": "C++"
     }

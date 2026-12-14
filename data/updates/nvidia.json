@@ -1,5 +1,103 @@
 [
   {
+    "id": "7b716b1d146e1894",
+    "lab": "nvidia",
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+    "sourceId": "nvidia-blog",
+    "sourceName": "NVIDIA Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-14T17:00:57.000Z",
+    "firstSeenAt": "2026-12-14T19:34:43.958Z",
+    "updatedAt": "2026-12-14T17:00:57.000Z",
+    "excerpt": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots to scalable AI agents. Models improve every few months, giving…",
+    "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents"
+    ],
+    "importance": 60,
+    "contentHash": "8600dd4f404b"
+  },
+  {
+    "id": "165670d1e59170ff",
+    "lab": "nvidia",
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-14T17:00:00.000Z",
+    "firstSeenAt": "2026-12-14T19:34:43.958Z",
+    "updatedAt": "2026-12-14T17:00:00.000Z",
+    "excerpt": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and... In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and 1,024 GPUs in the GRPO benchmark. TensorRT LLM includes features essential for reinforcement learning…",
+    "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 60,
+    "contentHash": "1826ee02d4af"
+  },
+  {
+    "id": "4069a3dc00dab751",
+    "lab": "nvidia",
+    "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+    "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-14T17:00:00.000Z",
+    "firstSeenAt": "2026-12-14T19:34:43.958Z",
+    "updatedAt": "2026-12-14T17:00:00.000Z",
+    "excerpt": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing... Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing custom heuristics. Long-running coding agents can now carry out those experiments, using the results…",
+    "summary": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing...",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 50,
+    "contentHash": "93dc74aad778"
+  },
+  {
+    "id": "177e43b0e5d5f76a",
+    "lab": "nvidia",
+    "title": "TensorRT-LLM v1.4.0",
+    "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7",
+    "sourceId": "tensorrt-llm",
+    "sourceName": "GitHub · NVIDIA/TensorRT-LLM",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-12T22:56:42.000Z",
+    "firstSeenAt": "2026-12-14T19:34:43.958Z",
+    "updatedAt": "2026-12-12T22:56:42.000Z",
+    "excerpt": "[None][perf] MiniMax-H3: FA4 tail split, gate_up work slots, per-requ…",
+    "summary": "NVIDIA shipped TensorRT-LLM v1.4.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 40,
+    "contentHash": "f9862596ef5d",
+    "meta": {
+      "version": "v1.4.0",
+      "semver": "minor",
+      "repo": "NVIDIA/TensorRT-LLM"
+    }
+  },
+  {
     "id": "611cdd5f0a05a50b",
     "lab": "nvidia",
     "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
@@ -692,7 +790,7 @@
     "contentHash": "effdeb029636",
     "meta": {
       "likes": 81,
-      "downloads": 1843,
+      "downloads": 2033,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
       "license": "other"
@@ -959,8 +1057,8 @@
     "importance": 66,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 108,
-      "downloads": 41537,
+      "likes": 114,
+      "downloads": 48052,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
       "license": "other"
@@ -1444,7 +1542,7 @@
     "contentHash": "f07de344f3a8",
     "meta": {
       "likes": 98,
-      "downloads": 5292,
+      "downloads": 5451,
       "repo": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
       "pipeline": "text-generation",
       "license": "other"
@@ -1635,6 +1733,37 @@
     "tags": [],
     "importance": 60,
     "contentHash": "d13ed917cd09"
+  },
+  {
+    "id": "642dbbe962c66d2d",
+    "lab": "nvidia",
+    "title": "Qwen3.8-27B-SoloSpec",
+    "url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec",
+    "sourceId": "nvidia-hf",
+    "sourceName": "Hugging Face · nvidia",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-09T07:34:10.000Z",
+    "firstSeenAt": "2026-12-14T19:34:43.958Z",
+    "updatedAt": "2026-11-09T07:34:10.000Z",
+    "excerpt": "text-generation · license: other",
+    "summary": "NVIDIA published the Qwen3.8-27B-SoloSpec model on Hugging Face for text generation (LLM). License: other.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "27B"
+    ],
+    "importance": 77,
+    "contentHash": "e31b5c5bcd6b",
+    "meta": {
+      "likes": 29,
+      "downloads": 407,
+      "repo": "nvidia/Qwen3.8-27B-SoloSpec",
+      "pipeline": "text-generation",
+      "license": "other"
+    }
   },
   {
     "id": "38995d3fca35a803",
@@ -1897,7 +2026,7 @@
     "contentHash": "440a22d35eed",
     "meta": {
       "likes": 27,
-      "downloads": 475,
+      "downloads": 445,
       "repo": "nvidia/MetricTrail",
       "license": "other"
     }
@@ -3399,11 +3528,11 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 64,
+    "importance": 65,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 63,
-      "downloads": 16552,
+      "likes": 65,
+      "downloads": 16867,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
     }
@@ -3603,8 +3732,8 @@
     "importance": 74,
     "contentHash": "1bc2fd3b97e9",
     "meta": {
-      "likes": 1040,
-      "downloads": 58620,
+      "likes": 1043,
+      "downloads": 59358,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
       "pipeline": "automatic-speech-recognition",
       "license": "other"
@@ -3681,8 +3810,8 @@
     "importance": 69,
     "contentHash": "08356dcbd0c7",
     "meta": {
-      "likes": 222,
-      "downloads": 66287,
+      "likes": 223,
+      "downloads": 60475,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
       "pipeline": "image-text-to-text",
       "license": "other"

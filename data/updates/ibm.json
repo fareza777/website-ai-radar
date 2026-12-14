@@ -1,5 +1,34 @@
 [
   {
+    "id": "8fd9779e7a9181b9",
+    "lab": "ibm",
+    "title": "Docling v2.159.0",
+    "url": "https://github.com/docling-project/docling/releases/tag/v2.159.0",
+    "sourceId": "docling",
+    "sourceName": "GitHub · docling-project/docling",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-14T09:57:09.000Z",
+    "firstSeenAt": "2026-12-14T19:34:43.958Z",
+    "updatedAt": "2026-12-14T09:57:09.000Z",
+    "excerpt": "Feature service: Create service models for extraction APIs ( #4218 ) ( a6f2a91 ) Fix latex: Keep ties, dashes and quotes typed as ~ -- --- `` '' ( #5578 ) ( 8020a63 ) latex: Decode a source with a byte-order mark in its encoding ( #5859 ) ( 0f18def ) latex: Drop index entries and resolve glossary macros ( #5750 ) ( ea2a13c ) latex: Keep an escaped ampersand inside its table cell ( #5809 ) ( 6a9013c ) latex: Do not…",
+    "summary": "IBM shipped Docling v2.159.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 40,
+    "contentHash": "d7e87f85d7cc",
+    "meta": {
+      "version": "v2.159.0",
+      "semver": "minor",
+      "repo": "docling-project/docling"
+    }
+  },
+  {
     "id": "4bfa0960cf048a4c",
     "lab": "ibm",
     "title": "Docling v2.158.0",
@@ -532,7 +561,7 @@
     "contentHash": "35644ac0db5b",
     "meta": {
       "likes": 1171,
-      "downloads": 36306,
+      "downloads": 39394,
       "repo": "ibm-granite/granite-docling-v2-2b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1118,7 +1147,7 @@
     "contentHash": "b93874c89525",
     "meta": {
       "likes": 85,
-      "downloads": 1403,
+      "downloads": 1507,
       "repo": "ibm-granite/granite-embedding-748m-vision-r2",
       "pipeline": "visual-document-retrieval",
       "license": "apache-2.0"
@@ -1614,7 +1643,7 @@
     "contentHash": "b3f73903e073",
     "meta": {
       "likes": 60,
-      "downloads": 4725,
+      "downloads": 4625,
       "repo": "ibm-granite/granite-switch-4.1-8b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1645,7 +1674,7 @@
     "contentHash": "6f6f69225449",
     "meta": {
       "likes": 48,
-      "downloads": 2910,
+      "downloads": 2859,
       "repo": "ibm-granite/granite-switch-4.1-30b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1677,7 +1706,7 @@
     "contentHash": "9f91b8b3c099",
     "meta": {
       "likes": 90,
-      "downloads": 3394,
+      "downloads": 3556,
       "repo": "ibm-granite/granite-vision-5.0-4b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1891,7 +1920,7 @@
     "contentHash": "a598e14a409a",
     "meta": {
       "likes": 92,
-      "downloads": 24641,
+      "downloads": 25982,
       "repo": "ibm-granite/granite-speech-5.0-2b",
       "pipeline": "automatic-speech-recognition",
       "license": "apache-2.0"
@@ -2122,7 +2151,7 @@
     "contentHash": "e90d15ccd854",
     "meta": {
       "likes": 20,
-      "downloads": 2467,
+      "downloads": 2395,
       "repo": "ibm-granite/granite-4.1-8b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2153,7 +2182,7 @@
     "contentHash": "4a790aae3abc",
     "meta": {
       "likes": 18,
-      "downloads": 3859,
+      "downloads": 3748,
       "repo": "ibm-granite/granite-4.1-3b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2204,7 +2233,7 @@
     "contentHash": "30e0f1167733",
     "meta": {
       "likes": 9,
-      "downloads": 303,
+      "downloads": 317,
       "repo": "ibm-granite/granite-timeseries-ensemble-r1",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
