@@ -29,6 +29,28 @@
     }
   },
   {
+    "id": "afe1ef423b55d8f9",
+    "lab": "ibm",
+    "title": "Managed workflows for quantum-classical applications",
+    "url": "https://research.ibm.com/blog/managed-workflows",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "firstSeenAt": "2026-12-15T15:28:58.612Z",
+    "updatedAt": "2026-12-14T05:00:00.000Z",
+    "excerpt": "Built for emerging quantum-centric supercomputing workloads, managed workflows help orchestrate quantum processors, GPUs, storage and compute resources at scale",
+    "summary": "Built for emerging quantum-centric supercomputing workloads, managed workflows help orchestrate quantum processors, GPUs, storage and compute resources at scale",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 50,
+    "contentHash": "8b09be5b66b1"
+  },
+  {
     "id": "4bfa0960cf048a4c",
     "lab": "ibm",
     "title": "Docling v2.158.0",
@@ -560,8 +582,8 @@
     "importance": 75,
     "contentHash": "35644ac0db5b",
     "meta": {
-      "likes": 1171,
-      "downloads": 39394,
+      "likes": 1209,
+      "downloads": 41971,
       "repo": "ibm-granite/granite-docling-v2-2b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1147,7 +1169,7 @@
     "contentHash": "b93874c89525",
     "meta": {
       "likes": 85,
-      "downloads": 1507,
+      "downloads": 1603,
       "repo": "ibm-granite/granite-embedding-748m-vision-r2",
       "pipeline": "visual-document-retrieval",
       "license": "apache-2.0"
@@ -1643,7 +1665,7 @@
     "contentHash": "b3f73903e073",
     "meta": {
       "likes": 60,
-      "downloads": 4625,
+      "downloads": 4550,
       "repo": "ibm-granite/granite-switch-4.1-8b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1674,7 +1696,7 @@
     "contentHash": "6f6f69225449",
     "meta": {
       "likes": 48,
-      "downloads": 2859,
+      "downloads": 2803,
       "repo": "ibm-granite/granite-switch-4.1-30b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1706,7 +1728,7 @@
     "contentHash": "9f91b8b3c099",
     "meta": {
       "likes": 90,
-      "downloads": 3556,
+      "downloads": 3693,
       "repo": "ibm-granite/granite-vision-5.0-4b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1920,7 +1942,7 @@
     "contentHash": "a598e14a409a",
     "meta": {
       "likes": 92,
-      "downloads": 25982,
+      "downloads": 27140,
       "repo": "ibm-granite/granite-speech-5.0-2b",
       "pipeline": "automatic-speech-recognition",
       "license": "apache-2.0"
@@ -2150,8 +2172,8 @@
     "importance": 61,
     "contentHash": "e90d15ccd854",
     "meta": {
-      "likes": 20,
-      "downloads": 2395,
+      "likes": 21,
+      "downloads": 2361,
       "repo": "ibm-granite/granite-4.1-8b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2182,7 +2204,7 @@
     "contentHash": "4a790aae3abc",
     "meta": {
       "likes": 18,
-      "downloads": 3748,
+      "downloads": 3644,
       "repo": "ibm-granite/granite-4.1-3b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2233,7 +2255,7 @@
     "contentHash": "30e0f1167733",
     "meta": {
       "likes": 9,
-      "downloads": 317,
+      "downloads": 318,
       "repo": "ibm-granite/granite-timeseries-ensemble-r1",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"

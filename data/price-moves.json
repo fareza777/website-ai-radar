@@ -1,5 +1,89 @@
 [
   {
+    "id": "5c81d97870ced348",
+    "modelId": "thinkingmachines/inkling-2-mini",
+    "name": "Thinking Machines: Inkling 2 Mini",
+    "at": "2026-12-15T15:28:58.612Z",
+    "field": "prompt",
+    "from": 0.06,
+    "to": 0.075,
+    "change": 25
+  },
+  {
+    "id": "742da81bd7b1a349",
+    "modelId": "thinkingmachines/inkling-2-mini",
+    "name": "Thinking Machines: Inkling 2 Mini",
+    "at": "2026-12-15T15:28:58.612Z",
+    "field": "completion",
+    "from": 0.24,
+    "to": 0.3,
+    "change": 25
+  },
+  {
+    "id": "b4bc33f18480f746",
+    "modelId": "meta/muse-glimmer-30b",
+    "name": "Meta: Muse Glimmer 30B",
+    "at": "2026-12-15T15:28:58.612Z",
+    "field": "prompt",
+    "from": 0.3,
+    "to": 0.13,
+    "change": -56.7
+  },
+  {
+    "id": "b56916b65658076b",
+    "modelId": "meta/muse-glimmer-30b",
+    "name": "Meta: Muse Glimmer 30B",
+    "at": "2026-12-15T15:28:58.612Z",
+    "field": "completion",
+    "from": 1.2,
+    "to": 0.9,
+    "change": -25
+  },
+  {
+    "id": "3979c1a505e3a62d",
+    "modelId": "qwen/qwen3.6-27b",
+    "name": "Qwen: Qwen3.6 27B",
+    "lab": "qwen",
+    "at": "2026-12-15T15:28:58.612Z",
+    "field": "prompt",
+    "from": 0.249,
+    "to": 0.32,
+    "change": 28.5
+  },
+  {
+    "id": "ed672da99b49ff23",
+    "modelId": "qwen/qwen3.6-27b",
+    "name": "Qwen: Qwen3.6 27B",
+    "lab": "qwen",
+    "at": "2026-12-15T15:28:58.612Z",
+    "field": "completion",
+    "from": 2.43,
+    "to": 3.2,
+    "change": 31.7
+  },
+  {
+    "id": "c241e59c91116567",
+    "modelId": "qwen/qwen3.5-397b-a17b",
+    "name": "Qwen: Qwen3.5 397B A17B",
+    "lab": "qwen",
+    "at": "2026-12-15T15:28:58.612Z",
+    "field": "prompt",
+    "from": 0.45,
+    "to": 0.6,
+    "change": 33.3
+  },
+  {
+    "id": "2f5f9ed25854525c",
+    "modelId": "qwen/qwen3.5-397b-a17b",
+    "name": "Qwen: Qwen3.5 397B A17B",
+    "lab": "qwen",
+    "at": "2026-12-15T15:28:58.612Z",
+    "field": "completion",
+    "from": 3,
+    "to": 3.6,
+    "change": 20
+  },
+  {
     "id": "03e7d626df8337f4",
     "modelId": "qwen/qwen4-35b-a3b:tee",
     "name": "Qwen: Qwen4 35B A3B (TEE)",

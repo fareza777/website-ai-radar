@@ -1,12 +1,60 @@
 [
   {
+    "id": "2612.18501",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "url": "https://huggingface.co/papers/2612.18501",
+    "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a…",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 87,
+    "org": "openphysics-bench",
+    "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+    "firstSeenAt": "2026-12-15T15:28:58.612Z"
+  },
+  {
+    "id": "2612.19038",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "url": "https://huggingface.co/papers/2612.19038",
+    "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present…",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 64,
+    "org": "archeone-ai",
+    "githubRepo": "https://github.com/ArcheOne-AI/ArcheOne-3D",
+    "firstSeenAt": "2026-12-15T15:28:58.612Z"
+  },
+  {
+    "id": "2612.21728",
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "url": "https://huggingface.co/papers/2612.21728",
+    "summary": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through…",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 42,
+    "org": "tsinghua",
+    "firstSeenAt": "2026-12-15T15:28:58.612Z"
+  },
+  {
+    "id": "2612.21487",
+    "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+    "url": "https://huggingface.co/papers/2612.21487",
+    "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous…",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 7,
+    "org": "meta",
+    "lab": "meta",
+    "githubRepo": "https://github.com/facebookresearch/flex",
+    "firstSeenAt": "2026-12-15T15:28:58.612Z"
+  },
+  {
     "id": "2612.16318",
     "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
     "url": "https://huggingface.co/papers/2612.16318",
     "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 113,
+    "upvotes": 118,
     "org": "inclusionai",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
   },
@@ -17,7 +65,7 @@
     "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 65,
+    "upvotes": 74,
     "org": null,
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
   },
@@ -28,7 +76,7 @@
     "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 51,
+    "upvotes": 55,
     "org": "rlinf",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
   },
@@ -39,7 +87,7 @@
     "summary": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 40,
+    "upvotes": 45,
     "org": "maum-ai",
     "githubRepo": "https://github.com/worv-ai/collaparte",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
@@ -51,7 +99,7 @@
     "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 15,
+    "upvotes": 23,
     "org": "qwen",
     "lab": "qwen",
     "githubRepo": "https://github.com/QwenLM/Qwen-Image-2.1",
@@ -64,7 +112,7 @@
     "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. Consolidation packages tool compositions, checks, and recovery into skills exposed as native tools, producing Robota-Harness. Post-training…",
     "publishedAt": "2026-12-08T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 11,
+    "upvotes": 15,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/robota-ai/robota",
@@ -77,7 +125,7 @@
     "summary": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime reduces this bias error by averaging the scores over several option orders (Layouts). However, its computational cost…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 1,
+    "upvotes": 8,
     "org": "facebook",
     "lab": "meta",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
@@ -89,7 +137,7 @@
     "summary": "Reconstructing a complete 3D scene from images requires recovering what is visible and inferring what is not. Feed-forward reconstructors recover visible parts but leave holes, whereas image-to-3D generators can infer missing geometry but mostly target single objects in single images. We bridge the two with Grog3D, which grounds a 3D generator in the points predicted by a feed-forward reconstructor, turning one or…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 0,
+    "upvotes": 2,
     "org": "meta",
     "lab": "meta",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
@@ -124,7 +172,7 @@
     "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 95,
+    "upvotes": 96,
     "org": "genux-tech",
     "githubRepo": "https://github.com/GenuX-Tech/ObjectAnchor",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
@@ -136,7 +184,7 @@
     "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 90,
+    "upvotes": 93,
     "org": "nationaluniversityofsingapore",
     "githubRepo": "https://github.com/muzishen/Awesome-Latent-Knowledge",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
@@ -148,7 +196,7 @@
     "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 79,
+    "upvotes": 87,
     "org": "qwen",
     "lab": "qwen",
     "githubRepo": "https://github.com/QwenLM/Qwen-SVG",
@@ -184,7 +232,7 @@
     "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 43,
+    "upvotes": 44,
     "org": "usc-psi-lab",
     "githubRepo": "https://github.com/Hongyang-Du/code_as_pixels",
     "firstSeenAt": "2026-12-14T01:05:07.856Z"
@@ -329,7 +377,7 @@
     "summary": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM and costly host DRAM. Offloading cold KV to a disaggregated SSD pool offers scalable, low-cost capacity, but incurs long…",
     "publishedAt": "2026-12-06T00:00:00.000Z",
     "submittedAt": "2026-12-10T00:00:00.000Z",
-    "upvotes": 7,
+    "upvotes": 8,
     "org": "minimaxai",
     "lab": "minimax",
     "firstSeenAt": "2026-12-10T14:34:37.207Z"
@@ -391,7 +439,7 @@
     "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a…",
     "publishedAt": "2026-12-08T00:00:00.000Z",
     "submittedAt": "2026-12-09T00:00:00.000Z",
-    "upvotes": 83,
+    "upvotes": 84,
     "org": "unc-chapelhill",
     "githubRepo": "https://github.com/aiming-lab/RSI-Exam",
     "firstSeenAt": "2026-12-09T21:18:22.444Z"
@@ -427,7 +475,7 @@
     "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or…",
     "publishedAt": "2026-12-07T00:00:00.000Z",
     "submittedAt": "2026-12-09T00:00:00.000Z",
-    "upvotes": 62,
+    "upvotes": 64,
     "org": "johnshopkins",
     "githubRepo": "https://github.com/dyfcalid/code-any-shape",
     "firstSeenAt": "2026-12-09T21:18:22.444Z"
@@ -463,7 +511,7 @@
     "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It…",
     "publishedAt": "2026-12-08T00:00:00.000Z",
     "submittedAt": "2026-12-09T00:00:00.000Z",
-    "upvotes": 47,
+    "upvotes": 48,
     "org": "naver-ai",
     "githubRepo": "https://github.com/naver-ai/metro-mesh",
     "firstSeenAt": "2026-12-09T21:18:22.444Z"
@@ -500,7 +548,7 @@
     "summary": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Diffusion Transformer (DiT) that unifies text-to-image generation with instruction-guided single- and multi-image editing on mobile devices. DreamLite2 features a 0.39B-parameter hybrid DiT backbone that combines linear…",
     "publishedAt": "2026-12-08T00:00:00.000Z",
     "submittedAt": "2026-12-09T00:00:00.000Z",
-    "upvotes": 30,
+    "upvotes": 31,
     "org": "bytedance",
     "lab": "bytedance",
     "firstSeenAt": "2026-12-09T21:18:22.444Z"

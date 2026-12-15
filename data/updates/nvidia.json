@@ -82,15 +82,15 @@
     "verified": true,
     "publishedAt": "2026-12-12T22:56:42.000Z",
     "firstSeenAt": "2026-12-14T19:34:43.958Z",
-    "updatedAt": "2026-12-12T22:56:42.000Z",
-    "excerpt": "[None][perf] MiniMax-H3: FA4 tail split, gate_up work slots, per-requ…",
+    "updatedAt": "2026-12-15T15:28:58.612Z",
+    "excerpt": "Highlights Known Issues Server startup on GB200 may be several times slower with the default KV cache manager V2, because the KV cache grows in place after warmup. Mistral Large 4 NVFP4 with TP4 may take about an hour to load weights from NFS-backed storage. Mistral Large 4 with TP8 or TEP8 across hosts without a cross-host NVLink fabric may hang at startup instead of failing with an error. GLM-5.2 NVFP4 may fail…",
     "summary": "NVIDIA shipped TensorRT-LLM v1.4.0 (minor release) on GitHub.",
     "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
     "summarySource": "template",
     "category": "developer",
     "tags": [],
     "importance": 40,
-    "contentHash": "f9862596ef5d",
+    "contentHash": "0c91881c8b6a",
     "meta": {
       "version": "v1.4.0",
       "semver": "minor",
@@ -790,7 +790,7 @@
     "contentHash": "effdeb029636",
     "meta": {
       "likes": 81,
-      "downloads": 2033,
+      "downloads": 2158,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
       "license": "other"
@@ -1054,11 +1054,11 @@
     "tags": [
       "2B"
     ],
-    "importance": 66,
+    "importance": 67,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 114,
-      "downloads": 48052,
+      "likes": 118,
+      "downloads": 51625,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
       "license": "other"
@@ -1542,7 +1542,7 @@
     "contentHash": "f07de344f3a8",
     "meta": {
       "likes": 98,
-      "downloads": 5451,
+      "downloads": 5531,
       "repo": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
       "pipeline": "text-generation",
       "license": "other"
@@ -1758,8 +1758,8 @@
     "importance": 77,
     "contentHash": "e31b5c5bcd6b",
     "meta": {
-      "likes": 29,
-      "downloads": 407,
+      "likes": 32,
+      "downloads": 549,
       "repo": "nvidia/Qwen3.8-27B-SoloSpec",
       "pipeline": "text-generation",
       "license": "other"
@@ -2026,7 +2026,7 @@
     "contentHash": "440a22d35eed",
     "meta": {
       "likes": 27,
-      "downloads": 445,
+      "downloads": 416,
       "repo": "nvidia/MetricTrail",
       "license": "other"
     }
@@ -3531,8 +3531,8 @@
     "importance": 65,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 65,
-      "downloads": 16867,
+      "likes": 66,
+      "downloads": 16749,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
     }
@@ -3732,8 +3732,8 @@
     "importance": 74,
     "contentHash": "1bc2fd3b97e9",
     "meta": {
-      "likes": 1043,
-      "downloads": 59358,
+      "likes": 1046,
+      "downloads": 61430,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
       "pipeline": "automatic-speech-recognition",
       "license": "other"
@@ -3811,7 +3811,7 @@
     "contentHash": "08356dcbd0c7",
     "meta": {
       "likes": 223,
-      "downloads": 60475,
+      "downloads": 54667,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
       "pipeline": "image-text-to-text",
       "license": "other"
