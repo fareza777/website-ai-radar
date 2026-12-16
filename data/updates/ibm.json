@@ -1,5 +1,54 @@
 [
   {
+    "id": "a23dc0dc2e85467f",
+    "lab": "ibm",
+    "title": "What if sharing memory could make AI smarter?",
+    "url": "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T15:45:00.000Z",
+    "firstSeenAt": "2026-12-16T19:30:33.891Z",
+    "updatedAt": "2026-12-16T15:45:00.000Z",
+    "excerpt": "As memory becomes a bottleneck in AI, IBM researchers have developed architecture to reduce memory usage in looped transformers while improving performance.",
+    "summary": "As memory becomes a bottleneck in AI, IBM researchers have developed architecture to reduce memory usage in looped transformers while improving performance.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 50,
+    "contentHash": "2a08330a188d"
+  },
+  {
+    "id": "b24a9ac1743350fb",
+    "lab": "ibm",
+    "title": "Docling v2.159.1",
+    "url": "https://github.com/docling-project/docling/releases/tag/v2.159.1",
+    "sourceId": "docling",
+    "sourceName": "GitHub · docling-project/docling",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T13:10:20.000Z",
+    "firstSeenAt": "2026-12-16T19:30:33.891Z",
+    "updatedAt": "2026-12-16T13:10:20.000Z",
+    "excerpt": "Fix models: Align table cell grid offsets with cell geometry ( #4088 ) ( 84ea4b8 ) mediawiki: Render a redirect page as a link to its target ( #5956 ) ( bae625a ) asciidoc: Open listing and literal blocks on four or more delimiters ( #5045 ) ( 0f7640a ) mediawiki: Close unclosed quotes at line end ( #5823 ) ( 64898c1 ) tests: Stop triggering LayoutOptions deprecation warning ( #5183 ) ( 180f9de ) vlm: Simplify API…",
+    "summary": "IBM shipped Docling v2.159.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 20,
+    "contentHash": "bec017e6c13f",
+    "meta": {
+      "version": "v2.159.1",
+      "semver": "patch",
+      "repo": "docling-project/docling"
+    }
+  },
+  {
     "id": "8fd9779e7a9181b9",
     "lab": "ibm",
     "title": "Docling v2.159.0",
@@ -583,7 +632,7 @@
     "contentHash": "35644ac0db5b",
     "meta": {
       "likes": 1247,
-      "downloads": 41971,
+      "downloads": 45116,
       "repo": "ibm-granite/granite-docling-v2-2b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1165,11 +1214,11 @@
       "multimodal",
       "rag"
     ],
-    "importance": 65,
+    "importance": 66,
     "contentHash": "b93874c89525",
     "meta": {
-      "likes": 85,
-      "downloads": 1603,
+      "likes": 86,
+      "downloads": 1714,
       "repo": "ibm-granite/granite-embedding-748m-vision-r2",
       "pipeline": "visual-document-retrieval",
       "license": "apache-2.0"
@@ -1664,8 +1713,8 @@
     "importance": 64,
     "contentHash": "b3f73903e073",
     "meta": {
-      "likes": 60,
-      "downloads": 4550,
+      "likes": 59,
+      "downloads": 4513,
       "repo": "ibm-granite/granite-switch-4.1-8b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1696,7 +1745,7 @@
     "contentHash": "6f6f69225449",
     "meta": {
       "likes": 48,
-      "downloads": 2803,
+      "downloads": 2710,
       "repo": "ibm-granite/granite-switch-4.1-30b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1728,7 +1777,7 @@
     "contentHash": "9f91b8b3c099",
     "meta": {
       "likes": 90,
-      "downloads": 3693,
+      "downloads": 3911,
       "repo": "ibm-granite/granite-vision-5.0-4b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1942,7 +1991,7 @@
     "contentHash": "a598e14a409a",
     "meta": {
       "likes": 92,
-      "downloads": 27140,
+      "downloads": 28220,
       "repo": "ibm-granite/granite-speech-5.0-2b",
       "pipeline": "automatic-speech-recognition",
       "license": "apache-2.0"
@@ -2173,7 +2222,7 @@
     "contentHash": "e90d15ccd854",
     "meta": {
       "likes": 21,
-      "downloads": 2361,
+      "downloads": 2286,
       "repo": "ibm-granite/granite-4.1-8b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2204,7 +2253,7 @@
     "contentHash": "4a790aae3abc",
     "meta": {
       "likes": 18,
-      "downloads": 3644,
+      "downloads": 3539,
       "repo": "ibm-granite/granite-4.1-3b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2255,7 +2304,7 @@
     "contentHash": "30e0f1167733",
     "meta": {
       "likes": 9,
-      "downloads": 318,
+      "downloads": 347,
       "repo": "ibm-granite/granite-timeseries-ensemble-r1",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"

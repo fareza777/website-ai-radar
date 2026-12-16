@@ -1,5 +1,47 @@
 [
   {
+    "id": "52be9c38aefb78f4",
+    "modelId": "inclusionai/ling-3.1-flash",
+    "name": "inclusionAI: Ling 3.1 Flash",
+    "at": "2026-12-16T19:30:33.891Z",
+    "field": "prompt",
+    "from": 0.3,
+    "to": 0.075,
+    "change": -75
+  },
+  {
+    "id": "ac8a469734b01f9f",
+    "modelId": "inclusionai/ling-3.1-flash",
+    "name": "inclusionAI: Ling 3.1 Flash",
+    "at": "2026-12-16T19:30:33.891Z",
+    "field": "completion",
+    "from": 0.9,
+    "to": 0.225,
+    "change": -75
+  },
+  {
+    "id": "d7cce782c41187e2",
+    "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
+    "name": "NVIDIA: Nemotron 3 Ultra",
+    "lab": "nvidia",
+    "at": "2026-12-16T19:30:33.891Z",
+    "field": "prompt",
+    "from": 0.3,
+    "to": 0.5,
+    "change": 66.7
+  },
+  {
+    "id": "da5d37eda2fb4e0b",
+    "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
+    "name": "NVIDIA: Nemotron 3 Ultra",
+    "lab": "nvidia",
+    "at": "2026-12-16T19:30:33.891Z",
+    "field": "completion",
+    "from": 1.2,
+    "to": 2.2,
+    "change": 83.3
+  },
+  {
     "id": "6684c0dc585448f9",
     "modelId": "moonshotai/kimi-k3.1-pro",
     "name": "MoonshotAI: Kimi K3.1 Pro",

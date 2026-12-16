@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:41:37.570Z",
+  "generatedAt": "2026-12-16T19:30:33.891Z",
   "stories": [
     {
       "id": "4a027f04eea33748",
@@ -69,23 +69,26 @@
         "nvidia"
       ],
       "official": 1,
-      "press": 5,
+      "press": 6,
       "outlets": [
         "AI News",
+        "Techzine Global",
         "Unite.AI",
         "The Defiant",
+        "MarkTechPost",
         "AI Weekly",
         "VentureBeat",
-        "AI Insider"
+        "AI Insider",
+        "OrcaRouter"
       ],
       "firstAt": "2026-12-15T16:00:00.000Z",
-      "lastAt": "2026-12-16T08:37:24.000Z",
+      "lastAt": "2026-12-16T18:37:15.000Z",
       "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
       "lead": {
         "kind": "official",
         "id": "5bd7598fafbdec31"
       },
-      "importance": 78
+      "importance": 81
     },
     {
       "id": "nvidia:eb4bae537f85df",
@@ -183,7 +186,7 @@
       "importance": 69
     },
     {
-      "id": "deepseek:b78c4efe351a53",
+      "id": "deepseek:f7420ee00f1d3c",
       "title": "DeepSeek Releases V4.1-Flash-1214 with Computer Use Support",
       "entity": "DeepSeek 4.1 Flash",
       "labs": [
@@ -191,13 +194,15 @@
         "moonshot"
       ],
       "official": 0,
-      "press": 17,
+      "press": 16,
       "outlets": [
         "The Defiant",
         "Crypto Briefing",
-        "Unite.AI",
-        "MarkTechPost",
+        "Vals AI",
         "Fello AI",
+        "Unite.AI",
+        "أراجيك - Arageek",
+        "MarkTechPost",
         "SQ Magazine",
         "VentureBeat",
         "shattered.io",
@@ -206,7 +211,6 @@
         "OrcaRouter",
         "Cybernews",
         "The Rundown AI",
-        "Vals AI",
         "Vercel"
       ],
       "firstAt": "2026-12-14T06:46:43.000Z",
@@ -214,89 +218,38 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWl0ZHU0cVdNXzhSR3VOOVlMMFBGRXc1M1l6eDlSX09ZSUlJX0hOWm1EQjhFZVZPbm8zaVcwMHU4OTBYQUdSb3AzR2lMSVJsY2F3bU9lcGtzVTBBRE9JN0M3blB2N0JOUTZnYnFnc3VCRUtScjc0YkNxLW5kWVUtdGFKQW1oSzFV?oc=5",
       "lead": {
         "kind": "press",
-        "id": "deepseek:b78c4efe351a53"
+        "id": "deepseek:f7420ee00f1d3c"
       },
       "importance": 65
     },
     {
-      "id": "deepseek:cda259a3692a4e",
-      "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+      "id": "qwen:2c197e0c21a05f",
+      "title": "Apple (AAPL) Launches Apple Intelligence in China With Alibaba's Qwen",
       "entity": null,
       "labs": [
-        "deepseek"
+        "qwen"
       ],
       "official": 0,
       "press": 2,
       "outlets": [
-        "Bloomberg",
-        "South China Morning Post",
-        "Quartz",
-        "WSJ",
-        "The Defiant",
-        "MSN",
-        "Technology Org"
-      ],
-      "firstAt": "2026-12-14T13:49:09.000Z",
-      "lastAt": "2026-12-14T21:16:47.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "deepseek:cda259a3692a4e"
-      },
-      "importance": 59
-    },
-    {
-      "id": "moonshot:18559f54be1be7",
-      "title": "UK AISI says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges",
-      "entity": "Claude 5",
-      "labs": [
-        "moonshot"
-      ],
-      "official": 0,
-      "press": 3,
-      "outlets": [
-        "OpenTools",
-        "Pasquale Pillitteri",
+        "TechNode",
+        "Tech Times",
+        "iClarified",
+        "AI Weekly",
+        "GuruFocus",
         "MLQ.ai",
-        "TechGig",
-        "Wisevoter",
-        "Crypto Briefing",
-        "www.tokenpost.com"
+        "MacDailyNews",
+        "Startup Fortune",
+        "tech-ish.com"
       ],
-      "firstAt": "2026-12-08T17:37:07.000Z",
-      "lastAt": "2026-12-10T04:28:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFI3OWpsVFJSS3Y3MlhKSFJ5NVR4V2lhNFdDc3Fsb3licFdOYVp4T2tqV3dLTEw1NUd3MmNKTDRDeVVMWnZRWnI1ZVE2Mjl4Qk82b1pic3pJNmNIT0hXM1hjdGFRQ2ZNMTdnRjI5V3A3el9oWWoxNG83X05ScFMwc3pIaE8zTC16Q2RIUkV4Tm5VdC1VNHBXX1hia1lKLTJORFg1MDAxS3phTk94cncyQ3NJZ2dZNG5idHRfck5vZE9RcUdIck1KUUZKeWZWdVBrZ21tUjYtc2lGdw?oc=5",
+      "firstAt": "2026-12-15T00:02:17.000Z",
+      "lastAt": "2026-12-15T10:59:29.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMXhxWTBLNmFpQUZpakZBTHNaczRLd1U0TlkzUS1MbTBYUUhIdndWdTJfbFBCaDVzT2J5ZDNBUXZQXzh3VEZIR09KOWc2a2JrSHNNeW1oLWNvTG45RGNIU3NQajEzUHZyTmEtUy0tazlpYkJ1c2VpZ01uVXBJSFZOVEV4dFVIOGI4b2Rua0hjNGRKemc5U0t3NHE4OUVIMjVRczBsSmRFRVI?oc=5",
       "lead": {
         "kind": "press",
-        "id": "moonshot:18559f54be1be7"
+        "id": "qwen:2c197e0c21a05f"
       },
-      "importance": 59
-    },
-    {
-      "id": "google-deepmind:0b424f02fde22f",
-      "title": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats",
-      "entity": "Gemini 4 Neon",
-      "labs": [
-        "google-deepmind"
-      ],
-      "official": 0,
-      "press": 6,
-      "outlets": [
-        "9to5Google",
-        "XDA",
-        "shattered.io",
-        "Android Authority",
-        "SitePoint",
-        "Vercel"
-      ],
-      "firstAt": "2026-12-06T14:00:00.000Z",
-      "lastAt": "2026-12-12T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGl6clZESUtMOGlRT083WEUtYi1iSk8wdWdNY1Z1R3d0Q3FhZ09nMWdPd3Q1Z2oycHM4cTloTWRScmZyeUh3OUVjUk9kRkt5ZE1iaEVucFdYZmt2X1J0UjdKcjJtUHNPYWtObWkzb29NTlhuN0VwT0lHNF9CdlhUZ3JkQjdXSTBoODMyUHlsNlFLdGNlNUdpVVM1XzBFS1dTOEpBOHFnQjlKYmJPeGc?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "google-deepmind:0b424f02fde22f"
-      },
-      "importance": 58
+      "importance": 61
     },
     {
       "id": "qwen:15011f73d6265c",
@@ -349,6 +302,31 @@
       "importance": 57
     },
     {
+      "id": "google-deepmind:88bc26898b6d75",
+      "title": "I gave Gemini 4 Neon, Claude Opus 5.5, and GPT-6.2 the same vague app idea to see which one needed the least handholding",
+      "entity": "Gemini 4 Neon",
+      "labs": [
+        "google-deepmind"
+      ],
+      "official": 0,
+      "press": 5,
+      "outlets": [
+        "XDA",
+        "shattered.io",
+        "Android Authority",
+        "SitePoint",
+        "Vercel"
+      ],
+      "firstAt": "2026-12-07T12:30:23.000Z",
+      "lastAt": "2026-12-12T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjhINXNSSkhJcTNPVkFsVlpsRDBmUWIydFF2cjFkdDRGcFl3S0ZNTndZdFhBRVl0QkV0Y3I1NTlFaWRpd3Y2NWRtWFlGY0M3X1NjSER1UW5FVzhOZmxvYzk3aGhmSTR0bHpETER3NHdtc2hZbTFhNkZUQ0pLRG11RTYtbjVsT1puTm9aVXRldTE4d3c4TE1HU3NhZm9yYjg?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "google-deepmind:88bc26898b6d75"
+      },
+      "importance": 57
+    },
+    {
       "id": "zai:7b702af5bff58b",
       "title": "GLM-5.4 API Endpoints Differ Up to Sevenfold in Speed and Sixfold in Cost Per Task",
       "entity": "GLM 5.4",
@@ -370,6 +348,31 @@
       "lead": {
         "kind": "press",
         "id": "zai:7b702af5bff58b"
+      },
+      "importance": 57
+    },
+    {
+      "id": "moonshot:48af68a8431e95",
+      "title": "UK AI Security Institute says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on offensive cyber ranges for $42 per solve",
+      "entity": "Claude 5",
+      "labs": [
+        "moonshot"
+      ],
+      "official": 0,
+      "press": 3,
+      "outlets": [
+        "MLQ.ai",
+        "Pasquale Pillitteri",
+        "Wisevoter",
+        "Crypto Briefing",
+        "www.tokenpost.com"
+      ],
+      "firstAt": "2026-12-08T17:37:07.000Z",
+      "lastAt": "2026-12-10T04:28:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFI3OWpsVFJSS3Y3MlhKSFJ5NVR4V2lhNFdDc3Fsb3licFdOYVp4T2tqV3dLTEw1NUd3MmNKTDRDeVVMWnZRWnI1ZVE2Mjl4Qk82b1pic3pJNmNIT0hXM1hjdGFRQ2ZNMTdnRjI5V3A3el9oWWoxNG83X05ScFMwc3pIaE8zTC16Q2RIUkV4Tm5VdC1VNHBXX1hia1lKLTJORFg1MDAxS3phTk94cncyQ3NJZ2dZNG5idHRfck5vZE9RcUdIck1KUUZKeWZWdVBrZ21tUjYtc2lGdw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "moonshot:48af68a8431e95"
       },
       "importance": 57
     },
@@ -403,7 +406,7 @@
       {
         "name": "DeepSeek 4.1 Flash",
         "count": 20,
-        "prev": 2,
+        "prev": 1,
         "labs": [
           "deepseek"
         ]
@@ -420,29 +423,23 @@
       {
         "name": "Gemini 4",
         "count": 12,
-        "prev": 8,
+        "prev": 6,
         "labs": [
           "google-deepmind"
         ]
       },
       {
         "name": "Nemotron 3.5 Decision",
-        "count": 6,
+        "count": 7,
         "prev": 0,
         "labs": [
           "nvidia"
         ]
       },
       {
-        "name": "Gemini 4 Carbon",
-        "count": 4,
-        "prev": 3,
-        "labs": []
-      },
-      {
         "name": "GLM 5.4",
-        "count": 4,
-        "prev": 15,
+        "count": 3,
+        "prev": 14,
         "labs": [
           "amazon"
         ]
@@ -451,73 +448,75 @@
     "topics": [
       {
         "name": "coding",
-        "count": 48,
-        "prev": 37,
+        "count": 49,
+        "prev": 40,
         "labs": [
+          "anthropic",
           "openai",
           "google-deepmind",
-          "anthropic",
           "meta",
           "mistral",
-          "qwen",
           "cohere",
-          "amazon",
+          "qwen",
           "ibm",
+          "amazon",
           "nvidia"
         ]
       },
       {
         "name": "agents",
         "count": 43,
-        "prev": 36,
+        "prev": 41,
         "labs": [
+          "anthropic",
           "openai",
           "google-deepmind",
-          "anthropic",
           "meta",
           "qwen",
           "microsoft",
-          "amazon",
           "ibm",
+          "amazon",
           "nvidia"
         ]
       },
       {
         "name": "multimodal",
-        "count": 10,
-        "prev": 12,
+        "count": 12,
+        "prev": 11,
         "labs": [
-          "deepseek",
-          "google-deepmind",
           "anthropic",
+          "google-deepmind",
+          "deepseek",
           "meta",
           "qwen",
-          "microsoft",
           "baidu",
-          "amazon"
+          "microsoft",
+          "amazon",
+          "nvidia"
         ]
       },
       {
         "name": "audio",
-        "count": 7,
-        "prev": 8,
+        "count": 9,
+        "prev": 7,
         "labs": [
           "openai",
           "google-deepmind",
-          "qwen",
           "cohere",
+          "qwen",
+          "tencent",
           "ibm"
         ]
       },
       {
         "name": "safety",
-        "count": 6,
-        "prev": 5,
+        "count": 8,
+        "prev": 3,
         "labs": [
-          "openai",
           "anthropic",
+          "openai",
+          "google-deepmind",
           "meta",
-          "microsoft",
           "cohere",
           "amazon"
         ]
@@ -525,33 +524,34 @@
       {
         "name": "mcp",
         "count": 5,
-        "prev": 2,
+        "prev": 4,
         "labs": [
-          "openai",
           "anthropic",
+          "openai",
           "qwen",
           "amazon"
         ]
       },
       {
         "name": "reasoning",
-        "count": 2,
+        "count": 3,
         "prev": 4,
         "labs": [
+          "anthropic",
           "openai",
-          "microsoft",
           "nvidia"
         ]
       },
       {
         "name": "rag",
-        "count": 2,
+        "count": 3,
         "prev": 6,
         "labs": [
           "anthropic",
           "meta",
-          "tencent",
           "cohere",
+          "tencent",
+          "amazon",
           "nvidia"
         ]
       }
@@ -592,6 +592,20 @@
       "at": "2026-12-14T13:49:09.000Z"
     },
     {
+      "id": "qwen:430255e25f299c",
+      "lab": "qwen",
+      "title": "Apple Intelligence Launches in China With Alibaba's Qwen",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5",
+      "outlets": [
+        "Startup Fortune",
+        "AI Weekly",
+        "MacDailyNews",
+        "tech-ish.com"
+      ],
+      "reports": 4,
+      "at": "2026-12-15T10:59:29.000Z"
+    },
+    {
       "id": "google-deepmind:4f61ec6d8a06fe",
       "lab": "google-deepmind",
       "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
@@ -599,10 +613,25 @@
       "outlets": [
         "Bloomberg",
         "Ticker News",
-        "The Seattle Times"
+        "The Seattle Times",
+        "TradingView"
       ],
-      "reports": 3,
+      "reports": 4,
       "at": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "id": "deepseek:abb90a07982586",
+      "lab": "deepseek",
+      "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
+      "outlets": [
+        "Technology Org",
+        "The Defiant",
+        "Bloomberg.com",
+        "South China Morning Post"
+      ],
+      "reports": 4,
+      "at": "2026-12-14T13:49:09.000Z"
     },
     {
       "id": "qwen:e712c22f8aece2",
@@ -627,6 +656,18 @@
       ],
       "reports": 2,
       "at": "2026-12-14T21:02:50.000Z"
+    },
+    {
+      "id": "bytedance:f5b50ea5759a6f",
+      "lab": "bytedance",
+      "title": "ByteDance unveils Seed3D 3.0 with 4K geometry and 8K textures",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1N0xyb2tHbzFfMDI0bmRwc2Z5RmNTMXBBZXJaTDZnT1dDR1k0ZjVVZmRoMlV4bW1aa3RzSGJNaUhjWVZldVJtZGdRRHhucXNIRVE4U1NqNnJLWjFNbWVSaTRlcWUyeHNyYXlqV1BQZ0pSdklVeVRfNWI4bW0?oc=5",
+      "outlets": [
+        "Crypto Briefing",
+        "MLQ.ai"
+      ],
+      "reports": 2,
+      "at": "2026-12-14T13:08:21.000Z"
     }
   ]
 }

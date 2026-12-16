@@ -1,5 +1,37 @@
 [
   {
+    "id": "2edd0743e94befa6",
+    "lab": "tencent",
+    "title": "LIVoice-Simul-4B",
+    "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
+    "sourceId": "tencent-hf",
+    "sourceName": "Hugging Face · tencent",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-14T11:42:36.000Z",
+    "firstSeenAt": "2026-12-16T19:30:33.891Z",
+    "updatedAt": "2026-12-14T11:42:36.000Z",
+    "excerpt": "audio-to-audio · license: apache-2.0",
+    "summary": "Tencent published the LIVoice-Simul-4B model on Hugging Face for audio to audio. License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "4B",
+      "audio"
+    ],
+    "importance": 58,
+    "contentHash": "1d703fcdfec9",
+    "meta": {
+      "likes": 10,
+      "downloads": 47,
+      "repo": "tencent/LIVoice-Simul-4B",
+      "pipeline": "audio-to-audio",
+      "license": "apache-2.0"
+    }
+  },
+  {
     "id": "0737a96613e3683c",
     "lab": "tencent",
     "title": "WeMM-Embedding-Omni-35B-A3B",
@@ -25,7 +57,7 @@
     "contentHash": "0ae63bedaf2a",
     "meta": {
       "likes": 17,
-      "downloads": 1095,
+      "downloads": 1315,
       "repo": "tencent/WeMM-Embedding-Omni-35B-A3B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
@@ -57,7 +89,7 @@
     "contentHash": "734b0cf61d1f",
     "meta": {
       "likes": 22,
-      "downloads": 2150,
+      "downloads": 2505,
       "repo": "tencent/WeMM-Embedding-Omni-9B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
@@ -89,7 +121,7 @@
     "contentHash": "365b34ed25b4",
     "meta": {
       "likes": 10,
-      "downloads": 1099,
+      "downloads": 1213,
       "repo": "tencent/WeMM-Embedding-Omni-3B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
@@ -121,7 +153,7 @@
     "contentHash": "7b1469e75467",
     "meta": {
       "likes": 44,
-      "downloads": 2180,
+      "downloads": 2403,
       "repo": "tencent/WeMM-Embedding-Omni-0.9B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
@@ -212,7 +244,7 @@
     "contentHash": "dc126aec5fdc",
     "meta": {
       "likes": 11,
-      "downloads": 1555,
+      "downloads": 1699,
       "repo": "tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
       "pipeline": "text-ranking",
       "license": "other"
@@ -242,7 +274,7 @@
     "importance": 34,
     "contentHash": "c212238407d5",
     "meta": {
-      "stars": 33,
+      "stars": 34,
       "repo": "Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
       "language": "Python"
     }
@@ -298,8 +330,8 @@
     "importance": 67,
     "contentHash": "b66cc474955a",
     "meta": {
-      "likes": 134,
-      "downloads": 4334,
+      "likes": 135,
+      "downloads": 4369,
       "repo": "tencent/OmniEVIE-4B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
@@ -392,8 +424,8 @@
     "importance": 62,
     "contentHash": "f1eaa703fece",
     "meta": {
-      "likes": 27,
-      "downloads": 21795,
+      "likes": 28,
+      "downloads": 22186,
       "repo": "tencent/WeMM-Ecom-35B-A3B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -488,7 +520,7 @@
     "contentHash": "536afc8181af",
     "meta": {
       "likes": 13,
-      "downloads": 2481,
+      "downloads": 2575,
       "repo": "tencent/Hy4-base",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -520,7 +552,7 @@
     "contentHash": "0fc23db76794",
     "meta": {
       "likes": 30,
-      "downloads": 4387,
+      "downloads": 4478,
       "repo": "tencent/WeMM-Video-2B",
       "pipeline": "video-text-to-text",
       "license": "apache-2.0"
@@ -584,7 +616,7 @@
     "contentHash": "93eea8e2dba5",
     "meta": {
       "likes": 18,
-      "downloads": 4197,
+      "downloads": 4773,
       "repo": "tencent/WeMM-Video-9B",
       "pipeline": "video-text-to-text",
       "license": "apache-2.0"
@@ -616,7 +648,7 @@
     "contentHash": "62f4debc2f30",
     "meta": {
       "likes": 52,
-      "downloads": 5533,
+      "downloads": 6723,
       "repo": "tencent/WeMM-Video-35BA3B",
       "pipeline": "video-text-to-text",
       "license": "apache-2.0"
@@ -648,7 +680,7 @@
     "contentHash": "718249a08493",
     "meta": {
       "likes": 16,
-      "downloads": 4683,
+      "downloads": 4811,
       "repo": "tencent/WePocketModel1.0-4B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -679,7 +711,7 @@
     "contentHash": "431d7a816878",
     "meta": {
       "likes": 28,
-      "downloads": 3886,
+      "downloads": 3969,
       "repo": "tencent/Hy4-flash-base",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -710,7 +742,7 @@
     "contentHash": "0c5e110eebf3",
     "meta": {
       "likes": 617,
-      "downloads": 30883,
+      "downloads": 32039,
       "repo": "tencent/Hy4-flash",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -748,7 +780,7 @@
     "contentHash": "ecc4032f6b6f",
     "meta": {
       "likes": 71,
-      "downloads": 6283,
+      "downloads": 6603,
       "repo": "tencent/Hy-MT3-1.8B",
       "pipeline": "translation",
       "license": "apache-2.0"
@@ -779,7 +811,7 @@
     "contentHash": "549578f9e47d",
     "meta": {
       "likes": 39,
-      "downloads": 4266,
+      "downloads": 4548,
       "repo": "tencent/Hy-MT3-7B",
       "pipeline": "translation",
       "license": "apache-2.0"
@@ -810,7 +842,7 @@
     "contentHash": "ea0c79d82629",
     "meta": {
       "likes": 631,
-      "downloads": 9364,
+      "downloads": 9452,
       "repo": "tencent/Hy-MT3-30B-A3B",
       "pipeline": "translation",
       "license": "apache-2.0"
@@ -841,7 +873,7 @@
     "contentHash": "3b8d5db3c6c3",
     "meta": {
       "likes": 24,
-      "downloads": 253,
+      "downloads": 263,
       "repo": "tencent/WeVisForensics",
       "pipeline": "video-text-to-text",
       "license": "apache-2.0"
@@ -869,7 +901,7 @@
     "importance": 39,
     "contentHash": "8894e7b099da",
     "meta": {
-      "stars": 223,
+      "stars": 226,
       "repo": "Tencent-Hunyuan/Hy-MT3",
       "language": "Python"
     }
@@ -953,7 +985,7 @@
     "contentHash": "4d0a858273b2",
     "meta": {
       "likes": 217,
-      "downloads": 9699,
+      "downloads": 9474,
       "repo": "tencent/Qwen3.8-27B-DSpine-b16",
       "pipeline": "text-generation",
       "license": "apache-2.0"

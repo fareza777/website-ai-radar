@@ -1,5 +1,66 @@
 [
   {
+    "id": "f76f9bc1b3fd3e9b",
+    "lab": "google-deepmind",
+    "title": "Google GenAI SDK (Python) v3.11.0",
+    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.11.0",
+    "sourceId": "google-genai-sdk",
+    "sourceName": "GitHub · googleapis/python-genai",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T17:09:23.000Z",
+    "firstSeenAt": "2026-12-16T19:30:33.891Z",
+    "updatedAt": "2026-12-16T17:09:23.000Z",
+    "excerpt": "3.11.0 (2026-12-16) Features Expose \"auto\" video processing mode in Interactions API SDKs ( db47352 ) Publish Live Interactions audio, transcript, standby, and input_mode surface to public SDKs ( acce1f3 ) Bug Fixes Allow multiSpeakerVoiceConfig in Live API speechConfig ( 038027e )",
+    "summary": "Google DeepMind shipped Google GenAI SDK (Python) v3.11.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "multimodal",
+      "audio"
+    ],
+    "importance": 45,
+    "contentHash": "1e4c6427f5ab",
+    "meta": {
+      "version": "v3.11.0",
+      "semver": "minor",
+      "repo": "googleapis/python-genai"
+    }
+  },
+  {
+    "id": "6d1aade10c4ed9f3",
+    "lab": "google-deepmind",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "sourceId": "google-ai-blog",
+    "sourceName": "Google Blog · AI",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "firstSeenAt": "2026-12-16T19:30:33.891Z",
+    "updatedAt": "2026-12-16T16:00:00.000Z",
+    "excerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "safety"
+    ],
+    "importance": 65,
+    "contentHash": "d638bc89aef0",
+    "seenIn": [
+      {
+        "sourceId": "deepmind-blog",
+        "sourceName": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+      }
+    ]
+  },
+  {
     "id": "d987ef8506d99d18",
     "lab": "google-deepmind",
     "title": "Gemini CLI v0.74.0",
@@ -626,8 +687,8 @@
     "importance": 77,
     "contentHash": "a07527767a41",
     "meta": {
-      "likes": 601,
-      "downloads": 19452,
+      "likes": 605,
+      "downloads": 21217,
       "repo": "google/magenta-realtime-3",
       "pipeline": "audio-to-audio",
       "license": "cc-by-4.0"
@@ -903,8 +964,8 @@
     "importance": 79,
     "contentHash": "9ca5a1d1c7b8",
     "meta": {
-      "likes": 1011,
-      "downloads": 13810,
+      "likes": 1015,
+      "downloads": 14904,
       "repo": "google/medgemma-2-26B-A4B-it",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -934,8 +995,8 @@
     "importance": 79,
     "contentHash": "d3cd788f150b",
     "meta": {
-      "likes": 941,
-      "downloads": 15857,
+      "likes": 951,
+      "downloads": 17062,
       "repo": "google/medgemma-2-E4B-it",
       "pipeline": "any-to-any",
       "license": "other"
@@ -3019,8 +3080,8 @@
     "importance": 79,
     "contentHash": "e41b93941a5f",
     "meta": {
-      "likes": 990,
-      "downloads": 27908,
+      "likes": 992,
+      "downloads": 29316,
       "repo": "google/cellgemma-e4b",
       "pipeline": "text-generation",
       "license": "apache-2.0"

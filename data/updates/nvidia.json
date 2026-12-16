@@ -1,5 +1,55 @@
 [
   {
+    "id": "4cbfc223236424ac",
+    "lab": "nvidia",
+    "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+    "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T17:00:00.000Z",
+    "firstSeenAt": "2026-12-16T19:30:33.891Z",
+    "updatedAt": "2026-12-16T17:00:00.000Z",
+    "excerpt": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to... Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to know who published it, whether the files match what the publisher signed, and whether developers…",
+    "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts.",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 30,
+    "contentHash": "e057df729958"
+  },
+  {
+    "id": "59ea06c82b03e46b",
+    "lab": "nvidia",
+    "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+    "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "firstSeenAt": "2026-12-16T19:30:33.891Z",
+    "updatedAt": "2026-12-16T16:00:00.000Z",
+    "excerpt": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and... Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and explains what happened. Open models provide the perception, reasoning, and action capabilities behind…",
+    "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "multimodal",
+      "reasoning"
+    ],
+    "importance": 60,
+    "contentHash": "a69ff7e63d16"
+  },
+  {
     "id": "a5cb5e940bbc2d0c",
     "lab": "nvidia",
     "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
@@ -837,7 +887,7 @@
     "contentHash": "effdeb029636",
     "meta": {
       "likes": 82,
-      "downloads": 2158,
+      "downloads": 2351,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
       "license": "other"
@@ -1104,8 +1154,8 @@
     "importance": 67,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 119,
-      "downloads": 51625,
+      "likes": 122,
+      "downloads": 56960,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
       "license": "other"
@@ -1589,7 +1639,7 @@
     "contentHash": "f07de344f3a8",
     "meta": {
       "likes": 98,
-      "downloads": 5531,
+      "downloads": 5603,
       "repo": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
       "pipeline": "text-generation",
       "license": "other"
@@ -1806,7 +1856,7 @@
     "contentHash": "e31b5c5bcd6b",
     "meta": {
       "likes": 33,
-      "downloads": 549,
+      "downloads": 662,
       "repo": "nvidia/Qwen3.8-27B-SoloSpec",
       "pipeline": "text-generation",
       "license": "other"
@@ -2073,7 +2123,7 @@
     "contentHash": "440a22d35eed",
     "meta": {
       "likes": 27,
-      "downloads": 416,
+      "downloads": 374,
       "repo": "nvidia/MetricTrail",
       "license": "other"
     }
@@ -3578,8 +3628,8 @@
     "importance": 65,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 68,
-      "downloads": 16749,
+      "likes": 69,
+      "downloads": 17094,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
     }
