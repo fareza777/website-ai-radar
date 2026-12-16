@@ -1,15 +1,74 @@
 [
   {
+    "id": "2612.22573",
+    "title": "360°-JEPA: Latent Prediction Is All You Need",
+    "url": "https://huggingface.co/papers/2612.22573",
+    "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled…",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "submittedAt": "2026-12-16T00:00:00.000Z",
+    "upvotes": 106,
+    "org": null,
+    "firstSeenAt": "2026-12-16T08:41:37.570Z"
+  },
+  {
+    "id": "2612.22951",
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "url": "https://huggingface.co/papers/2612.22951",
+    "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model…",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "submittedAt": "2026-12-16T00:00:00.000Z",
+    "upvotes": 50,
+    "org": "tencentarc",
+    "githubRepo": "https://github.com/TencentARC/JiT-World",
+    "firstSeenAt": "2026-12-16T08:41:37.570Z"
+  },
+  {
+    "id": "2612.15996",
+    "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+    "url": "https://huggingface.co/papers/2612.15996",
+    "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose Edge-Expert VLA (EE-VLA), an…",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "submittedAt": "2026-12-16T00:00:00.000Z",
+    "upvotes": 11,
+    "org": "meta",
+    "lab": "meta",
+    "firstSeenAt": "2026-12-16T08:41:37.570Z"
+  },
+  {
+    "id": "2612.24780",
+    "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+    "url": "https://huggingface.co/papers/2612.24780",
+    "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes…",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "submittedAt": "2026-12-16T00:00:00.000Z",
+    "upvotes": 4,
+    "org": "baidu",
+    "lab": "baidu",
+    "githubRepo": "https://github.com/baidu/Unlimited-SVG",
+    "firstSeenAt": "2026-12-16T08:41:37.570Z"
+  },
+  {
     "id": "2612.18501",
     "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
     "url": "https://huggingface.co/papers/2612.18501",
     "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 87,
+    "upvotes": 143,
     "org": "openphysics-bench",
     "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"
+  },
+  {
+    "id": "2612.20313",
+    "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "url": "https://huggingface.co/papers/2612.20313",
+    "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory…",
+    "publishedAt": "2026-12-12T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 96,
+    "org": "physionlabs",
+    "firstSeenAt": "2026-12-16T08:41:37.570Z"
   },
   {
     "id": "2612.19038",
@@ -18,20 +77,9 @@
     "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 64,
+    "upvotes": 72,
     "org": "archeone-ai",
     "githubRepo": "https://github.com/ArcheOne-AI/ArcheOne-3D",
-    "firstSeenAt": "2026-12-15T15:28:58.612Z"
-  },
-  {
-    "id": "2612.21728",
-    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-    "url": "https://huggingface.co/papers/2612.21728",
-    "summary": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through…",
-    "publishedAt": "2026-12-14T00:00:00.000Z",
-    "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 42,
-    "org": "tsinghua",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"
   },
   {
@@ -41,11 +89,46 @@
     "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 7,
+    "upvotes": 51,
     "org": "meta",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/flex",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"
+  },
+  {
+    "id": "2612.22396",
+    "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+    "url": "https://huggingface.co/papers/2612.22396",
+    "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event…",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 47,
+    "org": "hidream-ai",
+    "githubRepo": "https://github.com/HiDream-ai/API-World",
+    "firstSeenAt": "2026-12-16T08:41:37.570Z"
+  },
+  {
+    "id": "2612.21728",
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "url": "https://huggingface.co/papers/2612.21728",
+    "summary": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through…",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 46,
+    "org": "tsinghua",
+    "firstSeenAt": "2026-12-15T15:28:58.612Z"
+  },
+  {
+    "id": "2612.19433",
+    "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+    "url": "https://huggingface.co/papers/2612.19433",
+    "summary": "Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. General vision-language models (VLMs) can hallucinate text, struggle with text localization, and are difficult to deploy on edge devices. Dedicated OCR systems such as the first-generation OpenOCR read text more efficiently but remain limited by…",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 41,
+    "org": "fudan-university",
+    "githubRepo": "https://github.com/YesianRohn/OpenOCRv2",
+    "firstSeenAt": "2026-12-16T08:41:37.570Z"
   },
   {
     "id": "2612.16318",
@@ -65,7 +148,7 @@
     "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 74,
+    "upvotes": 75,
     "org": null,
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
   },
@@ -76,7 +159,7 @@
     "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 55,
+    "upvotes": 57,
     "org": "rlinf",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
   },
@@ -125,7 +208,7 @@
     "summary": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime reduces this bias error by averaging the scores over several option orders (Layouts). However, its computational cost…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 8,
+    "upvotes": 10,
     "org": "facebook",
     "lab": "meta",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
@@ -137,7 +220,7 @@
     "summary": "Reconstructing a complete 3D scene from images requires recovering what is visible and inferring what is not. Feed-forward reconstructors recover visible parts but leave holes, whereas image-to-3D generators can infer missing geometry but mostly target single objects in single images. We bridge the two with Grog3D, which grounds a 3D generator in the points predicted by a feed-forward reconstructor, turning one or…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 2,
+    "upvotes": 4,
     "org": "meta",
     "lab": "meta",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
@@ -161,7 +244,7 @@
     "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 98,
+    "upvotes": 99,
     "org": "dagroup-pku",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
   },
@@ -172,7 +255,7 @@
     "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 96,
+    "upvotes": 97,
     "org": "genux-tech",
     "githubRepo": "https://github.com/GenuX-Tech/ObjectAnchor",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
@@ -196,7 +279,7 @@
     "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 87,
+    "upvotes": 90,
     "org": "qwen",
     "lab": "qwen",
     "githubRepo": "https://github.com/QwenLM/Qwen-SVG",
@@ -316,7 +399,7 @@
     "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-10T00:00:00.000Z",
-    "upvotes": 62,
+    "upvotes": 63,
     "org": "tencent",
     "lab": "tencent",
     "githubRepo": "https://github.com/Tencent/WeMM-Embedding",

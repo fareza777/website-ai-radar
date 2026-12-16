@@ -1,5 +1,52 @@
 [
   {
+    "id": "a5cb5e940bbc2d0c",
+    "lab": "nvidia",
+    "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+    "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "firstSeenAt": "2026-12-16T08:41:37.570Z",
+    "updatedAt": "2026-12-15T18:00:00.000Z",
+    "excerpt": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes... This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes DirectX Linear Algebra generally available in Shader Model 6.10, enabling neural network operations in…",
+    "summary": "This roundup covers three updates for game developers working with neural rendering and detailed environments.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 60,
+    "contentHash": "ac8530afc26c"
+  },
+  {
+    "id": "5bd7598fafbdec31",
+    "lab": "nvidia",
+    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "firstSeenAt": "2026-12-16T08:41:37.570Z",
+    "updatedAt": "2026-12-15T16:00:00.000Z",
+    "excerpt": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually... Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually relevant? Should this request go to a larger model or get escalated to a person? Each one is a…",
+    "summary": "Every step an AI agent takes comes with small judgment calls.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents",
+      "rag"
+    ],
+    "importance": 60,
+    "contentHash": "3e4c37dfe89d"
+  },
+  {
     "id": "7b716b1d146e1894",
     "lab": "nvidia",
     "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -789,7 +836,7 @@
     "importance": 65,
     "contentHash": "effdeb029636",
     "meta": {
-      "likes": 81,
+      "likes": 82,
       "downloads": 2158,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
@@ -1057,7 +1104,7 @@
     "importance": 67,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 118,
+      "likes": 119,
       "downloads": 51625,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
@@ -1758,7 +1805,7 @@
     "importance": 77,
     "contentHash": "e31b5c5bcd6b",
     "meta": {
-      "likes": 32,
+      "likes": 33,
       "downloads": 549,
       "repo": "nvidia/Qwen3.8-27B-SoloSpec",
       "pipeline": "text-generation",
@@ -3531,7 +3578,7 @@
     "importance": 65,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 66,
+      "likes": 68,
       "downloads": 16749,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
@@ -3810,7 +3857,7 @@
     "importance": 69,
     "contentHash": "08356dcbd0c7",
     "meta": {
-      "likes": 223,
+      "likes": 224,
       "downloads": 54667,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
       "pipeline": "image-text-to-text",

@@ -1,5 +1,32 @@
 [
   {
+    "id": "342d6150c49e74b5",
+    "lab": "mistral",
+    "title": "Mistral Vibe v3.2.4",
+    "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.4",
+    "sourceId": "mistral-vibe",
+    "sourceName": "GitHub · mistralai/mistral-vibe",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-15T16:21:15.000Z",
+    "firstSeenAt": "2026-12-16T08:41:37.570Z",
+    "updatedAt": "2026-12-15T16:21:15.000Z",
+    "excerpt": "Added Load read-only MDM-deployed managed configuration ( managed_config.toml ) and managed hooks ( hooks.toml and hooks.d/*.toml ) from the platform managed directory /model lists the models your plan does not include under \"Upgrade to use\", with a link to the Vibe Pro plans page OIDC sign-in and soft migration now let multi-organization users choose their organization and workspace (auto-matching the existing API…",
+    "summary": "Mistral AI shipped Mistral Vibe v3.2.4 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 25,
+    "contentHash": "a7727f46dced",
+    "meta": {
+      "version": "v3.2.4",
+      "semver": "patch",
+      "repo": "mistralai/mistral-vibe"
+    }
+  },
+  {
     "id": "da686e303749cab8",
     "lab": "mistral",
     "title": "Mistral Vibe v3.2.3",
@@ -805,7 +832,7 @@
     "importance": 71,
     "contentHash": "fd4a807fe29b",
     "meta": {
-      "likes": 94,
+      "likes": 93,
       "downloads": 9600,
       "repo": "mistralai/Timestral-5M",
       "pipeline": "time-series-forecasting",
@@ -926,7 +953,7 @@
     "importance": 69,
     "contentHash": "11354caaa84e",
     "meta": {
-      "likes": 59,
+      "likes": 60,
       "downloads": 3835,
       "repo": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
       "pipeline": "automatic-speech-recognition"
