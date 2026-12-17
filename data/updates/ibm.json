@@ -1,5 +1,93 @@
 [
   {
+    "id": "73eb02b942d68f6f",
+    "lab": "ibm",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T17:15:41.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-17T17:15:41.000Z",
+    "excerpt": "",
+    "summary": "Official model update from IBM (IBM Research Blog).",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 60,
+    "contentHash": "0bafe155e09b"
+  },
+  {
+    "id": "2f6d31406c2aa6b2",
+    "lab": "ibm",
+    "title": "Programmatic inference: compiling requests into self-verifying programs",
+    "url": "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-17T15:00:00.000Z",
+    "excerpt": "",
+    "summary": "Official developer update from IBM (IBM Research Blog).",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 30,
+    "contentHash": "f71d9229dc3f"
+  },
+  {
+    "id": "df0a64afd76fc140",
+    "lab": "ibm",
+    "title": "World models and the rise of physical AI for industry",
+    "url": "https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T13:00:00.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-17T13:00:00.000Z",
+    "excerpt": "IBM researchers are teaching AI to reason about the machines that keep industry running.",
+    "summary": "IBM researchers are teaching AI to reason about the machines that keep industry running.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 60,
+    "contentHash": "4a626c638631"
+  },
+  {
+    "id": "febc4372c6981121",
+    "lab": "ibm",
+    "title": "Expanding access for quantum hardware research",
+    "url": "https://research.ibm.com/blog/falcon-2026",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-17T05:00:00.000Z",
+    "excerpt": "We’re making the IBM Quantum Falcon chip available to select organizations to support research, education, and ecosystem growth.",
+    "summary": "We’re making the IBM Quantum Falcon chip available to select organizations to support research, education, and ecosystem growth.",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [],
+    "importance": 40,
+    "contentHash": "7d495834a5f0"
+  },
+  {
     "id": "a23dc0dc2e85467f",
     "lab": "ibm",
     "title": "What if sharing memory could make AI smarter?",
@@ -46,6 +134,35 @@
       "version": "v2.159.1",
       "semver": "patch",
       "repo": "docling-project/docling"
+    }
+  },
+  {
+    "id": "6e4af13e12a2c84c",
+    "lab": "ibm",
+    "title": "granite-switch-4.2-preview",
+    "url": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview",
+    "sourceId": "ibm-granite-hf",
+    "sourceName": "Hugging Face · ibm-granite",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-14T17:45:28.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-14T17:45:28.000Z",
+    "excerpt": "text-generation · license: apache-2.0",
+    "summary": "IBM published the granite-switch-4.2-preview model on Hugging Face for text generation (LLM). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 52,
+    "contentHash": "c8cff89f5506",
+    "meta": {
+      "likes": 1,
+      "downloads": 17,
+      "repo": "ibm-granite/granite-switch-4.2-preview",
+      "pipeline": "text-generation",
+      "license": "apache-2.0"
     }
   },
   {
@@ -631,8 +748,8 @@
     "importance": 75,
     "contentHash": "35644ac0db5b",
     "meta": {
-      "likes": 1247,
-      "downloads": 45116,
+      "likes": 1248,
+      "downloads": 48557,
       "repo": "ibm-granite/granite-docling-v2-2b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1218,7 +1335,7 @@
     "contentHash": "b93874c89525",
     "meta": {
       "likes": 86,
-      "downloads": 1714,
+      "downloads": 1796,
       "repo": "ibm-granite/granite-embedding-748m-vision-r2",
       "pipeline": "visual-document-retrieval",
       "license": "apache-2.0"
@@ -1714,7 +1831,7 @@
     "contentHash": "b3f73903e073",
     "meta": {
       "likes": 59,
-      "downloads": 4513,
+      "downloads": 4496,
       "repo": "ibm-granite/granite-switch-4.1-8b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1745,7 +1862,7 @@
     "contentHash": "6f6f69225449",
     "meta": {
       "likes": 49,
-      "downloads": 2710,
+      "downloads": 2706,
       "repo": "ibm-granite/granite-switch-4.1-30b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1777,7 +1894,7 @@
     "contentHash": "9f91b8b3c099",
     "meta": {
       "likes": 90,
-      "downloads": 3911,
+      "downloads": 4165,
       "repo": "ibm-granite/granite-vision-5.0-4b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1991,7 +2108,7 @@
     "contentHash": "a598e14a409a",
     "meta": {
       "likes": 92,
-      "downloads": 28220,
+      "downloads": 29330,
       "repo": "ibm-granite/granite-speech-5.0-2b",
       "pipeline": "automatic-speech-recognition",
       "license": "apache-2.0"
@@ -2222,7 +2339,7 @@
     "contentHash": "e90d15ccd854",
     "meta": {
       "likes": 21,
-      "downloads": 2286,
+      "downloads": 2265,
       "repo": "ibm-granite/granite-4.1-8b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2253,7 +2370,7 @@
     "contentHash": "4a790aae3abc",
     "meta": {
       "likes": 18,
-      "downloads": 3539,
+      "downloads": 3466,
       "repo": "ibm-granite/granite-4.1-3b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2304,7 +2421,7 @@
     "contentHash": "30e0f1167733",
     "meta": {
       "likes": 9,
-      "downloads": 347,
+      "downloads": 352,
       "repo": "ibm-granite/granite-timeseries-ensemble-r1",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"

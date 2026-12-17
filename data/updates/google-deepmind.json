@@ -1,5 +1,74 @@
 [
   {
+    "id": "224080d5625f3e12",
+    "lab": "google-deepmind",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+    "sourceId": "google-dev-blog",
+    "sourceName": "Google Blog · Developers",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-17T17:00:00.000Z",
+    "excerpt": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "multimodal",
+      "rag"
+    ],
+    "importance": 70,
+    "contentHash": "f636b3cf041f"
+  },
+  {
+    "id": "5004236b2894c2ae",
+    "lab": "google-deepmind",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+    "sourceId": "google-ai-blog",
+    "sourceName": "Google Blog · AI",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-17T17:00:00.000Z",
+    "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "summary": "The new Google Finance app is now on iOS.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 55,
+    "contentHash": "b3b109ca1b68"
+  },
+  {
+    "id": "c4b0537d737b2e35",
+    "lab": "google-deepmind",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+    "sourceId": "google-ai-blog",
+    "sourceName": "Google Blog · AI",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T14:00:00.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-17T14:00:00.000Z",
+    "excerpt": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+    "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 55,
+    "contentHash": "6401471faaab"
+  },
+  {
     "id": "4c679003d207a7e5",
     "lab": "google-deepmind",
     "title": "Google GenAI SDK (Python) v3.11.1",
@@ -118,6 +187,62 @@
         "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
       }
     ]
+  },
+  {
+    "id": "41d93c085c7cf8bc",
+    "lab": "google-deepmind",
+    "title": "gmr-v4",
+    "url": "https://huggingface.co/google/gmr-v4",
+    "sourceId": "google-hf",
+    "sourceName": "Hugging Face · google",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T11:04:45.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-16T11:04:45.000Z",
+    "excerpt": "license: apache-2.0",
+    "summary": "Google DeepMind published the gmr-v4 model on Hugging Face. License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 67,
+    "contentHash": "c8d4eba6815b",
+    "meta": {
+      "likes": 32,
+      "downloads": 0,
+      "repo": "google/gmr-v4",
+      "license": "apache-2.0"
+    }
+  },
+  {
+    "id": "e673f8d3d5e86b81",
+    "lab": "google-deepmind",
+    "title": "glr-v4",
+    "url": "https://huggingface.co/google/glr-v4",
+    "sourceId": "google-hf",
+    "sourceName": "Hugging Face · google",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T11:03:05.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-16T11:03:05.000Z",
+    "excerpt": "license: apache-2.0",
+    "summary": "Google DeepMind published the glr-v4 model on Hugging Face. License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 65,
+    "contentHash": "8ffb444977b7",
+    "meta": {
+      "likes": 18,
+      "downloads": 0,
+      "repo": "google/glr-v4",
+      "license": "apache-2.0"
+    }
   },
   {
     "id": "d987ef8506d99d18",
@@ -746,8 +871,8 @@
     "importance": 77,
     "contentHash": "a07527767a41",
     "meta": {
-      "likes": 635,
-      "downloads": 21217,
+      "likes": 636,
+      "downloads": 22656,
       "repo": "google/magenta-realtime-3",
       "pipeline": "audio-to-audio",
       "license": "cc-by-4.0"
@@ -1023,8 +1148,8 @@
     "importance": 79,
     "contentHash": "9ca5a1d1c7b8",
     "meta": {
-      "likes": 1038,
-      "downloads": 14904,
+      "likes": 1041,
+      "downloads": 15837,
       "repo": "google/medgemma-2-26B-A4B-it",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -1054,8 +1179,8 @@
     "importance": 79,
     "contentHash": "d3cd788f150b",
     "meta": {
-      "likes": 982,
-      "downloads": 17062,
+      "likes": 990,
+      "downloads": 18374,
       "repo": "google/medgemma-2-E4B-it",
       "pipeline": "any-to-any",
       "license": "other"
@@ -3140,7 +3265,7 @@
     "contentHash": "e41b93941a5f",
     "meta": {
       "likes": 995,
-      "downloads": 29316,
+      "downloads": 30556,
       "repo": "google/cellgemma-e4b",
       "pipeline": "text-generation",
       "license": "apache-2.0"

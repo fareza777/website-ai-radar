@@ -1,5 +1,49 @@
 [
   {
+    "id": "545bc7f3348e1f47",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "lab": "deepseek",
+    "at": "2026-12-17T17:57:54.589Z",
+    "field": "prompt",
+    "from": 0.15,
+    "to": 0.034,
+    "change": -77.3
+  },
+  {
+    "id": "d0f7204cf9037101",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "lab": "deepseek",
+    "at": "2026-12-17T17:57:54.589Z",
+    "field": "completion",
+    "from": 0.6,
+    "to": 0.46,
+    "change": -23.3
+  },
+  {
+    "id": "002b47b4afef0a39",
+    "modelId": "qwen/qwen3.5-397b-a17b",
+    "name": "Qwen: Qwen3.5 397B A17B",
+    "lab": "qwen",
+    "at": "2026-12-17T17:57:54.589Z",
+    "field": "prompt",
+    "from": 0.6,
+    "to": 0.45,
+    "change": -25
+  },
+  {
+    "id": "cf4df3fb1bb18ee7",
+    "modelId": "qwen/qwen3.5-397b-a17b",
+    "name": "Qwen: Qwen3.5 397B A17B",
+    "lab": "qwen",
+    "at": "2026-12-17T17:57:54.589Z",
+    "field": "completion",
+    "from": 3.6,
+    "to": 3,
+    "change": -16.7
+  },
+  {
     "id": "a6f0229b988f3f96",
     "modelId": "juice/juice-1",
     "name": "MagicPath: Juice 1",

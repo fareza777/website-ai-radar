@@ -1,5 +1,78 @@
 [
   {
+    "id": "beb6613493e0a01c",
+    "lab": "nvidia",
+    "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+    "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-17T17:00:00.000Z",
+    "excerpt": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the... An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the same definitions your teams use to measure progress. For example, sales and finance may use different…",
+    "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents"
+    ],
+    "importance": 50,
+    "contentHash": "c5c0bcc292b6"
+  },
+  {
+    "id": "f15986585cb49ebb",
+    "lab": "nvidia",
+    "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+    "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-17T16:00:00.000Z",
+    "excerpt": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,... Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment, then tries to consult an asset catalog that its sandbox policy doesn’t allow. The request is…",
+    "summary": "Physical AI and simulation agents can run for hours or days.",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 30,
+    "contentHash": "409bf150cb4c"
+  },
+  {
+    "id": "d1914c6140c3ffe0",
+    "lab": "nvidia",
+    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+    "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z",
+    "updatedAt": "2026-12-17T16:00:00.000Z",
+    "excerpt": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on... Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on an RTX machine, every generated image means dozens of sequential forward passes through a…",
+    "summary": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "multimodal"
+    ],
+    "importance": 60,
+    "contentHash": "40e68b7ae0c6"
+  },
+  {
     "id": "4cbfc223236424ac",
     "lab": "nvidia",
     "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
@@ -887,7 +960,7 @@
     "contentHash": "effdeb029636",
     "meta": {
       "likes": 82,
-      "downloads": 2351,
+      "downloads": 2542,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
       "license": "other"
@@ -1155,7 +1228,7 @@
     "contentHash": "5f3a9011b8be",
     "meta": {
       "likes": 124,
-      "downloads": 56960,
+      "downloads": 62017,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
       "license": "other"
@@ -1639,7 +1712,7 @@
     "contentHash": "f07de344f3a8",
     "meta": {
       "likes": 98,
-      "downloads": 5603,
+      "downloads": 5449,
       "repo": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
       "pipeline": "text-generation",
       "license": "other"
@@ -1855,8 +1928,8 @@
     "importance": 77,
     "contentHash": "e31b5c5bcd6b",
     "meta": {
-      "likes": 34,
-      "downloads": 662,
+      "likes": 35,
+      "downloads": 754,
       "repo": "nvidia/Qwen3.8-27B-SoloSpec",
       "pipeline": "text-generation",
       "license": "other"
@@ -2123,7 +2196,7 @@
     "contentHash": "440a22d35eed",
     "meta": {
       "likes": 27,
-      "downloads": 374,
+      "downloads": 359,
       "repo": "nvidia/MetricTrail",
       "license": "other"
     }
@@ -3628,8 +3701,8 @@
     "importance": 65,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 70,
-      "downloads": 17094,
+      "likes": 71,
+      "downloads": 17469,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
     }

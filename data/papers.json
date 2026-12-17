@@ -1,12 +1,23 @@
 [
   {
+    "id": "2612.21936",
+    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "url": "https://huggingface.co/papers/2612.21936",
+    "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the…",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 191,
+    "org": "baai",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z"
+  },
+  {
     "id": "2612.11568",
     "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
     "url": "https://huggingface.co/papers/2612.11568",
     "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against…",
     "publishedAt": "2026-12-07T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 81,
+    "upvotes": 97,
     "org": null,
     "githubRepo": "https://github.com/Linxi000/attention-misalignment",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -18,10 +29,22 @@
     "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 45,
+    "upvotes": 53,
     "org": "dagroup-pku",
     "githubRepo": "https://github.com/DAGroup-PKU/PixVerse-Omni",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
+  },
+  {
+    "id": "2612.26075",
+    "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+    "url": "https://huggingface.co/papers/2612.26075",
+    "summary": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an…",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 41,
+    "org": "vclab-hkpu",
+    "githubRepo": "https://github.com/PolyU-VCLab/StreamDuo",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z"
   },
   {
     "id": "2612.23913",
@@ -30,10 +53,23 @@
     "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore…",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 29,
+    "upvotes": 31,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
+  },
+  {
+    "id": "2612.27220",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "url": "https://huggingface.co/papers/2612.27220",
+    "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of…",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 12,
+    "org": "meta-llama",
+    "lab": "meta",
+    "githubRepo": "https://github.com/facebookresearch/DeFormer",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z"
   },
   {
     "id": "2612.27215",
@@ -42,7 +78,7 @@
     "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 6,
+    "upvotes": 9,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/NVlabs/fastgen",
@@ -55,7 +91,7 @@
     "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 5,
+    "upvotes": 6,
     "org": "meta",
     "lab": "meta",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -67,7 +103,7 @@
     "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 248,
+    "upvotes": 257,
     "org": null,
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
   },
@@ -78,7 +114,7 @@
     "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 73,
+    "upvotes": 77,
     "org": "tencentarc",
     "githubRepo": "https://github.com/TencentARC/JiT-World",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
@@ -108,6 +144,18 @@
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
   },
   {
+    "id": "2612.14252",
+    "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+    "url": "https://huggingface.co/papers/2612.14252",
+    "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only…",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "submittedAt": "2026-12-16T00:00:00.000Z",
+    "upvotes": 14,
+    "org": "google",
+    "lab": "google-deepmind",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z"
+  },
+  {
     "id": "2612.24780",
     "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
     "url": "https://huggingface.co/papers/2612.24780",
@@ -119,18 +167,6 @@
     "lab": "baidu",
     "githubRepo": "https://github.com/baidu/Unlimited-SVG",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
-  },
-  {
-    "id": "2612.14252",
-    "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
-    "url": "https://huggingface.co/papers/2612.14252",
-    "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only…",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 8,
-    "org": "google",
-    "lab": "google-deepmind",
-    "firstSeenAt": "2026-12-17T01:49:24.573Z"
   },
   {
     "id": "2612.22634",
@@ -158,28 +194,28 @@
     "firstSeenAt": "2026-12-16T19:30:33.891Z"
   },
   {
-    "id": "2612.18501",
-    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-    "url": "https://huggingface.co/papers/2612.18501",
-    "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a…",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 149,
-    "org": "openphysics-bench",
-    "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
-    "firstSeenAt": "2026-12-15T15:28:58.612Z"
-  },
-  {
     "id": "2612.22396",
     "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
     "url": "https://huggingface.co/papers/2612.22396",
     "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 142,
+    "upvotes": 183,
     "org": "hidream-ai",
     "githubRepo": "https://github.com/HiDream-ai/API-World",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
+  },
+  {
+    "id": "2612.18501",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "url": "https://huggingface.co/papers/2612.18501",
+    "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a…",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 152,
+    "org": "openphysics-bench",
+    "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+    "firstSeenAt": "2026-12-15T15:28:58.612Z"
   },
   {
     "id": "2612.20313",
@@ -188,7 +224,7 @@
     "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory…",
     "publishedAt": "2026-12-12T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 101,
+    "upvotes": 107,
     "org": "physionlabs",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
   },
@@ -235,7 +271,7 @@
     "summary": "Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. General vision-language models (VLMs) can hallucinate text, struggle with text localization, and are difficult to deploy on edge devices. Dedicated OCR systems such as the first-generation OpenOCR read text more efficiently but remain limited by…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 41,
+    "upvotes": 42,
     "org": "fudan-university",
     "githubRepo": "https://github.com/YesianRohn/OpenOCRv2",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
@@ -259,7 +295,7 @@
     "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 119,
+    "upvotes": 120,
     "org": "inclusionai",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
   },
@@ -366,7 +402,7 @@
     "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 100,
+    "upvotes": 101,
     "org": "dagroup-pku",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
   },
@@ -377,21 +413,9 @@
     "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 97,
+    "upvotes": 98,
     "org": "genux-tech",
     "githubRepo": "https://github.com/GenuX-Tech/ObjectAnchor",
-    "firstSeenAt": "2026-12-11T07:39:43.358Z"
-  },
-  {
-    "id": "2612.17246",
-    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-    "url": "https://huggingface.co/papers/2612.17246",
-    "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its…",
-    "publishedAt": "2026-12-10T00:00:00.000Z",
-    "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 93,
-    "org": "nationaluniversityofsingapore",
-    "githubRepo": "https://github.com/muzishen/Awesome-Latent-Knowledge",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
   },
   {
@@ -401,10 +425,22 @@
     "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 92,
+    "upvotes": 95,
     "org": "qwen",
     "lab": "qwen",
     "githubRepo": "https://github.com/QwenLM/Qwen-SVG",
+    "firstSeenAt": "2026-12-11T07:39:43.358Z"
+  },
+  {
+    "id": "2612.17246",
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "url": "https://huggingface.co/papers/2612.17246",
+    "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its…",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "submittedAt": "2026-12-11T00:00:00.000Z",
+    "upvotes": 94,
+    "org": "nationaluniversityofsingapore",
+    "githubRepo": "https://github.com/muzishen/Awesome-Latent-Knowledge",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
   },
   {
