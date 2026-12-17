@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:49:24.573Z",
+  "generatedAt": "2026-12-17T10:01:53.011Z",
   "stories": [
     {
       "id": "4a027f04eea33748",
@@ -47,6 +47,7 @@
       "outlets": [
         "Fortune",
         "Yahoo Finance",
+        "MacRumors",
         "The Verge",
         "CNBC",
         "WSJ",
@@ -59,7 +60,7 @@
         "kind": "official",
         "id": "824b40cdfc0e7280"
       },
-      "importance": 99
+      "importance": 100
     },
     {
       "id": "5bd7598fafbdec31",
@@ -129,7 +130,8 @@
         "Tri City Record",
         "KMTV 3 News Now Omaha",
         "ktnv.com",
-        "ABC7 New York"
+        "ABC7 New York",
+        "WMAR 2 News Baltimore"
       ],
       "firstAt": "2026-12-08T08:32:47.000Z",
       "lastAt": "2026-12-08T15:23:00.000Z",
@@ -194,7 +196,7 @@
         "moonshot"
       ],
       "official": 0,
-      "press": 16,
+      "press": 18,
       "outlets": [
         "The Defiant",
         "Crypto Briefing",
@@ -205,6 +207,7 @@
         "MarkTechPost",
         "SQ Magazine",
         "VentureBeat",
+        "Briefs Finance",
         "shattered.io",
         "Kingy AI",
         "Howl.Link",
@@ -214,42 +217,64 @@
         "Vercel"
       ],
       "firstAt": "2026-12-14T06:46:43.000Z",
-      "lastAt": "2026-12-15T21:14:13.000Z",
+      "lastAt": "2026-12-16T14:22:56.000Z",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWl0ZHU0cVdNXzhSR3VOOVlMMFBGRXc1M1l6eDlSX09ZSUlJX0hOWm1EQjhFZVZPbm8zaVcwMHU4OTBYQUdSb3AzR2lMSVJsY2F3bU9lcGtzVTBBRE9JN0M3blB2N0JOUTZnYnFnc3VCRUtScjc0YkNxLW5kWVUtdGFKQW1oSzFV?oc=5",
       "lead": {
         "kind": "press",
         "id": "deepseek:f7420ee00f1d3c"
       },
-      "importance": 65
+      "importance": 66
     },
     {
-      "id": "qwen:2c197e0c21a05f",
-      "title": "Apple (AAPL) Launches Apple Intelligence in China With Alibaba's Qwen",
-      "entity": null,
+      "id": "zai:7b702af5bff58b",
+      "title": "GLM-5.4 API Endpoints Differ Up to Sevenfold in Speed and Sixfold in Cost Per Task",
+      "entity": "GLM 5.4",
       "labs": [
-        "qwen"
+        "zai"
       ],
       "official": 0,
-      "press": 2,
+      "press": 5,
       "outlets": [
-        "TechNode",
-        "Tech Times",
-        "iClarified",
-        "AI Weekly",
-        "GuruFocus",
-        "MLQ.ai",
-        "MacDailyNews",
-        "Startup Fortune",
-        "tech-ish.com"
+        "Superpower Daily",
+        "Crypto Briefing",
+        "Wisevoter",
+        "www.tokenpost.com",
+        "Digg",
+        "OrcaRouter"
       ],
-      "firstAt": "2026-12-15T00:02:17.000Z",
-      "lastAt": "2026-12-15T10:59:29.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMXhxWTBLNmFpQUZpakZBTHNaczRLd1U0TlkzUS1MbTBYUUhIdndWdTJfbFBCaDVzT2J5ZDNBUXZQXzh3VEZIR09KOWc2a2JrSHNNeW1oLWNvTG45RGNIU3NQajEzUHZyTmEtUy0tazlpYkJ1c2VpZ01uVXBJSFZOVEV4dFVIOGI4b2Rua0hjNGRKemc5U0t3NHE4OUVIMjVRczBsSmRFRVI?oc=5",
+      "firstAt": "2026-12-09T15:14:37.000Z",
+      "lastAt": "2026-12-12T14:02:25.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHBETWFJN0lrSmVzdXZjc0hnNVFIVDlFR2lvazJRRDZJSXNZSGJ2Qzdkd1ZMdFpkU3hKcEdmTjdXV0xFel94SDlKbk42Q2UwM080a0k4UjRFNk5EYUV6TzlNZmdqSE5YdGJhXzA1eGZ6SWYxMlRQX2FHbzJBN3NqdzBabEFMdFU?oc=5",
       "lead": {
         "kind": "press",
-        "id": "qwen:2c197e0c21a05f"
+        "id": "zai:7b702af5bff58b"
       },
-      "importance": 61
+      "importance": 58
+    },
+    {
+      "id": "qwen:f7ecfc6148ded5",
+      "title": "Alibaba Releases Qwen4-35B-A3B: What It Takes to Run It Locally",
+      "entity": "Qwen 4 35B",
+      "labs": [
+        "qwen",
+        "meta"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "eWeek",
+        "Yahoo Finance",
+        "ServeTheHome",
+        "XDA"
+      ],
+      "firstAt": "2026-12-07T17:12:25.000Z",
+      "lastAt": "2026-12-16T15:30:22.000Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GQWt4MG9Fb0E1X2VOMnBWY2dubEVDamZwVmhtMlctMXN4SXYtRkVFSHVoanRiRXdFX282OGR4ZkZPNl9veHpEUThQVngzY19lcVh0N2ZTY04xWmpycDAzZ3QxcWpZRXlfNVJmaG04V2RiWVVMUkVHaGZhTQ?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:f7ecfc6148ded5"
+      },
+      "importance": 57
     },
     {
       "id": "qwen:15011f73d6265c",
@@ -327,31 +352,6 @@
       "importance": 57
     },
     {
-      "id": "zai:7b702af5bff58b",
-      "title": "GLM-5.4 API Endpoints Differ Up to Sevenfold in Speed and Sixfold in Cost Per Task",
-      "entity": "GLM 5.4",
-      "labs": [
-        "zai"
-      ],
-      "official": 0,
-      "press": 4,
-      "outlets": [
-        "Superpower Daily",
-        "Crypto Briefing",
-        "Wisevoter",
-        "www.tokenpost.com",
-        "Digg"
-      ],
-      "firstAt": "2026-12-09T15:14:37.000Z",
-      "lastAt": "2026-12-11T09:57:47.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHBETWFJN0lrSmVzdXZjc0hnNVFIVDlFR2lvazJRRDZJSXNZSGJ2Qzdkd1ZMdFpkU3hKcEdmTjdXV0xFel94SDlKbk42Q2UwM080a0k4UjRFNk5EYUV6TzlNZmdqSE5YdGJhXzA1eGZ6SWYxMlRQX2FHbzJBN3NqdzBabEFMdFU?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "zai:7b702af5bff58b"
-      },
-      "importance": 57
-    },
-    {
       "id": "moonshot:48af68a8431e95",
       "title": "UK AI Security Institute says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on offensive cyber ranges for $42 per solve",
       "entity": "Claude 5",
@@ -375,37 +375,13 @@
         "id": "moonshot:48af68a8431e95"
       },
       "importance": 57
-    },
-    {
-      "id": "qwen:f7ecfc6148ded5",
-      "title": "Alibaba Releases Qwen4-35B-A3B: What It Takes to Run It Locally",
-      "entity": "Qwen 4 35B",
-      "labs": [
-        "qwen",
-        "meta"
-      ],
-      "official": 0,
-      "press": 3,
-      "outlets": [
-        "eWeek",
-        "Yahoo Finance",
-        "ServeTheHome"
-      ],
-      "firstAt": "2026-12-07T17:12:25.000Z",
-      "lastAt": "2026-12-12T00:04:24.000Z",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GQWt4MG9Fb0E1X2VOMnBWY2dubEVDamZwVmhtMlctMXN4SXYtRkVFSHVoanRiRXdFX282OGR4ZkZPNl9veHpEUThQVngzY19lcVh0N2ZTY04xWmpycDAzZ3QxcWpZRXlfNVJmaG04V2RiWVVMUkVHaGZhTQ?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "qwen:f7ecfc6148ded5"
-      },
-      "importance": 56
     }
   ],
   "trending": {
     "entities": [
       {
         "name": "DeepSeek 4.1 Flash",
-        "count": 20,
+        "count": 22,
         "prev": 0,
         "labs": [
           "deepseek"
@@ -430,16 +406,28 @@
       },
       {
         "name": "Gemini 4",
-        "count": 7,
-        "prev": 11,
+        "count": 5,
+        "prev": 12,
         "labs": [
           "google-deepmind"
         ]
       },
       {
+        "name": "Granite 4.2 3B",
+        "count": 4,
+        "prev": 2,
+        "labs": []
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "count": 3,
+        "prev": 14,
+        "labs": []
+      },
+      {
         "name": "GLM 5.4",
         "count": 3,
-        "prev": 13,
+        "prev": 17,
         "labs": [
           "amazon"
         ]
@@ -448,16 +436,16 @@
     "topics": [
       {
         "name": "coding",
-        "count": 51,
-        "prev": 40,
+        "count": 53,
+        "prev": 39,
         "labs": [
+          "google-deepmind",
           "anthropic",
           "openai",
-          "google-deepmind",
           "meta",
           "mistral",
-          "qwen",
           "cohere",
+          "qwen",
           "ibm",
           "amazon",
           "nvidia"
@@ -465,16 +453,16 @@
       },
       {
         "name": "agents",
-        "count": 46,
-        "prev": 40,
+        "count": 45,
+        "prev": 41,
         "labs": [
+          "google-deepmind",
           "anthropic",
           "openai",
-          "google-deepmind",
           "meta",
-          "qwen",
           "cohere",
           "microsoft",
+          "qwen",
           "ibm",
           "amazon",
           "nvidia"
@@ -483,15 +471,14 @@
       {
         "name": "multimodal",
         "count": 12,
-        "prev": 12,
+        "prev": 10,
         "labs": [
-          "anthropic",
           "google-deepmind",
+          "anthropic",
           "deepseek",
           "meta",
-          "qwen",
-          "baidu",
           "microsoft",
+          "qwen",
           "amazon",
           "nvidia"
         ]
@@ -501,10 +488,10 @@
         "count": 9,
         "prev": 7,
         "labs": [
-          "openai",
           "google-deepmind",
-          "qwen",
+          "openai",
           "cohere",
+          "qwen",
           "tencent",
           "ibm"
         ]
@@ -514,9 +501,9 @@
         "count": 8,
         "prev": 4,
         "labs": [
+          "google-deepmind",
           "anthropic",
           "openai",
-          "google-deepmind",
           "meta",
           "cohere",
           "amazon"
@@ -536,7 +523,7 @@
       {
         "name": "reasoning",
         "count": 3,
-        "prev": 3,
+        "prev": 2,
         "labs": [
           "anthropic",
           "openai",
@@ -558,6 +545,25 @@
     ]
   },
   "unconfirmed": [
+    {
+      "id": "qwen:430255e25f299c",
+      "lab": "qwen",
+      "title": "Apple (AAPL) Launches Apple Intelligence in China With Alibaba's Qwen",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMXhxWTBLNmFpQUZpakZBTHNaczRLd1U0TlkzUS1MbTBYUUhIdndWdTJfbFBCaDVzT2J5ZDNBUXZQXzh3VEZIR09KOWc2a2JrSHNNeW1oLWNvTG45RGNIU3NQajEzUHZyTmEtUy0tazlpYkJ1c2VpZ01uVXBJSFZOVEV4dFVIOGI4b2Rua0hjNGRKemc5U0t3NHE4OUVIMjVRczBsSmRFRVI?oc=5",
+      "outlets": [
+        "Startup Fortune",
+        "AI Weekly",
+        "MacDailyNews",
+        "tech-ish.com",
+        "Tech Times",
+        "TechNode",
+        "iClarified",
+        "GuruFocus",
+        "MLQ.ai"
+      ],
+      "reports": 9,
+      "at": "2026-12-15T00:02:17.000Z"
+    },
     {
       "id": "qwen:2c197e0c21a05f",
       "lab": "qwen",
@@ -592,18 +598,19 @@
       "at": "2026-12-14T13:49:09.000Z"
     },
     {
-      "id": "qwen:430255e25f299c",
-      "lab": "qwen",
-      "title": "Apple Intelligence Launches in China With Alibaba's Qwen",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5",
+      "id": "deepseek:abb90a07982586",
+      "lab": "deepseek",
+      "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
       "outlets": [
-        "Startup Fortune",
-        "AI Weekly",
-        "MacDailyNews",
-        "tech-ish.com"
+        "Technology Org",
+        "The Defiant",
+        "Bloomberg.com",
+        "South China Morning Post",
+        "WSJ"
       ],
-      "reports": 4,
-      "at": "2026-12-15T10:59:29.000Z"
+      "reports": 5,
+      "at": "2026-12-14T13:49:09.000Z"
     },
     {
       "id": "google-deepmind:4f61ec6d8a06fe",
@@ -618,20 +625,6 @@
       ],
       "reports": 4,
       "at": "2026-12-14T17:00:00.000Z"
-    },
-    {
-      "id": "deepseek:abb90a07982586",
-      "lab": "deepseek",
-      "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
-      "outlets": [
-        "Technology Org",
-        "The Defiant",
-        "Bloomberg.com",
-        "South China Morning Post"
-      ],
-      "reports": 4,
-      "at": "2026-12-14T13:49:09.000Z"
     },
     {
       "id": "qwen:e712c22f8aece2",

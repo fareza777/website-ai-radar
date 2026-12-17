@@ -1,12 +1,73 @@
 [
   {
+    "id": "2612.11568",
+    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+    "url": "https://huggingface.co/papers/2612.11568",
+    "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against…",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 81,
+    "org": null,
+    "githubRepo": "https://github.com/Linxi000/attention-misalignment",
+    "firstSeenAt": "2026-12-17T10:01:53.011Z"
+  },
+  {
+    "id": "2612.25958",
+    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "url": "https://huggingface.co/papers/2612.25958",
+    "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal…",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 45,
+    "org": "dagroup-pku",
+    "githubRepo": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+    "firstSeenAt": "2026-12-17T10:01:53.011Z"
+  },
+  {
+    "id": "2612.23913",
+    "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+    "url": "https://huggingface.co/papers/2612.23913",
+    "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore…",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 29,
+    "org": "nvidia",
+    "lab": "nvidia",
+    "firstSeenAt": "2026-12-17T10:01:53.011Z"
+  },
+  {
+    "id": "2612.27215",
+    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+    "url": "https://huggingface.co/papers/2612.27215",
+    "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts…",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 6,
+    "org": "nvidia",
+    "lab": "nvidia",
+    "githubRepo": "https://github.com/NVlabs/fastgen",
+    "firstSeenAt": "2026-12-17T10:01:53.011Z"
+  },
+  {
+    "id": "2612.27231",
+    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+    "url": "https://huggingface.co/papers/2612.27231",
+    "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this…",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 5,
+    "org": "meta",
+    "lab": "meta",
+    "firstSeenAt": "2026-12-17T10:01:53.011Z"
+  },
+  {
     "id": "2612.22573",
     "title": "360°-JEPA: Latent Prediction Is All You Need",
     "url": "https://huggingface.co/papers/2612.22573",
     "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 227,
+    "upvotes": 248,
     "org": null,
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
   },
@@ -17,7 +78,7 @@
     "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 65,
+    "upvotes": 73,
     "org": "tencentarc",
     "githubRepo": "https://github.com/TencentARC/JiT-World",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
@@ -41,7 +102,7 @@
     "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose Edge-Expert VLA (EE-VLA), an…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 17,
+    "upvotes": 18,
     "org": "meta",
     "lab": "meta",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
@@ -53,36 +114,11 @@
     "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes…",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 7,
+    "upvotes": 8,
     "org": "baidu",
     "lab": "baidu",
     "githubRepo": "https://github.com/baidu/Unlimited-SVG",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
-  },
-  {
-    "id": "2612.20089",
-    "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
-    "url": "https://huggingface.co/papers/2612.20089",
-    "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer. This perspective connects five areas of…",
-    "publishedAt": "2026-12-12T00:00:00.000Z",
-    "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 3,
-    "org": "tencent",
-    "lab": "tencent",
-    "githubRepo": "https://github.com/isLinXu/awesome-visual-reasoning",
-    "firstSeenAt": "2026-12-16T19:30:33.891Z"
-  },
-  {
-    "id": "2612.22634",
-    "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-    "url": "https://huggingface.co/papers/2612.22634",
-    "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We present AS1Bench, a benchmark organized around the agent…",
-    "publishedAt": "2026-12-14T00:00:00.000Z",
-    "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 2,
-    "org": "tencent",
-    "lab": "tencent",
-    "firstSeenAt": "2026-12-17T01:49:24.573Z"
   },
   {
     "id": "2612.14252",
@@ -91,10 +127,35 @@
     "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 1,
+    "upvotes": 8,
     "org": "google",
     "lab": "google-deepmind",
     "firstSeenAt": "2026-12-17T01:49:24.573Z"
+  },
+  {
+    "id": "2612.22634",
+    "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+    "url": "https://huggingface.co/papers/2612.22634",
+    "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We present AS1Bench, a benchmark organized around the agent…",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "submittedAt": "2026-12-16T00:00:00.000Z",
+    "upvotes": 7,
+    "org": "tencent",
+    "lab": "tencent",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z"
+  },
+  {
+    "id": "2612.20089",
+    "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+    "url": "https://huggingface.co/papers/2612.20089",
+    "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer. This perspective connects five areas of…",
+    "publishedAt": "2026-12-12T00:00:00.000Z",
+    "submittedAt": "2026-12-16T00:00:00.000Z",
+    "upvotes": 4,
+    "org": "tencent",
+    "lab": "tencent",
+    "githubRepo": "https://github.com/isLinXu/awesome-visual-reasoning",
+    "firstSeenAt": "2026-12-16T19:30:33.891Z"
   },
   {
     "id": "2612.18501",
@@ -103,21 +164,10 @@
     "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 148,
+    "upvotes": 149,
     "org": "openphysics-bench",
     "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"
-  },
-  {
-    "id": "2612.20313",
-    "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-    "url": "https://huggingface.co/papers/2612.20313",
-    "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory…",
-    "publishedAt": "2026-12-12T00:00:00.000Z",
-    "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 99,
-    "org": "physionlabs",
-    "firstSeenAt": "2026-12-16T08:41:37.570Z"
   },
   {
     "id": "2612.22396",
@@ -126,9 +176,20 @@
     "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 98,
+    "upvotes": 142,
     "org": "hidream-ai",
     "githubRepo": "https://github.com/HiDream-ai/API-World",
+    "firstSeenAt": "2026-12-16T08:41:37.570Z"
+  },
+  {
+    "id": "2612.20313",
+    "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "url": "https://huggingface.co/papers/2612.20313",
+    "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory…",
+    "publishedAt": "2026-12-12T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 101,
+    "org": "physionlabs",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
   },
   {
@@ -163,7 +224,7 @@
     "summary": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 48,
+    "upvotes": 49,
     "org": "tsinghua",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"
   },
@@ -180,13 +241,25 @@
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
   },
   {
+    "id": "2612.18082",
+    "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+    "url": "https://huggingface.co/papers/2612.18082",
+    "summary": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution. Guided by this, we propose CAMEL, a multi-agent framework built on four core principles: evolvability, scalability, statefulness, and…",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "submittedAt": "2026-12-15T00:00:00.000Z",
+    "upvotes": 41,
+    "org": "camel-ai",
+    "githubRepo": "https://github.com/camel-ai/camel",
+    "firstSeenAt": "2026-12-17T10:01:53.011Z"
+  },
+  {
     "id": "2612.16318",
     "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
     "url": "https://huggingface.co/papers/2612.16318",
     "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 118,
+    "upvotes": 119,
     "org": "inclusionai",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
   },
@@ -293,7 +366,7 @@
     "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 99,
+    "upvotes": 100,
     "org": "dagroup-pku",
     "firstSeenAt": "2026-12-11T07:39:43.358Z"
   },
@@ -328,7 +401,7 @@
     "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different…",
     "publishedAt": "2026-12-09T00:00:00.000Z",
     "submittedAt": "2026-12-11T00:00:00.000Z",
-    "upvotes": 91,
+    "upvotes": 92,
     "org": "qwen",
     "lab": "qwen",
     "githubRepo": "https://github.com/QwenLM/Qwen-SVG",

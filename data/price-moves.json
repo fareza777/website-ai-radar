@@ -1,5 +1,80 @@
 [
   {
+    "id": "a6f0229b988f3f96",
+    "modelId": "juice/juice-1",
+    "name": "MagicPath: Juice 1",
+    "at": "2026-12-17T10:01:53.011Z",
+    "field": "prompt",
+    "from": 4,
+    "to": 3.2,
+    "change": -20
+  },
+  {
+    "id": "00802b40268e0232",
+    "modelId": "juice/juice-1",
+    "name": "MagicPath: Juice 1",
+    "at": "2026-12-17T10:01:53.011Z",
+    "field": "completion",
+    "from": 22,
+    "to": 17.6,
+    "change": -20
+  },
+  {
+    "id": "b67700bb5c94e1ea",
+    "modelId": "qwen/qwen3.5-35b-a3b",
+    "name": "Qwen: Qwen3.5-35B-A3B",
+    "lab": "qwen",
+    "at": "2026-12-17T10:01:53.011Z",
+    "field": "prompt",
+    "from": 0.14,
+    "to": 0.065,
+    "change": -53.6
+  },
+  {
+    "id": "896e1d630bd24380",
+    "modelId": "qwen/qwen3.5-35b-a3b",
+    "name": "Qwen: Qwen3.5-35B-A3B",
+    "lab": "qwen",
+    "at": "2026-12-17T10:01:53.011Z",
+    "field": "completion",
+    "from": 1,
+    "to": 0.75,
+    "change": -25
+  },
+  {
+    "id": "f4e14c753cafd003",
+    "modelId": "qwen/qwen3-vl-235b-a22b-instruct",
+    "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+    "lab": "qwen",
+    "at": "2026-12-17T10:01:53.011Z",
+    "field": "prompt",
+    "from": 0.2,
+    "to": 0.21,
+    "change": 5
+  },
+  {
+    "id": "aab5716e868dcdba",
+    "modelId": "qwen/qwen3-vl-235b-a22b-instruct",
+    "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+    "lab": "qwen",
+    "at": "2026-12-17T10:01:53.011Z",
+    "field": "completion",
+    "from": 0.88,
+    "to": 1.9,
+    "change": 115.9
+  },
+  {
+    "id": "78ece256f845d72b",
+    "modelId": "qwen/qwen3-next-80b-a3b-instruct",
+    "name": "Qwen: Qwen3 Next 80B A3B Instruct",
+    "lab": "qwen",
+    "at": "2026-12-17T10:01:53.011Z",
+    "field": "prompt",
+    "from": 0.09,
+    "to": 0.1,
+    "change": 11.1
+  },
+  {
     "id": "7871c69544c3352d",
     "modelId": "upstage/solar-mini-4-5",
     "name": "Upstage: Solar Mini 4.5",

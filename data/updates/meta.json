@@ -1,5 +1,33 @@
 [
   {
+    "id": "a2d032dcc31b5d3c",
+    "lab": "meta",
+    "title": "MetaTextRecommender",
+    "url": "https://huggingface.co/facebook/MetaTextRecommender",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T04:27:50.000Z",
+    "firstSeenAt": "2026-12-17T10:01:53.011Z",
+    "updatedAt": "2026-12-16T04:27:50.000Z",
+    "excerpt": "license: apache-2.0",
+    "summary": "Meta AI published the MetaTextRecommender model on Hugging Face. License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 63,
+    "contentHash": "570085a9dfa0",
+    "meta": {
+      "likes": 10,
+      "downloads": 0,
+      "repo": "facebook/MetaTextRecommender",
+      "license": "apache-2.0"
+    }
+  },
+  {
     "id": "05d8df10861dbb50",
     "lab": "meta",
     "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
@@ -44,10 +72,10 @@
     "tags": [
       "multimodal"
     ],
-    "importance": 64,
+    "importance": 65,
     "contentHash": "686227db2382",
     "meta": {
-      "likes": 14,
+      "likes": 15,
       "downloads": 8,
       "repo": "facebook/surround",
       "pipeline": "image-to-video",
@@ -172,7 +200,7 @@
     "importance": 77,
     "contentHash": "bf4003e35c1e",
     "meta": {
-      "likes": 545,
+      "likes": 548,
       "downloads": 52104,
       "repo": "facebook/universal-brain-base",
       "license": "cc-by-nc-4.0"
@@ -200,7 +228,7 @@
     "importance": 75,
     "contentHash": "ab003ca9be90",
     "meta": {
-      "likes": 330,
+      "likes": 338,
       "downloads": 3384,
       "repo": "facebook/loopmap",
       "license": "other"
@@ -230,7 +258,7 @@
     "importance": 76,
     "contentHash": "ff913f7032c6",
     "meta": {
-      "likes": 466,
+      "likes": 474,
       "downloads": 862,
       "repo": "facebook/grog3d",
       "pipeline": "image-to-3d",
@@ -261,7 +289,7 @@
     "importance": 66,
     "contentHash": "68f5aedce0a0",
     "meta": {
-      "likes": 25,
+      "likes": 26,
       "downloads": 276,
       "repo": "facebook/MobileLLM-R2-2.5B",
       "pipeline": "text-generation",
