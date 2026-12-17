@@ -6,7 +6,7 @@
     "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 191,
+    "upvotes": 192,
     "org": "baai",
     "firstSeenAt": "2026-12-17T17:57:54.589Z"
   },
@@ -17,7 +17,7 @@
     "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against…",
     "publishedAt": "2026-12-07T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 97,
+    "upvotes": 98,
     "org": null,
     "githubRepo": "https://github.com/Linxi000/attention-misalignment",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -29,7 +29,7 @@
     "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 53,
+    "upvotes": 54,
     "org": "dagroup-pku",
     "githubRepo": "https://github.com/DAGroup-PKU/PixVerse-Omni",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -59,30 +59,42 @@
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
   },
   {
-    "id": "2612.27220",
-    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-    "url": "https://huggingface.co/papers/2612.27220",
-    "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of…",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 12,
-    "org": "meta-llama",
-    "lab": "meta",
-    "githubRepo": "https://github.com/facebookresearch/DeFormer",
-    "firstSeenAt": "2026-12-17T17:57:54.589Z"
-  },
-  {
     "id": "2612.27215",
     "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
     "url": "https://huggingface.co/papers/2612.27215",
     "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 9,
+    "upvotes": 14,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/NVlabs/fastgen",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
+  },
+  {
+    "id": "2612.27220",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "url": "https://huggingface.co/papers/2612.27220",
+    "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of…",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 13,
+    "org": "meta-llama",
+    "lab": "meta",
+    "githubRepo": "https://github.com/facebookresearch/DeFormer",
+    "firstSeenAt": "2026-12-17T17:57:54.589Z"
+  },
+  {
+    "id": "2612.25282",
+    "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+    "url": "https://huggingface.co/papers/2612.25282",
+    "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation…",
+    "publishedAt": "2026-12-15T18:31:32.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 8,
+    "org": "microsoft",
+    "lab": "microsoft",
+    "firstSeenAt": "2026-12-17T22:13:56.860Z"
   },
   {
     "id": "2612.27231",
@@ -150,7 +162,7 @@
     "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 14,
+    "upvotes": 16,
     "org": "google",
     "lab": "google-deepmind",
     "firstSeenAt": "2026-12-17T01:49:24.573Z"
@@ -200,7 +212,7 @@
     "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 183,
+    "upvotes": 204,
     "org": "hidream-ai",
     "githubRepo": "https://github.com/HiDream-ai/API-World",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
@@ -212,7 +224,7 @@
     "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 152,
+    "upvotes": 153,
     "org": "openphysics-bench",
     "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"
@@ -306,7 +318,7 @@
     "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 77,
+    "upvotes": 79,
     "org": null,
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
   },

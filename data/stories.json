@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:57:54.589Z",
+  "generatedAt": "2026-12-17T22:13:56.860Z",
   "stories": [
     {
       "id": "4a027f04eea33748",
@@ -9,7 +9,7 @@
         "google-deepmind"
       ],
       "official": 1,
-      "press": 8,
+      "press": 9,
       "outlets": [
         "Legora",
         "AI Magazine",
@@ -23,7 +23,8 @@
         "TestingCatalog AI News",
         "Android Authority",
         "WinBuzzer",
-        "The Defiant"
+        "The Defiant",
+        "Dealroom"
       ],
       "firstAt": "2026-12-08T00:00:00.000Z",
       "lastAt": "2026-12-15T17:35:52.000Z",
@@ -69,7 +70,7 @@
       "labs": [
         "nvidia"
       ],
-      "official": 1,
+      "official": 2,
       "press": 6,
       "outlets": [
         "AI News",
@@ -83,13 +84,59 @@
         "OrcaRouter"
       ],
       "firstAt": "2026-12-15T16:00:00.000Z",
-      "lastAt": "2026-12-16T18:37:15.000Z",
+      "lastAt": "2026-12-17T18:03:00.000Z",
       "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
       "lead": {
         "kind": "official",
         "id": "5bd7598fafbdec31"
       },
       "importance": 81
+    },
+    {
+      "id": "329aa057841bfb64",
+      "title": "Mistral 5. Nano and Flash",
+      "entity": "Mistral 5",
+      "labs": [
+        "mistral"
+      ],
+      "official": 1,
+      "press": 1,
+      "outlets": [
+        "MLQ.ai",
+        "The Defiant",
+        "TestingCatalog AI News",
+        "OrcaRouter"
+      ],
+      "firstAt": "2026-12-17T11:44:50.000Z",
+      "lastAt": "2026-12-17T12:00:06.000Z",
+      "url": "https://mistral.ai/news/mistral-5",
+      "lead": {
+        "kind": "official",
+        "id": "329aa057841bfb64"
+      },
+      "importance": 81
+    },
+    {
+      "id": "73eb02b942d68f6f",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "entity": "Granite 4.1.2",
+      "labs": [
+        "ibm"
+      ],
+      "official": 1,
+      "press": 2,
+      "outlets": [
+        "Blockchain News",
+        "MLQ.ai"
+      ],
+      "firstAt": "2026-12-17T17:15:41.000Z",
+      "lastAt": "2026-12-17T19:25:01.000Z",
+      "url": "https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch",
+      "lead": {
+        "kind": "official",
+        "id": "73eb02b942d68f6f"
+      },
+      "importance": 72
     },
     {
       "id": "nvidia:eb4bae537f85df",
@@ -197,7 +244,7 @@
         "moonshot"
       ],
       "official": 0,
-      "press": 17,
+      "press": 18,
       "outlets": [
         "The Defiant",
         "Crypto Briefing",
@@ -214,45 +261,17 @@
         "OrcaRouter",
         "Cybernews",
         "The Rundown AI",
-        "Vercel"
+        "Vercel",
+        "Akron Beacon Journal"
       ],
       "firstAt": "2026-12-14T06:46:43.000Z",
-      "lastAt": "2026-12-16T14:22:56.000Z",
+      "lastAt": "2026-12-17T21:00:30.000Z",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWl0ZHU0cVdNXzhSR3VOOVlMMFBGRXc1M1l6eDlSX09ZSUlJX0hOWm1EQjhFZVZPbm8zaVcwMHU4OTBYQUdSb3AzR2lMSVJsY2F3bU9lcGtzVTBBRE9JN0M3blB2N0JOUTZnYnFnc3VCRUtScjc0YkNxLW5kWVUtdGFKQW1oSzFV?oc=5",
       "lead": {
         "kind": "press",
         "id": "deepseek:f7420ee00f1d3c"
       },
-      "importance": 65
-    },
-    {
-      "id": "deepseek:abb90a07982586",
-      "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
-      "entity": null,
-      "labs": [
-        "deepseek"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "Technology Org",
-        "The Defiant",
-        "Bloomberg.com",
-        "South China Morning Post",
-        "WSJ",
-        "Bloomberg",
-        "Quartz",
-        "MSN",
-        "Briefs Finance"
-      ],
-      "firstAt": "2026-12-14T13:49:09.000Z",
-      "lastAt": "2026-12-14T21:16:47.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "deepseek:abb90a07982586"
-      },
-      "importance": 61
+      "importance": 66
     },
     {
       "id": "zai:7b702af5bff58b",
@@ -384,7 +403,7 @@
     "entities": [
       {
         "name": "DeepSeek 4.1 Flash",
-        "count": 21,
+        "count": 22,
         "prev": 0,
         "labs": [
           "deepseek"
@@ -401,10 +420,26 @@
       },
       {
         "name": "Nemotron 3.5 Decision",
-        "count": 7,
+        "count": 9,
         "prev": 0,
         "labs": [
           "nvidia"
+        ]
+      },
+      {
+        "name": "Gemini 4",
+        "count": 6,
+        "prev": 12,
+        "labs": [
+          "google-deepmind"
+        ]
+      },
+      {
+        "name": "Granite 4.1.2",
+        "count": 5,
+        "prev": 0,
+        "labs": [
+          "ibm"
         ]
       },
       {
@@ -414,12 +449,10 @@
         "labs": []
       },
       {
-        "name": "Gemini 4",
-        "count": 5,
-        "prev": 12,
-        "labs": [
-          "google-deepmind"
-        ]
+        "name": "Mistral 5 Flash",
+        "count": 4,
+        "prev": 0,
+        "labs": []
       },
       {
         "name": "GLM 5.4",
@@ -428,12 +461,6 @@
         "labs": [
           "amazon"
         ]
-      },
-      {
-        "name": "Mistral 5 Flash",
-        "count": 3,
-        "prev": 0,
-        "labs": []
       },
       {
         "name": "Gemini 4 Neon",
@@ -446,63 +473,75 @@
       {
         "name": "coding",
         "count": 52,
-        "prev": 41,
+        "prev": 44,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
           "mistral",
           "cohere",
           "qwen",
-          "amazon",
+          "nvidia",
           "ibm",
-          "nvidia"
+          "amazon"
         ]
       },
       {
         "name": "agents",
-        "count": 42,
-        "prev": 46,
+        "count": 39,
+        "prev": 45,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
-          "cohere",
           "microsoft",
+          "cohere",
           "qwen",
-          "amazon",
+          "nvidia",
           "ibm",
-          "nvidia"
+          "amazon"
         ]
       },
       {
         "name": "multimodal",
-        "count": 15,
+        "count": 17,
         "prev": 10,
         "labs": [
           "anthropic",
           "google-deepmind",
           "deepseek",
           "meta",
-          "cohere",
           "microsoft",
+          "cohere",
           "qwen",
-          "amazon",
-          "nvidia"
+          "nvidia",
+          "amazon"
         ]
       },
       {
         "name": "safety",
-        "count": 8,
+        "count": 9,
+        "prev": 3,
+        "labs": [
+          "anthropic",
+          "google-deepmind",
+          "openai",
+          "meta",
+          "cohere",
+          "nvidia",
+          "amazon"
+        ]
+      },
+      {
+        "name": "mcp",
+        "count": 6,
         "prev": 3,
         "labs": [
           "anthropic",
           "openai",
-          "google-deepmind",
-          "meta",
-          "cohere",
+          "qwen",
           "amazon"
         ]
       },
@@ -511,23 +550,12 @@
         "count": 6,
         "prev": 10,
         "labs": [
-          "openai",
           "google-deepmind",
+          "openai",
           "cohere",
           "qwen",
           "tencent",
           "ibm"
-        ]
-      },
-      {
-        "name": "mcp",
-        "count": 5,
-        "prev": 3,
-        "labs": [
-          "anthropic",
-          "openai",
-          "qwen",
-          "amazon"
         ]
       },
       {
@@ -539,8 +567,8 @@
           "google-deepmind",
           "meta",
           "tencent",
-          "amazon",
-          "nvidia"
+          "nvidia",
+          "amazon"
         ]
       },
       {
@@ -603,18 +631,6 @@
       ],
       "reports": 2,
       "at": "2026-12-15T08:57:19.000Z"
-    },
-    {
-      "id": "openai:160dbcbb5c5e41",
-      "lab": "openai",
-      "title": "OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmdtRW1PSkZWNHJGT1lpVzd6QzNhTDZfS1RtSGxIQmhpU0lGeTlhbUdmYmxmd3pEMHhhX0lndU1CaHRMakVpcjNLbWdSbFVESjNLZ3pjc0hLaWlMaHB4cGNXcUdOaFltZVNsZnVMdnh1WUtQWHZWSHBXVExBLUVMOA?oc=5",
-      "outlets": [
-        "SiliconANGLE",
-        "Mashable"
-      ],
-      "reports": 2,
-      "at": "2026-12-14T21:02:50.000Z"
     }
   ]
 }

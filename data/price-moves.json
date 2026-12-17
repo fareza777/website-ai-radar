@@ -1,5 +1,80 @@
 [
   {
+    "id": "30ac28870c5e1129",
+    "modelId": "qwen/qwen4-35b-a3b",
+    "name": "Qwen: Qwen4 35B A3B",
+    "lab": "qwen",
+    "at": "2026-12-17T22:13:56.860Z",
+    "field": "prompt",
+    "from": 0.024,
+    "to": 0.02,
+    "change": -16.7
+  },
+  {
+    "id": "205de96e4a68f303",
+    "modelId": "qwen/qwen4-35b-a3b",
+    "name": "Qwen: Qwen4 35B A3B",
+    "lab": "qwen",
+    "at": "2026-12-17T22:13:56.860Z",
+    "field": "completion",
+    "from": 0.144,
+    "to": 0.15,
+    "change": 4.2
+  },
+  {
+    "id": "ed189deca8c0a206",
+    "modelId": "moonshotai/kimi-k3.1-pro",
+    "name": "MoonshotAI: Kimi K3.1 Pro",
+    "lab": "moonshot",
+    "at": "2026-12-17T22:13:56.860Z",
+    "field": "prompt",
+    "from": 0.21,
+    "to": 0.207,
+    "change": -1.4
+  },
+  {
+    "id": "95699020f449958a",
+    "modelId": "reflection/beam-1.0-501b-a23b",
+    "name": "Reflection: Beam 1.0 501B A23B",
+    "at": "2026-12-17T22:13:56.860Z",
+    "field": "prompt",
+    "from": 0.3,
+    "to": 0.125,
+    "change": -58.3
+  },
+  {
+    "id": "9a4af13f063956ac",
+    "modelId": "reflection/beam-1.0-501b-a23b",
+    "name": "Reflection: Beam 1.0 501B A23B",
+    "at": "2026-12-17T22:13:56.860Z",
+    "field": "completion",
+    "from": 1,
+    "to": 0.4,
+    "change": -60
+  },
+  {
+    "id": "7977bf32b95af811",
+    "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
+    "name": "NVIDIA: Nemotron 3 Ultra",
+    "lab": "nvidia",
+    "at": "2026-12-17T22:13:56.860Z",
+    "field": "prompt",
+    "from": 0.5,
+    "to": 0.3,
+    "change": -40
+  },
+  {
+    "id": "bd0f18a7cbdf786b",
+    "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
+    "name": "NVIDIA: Nemotron 3 Ultra",
+    "lab": "nvidia",
+    "at": "2026-12-17T22:13:56.860Z",
+    "field": "completion",
+    "from": 2.2,
+    "to": 1.2,
+    "change": -45.5
+  },
+  {
     "id": "545bc7f3348e1f47",
     "modelId": "deepseek/deepseek-v4.1-flash-1214",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",

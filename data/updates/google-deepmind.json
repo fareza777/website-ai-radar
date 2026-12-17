@@ -1,5 +1,34 @@
 [
   {
+    "id": "536770d2edd6cd92",
+    "lab": "google-deepmind",
+    "title": "Gemini CLI v0.74.1",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+    "sourceId": "gemini-cli",
+    "sourceName": "GitHub · google-gemini/gemini-cli",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T20:49:21.000Z",
+    "firstSeenAt": "2026-12-17T22:13:56.860Z",
+    "updatedAt": "2026-12-17T20:49:21.000Z",
+    "excerpt": "What's Changed fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in #30908 Full Changelog : v0.74.0...v0.74.1",
+    "summary": "Google DeepMind shipped Gemini CLI v0.74.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "7e63596c6c85",
+    "meta": {
+      "version": "v0.74.1",
+      "semver": "patch",
+      "repo": "google-gemini/gemini-cli"
+    }
+  },
+  {
     "id": "224080d5625f3e12",
     "lab": "google-deepmind",
     "title": "Introducing EmbeddingGemma for Biomedicine",
@@ -207,10 +236,10 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 67,
+    "importance": 68,
     "contentHash": "c8d4eba6815b",
     "meta": {
-      "likes": 32,
+      "likes": 36,
       "downloads": 0,
       "repo": "google/gmr-v4",
       "license": "apache-2.0"
@@ -235,10 +264,10 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 65,
+    "importance": 66,
     "contentHash": "8ffb444977b7",
     "meta": {
-      "likes": 18,
+      "likes": 22,
       "downloads": 0,
       "repo": "google/glr-v4",
       "license": "apache-2.0"
@@ -378,6 +407,34 @@
         "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
       }
     ]
+  },
+  {
+    "id": "5b03c4e6611e580b",
+    "lab": "google-deepmind",
+    "title": "gnm-v4",
+    "url": "https://huggingface.co/google/gnm-v4",
+    "sourceId": "google-hf",
+    "sourceName": "Hugging Face · google",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-15T15:45:16.000Z",
+    "firstSeenAt": "2026-12-17T22:13:56.860Z",
+    "updatedAt": "2026-12-15T15:45:16.000Z",
+    "excerpt": "license: apache-2.0",
+    "summary": "Google DeepMind published the gnm-v4 model on Hugging Face. License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 65,
+    "contentHash": "80baf9bd148b",
+    "meta": {
+      "likes": 15,
+      "downloads": 0,
+      "repo": "google/gnm-v4",
+      "license": "apache-2.0"
+    }
   },
   {
     "id": "d2e5e381a1adf89c",
@@ -868,10 +925,10 @@
     "tags": [
       "audio"
     ],
-    "importance": 77,
+    "importance": 78,
     "contentHash": "a07527767a41",
     "meta": {
-      "likes": 636,
+      "likes": 650,
       "downloads": 22656,
       "repo": "google/magenta-realtime-3",
       "pipeline": "audio-to-audio",
@@ -1148,7 +1205,7 @@
     "importance": 79,
     "contentHash": "9ca5a1d1c7b8",
     "meta": {
-      "likes": 1041,
+      "likes": 1053,
       "downloads": 15837,
       "repo": "google/medgemma-2-26B-A4B-it",
       "pipeline": "image-text-to-text",
@@ -1179,7 +1236,7 @@
     "importance": 79,
     "contentHash": "d3cd788f150b",
     "meta": {
-      "likes": 990,
+      "likes": 1002,
       "downloads": 18374,
       "repo": "google/medgemma-2-E4B-it",
       "pipeline": "any-to-any",
@@ -1403,6 +1460,37 @@
     ],
     "importance": 70,
     "contentHash": "bbfea81519db"
+  },
+  {
+    "id": "ca3acfe37410c66f",
+    "lab": "google-deepmind",
+    "title": "embeddinggemma-biomed",
+    "url": "https://huggingface.co/google/embeddinggemma-biomed",
+    "sourceId": "google-hf",
+    "sourceName": "Hugging Face · google",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-20T23:42:26.000Z",
+    "firstSeenAt": "2026-12-17T22:13:56.860Z",
+    "updatedAt": "2026-11-20T23:42:26.000Z",
+    "excerpt": "feature-extraction · license: other",
+    "summary": "Google DeepMind published the embeddinggemma-biomed model on Hugging Face for embeddings. License: other.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "rag"
+    ],
+    "importance": 67,
+    "contentHash": "b2f0083165f0",
+    "meta": {
+      "likes": 34,
+      "downloads": 109,
+      "repo": "google/embeddinggemma-biomed",
+      "pipeline": "feature-extraction",
+      "license": "other"
+    }
   },
   {
     "id": "81e62872c8dfc608",
@@ -3264,7 +3352,7 @@
     "importance": 79,
     "contentHash": "e41b93941a5f",
     "meta": {
-      "likes": 995,
+      "likes": 996,
       "downloads": 30556,
       "repo": "google/cellgemma-e4b",
       "pipeline": "text-generation",
