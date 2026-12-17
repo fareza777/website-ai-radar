@@ -1,5 +1,54 @@
 [
   {
+    "id": "57752613ef62bb56",
+    "lab": "amazon",
+    "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T20:36:31.000Z",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z",
+    "updatedAt": "2026-12-16T20:36:31.000Z",
+    "excerpt": "This post is co-written with Allie Rawson, Jin Baik, and Erica Won from Listen Labs. A product team has three early messaging directions for onboarding and one launch date. Before writing the final copy, the team wants to hear what customers care about and why. Teams often A/B test the finished copy after launch. Interviews help earlier, while the messaging is still taking shape. Today, that question starts a long…",
+    "summary": "This post is co-written with Allie Rawson, Jin Baik, and Erica Won from Listen Labs.",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [
+      "agents"
+    ],
+    "importance": 40,
+    "contentHash": "a765a8e4f816"
+  },
+  {
+    "id": "691e64a24bee194f",
+    "lab": "amazon",
+    "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T19:53:32.000Z",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z",
+    "updatedAt": "2026-12-16T19:53:32.000Z",
+    "excerpt": "Organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves through an environment, which can take only minutes. To address this challenge, Sevii built an Autonomous Defense and Remediation (ADR) platform on Amazon Web Services…",
+    "summary": "Organizations with large, distributed estates must protect a growing attack surface as alert volume grows.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents",
+      "safety"
+    ],
+    "importance": 35,
+    "contentHash": "75cb37fb4e3f"
+  },
+  {
     "id": "45c2755bba38e760",
     "lab": "amazon",
     "title": "Strands Agents SDK harness-cli v0.7.1",
@@ -30,6 +79,30 @@
       "repo": "strands-agents/sdk-python",
       "package": "harness-cli"
     }
+  },
+  {
+    "id": "b319e38f455a335f",
+    "lab": "amazon",
+    "title": "Amazon ElastiCache now supports Valkey 9.2",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T17:00:00.000Z",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z",
+    "updatedAt": "2026-12-16T17:00:00.000Z",
+    "excerpt": "Amazon ElastiCache now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI applications, and to run latency-sensitive, read-heavy workloads like gaming leaderboards, ad-tech bidding, and real-time session stores. As these applications scale, teams often build logic around the cache to fill gaps in…",
+    "summary": ", bringing the latest community-driven innovations from the Valkey open source project.",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "open-source"
+    ],
+    "importance": 30,
+    "contentHash": "29a22255808d"
   },
   {
     "id": "dab79a89e42d507a",
@@ -9214,7 +9287,7 @@
     "importance": 65,
     "contentHash": "48b7b19078e5",
     "meta": {
-      "likes": 67,
+      "likes": 68,
       "downloads": 832,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",

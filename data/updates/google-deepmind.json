@@ -1,5 +1,64 @@
 [
   {
+    "id": "4c679003d207a7e5",
+    "lab": "google-deepmind",
+    "title": "Google GenAI SDK (Python) v3.11.1",
+    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.11.1",
+    "sourceId": "google-genai-sdk",
+    "sourceName": "GitHub · googleapis/python-genai",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T23:28:10.000Z",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z",
+    "updatedAt": "2026-12-16T23:28:10.000Z",
+    "excerpt": "3.11.1 (2026-12-16) Bug Fixes Remove unused Live Interactions fields from generated GenAI SDKs ( 1637d2d ) Documentation Update discovery doc ( e74a5bd )",
+    "summary": "Google DeepMind shipped Google GenAI SDK (Python) v3.11.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 25,
+    "contentHash": "13ab1e58d86c",
+    "meta": {
+      "version": "v3.11.1",
+      "semver": "patch",
+      "repo": "googleapis/python-genai"
+    }
+  },
+  {
+    "id": "46a107ca0988dae4",
+    "lab": "google-deepmind",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+    "sourceId": "google-dev-blog",
+    "sourceName": "Google Blog · Developers",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T20:00:00.000Z",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z",
+    "updatedAt": "2026-12-16T20:00:00.000Z",
+    "excerpt": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+    "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "multimodal",
+      "audio"
+    ],
+    "importance": 65,
+    "contentHash": "bb3cf19e9748",
+    "seenIn": [
+      {
+        "sourceId": "deepmind-blog",
+        "sourceName": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+      }
+    ]
+  },
+  {
     "id": "f76f9bc1b3fd3e9b",
     "lab": "google-deepmind",
     "title": "Google GenAI SDK (Python) v3.11.0",
@@ -687,7 +746,7 @@
     "importance": 77,
     "contentHash": "a07527767a41",
     "meta": {
-      "likes": 605,
+      "likes": 633,
       "downloads": 21217,
       "repo": "google/magenta-realtime-3",
       "pipeline": "audio-to-audio",
@@ -964,7 +1023,7 @@
     "importance": 79,
     "contentHash": "9ca5a1d1c7b8",
     "meta": {
-      "likes": 1015,
+      "likes": 1036,
       "downloads": 14904,
       "repo": "google/medgemma-2-26B-A4B-it",
       "pipeline": "image-text-to-text",
@@ -995,7 +1054,7 @@
     "importance": 79,
     "contentHash": "d3cd788f150b",
     "meta": {
-      "likes": 951,
+      "likes": 978,
       "downloads": 17062,
       "repo": "google/medgemma-2-E4B-it",
       "pipeline": "any-to-any",

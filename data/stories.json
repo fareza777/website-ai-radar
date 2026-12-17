@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:30:33.891Z",
+  "generatedAt": "2026-12-17T01:49:24.573Z",
   "stories": [
     {
       "id": "4a027f04eea33748",
@@ -406,7 +406,7 @@
       {
         "name": "DeepSeek 4.1 Flash",
         "count": 20,
-        "prev": 1,
+        "prev": 0,
         "labs": [
           "deepseek"
         ]
@@ -421,14 +421,6 @@
         ]
       },
       {
-        "name": "Gemini 4",
-        "count": 12,
-        "prev": 6,
-        "labs": [
-          "google-deepmind"
-        ]
-      },
-      {
         "name": "Nemotron 3.5 Decision",
         "count": 7,
         "prev": 0,
@@ -437,9 +429,17 @@
         ]
       },
       {
+        "name": "Gemini 4",
+        "count": 7,
+        "prev": 11,
+        "labs": [
+          "google-deepmind"
+        ]
+      },
+      {
         "name": "GLM 5.4",
         "count": 3,
-        "prev": 14,
+        "prev": 13,
         "labs": [
           "amazon"
         ]
@@ -448,7 +448,7 @@
     "topics": [
       {
         "name": "coding",
-        "count": 49,
+        "count": 51,
         "prev": 40,
         "labs": [
           "anthropic",
@@ -456,8 +456,8 @@
           "google-deepmind",
           "meta",
           "mistral",
-          "cohere",
           "qwen",
+          "cohere",
           "ibm",
           "amazon",
           "nvidia"
@@ -465,14 +465,15 @@
       },
       {
         "name": "agents",
-        "count": 43,
-        "prev": 41,
+        "count": 46,
+        "prev": 40,
         "labs": [
           "anthropic",
           "openai",
           "google-deepmind",
           "meta",
           "qwen",
+          "cohere",
           "microsoft",
           "ibm",
           "amazon",
@@ -482,7 +483,7 @@
       {
         "name": "multimodal",
         "count": 12,
-        "prev": 11,
+        "prev": 12,
         "labs": [
           "anthropic",
           "google-deepmind",
@@ -502,8 +503,8 @@
         "labs": [
           "openai",
           "google-deepmind",
-          "cohere",
           "qwen",
+          "cohere",
           "tencent",
           "ibm"
         ]
@@ -511,7 +512,7 @@
       {
         "name": "safety",
         "count": 8,
-        "prev": 3,
+        "prev": 4,
         "labs": [
           "anthropic",
           "openai",
@@ -524,7 +525,7 @@
       {
         "name": "mcp",
         "count": 5,
-        "prev": 4,
+        "prev": 3,
         "labs": [
           "anthropic",
           "openai",
@@ -535,7 +536,7 @@
       {
         "name": "reasoning",
         "count": 3,
-        "prev": 4,
+        "prev": 3,
         "labs": [
           "anthropic",
           "openai",
@@ -545,11 +546,10 @@
       {
         "name": "rag",
         "count": 3,
-        "prev": 6,
+        "prev": 5,
         "labs": [
           "anthropic",
           "meta",
-          "cohere",
           "tencent",
           "amazon",
           "nvidia"

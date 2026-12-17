@@ -1,5 +1,121 @@
 [
   {
+    "id": "b03407e02ff696b0",
+    "lab": "anthropic",
+    "title": "Claude Agent SDK (Python) v0.2.198",
+    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198",
+    "sourceId": "anthropic-agent-sdk",
+    "sourceName": "GitHub · anthropics/claude-agent-sdk-python",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T23:59:23.000Z",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z",
+    "updatedAt": "2026-12-16T23:59:23.000Z",
+    "excerpt": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.198/ pip install claude-agent-sdk==0.2.198",
+    "summary": "Anthropic shipped Claude Agent SDK (Python) v0.2.198 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 25,
+    "contentHash": "d58488bb6f2b",
+    "meta": {
+      "version": "v0.2.198",
+      "semver": "patch",
+      "repo": "anthropics/claude-agent-sdk-python"
+    }
+  },
+  {
+    "id": "c4b45c593dc28540",
+    "lab": "anthropic",
+    "title": "Claude Code v2.1.351",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+    "sourceId": "anthropic-claude-code",
+    "sourceName": "GitHub · anthropics/claude-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T23:15:14.000Z",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z",
+    "updatedAt": "2026-12-16T23:15:14.000Z",
+    "excerpt": "What's changed Bug fixes and reliability improvements",
+    "summary": "Anthropic shipped Claude Code v2.1.351 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "d40262dd0437",
+    "meta": {
+      "version": "v2.1.351",
+      "semver": "patch",
+      "repo": "anthropics/claude-code"
+    }
+  },
+  {
+    "id": "a7cd51d5d2fd06f4",
+    "lab": "anthropic",
+    "title": "Claude Agent SDK (Python) v0.2.197",
+    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.197",
+    "sourceId": "anthropic-agent-sdk",
+    "sourceName": "GitHub · anthropics/claude-agent-sdk-python",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T20:30:40.000Z",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z",
+    "updatedAt": "2026-12-16T20:30:40.000Z",
+    "excerpt": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.197/ pip install claude-agent-sdk==0.2.197",
+    "summary": "Anthropic shipped Claude Agent SDK (Python) v0.2.197 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 25,
+    "contentHash": "9307b3f4489f",
+    "meta": {
+      "version": "v0.2.197",
+      "semver": "patch",
+      "repo": "anthropics/claude-agent-sdk-python"
+    }
+  },
+  {
+    "id": "e8c08f6225102f9d",
+    "lab": "anthropic",
+    "title": "Claude Code v2.1.350",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+    "sourceId": "anthropic-claude-code",
+    "sourceName": "GitHub · anthropics/claude-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T19:45:09.000Z",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z",
+    "updatedAt": "2026-12-16T19:45:09.000Z",
+    "excerpt": "What's changed Bug fixes and reliability improvements",
+    "summary": "Anthropic shipped Claude Code v2.1.350 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "652196451826",
+    "meta": {
+      "version": "v2.1.350",
+      "semver": "patch",
+      "repo": "anthropics/claude-code"
+    }
+  },
+  {
     "id": "9deeaf8400fe2881",
     "lab": "anthropic",
     "title": "Claude Agent SDK (Python) v0.2.196",
@@ -1385,7 +1501,7 @@
     "verified": true,
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T19:24:45.184Z",
-    "updatedAt": "2026-12-16T19:30:33.891Z",
+    "updatedAt": "2026-12-17T01:49:24.573Z",
     "excerpt": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
     "summary": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
     "benefit": "API/SDK change — check whether your integration needs an update or can use the new capability.",
@@ -2518,7 +2634,7 @@
     "verified": true,
     "publishedAt": "2026-11-09T00:00:00.000Z",
     "firstSeenAt": "2026-11-09T22:30:13.875Z",
-    "updatedAt": "2026-12-16T19:30:33.891Z",
+    "updatedAt": "2026-12-17T01:49:24.573Z",
     "excerpt": "Introducing Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges.",
     "summary": "Introducing Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges.",
     "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
@@ -2693,7 +2809,7 @@
     "verified": true,
     "publishedAt": "2026-11-06T00:00:00.000Z",
     "firstSeenAt": "2026-11-07T00:58:58.459Z",
-    "updatedAt": "2026-12-16T19:30:33.891Z",
+    "updatedAt": "2026-12-17T01:49:24.573Z",
     "excerpt": "For Claude to learn from experience, it has to decide what's worth remembering before it knows what's next. Here's how \"dreaming\" helps it organize memory and correct mistakes.",
     "summary": "For Claude to learn from experience, it has to decide what's worth remembering before it knows what's next.",
     "benefit": "A new product capability you may be able to use right away, without code changes.",

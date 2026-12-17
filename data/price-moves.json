@@ -1,5 +1,67 @@
 [
   {
+    "id": "7871c69544c3352d",
+    "modelId": "upstage/solar-mini-4-5",
+    "name": "Upstage: Solar Mini 4.5",
+    "at": "2026-12-17T01:49:24.573Z",
+    "field": "prompt",
+    "from": 0.01,
+    "to": 0.03,
+    "change": 200
+  },
+  {
+    "id": "b3af0bb7cebe1efc",
+    "modelId": "upstage/solar-mini-4-5",
+    "name": "Upstage: Solar Mini 4.5",
+    "at": "2026-12-17T01:49:24.573Z",
+    "field": "completion",
+    "from": 0.04,
+    "to": 0.12,
+    "change": 200
+  },
+  {
+    "id": "4807856e3bf23020",
+    "modelId": "thinkingmachines/inkling-2-small",
+    "name": "Thinking Machines: Inkling 2 Small",
+    "at": "2026-12-17T01:49:24.573Z",
+    "field": "prompt",
+    "from": 0.3,
+    "to": 0.15,
+    "change": -50
+  },
+  {
+    "id": "529239438f5f4146",
+    "modelId": "thinkingmachines/inkling-2-small",
+    "name": "Thinking Machines: Inkling 2 Small",
+    "at": "2026-12-17T01:49:24.573Z",
+    "field": "completion",
+    "from": 1,
+    "to": 0.5,
+    "change": -50
+  },
+  {
+    "id": "1cd7a7c2b82a6018",
+    "modelId": "deepseek/deepseek-chat",
+    "name": "DeepSeek: DeepSeek V3",
+    "lab": "deepseek",
+    "at": "2026-12-17T01:49:24.573Z",
+    "field": "prompt",
+    "from": 0.32,
+    "to": 0.2574,
+    "change": -19.6
+  },
+  {
+    "id": "3b94a7ae44f43c95",
+    "modelId": "deepseek/deepseek-chat",
+    "name": "DeepSeek: DeepSeek V3",
+    "lab": "deepseek",
+    "at": "2026-12-17T01:49:24.573Z",
+    "field": "completion",
+    "from": 0.89,
+    "to": 1.0287,
+    "change": 15.6
+  },
+  {
     "id": "52be9c38aefb78f4",
     "modelId": "inclusionai/ling-3.1-flash",
     "name": "inclusionAI: Ling 3.1 Flash",

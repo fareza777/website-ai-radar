@@ -1,5 +1,34 @@
 [
   {
+    "id": "d9dfabe50720aba1",
+    "lab": "qwen",
+    "title": "Qwen Code v0.30.5",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T01:22:48.000Z",
+    "firstSeenAt": "2026-12-17T01:49:24.573Z",
+    "updatedAt": "2026-12-17T01:22:48.000Z",
+    "excerpt": "Highlights Web Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Auto-merge, and Draft PR support. ( #20625 , #20790 ) Qwen Code can proactively enter read-only Plan mode when scope or approach is ambiguous, then restore the previous permission after plan approval. ( #20716 ) PostToolUse hooks can return updatedToolOutput with llmContent to replace the tool output…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.30.5 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "c5aa82794330",
+    "meta": {
+      "version": "v0.30.5",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "714280f9fc9becad",
     "lab": "qwen",
     "title": "Qwen Code desktop v0.30.3",
@@ -650,7 +679,7 @@
     "importance": 50,
     "contentHash": "420a76dac066",
     "meta": {
-      "stars": 3411,
+      "stars": 3430,
       "repo": "QwenLM/Qwen-SVG"
     }
   },
@@ -981,7 +1010,7 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 10110,
+      "likes": 10181,
       "downloads": 355962,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",
