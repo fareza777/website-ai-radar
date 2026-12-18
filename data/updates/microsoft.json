@@ -1,5 +1,49 @@
 [
   {
+    "id": "b4b49563850f34cf",
+    "lab": "microsoft",
+    "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+    "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale",
+    "sourceId": "azure-blog",
+    "sourceName": "Azure Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "firstSeenAt": "2026-12-18T12:58:19.599Z",
+    "updatedAt": "2026-12-17T17:00:00.000Z",
+    "excerpt": "The first large AI models were measured in a few billion parameters. Today’s frontier models reach hundreds of billions, and the next generation is heading toward trillions. Some of these models can take in entire databases as input and reason across tens of thousands of tokens before responding, which supports deeper analysis. Delivering that capability at scale relies on purpose-built compute, networking, and…",
+    "summary": "The first large AI models were measured in a few billion parameters.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 60,
+    "contentHash": "a592defcc5bc"
+  },
+  {
+    "id": "d37e35cb71f6d957",
+    "lab": "microsoft",
+    "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+    "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer",
+    "sourceId": "azure-blog",
+    "sourceName": "Azure Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-16T21:00:00.000Z",
+    "firstSeenAt": "2026-12-18T12:58:19.599Z",
+    "updatedAt": "2026-12-16T21:00:00.000Z",
+    "excerpt": "For years, digital sovereignty was largely a question of geography: where does the data live? AI has widened that question. Leaders in government, critical infrastructure, and regulated industries now also need to know where workloads run, where intelligence is generated, who can access sensitive information, and whether the systems underneath can be trusted. The answers are shaping technology decisions today…",
+    "summary": "For years, digital sovereignty was largely a question of geography: where does the data live?",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 50,
+    "contentHash": "c1f6bf031008"
+  },
+  {
     "id": "1337d9e9ba801914",
     "lab": "microsoft",
     "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
@@ -64,10 +108,10 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 60,
+    "importance": 61,
     "contentHash": "480641192ba5",
     "meta": {
-      "likes": 17,
+      "likes": 20,
       "downloads": 0,
       "repo": "microsoft/moge-3-vitg",
       "pipeline": "depth-estimation",
@@ -175,7 +219,7 @@
     "contentHash": "09e9e3ac10d4",
     "meta": {
       "likes": 25,
-      "downloads": 6770,
+      "downloads": 6859,
       "repo": "microsoft/Sico-GUI-9B",
       "pipeline": "image-text-to-text",
       "license": "mit"
@@ -206,8 +250,8 @@
     "importance": 66,
     "contentHash": "7fdcfae73ee7",
     "meta": {
-      "likes": 91,
-      "downloads": 3460,
+      "likes": 92,
+      "downloads": 3609,
       "repo": "microsoft/Sico-GUI-4B",
       "pipeline": "image-text-to-text",
       "license": "mit"
@@ -285,7 +329,7 @@
     "contentHash": "cb8c6a90fd37",
     "meta": {
       "likes": 175,
-      "downloads": 18664,
+      "downloads": 19294,
       "repo": "microsoft/Aion-1.0-Instruct-2.3B",
       "pipeline": "text-generation",
       "license": "mit"
@@ -882,8 +926,8 @@
     "importance": 69,
     "contentHash": "55470560c200",
     "meta": {
-      "likes": 223,
-      "downloads": 4116,
+      "likes": 224,
+      "downloads": 3969,
       "repo": "microsoft/Mage-VL-Cowork",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1244,7 +1288,7 @@
     "contentHash": "c7ac7f097f76",
     "meta": {
       "likes": 37,
-      "downloads": 2398,
+      "downloads": 2259,
       "repo": "microsoft/Sentiment-Analysis-7B",
       "pipeline": "text-generation",
       "license": "mit"
@@ -1399,7 +1443,7 @@
     "contentHash": "f2a424fdb314",
     "meta": {
       "likes": 28,
-      "downloads": 1280,
+      "downloads": 1239,
       "repo": "microsoft/UserRepGen-4B",
       "pipeline": "text-generation",
       "license": "mit"
@@ -1684,8 +1728,8 @@
     "importance": 61,
     "contentHash": "99680487b517",
     "meta": {
-      "likes": 24,
-      "downloads": 3170,
+      "likes": 25,
+      "downloads": 3078,
       "repo": "microsoft/UserLM-2.0",
       "pipeline": "text-generation",
       "license": "mit"
@@ -1794,7 +1838,7 @@
     "contentHash": "508a2d739bfa",
     "meta": {
       "likes": 56,
-      "downloads": 1100,
+      "downloads": 1080,
       "repo": "microsoft/AesCode-32B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1826,7 +1870,7 @@
     "contentHash": "4f0bc4169b75",
     "meta": {
       "likes": 76,
-      "downloads": 2629,
+      "downloads": 2577,
       "repo": "microsoft/AesCode-8B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"

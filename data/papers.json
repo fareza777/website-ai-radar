@@ -1,5 +1,53 @@
 [
   {
+    "id": "2612.23279",
+    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "url": "https://huggingface.co/papers/2612.23279",
+    "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks…",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 231,
+    "org": "bitmanagerai-speech-lab",
+    "githubRepo": "https://github.com/lab260ai/AASIST4",
+    "firstSeenAt": "2026-12-18T12:58:19.599Z"
+  },
+  {
+    "id": "2612.29238",
+    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "url": "https://huggingface.co/papers/2612.29238",
+    "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects…",
+    "publishedAt": "2026-12-17T17:43:42.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 51,
+    "org": "openenvisionlab",
+    "githubRepo": "https://github.com/OpenEnvision/WorldAtlas",
+    "firstSeenAt": "2026-12-18T12:58:19.599Z"
+  },
+  {
+    "id": "2612.29160",
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources…",
+    "publishedAt": "2026-12-17T17:08:15.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 51,
+    "org": "dagroup-pku",
+    "githubRepo": "https://github.com/DAGroup-PKU/ESPA",
+    "firstSeenAt": "2026-12-18T12:58:19.599Z"
+  },
+  {
+    "id": "2612.27404",
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "url": "https://huggingface.co/papers/2612.27404",
+    "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current…",
+    "publishedAt": "2026-12-16T19:04:53.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 44,
+    "org": "maum-ai",
+    "githubRepo": "https://github.com/worv-ai/COOK-E",
+    "firstSeenAt": "2026-12-18T12:58:19.599Z"
+  },
+  {
     "id": "2612.27713",
     "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
     "url": "https://huggingface.co/papers/2612.27713",
@@ -29,7 +77,7 @@
     "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against…",
     "publishedAt": "2026-12-07T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 99,
+    "upvotes": 100,
     "org": null,
     "githubRepo": "https://github.com/Linxi000/attention-misalignment",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -41,7 +89,7 @@
     "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 56,
+    "upvotes": 57,
     "org": "dagroup-pku",
     "githubRepo": "https://github.com/DAGroup-PKU/PixVerse-Omni",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -272,7 +320,7 @@
     "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 153,
+    "upvotes": 154,
     "org": "openphysics-bench",
     "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"
@@ -295,7 +343,7 @@
     "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 72,
+    "upvotes": 73,
     "org": "archeone-ai",
     "githubRepo": "https://github.com/ArcheOne-AI/ArcheOne-3D",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"
@@ -388,7 +436,7 @@
     "summary": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-14T00:00:00.000Z",
-    "upvotes": 45,
+    "upvotes": 46,
     "org": "maum-ai",
     "githubRepo": "https://github.com/worv-ai/collaparte",
     "firstSeenAt": "2026-12-14T19:34:43.958Z"
