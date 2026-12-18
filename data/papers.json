@@ -6,9 +6,33 @@
     "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 231,
+    "upvotes": 324,
     "org": "bitmanagerai-speech-lab",
     "githubRepo": "https://github.com/lab260ai/AASIST4",
+    "firstSeenAt": "2026-12-18T12:58:19.599Z"
+  },
+  {
+    "id": "2612.28817",
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "url": "https://huggingface.co/papers/2612.28817",
+    "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing…",
+    "publishedAt": "2026-12-17T14:40:56.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 63,
+    "org": "infrec-cardinal",
+    "githubRepo": "https://github.com/Tulirous/ARC-AGI-3D",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z"
+  },
+  {
+    "id": "2612.29160",
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources…",
+    "publishedAt": "2026-12-17T17:08:15.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 60,
+    "org": "dagroup-pku",
+    "githubRepo": "https://github.com/DAGroup-PKU/ESPA",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
   },
   {
@@ -18,21 +42,9 @@
     "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects…",
     "publishedAt": "2026-12-17T17:43:42.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 51,
+    "upvotes": 56,
     "org": "openenvisionlab",
     "githubRepo": "https://github.com/OpenEnvision/WorldAtlas",
-    "firstSeenAt": "2026-12-18T12:58:19.599Z"
-  },
-  {
-    "id": "2612.29160",
-    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-    "url": "https://huggingface.co/papers/2612.29160",
-    "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources…",
-    "publishedAt": "2026-12-17T17:08:15.000Z",
-    "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 51,
-    "org": "dagroup-pku",
-    "githubRepo": "https://github.com/DAGroup-PKU/ESPA",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
   },
   {
@@ -42,10 +54,34 @@
     "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current…",
     "publishedAt": "2026-12-16T19:04:53.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 44,
+    "upvotes": 46,
     "org": "maum-ai",
     "githubRepo": "https://github.com/worv-ai/COOK-E",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
+  },
+  {
+    "id": "2612.29132",
+    "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+    "url": "https://huggingface.co/papers/2612.29132",
+    "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization…",
+    "publishedAt": "2026-12-17T16:56:37.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 45,
+    "org": "lark-lab",
+    "githubRepo": "https://github.com/LARK-AI-Lab/Recurva",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z"
+  },
+  {
+    "id": "2612.29072",
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "url": "https://huggingface.co/papers/2612.29072",
+    "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both…",
+    "publishedAt": "2026-12-17T16:26:37.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 40,
+    "org": "nationaluniversityofsingapore",
+    "githubRepo": "https://github.com/czg1225/PEAR-Go",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z"
   },
   {
     "id": "2612.27713",
@@ -54,10 +90,22 @@
     "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up…",
     "publishedAt": "2026-12-17T01:09:35.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 6,
+    "upvotes": 10,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-18T05:35:02.740Z"
+  },
+  {
+    "id": "2612.29367",
+    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+    "url": "https://huggingface.co/papers/2612.29367",
+    "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable…",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 2,
+    "org": "nvidia",
+    "lab": "nvidia",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z"
   },
   {
     "id": "2612.21936",
@@ -77,7 +125,7 @@
     "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against…",
     "publishedAt": "2026-12-07T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 100,
+    "upvotes": 102,
     "org": null,
     "githubRepo": "https://github.com/Linxi000/attention-misalignment",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -113,7 +161,7 @@
     "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find…",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 40,
+    "upvotes": 41,
     "org": "naver",
     "firstSeenAt": "2026-12-18T05:35:02.740Z"
   },
@@ -124,7 +172,7 @@
     "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore…",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 36,
+    "upvotes": 37,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -136,7 +184,7 @@
     "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 17,
+    "upvotes": 18,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/NVlabs/fastgen",
@@ -149,7 +197,7 @@
     "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation…",
     "publishedAt": "2026-12-15T18:31:32.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 16,
+    "upvotes": 17,
     "org": "microsoft",
     "lab": "microsoft",
     "firstSeenAt": "2026-12-17T22:13:56.860Z"
@@ -320,7 +368,7 @@
     "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 154,
+    "upvotes": 155,
     "org": "openphysics-bench",
     "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"

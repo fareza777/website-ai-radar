@@ -1,5 +1,32 @@
 [
   {
+    "id": "3c609cc65d683316",
+    "lab": "google-deepmind",
+    "title": "Google GenAI SDK (Python) v3.12.0",
+    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.12.0",
+    "sourceId": "google-genai-sdk",
+    "sourceName": "GitHub · googleapis/python-genai",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T16:33:39.000Z",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z",
+    "updatedAt": "2026-12-18T16:33:39.000Z",
+    "excerpt": "3.12.0 (2026-12-18) Features interactions: Update sdk model enum ( 63b31ea ) interactions: Update sdk model enum ( a2c9ff2 ) Bug Fixes Authenticate file downloads that use Google Cloud credentials ( feb5afa )",
+    "summary": "Google DeepMind shipped Google GenAI SDK (Python) v3.12.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 45,
+    "contentHash": "581b2188a233",
+    "meta": {
+      "version": "v3.12.0",
+      "semver": "minor",
+      "repo": "googleapis/python-genai"
+    }
+  },
+  {
     "id": "536770d2edd6cd92",
     "lab": "google-deepmind",
     "title": "Gemini CLI v0.74.1",
@@ -239,7 +266,7 @@
     "importance": 69,
     "contentHash": "c8d4eba6815b",
     "meta": {
-      "likes": 52,
+      "likes": 57,
       "downloads": 2196,
       "repo": "google/gmr-v4",
       "license": "apache-2.0"
@@ -430,7 +457,7 @@
     "importance": 67,
     "contentHash": "80baf9bd148b",
     "meta": {
-      "likes": 30,
+      "likes": 34,
       "downloads": 0,
       "repo": "google/gnm-v4",
       "license": "apache-2.0"
@@ -854,6 +881,28 @@
     "contentHash": "258df1a2adbe"
   },
   {
+    "id": "ce0ffadaa6aeab05",
+    "lab": "google-deepmind",
+    "title": "Introducing Gemini Helium",
+    "url": "https://deepmind.google/blog/introducing-gemini-helium",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-08T14:20:38.000Z",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z",
+    "updatedAt": "2026-12-08T14:20:38.000Z",
+    "excerpt": "",
+    "summary": "Official feature update from Google DeepMind (Google DeepMind Blog).",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 70,
+    "contentHash": "f532506a862f"
+  },
+  {
     "id": "1bcc86703ac2a258",
     "lab": "google-deepmind",
     "title": "Google GenAI SDK (Python) v3.8.0",
@@ -925,10 +974,10 @@
     "tags": [
       "audio"
     ],
-    "importance": 77,
+    "importance": 78,
     "contentHash": "a07527767a41",
     "meta": {
-      "likes": 644,
+      "likes": 651,
       "downloads": 23630,
       "repo": "google/magenta-realtime-3",
       "pipeline": "audio-to-audio",
@@ -1205,7 +1254,7 @@
     "importance": 79,
     "contentHash": "9ca5a1d1c7b8",
     "meta": {
-      "likes": 1057,
+      "likes": 1062,
       "downloads": 16660,
       "repo": "google/medgemma-2-26B-A4B-it",
       "pipeline": "image-text-to-text",
@@ -1236,7 +1285,7 @@
     "importance": 79,
     "contentHash": "d3cd788f150b",
     "meta": {
-      "likes": 1010,
+      "likes": 1017,
       "downloads": 19322,
       "repo": "google/medgemma-2-E4B-it",
       "pipeline": "any-to-any",
@@ -1482,10 +1531,10 @@
     "tags": [
       "rag"
     ],
-    "importance": 70,
+    "importance": 71,
     "contentHash": "b2f0083165f0",
     "meta": {
-      "likes": 75,
+      "likes": 97,
       "downloads": 407,
       "repo": "google/embeddinggemma-biomed",
       "pipeline": "feature-extraction",
@@ -3352,7 +3401,7 @@
     "importance": 79,
     "contentHash": "e41b93941a5f",
     "meta": {
-      "likes": 993,
+      "likes": 996,
       "downloads": 31317,
       "repo": "google/cellgemma-e4b",
       "pipeline": "text-generation",

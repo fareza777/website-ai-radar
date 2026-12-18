@@ -1,5 +1,64 @@
 [
   {
+    "id": "5cfc0aae0f801377",
+    "lab": "mistral",
+    "title": "Mistral Vibe v3.2.7",
+    "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.7",
+    "sourceId": "mistral-vibe",
+    "sourceName": "GitHub · mistralai/mistral-vibe",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T18:16:02.000Z",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z",
+    "updatedAt": "2026-12-18T18:16:02.000Z",
+    "excerpt": "Added s in the subagents window or a subagent's view stops the highlighted subagent, and a stops all of them The MCP and connector sign-in lists scroll with the mouse wheel and show a scrollbar Vim d / c / y with h , l and Backspace ( dl , yl , cl , dh , d<BS> ...), with counts; Backspace reaches the line above, so d<BS> at a line start joins it to the previous one Shell approvals show the agent’s short description…",
+    "summary": "Mistral AI shipped Mistral Vibe v3.2.7 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "mcp"
+    ],
+    "importance": 25,
+    "contentHash": "27c281e03ea0",
+    "meta": {
+      "version": "v3.2.7",
+      "semver": "patch",
+      "repo": "mistralai/mistral-vibe"
+    }
+  },
+  {
+    "id": "a321fb09b8f98e61",
+    "lab": "mistral",
+    "title": "Mistral Vibe v3.2.6",
+    "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.6",
+    "sourceId": "mistral-vibe",
+    "sourceName": "GitHub · mistralai/mistral-vibe",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T16:09:04.000Z",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z",
+    "updatedAt": "2026-12-18T16:09:04.000Z",
+    "excerpt": "Added /scratchpad opens a panel to browse and read the agent's scratchpad notes, or open one read-only in your editor, without a model call Vim f / F / t / T to a character on the line, ; / , to repeat that search, with counts, d / c / y and Visual mode Vim text objects for brackets ( i( , a{ , ib , iB , i[ , i< , ...), quoted strings ( i\" , a' , ...) and paragraphs ( ip , ap ), after d / c / y and in Visual mode…",
+    "summary": "Mistral AI shipped Mistral Vibe v3.2.6 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 25,
+    "contentHash": "9b03cf522a04",
+    "meta": {
+      "version": "v3.2.6",
+      "semver": "patch",
+      "repo": "mistralai/mistral-vibe"
+    }
+  },
+  {
     "id": "b52c15449f214ad0",
     "lab": "mistral",
     "title": "Mistral Vibe v3.2.5",
@@ -61,20 +120,22 @@
     "publishedAt": "2026-12-16T13:29:19.000Z",
     "firstSeenAt": "2026-12-17T17:57:54.589Z",
     "updatedAt": "2026-12-16T13:29:19.000Z",
-    "excerpt": "license: other",
-    "summary": "Mistral AI published the NemoChonk-Nano-95B-A7B-Preview model on Hugging Face. License: other.",
+    "excerpt": "image-text-to-text · license: other",
+    "summary": "Mistral AI published the NemoChonk-Nano-95B-A7B-Preview model on Hugging Face for multimodal (image + text). License: other.",
     "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
     "summarySource": "template",
     "category": "model",
     "tags": [
-      "95B-A7B"
+      "95B-A7B",
+      "multimodal"
     ],
     "importance": 80,
-    "contentHash": "d898f1e19e34",
+    "contentHash": "54ede502dca5",
     "meta": {
-      "likes": 1208,
+      "likes": 1369,
       "downloads": 6081,
       "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "pipeline": "image-text-to-text",
       "license": "other"
     }
   },
@@ -91,20 +152,22 @@
     "publishedAt": "2026-12-16T13:27:53.000Z",
     "firstSeenAt": "2026-12-17T17:57:54.589Z",
     "updatedAt": "2026-12-16T13:27:53.000Z",
-    "excerpt": "license: other",
-    "summary": "Mistral AI published the NemoChonk-Flash-422B-A24B-Preview model on Hugging Face. License: other.",
+    "excerpt": "image-text-to-text · license: other",
+    "summary": "Mistral AI published the NemoChonk-Flash-422B-A24B-Preview model on Hugging Face for multimodal (image + text). License: other.",
     "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
     "summarySource": "template",
     "category": "model",
     "tags": [
-      "422B-A24B"
+      "422B-A24B",
+      "multimodal"
     ],
-    "importance": 76,
-    "contentHash": "b24e28958a17",
+    "importance": 77,
+    "contentHash": "3520e534f600",
     "meta": {
-      "likes": 440,
+      "likes": 497,
       "downloads": 1840,
       "repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "pipeline": "image-text-to-text",
       "license": "other"
     }
   },

@@ -1,5 +1,54 @@
 [
   {
+    "id": "e8a3a402c6ac52f2",
+    "lab": "amazon",
+    "title": "Introducing GLM 5.4 on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T19:10:24.000Z",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z",
+    "updatedAt": "2026-12-18T19:10:24.000Z",
+    "excerpt": "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock . This new model builds on the GLM 5 family and is designed with a particular focus on coding and multi-step reasoning tasks. You can now use it through managed, pay-per-token inference APIs without operating model-serving infrastructure. In this post, we show you how to try out GLM 5.4 on the Amazon Bedrock console, invoke it through…",
+    "summary": "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock .",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "coding",
+      "reasoning"
+    ],
+    "importance": 75,
+    "contentHash": "f42f04dde842"
+  },
+  {
+    "id": "892b550766625b01",
+    "lab": "amazon",
+    "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T18:17:12.000Z",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z",
+    "updatedAt": "2026-12-18T18:17:12.000Z",
+    "excerpt": "The next frontier of scaling AI agents is not only making them more capable but making their economics predictable. At AWS re:Invent 2026, AWS CEO Matt Garman highlighted how concerns about runaway costs are causing customers to put promising agent deployments on hold. AI agents determine their execution paths at runtime, dynamically selecting models, invoking tools, and deciding how many steps to take. This…",
+    "summary": "The next frontier of scaling AI agents is not only making them more capable but making their economics predictable.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents"
+    ],
+    "importance": 60,
+    "contentHash": "9ef11efc1527"
+  },
+  {
     "id": "8132e68ce2e5b0f1",
     "lab": "amazon",
     "title": "AWS Deadline Cloud now supports ComfyUI",
@@ -1808,7 +1857,7 @@
     "importance": 62,
     "contentHash": "7dbe048af3ac",
     "meta": {
-      "likes": 34,
+      "likes": 35,
       "downloads": 9034,
       "repo": "amazon/chronos-3-large",
       "pipeline": "time-series-forecasting",
@@ -1837,7 +1886,7 @@
     "importance": 66,
     "contentHash": "3f35f6e5664e",
     "meta": {
-      "likes": 102,
+      "likes": 103,
       "downloads": 18236,
       "repo": "amazon/chronos-3-base",
       "pipeline": "time-series-forecasting",

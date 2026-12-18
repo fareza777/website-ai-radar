@@ -1,5 +1,36 @@
 [
   {
+    "id": "556da37f3c2ccf83",
+    "lab": "tencent",
+    "title": "Qwen4-35B-A3B-DSpine2-b8",
+    "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
+    "sourceId": "tencent-hf",
+    "sourceName": "Hugging Face · tencent",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-17T11:44:28.000Z",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z",
+    "updatedAt": "2026-12-17T11:44:28.000Z",
+    "excerpt": "text-generation · license: apache-2.0",
+    "summary": "Tencent published the Qwen4-35B-A3B-DSpine2-b8 model on Hugging Face for text generation (LLM). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "35B-A3B"
+    ],
+    "importance": 75,
+    "contentHash": "b21ddb76703b",
+    "meta": {
+      "likes": 15,
+      "downloads": 14,
+      "repo": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+      "pipeline": "text-generation",
+      "license": "apache-2.0"
+    }
+  },
+  {
     "id": "2edd0743e94befa6",
     "lab": "tencent",
     "title": "LIVoice-Simul-4B",
@@ -56,7 +87,7 @@
     "importance": 60,
     "contentHash": "0ae63bedaf2a",
     "meta": {
-      "likes": 17,
+      "likes": 18,
       "downloads": 1624,
       "repo": "tencent/WeMM-Embedding-Omni-35B-A3B",
       "pipeline": "feature-extraction",
@@ -578,7 +609,7 @@
     "importance": 62,
     "contentHash": "0fc23db76794",
     "meta": {
-      "likes": 30,
+      "likes": 31,
       "downloads": 4617,
       "repo": "tencent/WeMM-Video-2B",
       "pipeline": "video-text-to-text",
@@ -768,7 +799,7 @@
     "importance": 72,
     "contentHash": "0c5e110eebf3",
     "meta": {
-      "likes": 619,
+      "likes": 620,
       "downloads": 32023,
       "repo": "tencent/Hy4-flash",
       "pipeline": "image-text-to-text",
@@ -928,7 +959,7 @@
     "importance": 39,
     "contentHash": "8894e7b099da",
     "meta": {
-      "stars": 231,
+      "stars": 232,
       "repo": "Tencent-Hunyuan/Hy-MT3",
       "language": "Python"
     }

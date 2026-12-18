@@ -1,5 +1,27 @@
 [
   {
+    "id": "d956c71f85e932c7",
+    "lab": "nvidia",
+    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+    "sourceId": "nvidia-dev-blog",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T17:00:00.000Z",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z",
+    "updatedAt": "2026-12-18T17:00:00.000Z",
+    "excerpt": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on... An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on how the engine integrates with the software that routes requests and delivers responses. For teams…",
+    "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second.",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 30,
+    "contentHash": "6662bebebbab"
+  },
+  {
     "id": "bb6f3f5d47770d45",
     "lab": "nvidia",
     "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
@@ -984,7 +1006,7 @@
     "importance": 65,
     "contentHash": "effdeb029636",
     "meta": {
-      "likes": 82,
+      "likes": 83,
       "downloads": 2752,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
@@ -1252,7 +1274,7 @@
     "importance": 67,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 124,
+      "likes": 125,
       "downloads": 65375,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
@@ -1953,7 +1975,7 @@
     "importance": 78,
     "contentHash": "e31b5c5bcd6b",
     "meta": {
-      "likes": 38,
+      "likes": 39,
       "downloads": 845,
       "repo": "nvidia/Qwen3.8-27B-SoloSpec",
       "pipeline": "text-generation",
