@@ -1,5 +1,69 @@
 [
   {
+    "id": "06a87d1a0c5e82d2",
+    "modelId": "radixark/daisyrose-27b",
+    "name": "RadixArk: DaisyRose 27B",
+    "at": "2026-12-18T05:35:02.740Z",
+    "field": "prompt",
+    "from": 0.15,
+    "to": 0.2,
+    "change": 33.3
+  },
+  {
+    "id": "96f00c7863950650",
+    "modelId": "radixark/daisyrose-27b",
+    "name": "RadixArk: DaisyRose 27B",
+    "at": "2026-12-18T05:35:02.740Z",
+    "field": "completion",
+    "from": 1.875,
+    "to": 2.5,
+    "change": 33.3
+  },
+  {
+    "id": "efb8c30efcb4be37",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "lab": "deepseek",
+    "at": "2026-12-18T05:35:02.740Z",
+    "field": "prompt",
+    "from": 0.045,
+    "to": 0.1,
+    "change": 122.2
+  },
+  {
+    "id": "288036230f9e45bc",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "lab": "deepseek",
+    "at": "2026-12-18T05:35:02.740Z",
+    "field": "completion",
+    "from": 0.25,
+    "to": 0.4,
+    "change": 60
+  },
+  {
+    "id": "0f4a39998351bb07",
+    "modelId": "deepseek/deepseek-v4-pro-0813",
+    "name": "DeepSeek: DeepSeek V4 Pro 0813",
+    "lab": "deepseek",
+    "at": "2026-12-18T05:35:02.740Z",
+    "field": "prompt",
+    "from": 0.55,
+    "to": 0.66,
+    "change": 20
+  },
+  {
+    "id": "6fd3087c91813181",
+    "modelId": "deepseek/deepseek-v4-pro-0813",
+    "name": "DeepSeek: DeepSeek V4 Pro 0813",
+    "lab": "deepseek",
+    "at": "2026-12-18T05:35:02.740Z",
+    "field": "completion",
+    "from": 2,
+    "to": 1.98,
+    "change": -1
+  },
+  {
     "id": "30ac28870c5e1129",
     "modelId": "qwen/qwen4-35b-a3b",
     "name": "Qwen: Qwen4 35B A3B",
