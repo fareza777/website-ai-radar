@@ -27,6 +27,30 @@
     }
   },
   {
+    "id": "6bce76f2428a65a8",
+    "lab": "google-deepmind",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+    "sourceId": "google-ai-blog",
+    "sourceName": "Google Blog · AI",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "firstSeenAt": "2026-12-19T00:39:36.612Z",
+    "updatedAt": "2026-12-18T16:00:00.000Z",
+    "excerpt": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [
+      "agents"
+    ],
+    "importance": 45,
+    "contentHash": "59942275f916"
+  },
+  {
     "id": "536770d2edd6cd92",
     "lab": "google-deepmind",
     "title": "Gemini CLI v0.74.1",
@@ -266,7 +290,7 @@
     "importance": 69,
     "contentHash": "c8d4eba6815b",
     "meta": {
-      "likes": 57,
+      "likes": 58,
       "downloads": 2196,
       "repo": "google/gmr-v4",
       "license": "apache-2.0"
@@ -294,7 +318,7 @@
     "importance": 67,
     "contentHash": "8ffb444977b7",
     "meta": {
-      "likes": 27,
+      "likes": 28,
       "downloads": 1645,
       "repo": "google/glr-v4",
       "license": "apache-2.0"
@@ -454,10 +478,10 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 67,
+    "importance": 68,
     "contentHash": "80baf9bd148b",
     "meta": {
-      "likes": 34,
+      "likes": 36,
       "downloads": 0,
       "repo": "google/gnm-v4",
       "license": "apache-2.0"
@@ -977,7 +1001,7 @@
     "importance": 78,
     "contentHash": "a07527767a41",
     "meta": {
-      "likes": 651,
+      "likes": 666,
       "downloads": 23630,
       "repo": "google/magenta-realtime-3",
       "pipeline": "audio-to-audio",
@@ -1254,7 +1278,7 @@
     "importance": 79,
     "contentHash": "9ca5a1d1c7b8",
     "meta": {
-      "likes": 1062,
+      "likes": 1064,
       "downloads": 16660,
       "repo": "google/medgemma-2-26B-A4B-it",
       "pipeline": "image-text-to-text",
@@ -1285,7 +1309,7 @@
     "importance": 79,
     "contentHash": "d3cd788f150b",
     "meta": {
-      "likes": 1017,
+      "likes": 1035,
       "downloads": 19322,
       "repo": "google/medgemma-2-E4B-it",
       "pipeline": "any-to-any",
@@ -1531,10 +1555,10 @@
     "tags": [
       "rag"
     ],
-    "importance": 71,
+    "importance": 72,
     "contentHash": "b2f0083165f0",
     "meta": {
-      "likes": 97,
+      "likes": 125,
       "downloads": 407,
       "repo": "google/embeddinggemma-biomed",
       "pipeline": "feature-extraction",

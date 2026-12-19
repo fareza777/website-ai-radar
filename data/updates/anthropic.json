@@ -1,5 +1,65 @@
 [
   {
+    "id": "8babf57558e4b1d4",
+    "lab": "anthropic",
+    "title": "Claude Agent SDK (Python) v0.2.200",
+    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.200",
+    "sourceId": "anthropic-agent-sdk",
+    "sourceName": "GitHub · anthropics/claude-agent-sdk-python",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T21:18:44.000Z",
+    "firstSeenAt": "2026-12-19T00:39:36.612Z",
+    "updatedAt": "2026-12-18T21:18:44.000Z",
+    "excerpt": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.200/ pip install claude-agent-sdk==0.2.200",
+    "summary": "Anthropic shipped Claude Agent SDK (Python) v0.2.200 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 25,
+    "contentHash": "e560570af25c",
+    "meta": {
+      "version": "v0.2.200",
+      "semver": "patch",
+      "repo": "anthropics/claude-agent-sdk-python"
+    }
+  },
+  {
+    "id": "673d1ec28202082a",
+    "lab": "anthropic",
+    "title": "Claude Code v2.1.353",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+    "sourceId": "anthropic-claude-code",
+    "sourceName": "GitHub · anthropics/claude-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T20:34:55.000Z",
+    "firstSeenAt": "2026-12-19T00:39:36.612Z",
+    "updatedAt": "2026-12-18T20:34:55.000Z",
+    "excerpt": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set…",
+    "summary": "Anthropic shipped Claude Code v2.1.353 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding",
+      "multimodal",
+      "mcp"
+    ],
+    "importance": 25,
+    "contentHash": "8131e214340e",
+    "meta": {
+      "version": "v2.1.353",
+      "semver": "patch",
+      "repo": "anthropics/claude-code"
+    }
+  },
+  {
     "id": "f9d3c054037b40c3",
     "lab": "anthropic",
     "title": "Seven security projects for defenders to start now",
@@ -1764,7 +1824,7 @@
     "verified": true,
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T19:24:45.184Z",
-    "updatedAt": "2026-12-18T19:50:25.882Z",
+    "updatedAt": "2026-12-19T00:39:36.612Z",
     "excerpt": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
     "summary": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
     "benefit": "API/SDK change — check whether your integration needs an update or can use the new capability.",

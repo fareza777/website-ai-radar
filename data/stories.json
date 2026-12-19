@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:50:25.882Z",
+  "generatedAt": "2026-12-19T00:39:36.612Z",
   "stories": [
     {
       "id": "4a027f04eea33748",
@@ -9,7 +9,7 @@
         "google-deepmind"
       ],
       "official": 1,
-      "press": 7,
+      "press": 8,
       "outlets": [
         "Dataconomy",
         "shattered.io",
@@ -65,20 +65,43 @@
       "title": "Introducing GLM 5.4 on Amazon Bedrock",
       "entity": "GLM 5.4",
       "labs": [
-        "amazon",
-        "zai"
+        "zai",
+        "amazon"
       ],
       "official": 1,
-      "press": 1,
+      "press": 2,
       "outlets": [
+        "explainx.ai",
         "MLQ.ai"
       ],
-      "firstAt": "2026-12-18T19:10:24.000Z",
+      "firstAt": "2026-12-18T00:00:00.000Z",
       "lastAt": "2026-12-18T19:21:04.000Z",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
       "lead": {
         "kind": "official",
         "id": "e8a3a402c6ac52f2"
+      },
+      "importance": 89
+    },
+    {
+      "id": "a93cc6abc854825d",
+      "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+      "entity": "Claude Opus 5.5",
+      "labs": [
+        "deepseek",
+        "amazon"
+      ],
+      "official": 1,
+      "press": 1,
+      "outlets": [
+        "Tech Times"
+      ],
+      "firstAt": "2026-12-15T07:00:09.000Z",
+      "lastAt": "2026-12-18T08:00:00.000Z",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul",
+      "lead": {
+        "kind": "official",
+        "id": "a93cc6abc854825d"
       },
       "importance": 87
     },
@@ -203,6 +226,32 @@
       "importance": 67
     },
     {
+      "id": "mistral:10d951f035aa50",
+      "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet",
+      "entity": "Mistral 5 Flash",
+      "labs": [
+        "mistral"
+      ],
+      "official": 0,
+      "press": 6,
+      "outlets": [
+        "explainx.ai",
+        "GitHub",
+        "OrcaRouter",
+        "Tech Times",
+        "Tom's Hardware",
+        "Crypto Briefing"
+      ],
+      "firstAt": "2026-12-17T00:00:00.000Z",
+      "lastAt": "2026-12-18T23:43:11.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUR1MjUxenFjaHdaWjdETTMtN1RDMFVPdUdySlEtQXE5Q0E3U2VVeGdsY1dxa2ZsYzVuQy1fN3lncDlXU0ZfWXpJX0Vzak9aMk5jQ2NQVVNJakxtNzRhbXVuZERBaUdEOE9LY0Nwdjl5ZGZ1dGh1MUx0SnZLdEpmZENNLUZ4cElaNzRydzg0NlliRDNmNzVwc1lxVXJsem5vSWRaLUtELTB6NTJzUVZ5U1VVLWxEX0prR3lFOVBZTXdaYXRpY05HSG5wV181OG9hdnh2MWdrQlI?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "mistral:10d951f035aa50"
+      },
+      "importance": 58
+    },
+    {
       "id": "zai:7b702af5bff58b",
       "title": "GLM-5.4 API Endpoints Differ Up to Sevenfold in Speed and Sixfold in Cost Per Task",
       "entity": "GLM 5.4",
@@ -227,30 +276,6 @@
         "id": "zai:7b702af5bff58b"
       },
       "importance": 58
-    },
-    {
-      "id": "mistral:10d951f035aa50",
-      "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet",
-      "entity": "Mistral 5 Flash",
-      "labs": [
-        "mistral"
-      ],
-      "official": 0,
-      "press": 4,
-      "outlets": [
-        "explainx.ai",
-        "GitHub",
-        "OrcaRouter",
-        "Tom's Hardware"
-      ],
-      "firstAt": "2026-12-17T00:00:00.000Z",
-      "lastAt": "2026-12-18T12:10:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUR1MjUxenFjaHdaWjdETTMtN1RDMFVPdUdySlEtQXE5Q0E3U2VVeGdsY1dxa2ZsYzVuQy1fN3lncDlXU0ZfWXpJX0Vzak9aMk5jQ2NQVVNJakxtNzRhbXVuZERBaUdEOE9LY0Nwdjl5ZGZ1dGh1MUx0SnZLdEpmZENNLUZ4cElaNzRydzg0NlliRDNmNzVwc1lxVXJsem5vSWRaLUtELTB6NTJzUVZ5U1VVLWxEX0prR3lFOVBZTXdaYXRpY05HSG5wV181OG9hdnh2MWdrQlI?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "mistral:10d951f035aa50"
-      },
-      "importance": 56
     },
     {
       "id": "qwen:e43a3e08fbc475",
@@ -280,7 +305,7 @@
     "entities": [
       {
         "name": "DeepSeek 4.1 Flash",
-        "count": 24,
+        "count": 25,
         "prev": 0,
         "labs": [
           "deepseek"
@@ -295,13 +320,10 @@
         ]
       },
       {
-        "name": "GPT 6.3 Astra",
+        "name": "Mistral 5 Flash",
         "count": 8,
-        "prev": 4,
-        "labs": [
-          "openai",
-          "amazon"
-        ]
+        "prev": 0,
+        "labs": []
       },
       {
         "name": "Mistral 5",
@@ -320,31 +342,25 @@
         ]
       },
       {
-        "name": "Mistral 5 Flash",
-        "count": 6,
-        "prev": 0,
-        "labs": []
-      },
-      {
         "name": "Granite 4.2 3B",
         "count": 6,
         "prev": 0,
         "labs": []
       },
       {
-        "name": "GLM 5.4",
-        "count": 5,
-        "prev": 11,
-        "labs": [
-          "amazon"
-        ]
-      },
-      {
         "name": "Gemini 4",
-        "count": 5,
+        "count": 6,
         "prev": 13,
         "labs": [
           "google-deepmind"
+        ]
+      },
+      {
+        "name": "GLM 5.4",
+        "count": 5,
+        "prev": 6,
+        "labs": [
+          "amazon"
         ]
       },
       {
@@ -354,84 +370,87 @@
         "labs": []
       },
       {
-        "name": "Qwen 4 35B",
-        "count": 3,
-        "prev": 4,
+        "name": "GPT 6.3 Astra",
+        "count": 4,
+        "prev": 8,
         "labs": [
-          "tencent"
+          "openai",
+          "amazon"
+        ]
+      },
+      {
+        "name": "Claude Haiku 5.5",
+        "count": 3,
+        "prev": 0,
+        "labs": [
+          "amazon"
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "count": 3,
+        "prev": 2,
+        "labs": [
+          "amazon"
         ]
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 47,
-        "prev": 44,
+        "count": 50,
+        "prev": 45,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "meta",
           "mistral",
-          "qwen",
           "cohere",
-          "ibm",
+          "qwen",
           "amazon",
+          "ibm",
           "nvidia"
         ]
       },
       {
         "name": "agents",
-        "count": 41,
+        "count": 43,
         "prev": 45,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "meta",
           "mistral",
-          "qwen",
           "cohere",
+          "qwen",
           "microsoft",
-          "ibm",
           "amazon",
+          "ibm",
           "nvidia"
         ]
       },
       {
         "name": "multimodal",
-        "count": 20,
-        "prev": 8,
+        "count": 21,
+        "prev": 7,
         "labs": [
           "anthropic",
+          "openai",
           "google-deepmind",
           "deepseek",
-          "openai",
           "meta",
           "mistral",
+          "cohere",
           "qwen",
-          "cohere",
-          "amazon",
-          "nvidia"
-        ]
-      },
-      {
-        "name": "safety",
-        "count": 9,
-        "prev": 5,
-        "labs": [
-          "anthropic",
-          "google-deepmind",
-          "openai",
-          "meta",
-          "cohere",
           "amazon",
           "nvidia"
         ]
       },
       {
         "name": "mcp",
-        "count": 8,
+        "count": 9,
         "prev": 3,
         "labs": [
           "anthropic",
@@ -442,27 +461,30 @@
         ]
       },
       {
+        "name": "safety",
+        "count": 9,
+        "prev": 4,
+        "labs": [
+          "anthropic",
+          "openai",
+          "google-deepmind",
+          "meta",
+          "cohere",
+          "amazon",
+          "nvidia"
+        ]
+      },
+      {
         "name": "audio",
         "count": 6,
         "prev": 7,
         "labs": [
-          "google-deepmind",
           "openai",
-          "qwen",
+          "google-deepmind",
           "cohere",
+          "qwen",
           "tencent",
           "ibm"
-        ]
-      },
-      {
-        "name": "reasoning",
-        "count": 4,
-        "prev": 1,
-        "labs": [
-          "anthropic",
-          "openai",
-          "amazon",
-          "nvidia"
         ]
       },
       {
@@ -473,6 +495,17 @@
           "anthropic",
           "google-deepmind",
           "tencent",
+          "amazon",
+          "nvidia"
+        ]
+      },
+      {
+        "name": "reasoning",
+        "count": 3,
+        "prev": 2,
+        "labs": [
+          "anthropic",
+          "openai",
           "amazon",
           "nvidia"
         ]

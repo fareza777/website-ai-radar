@@ -1,19 +1,24 @@
 [
   {
     "date": "2026-12-19",
-    "generatedAt": "2026-12-18T19:50:25.882Z",
+    "generatedAt": "2026-12-19T00:39:36.612Z",
     "stats": {
       "updates24h": 16,
       "labsActive24h": 6,
-      "updates7d": 162,
-      "newModels7d": 39
+      "updates7d": 168,
+      "newModels7d": 42
     },
     "source": "template",
-    "headline": "16 updates from 6 AI labs in the last 24 hours · 39 model releases this week.",
+    "headline": "16 updates from 6 AI labs in the last 24 hours · 42 model releases this week.",
     "bullets": [
       {
         "text": "Amazon: Introducing GLM 5.4 on Amazon Bedrock",
         "itemId": "e8a3a402c6ac52f2",
+        "lab": "amazon"
+      },
+      {
+        "text": "Amazon: Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+        "itemId": "a93cc6abc854825d",
         "lab": "amazon"
       },
       {
@@ -22,24 +27,9 @@
         "lab": "openai"
       },
       {
-        "text": "Amazon: Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-        "itemId": "892b550766625b01",
-        "lab": "amazon"
-      },
-      {
         "text": "OpenAI: How we built Intelligent UI in ChatGPT",
         "itemId": "d7e1ba763c15f50e",
         "lab": "openai"
-      },
-      {
-        "text": "Anthropic: Seven security projects for defenders to start now",
-        "itemId": "f9d3c054037b40c3",
-        "lab": "anthropic"
-      },
-      {
-        "text": "Anthropic: Salesforce’s Meir Amiel on why safeguards belong in architecture",
-        "itemId": "6b880b97414bac79",
-        "lab": "anthropic"
       }
     ]
   },
