@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:11:27.734Z",
+  "generatedAt": "2026-12-19T21:28:07.331Z",
   "stories": [
     {
       "id": "4a027f04eea33748",
@@ -280,6 +280,30 @@
       "importance": 57
     },
     {
+      "id": "mistral:3c514551517a8c",
+      "title": "Mistral 5 Nano and Flash: Price, Benchmarks and Can a Mac Run Them?",
+      "entity": "Mistral 5 Nano",
+      "labs": [
+        "mistral"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "Fello AI",
+        "OrcaRouter",
+        "Crypto Briefing",
+        "shattered.io"
+      ],
+      "firstAt": "2026-12-17T08:00:00.000Z",
+      "lastAt": "2026-12-19T17:38:13.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8ybk1fYUpab0J2VFZ2YjlsNnY5Z3dlZnlROVVZOGxHZVA3bnNJSzFIaVVGS0Q3V0h0TnZHSmpCMlRGcW9pNFZLcQ?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "mistral:3c514551517a8c"
+      },
+      "importance": 56
+    },
+    {
       "id": "qwen:e43a3e08fbc475",
       "title": "Alibaba Qwen 4 offloads 20 billion model parameters to SSD or RAM, reducing GPU memory requirements",
       "entity": "Qwen 4",
@@ -350,6 +374,12 @@
         ]
       },
       {
+        "name": "Mistral 5 Nano",
+        "count": 6,
+        "prev": 0,
+        "labs": []
+      },
+      {
         "name": "GLM 5.4",
         "count": 6,
         "prev": 7,
@@ -359,17 +389,11 @@
       },
       {
         "name": "Gemini 4",
-        "count": 6,
-        "prev": 11,
+        "count": 4,
+        "prev": 13,
         "labs": [
           "google-deepmind"
         ]
-      },
-      {
-        "name": "Mistral 5 Nano",
-        "count": 5,
-        "prev": 0,
-        "labs": []
       },
       {
         "name": "Claude Haiku 5.5",
@@ -416,8 +440,8 @@
         "prev": 48,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
           "mistral",
           "cohere",
@@ -433,8 +457,8 @@
         "prev": 46,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
           "mistral",
           "cohere",
@@ -451,9 +475,9 @@
         "prev": 8,
         "labs": [
           "anthropic",
-          "deepseek",
-          "openai",
           "google-deepmind",
+          "openai",
+          "deepseek",
           "meta",
           "mistral",
           "cohere",
@@ -468,8 +492,8 @@
         "prev": 4,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
           "cohere",
           "microsoft",
@@ -494,11 +518,11 @@
         "count": 6,
         "prev": 7,
         "labs": [
-          "openai",
           "google-deepmind",
+          "openai",
           "cohere",
-          "tencent",
           "qwen",
+          "tencent",
           "ibm"
         ]
       },

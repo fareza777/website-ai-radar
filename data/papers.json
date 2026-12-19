@@ -18,7 +18,7 @@
     "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing…",
     "publishedAt": "2026-12-17T14:40:56.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 80,
+    "upvotes": 82,
     "org": "infrec-cardinal",
     "githubRepo": "https://github.com/Tulirous/ARC-AGI-3D",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -30,7 +30,7 @@
     "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources…",
     "publishedAt": "2026-12-17T17:08:15.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 64,
+    "upvotes": 65,
     "org": "dagroup-pku",
     "githubRepo": "https://github.com/DAGroup-PKU/ESPA",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
@@ -42,10 +42,21 @@
     "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects…",
     "publishedAt": "2026-12-17T17:43:42.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 57,
+    "upvotes": 58,
     "org": "openenvisionlab",
     "githubRepo": "https://github.com/OpenEnvision/WorldAtlas",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
+  },
+  {
+    "id": "2612.25628",
+    "title": "FEAL: The First Exam for Agentic Laboratories",
+    "url": "https://huggingface.co/papers/2612.25628",
+    "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To…",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 51,
+    "org": "scaleai",
+    "firstSeenAt": "2026-12-19T09:23:29.757Z"
   },
   {
     "id": "2612.27404",
@@ -60,24 +71,13 @@
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
   },
   {
-    "id": "2612.25628",
-    "title": "FEAL: The First Exam for Agentic Laboratories",
-    "url": "https://huggingface.co/papers/2612.25628",
-    "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To…",
-    "publishedAt": "2026-12-15T00:00:00.000Z",
-    "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 50,
-    "org": "scaleai",
-    "firstSeenAt": "2026-12-19T09:23:29.757Z"
-  },
-  {
     "id": "2612.29132",
     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
     "url": "https://huggingface.co/papers/2612.29132",
     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization…",
     "publishedAt": "2026-12-17T16:56:37.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 48,
+    "upvotes": 49,
     "org": "lark-lab",
     "githubRepo": "https://github.com/LARK-AI-Lab/Recurva",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -89,7 +89,7 @@
     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and…",
     "publishedAt": "2026-12-17T18:54:49.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 46,
+    "upvotes": 47,
     "org": "mbzuai",
     "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
     "firstSeenAt": "2026-12-19T09:23:29.757Z"
@@ -101,7 +101,7 @@
     "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both…",
     "publishedAt": "2026-12-17T16:26:37.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 43,
+    "upvotes": 45,
     "org": "nationaluniversityofsingapore",
     "githubRepo": "https://github.com/czg1225/PEAR-Go",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -137,7 +137,7 @@
     "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore…",
     "publishedAt": "2026-12-17T09:52:55.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 11,
+    "upvotes": 12,
     "org": "google",
     "lab": "google-deepmind",
     "githubRepo": "https://github.com/cirrus-agents/cirrus-search",
@@ -175,7 +175,7 @@
     "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing…",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 0,
+    "upvotes": 1,
     "org": "meta",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/parry",
@@ -442,7 +442,7 @@
     "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 156,
+    "upvotes": 157,
     "org": "openphysics-bench",
     "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"

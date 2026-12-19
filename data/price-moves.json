@@ -1,5 +1,93 @@
 [
   {
+    "id": "4532a59a1a05cc96",
+    "modelId": "z-ai/glm-5.1",
+    "name": "Z.ai: GLM 5.1",
+    "lab": "zai",
+    "at": "2026-12-19T21:28:07.331Z",
+    "field": "prompt",
+    "from": 1.4,
+    "to": 0.94,
+    "change": -32.9
+  },
+  {
+    "id": "38d60627459bffaa",
+    "modelId": "z-ai/glm-5.1",
+    "name": "Z.ai: GLM 5.1",
+    "lab": "zai",
+    "at": "2026-12-19T21:28:07.331Z",
+    "field": "completion",
+    "from": 4.4,
+    "to": 2.95,
+    "change": -33
+  },
+  {
+    "id": "344258f5bebf42a5",
+    "modelId": "z-ai/glm-5",
+    "name": "Z.ai: GLM 5",
+    "lab": "zai",
+    "at": "2026-12-19T21:28:07.331Z",
+    "field": "prompt",
+    "from": 1,
+    "to": 0.6,
+    "change": -40
+  },
+  {
+    "id": "f6b23da7e8777eca",
+    "modelId": "z-ai/glm-5",
+    "name": "Z.ai: GLM 5",
+    "lab": "zai",
+    "at": "2026-12-19T21:28:07.331Z",
+    "field": "completion",
+    "from": 3.2,
+    "to": 1.92,
+    "change": -40
+  },
+  {
+    "id": "3fdf6f00523a4ee8",
+    "modelId": "z-ai/glm-4.7",
+    "name": "Z.ai: GLM 4.7",
+    "lab": "zai",
+    "at": "2026-12-19T21:28:07.331Z",
+    "field": "prompt",
+    "from": 0.6,
+    "to": 0.4,
+    "change": -33.3
+  },
+  {
+    "id": "8e6f4f24314ad440",
+    "modelId": "z-ai/glm-4.7",
+    "name": "Z.ai: GLM 4.7",
+    "lab": "zai",
+    "at": "2026-12-19T21:28:07.331Z",
+    "field": "completion",
+    "from": 2.2,
+    "to": 1.75,
+    "change": -20.5
+  },
+  {
+    "id": "9bd22777dd62a833",
+    "modelId": "openai/gpt-oss-120b",
+    "name": "OpenAI: gpt-oss-120b",
+    "lab": "openai",
+    "at": "2026-12-19T21:28:07.331Z",
+    "field": "prompt",
+    "from": 0.09,
+    "to": 0.037,
+    "change": -58.9
+  },
+  {
+    "id": "1356c166b0ecad6e",
+    "modelId": "openai/gpt-oss-120b",
+    "name": "OpenAI: gpt-oss-120b",
+    "lab": "openai",
+    "at": "2026-12-19T21:28:07.331Z",
+    "field": "completion",
+    "from": 0.36,
+    "to": 0.17,
+    "change": -52.8
+  },
+  {
     "id": "fb390dbddace20cd",
     "modelId": "qwen/qwen4-35b-a3b:tee",
     "name": "Qwen: Qwen4 35B A3B (TEE)",
