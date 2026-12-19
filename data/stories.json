@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:23:29.757Z",
+  "generatedAt": "2026-12-19T17:11:27.734Z",
   "stories": [
     {
       "id": "4a027f04eea33748",
@@ -69,19 +69,20 @@
         "amazon"
       ],
       "official": 1,
-      "press": 2,
+      "press": 3,
       "outlets": [
         "explainx.ai",
-        "MLQ.ai"
+        "MLQ.ai",
+        "Fello AI"
       ],
       "firstAt": "2026-12-18T00:00:00.000Z",
-      "lastAt": "2026-12-18T19:21:04.000Z",
+      "lastAt": "2026-12-19T13:54:29.000Z",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
       "lead": {
         "kind": "official",
         "id": "e8a3a402c6ac52f2"
       },
-      "importance": 89
+      "importance": 91
     },
     {
       "id": "a93cc6abc854825d",
@@ -121,6 +122,7 @@
         "OrcaRouter",
         "CXO Digitalpulse",
         "Techzine Global",
+        "gHacks",
         "Analytics India Magazine",
         "InfoWorld"
       ],
@@ -131,7 +133,7 @@
         "kind": "official",
         "id": "329aa057841bfb64"
       },
-      "importance": 85
+      "importance": 86
     },
     {
       "id": "5bd7598fafbdec31",
@@ -193,7 +195,7 @@
         "moonshot"
       ],
       "official": 0,
-      "press": 19,
+      "press": 20,
       "outlets": [
         "The Defiant",
         "Crypto Briefing",
@@ -214,16 +216,17 @@
         "Akron Beacon Journal",
         "MetroWest Daily News",
         "IndyStar",
-        "Detroit Free Press"
+        "Detroit Free Press",
+        "AMD"
       ],
       "firstAt": "2026-12-14T06:46:43.000Z",
-      "lastAt": "2026-12-17T20:57:05.000Z",
+      "lastAt": "2026-12-18T20:03:41.000Z",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWl0ZHU0cVdNXzhSR3VOOVlMMFBGRXc1M1l6eDlSX09ZSUlJX0hOWm1EQjhFZVZPbm8zaVcwMHU4OTBYQUdSb3AzR2lMSVJsY2F3bU9lcGtzVTBBRE9JN0M3blB2N0JOUTZnYnFnc3VCRUtScjc0YkNxLW5kWVUtdGFKQW1oSzFV?oc=5",
       "lead": {
         "kind": "press",
         "id": "deepseek:f7420ee00f1d3c"
       },
-      "importance": 67
+      "importance": 68
     },
     {
       "id": "mistral:10d951f035aa50",
@@ -259,23 +262,22 @@
         "zai"
       ],
       "official": 0,
-      "press": 6,
+      "press": 5,
       "outlets": [
-        "Superpower Daily",
         "Crypto Briefing",
         "Wisevoter",
         "www.tokenpost.com",
         "OrcaRouter",
         "Digg"
       ],
-      "firstAt": "2026-12-09T15:14:37.000Z",
+      "firstAt": "2026-12-11T01:55:06.000Z",
       "lastAt": "2026-12-12T14:02:25.000Z",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHBETWFJN0lrSmVzdXZjc0hnNVFIVDlFR2lvazJRRDZJSXNZSGJ2Qzdkd1ZMdFpkU3hKcEdmTjdXV0xFel94SDlKbk42Q2UwM080a0k4UjRFNk5EYUV6TzlNZmdqSE5YdGJhXzA1eGZ6SWYxMlRQX2FHbzJBN3NqdzBabEFMdFU?oc=5",
       "lead": {
         "kind": "press",
         "id": "zai:7b702af5bff58b"
       },
-      "importance": 58
+      "importance": 57
     },
     {
       "id": "qwen:e43a3e08fbc475",
@@ -306,7 +308,7 @@
       {
         "name": "DeepSeek 4.1 Flash",
         "count": 25,
-        "prev": 0,
+        "prev": 1,
         "labs": [
           "deepseek"
         ]
@@ -321,6 +323,12 @@
       },
       {
         "name": "Mistral 5 Flash",
+        "count": 8,
+        "prev": 0,
+        "labs": []
+      },
+      {
+        "name": "Granite 4.2 3B",
         "count": 8,
         "prev": 0,
         "labs": []
@@ -342,30 +350,24 @@
         ]
       },
       {
-        "name": "Granite 4.2 3B",
-        "count": 6,
-        "prev": 0,
-        "labs": []
-      },
-      {
-        "name": "Gemini 4",
-        "count": 6,
-        "prev": 12,
-        "labs": [
-          "google-deepmind"
-        ]
-      },
-      {
         "name": "GLM 5.4",
-        "count": 5,
+        "count": 6,
         "prev": 7,
         "labs": [
           "amazon"
         ]
       },
       {
+        "name": "Gemini 4",
+        "count": 6,
+        "prev": 11,
+        "labs": [
+          "google-deepmind"
+        ]
+      },
+      {
         "name": "Mistral 5 Nano",
-        "count": 4,
+        "count": 5,
         "prev": 0,
         "labs": []
       },
@@ -376,6 +378,18 @@
         "labs": [
           "amazon"
         ]
+      },
+      {
+        "name": "Claude 5.1",
+        "count": 3,
+        "prev": 0,
+        "labs": []
+      },
+      {
+        "name": "GLM 5.5",
+        "count": 3,
+        "prev": 1,
+        "labs": []
       },
       {
         "name": "Claude Opus 5.5",
@@ -402,8 +416,8 @@
         "prev": 48,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "meta",
           "mistral",
           "cohere",
@@ -419,8 +433,8 @@
         "prev": 46,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "meta",
           "mistral",
           "cohere",
@@ -433,13 +447,13 @@
       },
       {
         "name": "multimodal",
-        "count": 21,
-        "prev": 7,
+        "count": 20,
+        "prev": 8,
         "labs": [
           "anthropic",
           "deepseek",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "meta",
           "mistral",
           "cohere",
@@ -454,8 +468,8 @@
         "prev": 4,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "meta",
           "cohere",
           "microsoft",
@@ -480,11 +494,11 @@
         "count": 6,
         "prev": 7,
         "labs": [
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "cohere",
-          "qwen",
           "tencent",
+          "qwen",
           "ibm"
         ]
       },

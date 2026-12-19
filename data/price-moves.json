@@ -1,5 +1,115 @@
 [
   {
+    "id": "fb390dbddace20cd",
+    "modelId": "qwen/qwen4-35b-a3b:tee",
+    "name": "Qwen: Qwen4 35B A3B (TEE)",
+    "lab": "qwen",
+    "at": "2026-12-19T17:11:27.734Z",
+    "field": "prompt",
+    "from": 0.036,
+    "to": 0.029,
+    "change": -19.4
+  },
+  {
+    "id": "e558a812351e63e3",
+    "modelId": "qwen/qwen4-35b-a3b:tee",
+    "name": "Qwen: Qwen4 35B A3B (TEE)",
+    "lab": "qwen",
+    "at": "2026-12-19T17:11:27.734Z",
+    "field": "completion",
+    "from": 0.22,
+    "to": 0.175,
+    "change": -20.5
+  },
+  {
+    "id": "2d64a7072c26bae4",
+    "modelId": "qwen/qwen3.8-27b",
+    "name": "Qwen: Qwen3.8 27B",
+    "lab": "qwen",
+    "at": "2026-12-19T17:11:27.734Z",
+    "field": "prompt",
+    "from": 0.04,
+    "to": 0.06,
+    "change": 50
+  },
+  {
+    "id": "0faba472e06f9534",
+    "modelId": "qwen/qwen3.8-27b",
+    "name": "Qwen: Qwen3.8 27B",
+    "lab": "qwen",
+    "at": "2026-12-19T17:11:27.734Z",
+    "field": "completion",
+    "from": 1.35,
+    "to": 1.96,
+    "change": 45.2
+  },
+  {
+    "id": "74e6b4b4df8b7f2e",
+    "modelId": "google/gemma-4-26b-a4b-it",
+    "name": "Google: Gemma 4 26B A4B ",
+    "lab": "google-deepmind",
+    "at": "2026-12-19T17:11:27.734Z",
+    "field": "prompt",
+    "from": 0.032878,
+    "to": 0.05625,
+    "change": 71.1
+  },
+  {
+    "id": "12a7adeab6d5b64a",
+    "modelId": "google/gemma-4-26b-a4b-it",
+    "name": "Google: Gemma 4 26B A4B ",
+    "lab": "google-deepmind",
+    "at": "2026-12-19T17:11:27.734Z",
+    "field": "completion",
+    "from": 0.120553,
+    "to": 0.16875,
+    "change": 40
+  },
+  {
+    "id": "2c99ea88a2205d8e",
+    "modelId": "google/gemma-4-26b-a4b-it:tee",
+    "name": "Google: Gemma 4 26B A4B  (TEE)",
+    "lab": "google-deepmind",
+    "at": "2026-12-19T17:11:27.734Z",
+    "field": "prompt",
+    "from": 0.04,
+    "to": 0.032,
+    "change": -20
+  },
+  {
+    "id": "800c93120278bed7",
+    "modelId": "google/gemma-4-26b-a4b-it:tee",
+    "name": "Google: Gemma 4 26B A4B  (TEE)",
+    "lab": "google-deepmind",
+    "at": "2026-12-19T17:11:27.734Z",
+    "field": "completion",
+    "from": 0.146,
+    "to": 0.117,
+    "change": -19.9
+  },
+  {
+    "id": "1dc2a05423612a4d",
+    "modelId": "google/gemma-4-31b-it:tee",
+    "name": "Google: Gemma 4 31B (TEE)",
+    "lab": "google-deepmind",
+    "at": "2026-12-19T17:11:27.734Z",
+    "field": "prompt",
+    "from": 0.12,
+    "to": 0.096,
+    "change": -20
+  },
+  {
+    "id": "4574c155af584846",
+    "modelId": "google/gemma-4-31b-it:tee",
+    "name": "Google: Gemma 4 31B (TEE)",
+    "lab": "google-deepmind",
+    "at": "2026-12-19T17:11:27.734Z",
+    "field": "completion",
+    "from": 0.37,
+    "to": 0.296,
+    "change": -20
+  },
+  {
     "id": "55f3e13820cce1ed",
     "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",

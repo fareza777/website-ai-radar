@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-20",
+    "generatedAt": "2026-12-19T17:11:27.734Z",
+    "stats": {
+      "updates24h": 5,
+      "labsActive24h": 3,
+      "updates7d": 167,
+      "newModels7d": 42
+    },
+    "source": "template",
+    "headline": "5 updates from 3 AI labs in the last 24 hours · 42 model releases this week.",
+    "bullets": [
+      {
+        "text": "Amazon: Introducing GLM 5.4 on Amazon Bedrock",
+        "itemId": "e8a3a402c6ac52f2",
+        "lab": "amazon"
+      },
+      {
+        "text": "Amazon: Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+        "itemId": "892b550766625b01",
+        "lab": "amazon"
+      },
+      {
+        "text": "Anthropic: Claude Agent SDK (Python) v0.2.200",
+        "itemId": "8babf57558e4b1d4",
+        "lab": "anthropic"
+      },
+      {
+        "text": "Anthropic: Claude Code v2.1.353",
+        "itemId": "673d1ec28202082a",
+        "lab": "anthropic"
+      },
+      {
+        "text": "Mistral AI: Mistral Vibe v3.2.7",
+        "itemId": "5cfc0aae0f801377",
+        "lab": "mistral"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "generatedAt": "2026-12-19T09:23:29.757Z",
     "stats": {
@@ -1087,50 +1126,6 @@
         "text": "Amazon: Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
         "itemId": "5259c7996b79c471",
         "lab": "amazon"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "generatedAt": "2026-11-20T11:52:27.345Z",
-    "stats": {
-      "updates24h": 26,
-      "labsActive24h": 8,
-      "updates7d": 183,
-      "newModels7d": 42
-    },
-    "source": "template",
-    "headline": "26 updates from 8 AI labs in the last 24 hours · 42 model releases this week.",
-    "bullets": [
-      {
-        "text": "Google DeepMind: Introducing Tool Retrieval in the Gemini API",
-        "itemId": "b00f82b6db94c2e5",
-        "lab": "google-deepmind"
-      },
-      {
-        "text": "Google DeepMind: Genie 4 is now available on the Gemini API.",
-        "itemId": "2f744659d90551a0",
-        "lab": "google-deepmind"
-      },
-      {
-        "text": "Amazon: Amazon Polly launches voice cloning: A unique voice for your brand",
-        "itemId": "5590d4d47ed2184b",
-        "lab": "amazon"
-      },
-      {
-        "text": "Amazon: Use Kimi Code CLI with models on Amazon Bedrock",
-        "itemId": "c7569a295cb76304",
-        "lab": "amazon"
-      },
-      {
-        "text": "NVIDIA: NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-        "itemId": "1a7867b3a729efa2",
-        "lab": "nvidia"
-      },
-      {
-        "text": "NVIDIA: Build Tool-Calling Parsers in Rust with AI Agents",
-        "itemId": "2204c015d7a73e8b",
-        "lab": "nvidia"
       }
     ]
   }

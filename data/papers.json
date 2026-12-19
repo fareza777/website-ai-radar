@@ -18,7 +18,7 @@
     "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing…",
     "publishedAt": "2026-12-17T14:40:56.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 74,
+    "upvotes": 80,
     "org": "infrec-cardinal",
     "githubRepo": "https://github.com/Tulirous/ARC-AGI-3D",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -30,7 +30,7 @@
     "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources…",
     "publishedAt": "2026-12-17T17:08:15.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 63,
+    "upvotes": 64,
     "org": "dagroup-pku",
     "githubRepo": "https://github.com/DAGroup-PKU/ESPA",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
@@ -42,7 +42,7 @@
     "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects…",
     "publishedAt": "2026-12-17T17:43:42.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 56,
+    "upvotes": 57,
     "org": "openenvisionlab",
     "githubRepo": "https://github.com/OpenEnvision/WorldAtlas",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
@@ -54,10 +54,21 @@
     "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current…",
     "publishedAt": "2026-12-16T19:04:53.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 49,
+    "upvotes": 50,
     "org": "maum-ai",
     "githubRepo": "https://github.com/worv-ai/COOK-E",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
+  },
+  {
+    "id": "2612.25628",
+    "title": "FEAL: The First Exam for Agentic Laboratories",
+    "url": "https://huggingface.co/papers/2612.25628",
+    "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To…",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 50,
+    "org": "scaleai",
+    "firstSeenAt": "2026-12-19T09:23:29.757Z"
   },
   {
     "id": "2612.29132",
@@ -72,13 +83,25 @@
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
   },
   {
+    "id": "2612.29408",
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "url": "https://huggingface.co/papers/2612.29408",
+    "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and…",
+    "publishedAt": "2026-12-17T18:54:49.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 46,
+    "org": "mbzuai",
+    "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
+    "firstSeenAt": "2026-12-19T09:23:29.757Z"
+  },
+  {
     "id": "2612.29072",
     "title": "PEAR-Go: Learning to Use Robots Efficiently",
     "url": "https://huggingface.co/papers/2612.29072",
     "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both…",
     "publishedAt": "2026-12-17T16:26:37.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 41,
+    "upvotes": 43,
     "org": "nationaluniversityofsingapore",
     "githubRepo": "https://github.com/czg1225/PEAR-Go",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -90,32 +113,9 @@
     "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full…",
     "publishedAt": "2026-12-17T15:58:28.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 41,
+    "upvotes": 42,
     "org": "agentic-behavioral-perception",
     "githubRepo": "https://github.com/CoderChen01/agentic-behavioral-perception",
-    "firstSeenAt": "2026-12-19T09:23:29.757Z"
-  },
-  {
-    "id": "2612.29408",
-    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-    "url": "https://huggingface.co/papers/2612.29408",
-    "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and…",
-    "publishedAt": "2026-12-17T18:54:49.000Z",
-    "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 41,
-    "org": "mbzuai",
-    "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
-    "firstSeenAt": "2026-12-19T09:23:29.757Z"
-  },
-  {
-    "id": "2612.25628",
-    "title": "FEAL: The First Exam for Agentic Laboratories",
-    "url": "https://huggingface.co/papers/2612.25628",
-    "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To…",
-    "publishedAt": "2026-12-15T00:00:00.000Z",
-    "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 40,
-    "org": "scaleai",
     "firstSeenAt": "2026-12-19T09:23:29.757Z"
   },
   {
@@ -137,7 +137,7 @@
     "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore…",
     "publishedAt": "2026-12-17T09:52:55.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 9,
+    "upvotes": 11,
     "org": "google",
     "lab": "google-deepmind",
     "githubRepo": "https://github.com/cirrus-agents/cirrus-search",
@@ -162,7 +162,7 @@
     "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use…",
     "publishedAt": "2026-12-14T18:55:40.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 2,
+    "upvotes": 3,
     "org": "facebook",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/surround",
@@ -199,7 +199,7 @@
     "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against…",
     "publishedAt": "2026-12-07T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 103,
+    "upvotes": 105,
     "org": null,
     "githubRepo": "https://github.com/Linxi000/attention-misalignment",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -211,7 +211,7 @@
     "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 58,
+    "upvotes": 59,
     "org": "dagroup-pku",
     "githubRepo": "https://github.com/DAGroup-PKU/PixVerse-Omni",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -258,7 +258,7 @@
     "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 18,
+    "upvotes": 19,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/NVlabs/fastgen",
@@ -283,7 +283,7 @@
     "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 16,
+    "upvotes": 17,
     "org": "meta-llama",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/DeFormer",
@@ -320,7 +320,7 @@
     "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 274,
+    "upvotes": 275,
     "org": "deepcybo",
     "githubRepo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
