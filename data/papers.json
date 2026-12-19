@@ -6,7 +6,7 @@
     "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 337,
+    "upvotes": 342,
     "org": "bitmanagerai-speech-lab",
     "githubRepo": "https://github.com/lab260ai/AASIST4",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
@@ -18,7 +18,7 @@
     "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing…",
     "publishedAt": "2026-12-17T14:40:56.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 69,
+    "upvotes": 74,
     "org": "infrec-cardinal",
     "githubRepo": "https://github.com/Tulirous/ARC-AGI-3D",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -30,7 +30,7 @@
     "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources…",
     "publishedAt": "2026-12-17T17:08:15.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 61,
+    "upvotes": 63,
     "org": "dagroup-pku",
     "githubRepo": "https://github.com/DAGroup-PKU/ESPA",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
@@ -54,7 +54,7 @@
     "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current…",
     "publishedAt": "2026-12-16T19:04:53.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 47,
+    "upvotes": 49,
     "org": "maum-ai",
     "githubRepo": "https://github.com/worv-ai/COOK-E",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
@@ -66,7 +66,7 @@
     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization…",
     "publishedAt": "2026-12-17T16:56:37.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 47,
+    "upvotes": 48,
     "org": "lark-lab",
     "githubRepo": "https://github.com/LARK-AI-Lab/Recurva",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -78,10 +78,45 @@
     "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both…",
     "publishedAt": "2026-12-17T16:26:37.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 40,
+    "upvotes": 41,
     "org": "nationaluniversityofsingapore",
     "githubRepo": "https://github.com/czg1225/PEAR-Go",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
+  },
+  {
+    "id": "2612.29005",
+    "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+    "url": "https://huggingface.co/papers/2612.29005",
+    "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full…",
+    "publishedAt": "2026-12-17T15:58:28.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 41,
+    "org": "agentic-behavioral-perception",
+    "githubRepo": "https://github.com/CoderChen01/agentic-behavioral-perception",
+    "firstSeenAt": "2026-12-19T09:23:29.757Z"
+  },
+  {
+    "id": "2612.29408",
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "url": "https://huggingface.co/papers/2612.29408",
+    "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and…",
+    "publishedAt": "2026-12-17T18:54:49.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 41,
+    "org": "mbzuai",
+    "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
+    "firstSeenAt": "2026-12-19T09:23:29.757Z"
+  },
+  {
+    "id": "2612.25628",
+    "title": "FEAL: The First Exam for Agentic Laboratories",
+    "url": "https://huggingface.co/papers/2612.25628",
+    "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To…",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 40,
+    "org": "scaleai",
+    "firstSeenAt": "2026-12-19T09:23:29.757Z"
   },
   {
     "id": "2612.27713",
@@ -90,7 +125,7 @@
     "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up…",
     "publishedAt": "2026-12-17T01:09:35.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 12,
+    "upvotes": 13,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-18T05:35:02.740Z"
@@ -102,7 +137,7 @@
     "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore…",
     "publishedAt": "2026-12-17T09:52:55.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 7,
+    "upvotes": 9,
     "org": "google",
     "lab": "google-deepmind",
     "githubRepo": "https://github.com/cirrus-agents/cirrus-search",
@@ -127,7 +162,7 @@
     "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use…",
     "publishedAt": "2026-12-14T18:55:40.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 1,
+    "upvotes": 2,
     "org": "facebook",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/surround",
@@ -164,7 +199,7 @@
     "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against…",
     "publishedAt": "2026-12-07T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 102,
+    "upvotes": 103,
     "org": null,
     "githubRepo": "https://github.com/Linxi000/attention-misalignment",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -176,7 +211,7 @@
     "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 57,
+    "upvotes": 58,
     "org": "dagroup-pku",
     "githubRepo": "https://github.com/DAGroup-PKU/PixVerse-Omni",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -188,7 +223,7 @@
     "summary": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 42,
+    "upvotes": 43,
     "org": "vclab-hkpu",
     "githubRepo": "https://github.com/PolyU-VCLab/StreamDuo",
     "firstSeenAt": "2026-12-17T17:57:54.589Z"
@@ -200,7 +235,7 @@
     "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find…",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 41,
+    "upvotes": 42,
     "org": "naver",
     "firstSeenAt": "2026-12-18T05:35:02.740Z"
   },
@@ -248,7 +283,7 @@
     "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 15,
+    "upvotes": 16,
     "org": "meta-llama",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/DeFormer",
@@ -285,7 +320,7 @@
     "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 273,
+    "upvotes": 274,
     "org": "deepcybo",
     "githubRepo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
@@ -407,7 +442,7 @@
     "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 155,
+    "upvotes": 156,
     "org": "openphysics-bench",
     "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
     "firstSeenAt": "2026-12-15T15:28:58.612Z"
@@ -419,7 +454,7 @@
     "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory…",
     "publishedAt": "2026-12-12T00:00:00.000Z",
     "submittedAt": "2026-12-15T00:00:00.000Z",
-    "upvotes": 107,
+    "upvotes": 108,
     "org": "physionlabs",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
   },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:39:36.612Z",
+  "generatedAt": "2026-12-19T09:23:29.757Z",
   "stories": [
     {
       "id": "4a027f04eea33748",
@@ -259,14 +259,14 @@
         "zai"
       ],
       "official": 0,
-      "press": 5,
+      "press": 6,
       "outlets": [
         "Superpower Daily",
         "Crypto Briefing",
         "Wisevoter",
         "www.tokenpost.com",
-        "Digg",
-        "OrcaRouter"
+        "OrcaRouter",
+        "Digg"
       ],
       "firstAt": "2026-12-09T15:14:37.000Z",
       "lastAt": "2026-12-12T14:02:25.000Z",
@@ -350,7 +350,7 @@
       {
         "name": "Gemini 4",
         "count": 6,
-        "prev": 13,
+        "prev": 12,
         "labs": [
           "google-deepmind"
         ]
@@ -358,7 +358,7 @@
       {
         "name": "GLM 5.4",
         "count": 5,
-        "prev": 6,
+        "prev": 7,
         "labs": [
           "amazon"
         ]
@@ -368,15 +368,6 @@
         "count": 4,
         "prev": 0,
         "labs": []
-      },
-      {
-        "name": "GPT 6.3 Astra",
-        "count": 4,
-        "prev": 8,
-        "labs": [
-          "openai",
-          "amazon"
-        ]
       },
       {
         "name": "Claude Haiku 5.5",
@@ -393,41 +384,50 @@
         "labs": [
           "amazon"
         ]
+      },
+      {
+        "name": "GPT 6.3 Astra",
+        "count": 3,
+        "prev": 9,
+        "labs": [
+          "openai",
+          "amazon"
+        ]
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 50,
-        "prev": 45,
+        "count": 47,
+        "prev": 48,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
           "mistral",
           "cohere",
           "qwen",
-          "amazon",
           "ibm",
+          "amazon",
           "nvidia"
         ]
       },
       {
         "name": "agents",
-        "count": 43,
-        "prev": 45,
+        "count": 42,
+        "prev": 46,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
           "mistral",
           "cohere",
-          "qwen",
           "microsoft",
-          "amazon",
+          "qwen",
           "ibm",
+          "amazon",
           "nvidia"
         ]
       },
@@ -437,13 +437,28 @@
         "prev": 7,
         "labs": [
           "anthropic",
-          "openai",
-          "google-deepmind",
           "deepseek",
+          "google-deepmind",
+          "openai",
           "meta",
           "mistral",
           "cohere",
           "qwen",
+          "amazon",
+          "nvidia"
+        ]
+      },
+      {
+        "name": "safety",
+        "count": 10,
+        "prev": 4,
+        "labs": [
+          "anthropic",
+          "google-deepmind",
+          "openai",
+          "meta",
+          "cohere",
+          "microsoft",
           "amazon",
           "nvidia"
         ]
@@ -461,26 +476,12 @@
         ]
       },
       {
-        "name": "safety",
-        "count": 9,
-        "prev": 4,
-        "labs": [
-          "anthropic",
-          "openai",
-          "google-deepmind",
-          "meta",
-          "cohere",
-          "amazon",
-          "nvidia"
-        ]
-      },
-      {
         "name": "audio",
         "count": 6,
         "prev": 7,
         "labs": [
-          "openai",
           "google-deepmind",
+          "openai",
           "cohere",
           "qwen",
           "tencent",

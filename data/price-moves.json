@@ -1,5 +1,80 @@
 [
   {
+    "id": "55f3e13820cce1ed",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "lab": "deepseek",
+    "at": "2026-12-19T09:23:29.757Z",
+    "field": "prompt",
+    "from": 0.6,
+    "to": 0.55,
+    "change": -8.3
+  },
+  {
+    "id": "97bc141ac6ebbd79",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "lab": "deepseek",
+    "at": "2026-12-19T09:23:29.757Z",
+    "field": "completion",
+    "from": 1.45,
+    "to": 1.4,
+    "change": -3.4
+  },
+  {
+    "id": "bfcee7504f2dea45",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-12-19T09:23:29.757Z",
+    "field": "prompt",
+    "from": 0.03,
+    "to": 0.02,
+    "change": -33.3
+  },
+  {
+    "id": "a16866c6e0496b81",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-12-19T09:23:29.757Z",
+    "field": "completion",
+    "from": 0.15,
+    "to": 0.096,
+    "change": -36
+  },
+  {
+    "id": "267dc6de43b4c7da",
+    "modelId": "meta/muse-glimmer-30b",
+    "name": "Meta: Muse Glimmer 30B",
+    "at": "2026-12-19T09:23:29.757Z",
+    "field": "prompt",
+    "from": 0.13,
+    "to": 0.3,
+    "change": 130.8
+  },
+  {
+    "id": "f8011d0339eb98bd",
+    "modelId": "meta/muse-glimmer-30b",
+    "name": "Meta: Muse Glimmer 30B",
+    "at": "2026-12-19T09:23:29.757Z",
+    "field": "completion",
+    "from": 0.9,
+    "to": 1.2,
+    "change": 33.3
+  },
+  {
+    "id": "515388f3a08c34c8",
+    "modelId": "deepseek/deepseek-v4-pro",
+    "name": "DeepSeek: DeepSeek V4 Pro 0423",
+    "lab": "deepseek",
+    "at": "2026-12-19T09:23:29.757Z",
+    "field": "prompt",
+    "from": 0.89,
+    "to": 0.881228,
+    "change": -1
+  },
+  {
     "id": "5b094730685c60aa",
     "modelId": "z-ai/glm-5.3-flash",
     "name": "Z.ai: GLM 5.3 Flash",
