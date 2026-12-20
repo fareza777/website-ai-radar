@@ -18,7 +18,7 @@
     "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing…",
     "publishedAt": "2026-12-17T14:40:56.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 83,
+    "upvotes": 84,
     "org": "infrec-cardinal",
     "githubRepo": "https://github.com/Tulirous/ARC-AGI-3D",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -83,6 +83,18 @@
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
   },
   {
+    "id": "2612.29072",
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "url": "https://huggingface.co/papers/2612.29072",
+    "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both…",
+    "publishedAt": "2026-12-17T16:26:37.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 48,
+    "org": "nationaluniversityofsingapore",
+    "githubRepo": "https://github.com/czg1225/PEAR-Go",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z"
+  },
+  {
     "id": "2612.29408",
     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
     "url": "https://huggingface.co/papers/2612.29408",
@@ -93,18 +105,6 @@
     "org": "mbzuai",
     "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
     "firstSeenAt": "2026-12-19T09:23:29.757Z"
-  },
-  {
-    "id": "2612.29072",
-    "title": "PEAR-Go: Learning to Use Robots Efficiently",
-    "url": "https://huggingface.co/papers/2612.29072",
-    "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both…",
-    "publishedAt": "2026-12-17T16:26:37.000Z",
-    "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 47,
-    "org": "nationaluniversityofsingapore",
-    "githubRepo": "https://github.com/czg1225/PEAR-Go",
-    "firstSeenAt": "2026-12-18T19:50:25.882Z"
   },
   {
     "id": "2612.29005",
@@ -199,7 +199,7 @@
     "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against…",
     "publishedAt": "2026-12-07T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 105,
+    "upvotes": 108,
     "org": null,
     "githubRepo": "https://github.com/Linxi000/attention-misalignment",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -235,7 +235,7 @@
     "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find…",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 42,
+    "upvotes": 43,
     "org": "naver",
     "firstSeenAt": "2026-12-18T05:35:02.740Z"
   },
@@ -258,7 +258,7 @@
     "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 19,
+    "upvotes": 20,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/NVlabs/fastgen",
@@ -271,7 +271,7 @@
     "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation…",
     "publishedAt": "2026-12-15T18:31:32.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 17,
+    "upvotes": 18,
     "org": "microsoft",
     "lab": "microsoft",
     "firstSeenAt": "2026-12-17T22:13:56.860Z"
@@ -296,7 +296,7 @@
     "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 8,
+    "upvotes": 9,
     "org": "meta",
     "lab": "meta",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -368,7 +368,7 @@
     "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose Edge-Expert VLA (EE-VLA), an…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 18,
+    "upvotes": 19,
     "org": "meta",
     "lab": "meta",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
