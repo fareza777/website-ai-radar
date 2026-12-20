@@ -1,37 +1,6 @@
 {
-  "generatedAt": "2026-12-19T21:28:07.331Z",
+  "generatedAt": "2026-12-20T05:16:16.099Z",
   "stories": [
-    {
-      "id": "4a027f04eea33748",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "entity": "Gemini 4",
-      "labs": [
-        "google-deepmind"
-      ],
-      "official": 1,
-      "press": 8,
-      "outlets": [
-        "Dataconomy",
-        "shattered.io",
-        "9to5Google",
-        "Small Business Trends",
-        "Crypto Briefing",
-        "Unite.AI",
-        "TestingCatalog AI News",
-        "Android Authority",
-        "WinBuzzer",
-        "The Defiant",
-        "Dealroom"
-      ],
-      "firstAt": "2026-12-09T22:56:00.000Z",
-      "lastAt": "2026-12-15T17:35:52.000Z",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "lead": {
-        "kind": "official",
-        "id": "4a027f04eea33748"
-      },
-      "importance": 100
-    },
     {
       "id": "824b40cdfc0e7280",
       "title": "Building a photorealistic browser game with GPT-6.3 Astra",
@@ -59,6 +28,33 @@
         "id": "824b40cdfc0e7280"
       },
       "importance": 100
+    },
+    {
+      "id": "4a027f04eea33748",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "entity": "Gemini 4",
+      "labs": [
+        "google-deepmind"
+      ],
+      "official": 1,
+      "press": 5,
+      "outlets": [
+        "shattered.io",
+        "TestingCatalog AI News",
+        "Android Authority",
+        "WinBuzzer",
+        "Crypto Briefing",
+        "The Defiant",
+        "Dealroom"
+      ],
+      "firstAt": "2026-12-10T08:17:00.000Z",
+      "lastAt": "2026-12-15T17:35:52.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "lead": {
+        "kind": "official",
+        "id": "4a027f04eea33748"
+      },
+      "importance": 99
     },
     {
       "id": "e8a3a402c6ac52f2",
@@ -195,7 +191,7 @@
         "moonshot"
       ],
       "official": 0,
-      "press": 20,
+      "press": 21,
       "outlets": [
         "The Defiant",
         "Crypto Briefing",
@@ -213,6 +209,7 @@
         "Cybernews",
         "The Rundown AI",
         "Vercel",
+        "Medium",
         "Akron Beacon Journal",
         "MetroWest Daily News",
         "IndyStar",
@@ -302,36 +299,13 @@
         "id": "mistral:3c514551517a8c"
       },
       "importance": 56
-    },
-    {
-      "id": "qwen:e43a3e08fbc475",
-      "title": "Alibaba Qwen 4 offloads 20 billion model parameters to SSD or RAM, reducing GPU memory requirements",
-      "entity": "Qwen 4",
-      "labs": [
-        "qwen",
-        "deepseek"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "igor´sLAB",
-        "Interconnects AI"
-      ],
-      "firstAt": "2026-12-10T05:00:00.000Z",
-      "lastAt": "2026-12-14T13:46:03.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmlOZ3ppckQtYlB4ZGVWXzNJMHB5WThYOWktbGgzLVQ4cXgzTFl1SnRmcXpBS211d0lab1Jlc2hldDk5eTU5THp0c1ZwdGU4ZEFxMHgzU2x1VFVkNTNDRWJtVHJ3aWs0UkdZVVM3Mmtfckx4UG0ycnNNeHJzTVJ4UUdqdkc3bm5CZEQwNmdxcXU?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "qwen:e43a3e08fbc475"
-      },
-      "importance": 54
     }
   ],
   "trending": {
     "entities": [
       {
         "name": "DeepSeek 4.1 Flash",
-        "count": 25,
+        "count": 26,
         "prev": 1,
         "labs": [
           "deepseek"
@@ -382,7 +356,7 @@
       {
         "name": "GLM 5.4",
         "count": 6,
-        "prev": 7,
+        "prev": 5,
         "labs": [
           "amazon"
         ]
@@ -390,7 +364,7 @@
       {
         "name": "Gemini 4",
         "count": 4,
-        "prev": 13,
+        "prev": 12,
         "labs": [
           "google-deepmind"
         ]
@@ -422,22 +396,13 @@
         "labs": [
           "amazon"
         ]
-      },
-      {
-        "name": "GPT 6.3 Astra",
-        "count": 3,
-        "prev": 9,
-        "labs": [
-          "openai",
-          "amazon"
-        ]
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 47,
-        "prev": 48,
+        "count": 49,
+        "prev": 49,
         "labs": [
           "anthropic",
           "google-deepmind",
@@ -453,7 +418,7 @@
       },
       {
         "name": "agents",
-        "count": 42,
+        "count": 44,
         "prev": 46,
         "labs": [
           "anthropic",
@@ -461,8 +426,8 @@
           "openai",
           "meta",
           "mistral",
-          "cohere",
           "microsoft",
+          "cohere",
           "qwen",
           "ibm",
           "amazon",
@@ -495,8 +460,8 @@
           "google-deepmind",
           "openai",
           "meta",
-          "cohere",
           "microsoft",
+          "cohere",
           "amazon",
           "nvidia"
         ]
@@ -521,8 +486,8 @@
           "google-deepmind",
           "openai",
           "cohere",
-          "qwen",
           "tencent",
+          "qwen",
           "ibm"
         ]
       },
