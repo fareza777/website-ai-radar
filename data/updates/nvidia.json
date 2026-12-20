@@ -42,10 +42,10 @@
     "tags": [
       "30B-A3B"
     ],
-    "importance": 70,
+    "importance": 71,
     "contentHash": "24276969f78d",
     "meta": {
-      "likes": 306,
+      "likes": 371,
       "downloads": 4868,
       "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "pipeline": "text-generation",
@@ -1819,6 +1819,35 @@
     "contentHash": "8c8977789ccf"
   },
   {
+    "id": "249b348b92cc86c0",
+    "lab": "nvidia",
+    "title": "Kumo-Labs-Tabular-Language-Predictor",
+    "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+    "sourceId": "nvidia-hf",
+    "sourceName": "Hugging Face · nvidia",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-11T10:23:22.000Z",
+    "firstSeenAt": "2026-12-20T19:23:50.419Z",
+    "updatedAt": "2026-11-11T10:23:22.000Z",
+    "excerpt": "tabular-classification · license: openmdw-1.1",
+    "summary": "NVIDIA published the Kumo-Labs-Tabular-Language-Predictor model on Hugging Face for tabular classification. License: openmdw-1.1.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 61,
+    "contentHash": "51b87fd943b6",
+    "meta": {
+      "likes": 25,
+      "downloads": 1755,
+      "repo": "nvidia/Kumo-Labs-Tabular-Language-Predictor",
+      "pipeline": "tabular-classification",
+      "license": "openmdw-1.1"
+    }
+  },
+  {
     "id": "a3f9078912ac05de",
     "lab": "nvidia",
     "title": "AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
@@ -2006,7 +2035,7 @@
     "importance": 78,
     "contentHash": "e31b5c5bcd6b",
     "meta": {
-      "likes": 40,
+      "likes": 41,
       "downloads": 914,
       "repo": "nvidia/Qwen3.8-27B-SoloSpec",
       "pipeline": "text-generation",
@@ -3779,7 +3808,7 @@
     "importance": 65,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 73,
+      "likes": 74,
       "downloads": 18213,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"

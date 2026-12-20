@@ -18,7 +18,7 @@
     "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing…",
     "publishedAt": "2026-12-17T14:40:56.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 84,
+    "upvotes": 87,
     "org": "infrec-cardinal",
     "githubRepo": "https://github.com/Tulirous/ARC-AGI-3D",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -30,7 +30,7 @@
     "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources…",
     "publishedAt": "2026-12-17T17:08:15.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 67,
+    "upvotes": 68,
     "org": "dagroup-pku",
     "githubRepo": "https://github.com/DAGroup-PKU/ESPA",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
@@ -42,7 +42,7 @@
     "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects…",
     "publishedAt": "2026-12-17T17:43:42.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 58,
+    "upvotes": 59,
     "org": "openenvisionlab",
     "githubRepo": "https://github.com/OpenEnvision/WorldAtlas",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
@@ -89,7 +89,7 @@
     "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both…",
     "publishedAt": "2026-12-17T16:26:37.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 48,
+    "upvotes": 49,
     "org": "nationaluniversityofsingapore",
     "githubRepo": "https://github.com/czg1225/PEAR-Go",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -101,7 +101,7 @@
     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and…",
     "publishedAt": "2026-12-17T18:54:49.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 47,
+    "upvotes": 48,
     "org": "mbzuai",
     "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
     "firstSeenAt": "2026-12-19T09:23:29.757Z"
@@ -113,7 +113,7 @@
     "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full…",
     "publishedAt": "2026-12-17T15:58:28.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 42,
+    "upvotes": 43,
     "org": "agentic-behavioral-perception",
     "githubRepo": "https://github.com/CoderChen01/agentic-behavioral-perception",
     "firstSeenAt": "2026-12-19T09:23:29.757Z"
@@ -320,7 +320,7 @@
     "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 276,
+    "upvotes": 278,
     "org": "deepcybo",
     "githubRepo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"

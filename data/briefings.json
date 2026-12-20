@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-21",
+    "generatedAt": "2026-12-20T19:23:50.419Z",
+    "stats": {
+      "updates24h": 4,
+      "labsActive24h": 1,
+      "updates7d": 167,
+      "newModels7d": 41
+    },
+    "source": "template",
+    "headline": "4 updates from 1 AI labs in the last 24 hours · 41 model releases this week.",
+    "bullets": [
+      {
+        "text": "Alibaba Qwen: Qwen Code v0.30.9",
+        "itemId": "08b4dbb686649da0",
+        "lab": "qwen"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code v0.30.8",
+        "itemId": "1e3cde845131f756",
+        "lab": "qwen"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "generatedAt": "2026-12-20T12:34:31.664Z",
     "stats": {
@@ -1087,30 +1111,6 @@
         "text": "OpenAI: Combatting adversarial distillation",
         "itemId": "3ea993db7e3c60d1",
         "lab": "openai"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "generatedAt": "2026-11-21T11:20:24.203Z",
-    "stats": {
-      "updates24h": 11,
-      "labsActive24h": 4,
-      "updates7d": 188,
-      "newModels7d": 45
-    },
-    "source": "template",
-    "headline": "11 updates from 4 AI labs in the last 24 hours · 45 model releases this week.",
-    "bullets": [
-      {
-        "text": "Amazon: Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
-        "itemId": "668baa710142dd51",
-        "lab": "amazon"
-      },
-      {
-        "text": "Amazon: Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
-        "itemId": "5259c7996b79c471",
-        "lab": "amazon"
       }
     ]
   }

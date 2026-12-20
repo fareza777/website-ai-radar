@@ -1,5 +1,34 @@
 [
   {
+    "id": "08b4dbb686649da0",
+    "lab": "qwen",
+    "title": "Qwen Code v0.30.9",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-20T19:01:48.000Z",
+    "firstSeenAt": "2026-12-20T19:23:50.419Z",
+    "updatedAt": "2026-12-20T19:01:48.000Z",
+    "excerpt": "Highlights AOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing. ( #21495 ) qwen serve now supports built-in DingTalk OAuth 2.0 login end to end, including the Web Shell login gate and 401 re-login banner on desktop and mobile. ( #21517 ) Adds an opt-in pre-warmed standby worker pool for local-process…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.30.9 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "8b3fbf601cfa",
+    "meta": {
+      "version": "v0.30.9",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "1e3cde845131f756",
     "lab": "qwen",
     "title": "Qwen Code v0.30.8",
@@ -859,7 +888,7 @@
     "importance": 50,
     "contentHash": "420a76dac066",
     "meta": {
-      "stars": 3551,
+      "stars": 3652,
       "repo": "QwenLM/Qwen-SVG"
     }
   },
@@ -1190,7 +1219,7 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 10830,
+      "likes": 10878,
       "downloads": 439362,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",
@@ -2869,7 +2898,7 @@
     "importance": 38,
     "contentHash": "53e975208578",
     "meta": {
-      "stars": 17,
+      "stars": 18,
       "repo": "QwenLM/BabelArena",
       "language": "Python"
     }
@@ -3317,7 +3346,7 @@
     "importance": 79,
     "contentHash": "ba989c597179",
     "meta": {
-      "likes": 1128,
+      "likes": 1129,
       "downloads": 34280,
       "repo": "Qwen/Qwen-Image-2.1-Turbo",
       "pipeline": "text-to-image",

@@ -1,5 +1,38 @@
 [
   {
+    "id": "439175a7a4f952cd",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "lab": "deepseek",
+    "at": "2026-12-20T19:23:50.419Z",
+    "field": "prompt",
+    "from": 0.1,
+    "to": 0.098,
+    "change": -2
+  },
+  {
+    "id": "c48c4997f4f30109",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "lab": "deepseek",
+    "at": "2026-12-20T19:23:50.419Z",
+    "field": "completion",
+    "from": 0.4,
+    "to": 0.294,
+    "change": -26.5
+  },
+  {
+    "id": "0c64ef0a9aef0df7",
+    "modelId": "google/gemma-3-27b-it",
+    "name": "Google: Gemma 3 27B",
+    "lab": "google-deepmind",
+    "at": "2026-12-20T19:23:50.419Z",
+    "field": "completion",
+    "from": 0.16,
+    "to": 0.45,
+    "change": 181.3
+  },
+  {
     "id": "549335451f89237c",
     "modelId": "deepseek/deepseek-v4.1-flash-1214",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
