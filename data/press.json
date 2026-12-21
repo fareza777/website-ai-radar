@@ -1,5 +1,661 @@
 [
   {
+    "id": "zai:bd8138e7fc39ca",
+    "lab": "zai",
+    "title": "Claude Opus 5.6 vs GLM-5.5: Only One Is Shippable Now",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yeDd2UUtEcWF0ZkV1MWZwLXNZdXZWbnJrZWRYbUE1eE9XV1JncGh6dXBHWTVHcjN6SlBlYkhCWWRkUjQwbFlobm1fVHdOZ09lUlZyb1FDRUc2SGsybFhrY1VuY3JRM0ZC?oc=5",
+    "outlet": "OrcaRouter",
+    "publishedAt": "2026-12-21T20:54:57.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "OrcaRouter"
+    ],
+    "members": [
+      "bd8138e7fc39ca"
+    ]
+  },
+  {
+    "id": "mistral:4d7086d6465ba9",
+    "lab": "mistral",
+    "title": "Mistral Upgrades Voxtral Speech Models at the Same Price",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSkxvbjZWazl2Z3BhR05vYndua1lVajZmdzUzdElQa2ZDSzkxRXEtNFNCdy1GcWYxclhhX0pNLXd2N00xWWs3SmFINmtPTUlZemluQ1lITjJCMWV2OFNKS3hWQzZ3ZXppcUp4d2FtNEN1bGY1Z1Vfb3p2OHhtRVphY253RktNRjdDVkNZUVpma0dMR0Fh?oc=5",
+    "outlet": "The Defiant",
+    "publishedAt": "2026-12-21T20:51:07.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "The Defiant"
+    ],
+    "members": [
+      "4d7086d6465ba9"
+    ]
+  },
+  {
+    "id": "anthropic:8bc6c311dea455",
+    "lab": "anthropic",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+    "outlet": "Anthropic",
+    "publishedAt": "2026-12-21T20:02:35.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Anthropic"
+    ],
+    "members": [
+      "8bc6c311dea455"
+    ]
+  },
+  {
+    "id": "amazon:d0c166340ae754",
+    "lab": "amazon",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5",
+    "outlet": "Amazon Web Services",
+    "publishedAt": "2026-12-21T19:58:28.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Amazon Web Services"
+    ],
+    "members": [
+      "d0c166340ae754"
+    ]
+  },
+  {
+    "id": "amazon:9dc83341c887af",
+    "lab": "amazon",
+    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore | Amazon Web Services",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQW9yd2laQmJvWFhyOFNMd0pKOWRLLUI1LTQyOFE2RVkyWndOT2tCRHM4amMxRmVzTlJNUGpBMGg5NWFjbmZmb2swd2Uyb3pTV0ZWNGs2NVFNZFhjcjdUZV9RQzA5Vmt5ZGdVV2xCVV80TFlFZ3I3TnVyTzctV0d3NVdVekJWdTg1VkhZZ0h5VjZtTGMwZzN3OEFBd1pobkFSNjd5ZlhQYml0MUVzR3I3TA?oc=5",
+    "outlet": "Amazon Web Services",
+    "publishedAt": "2026-12-21T19:48:44.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Amazon Web Services"
+    ],
+    "members": [
+      "9dc83341c887af"
+    ]
+  },
+  {
+    "id": "openai:67d550c4ed4e6e",
+    "lab": "openai",
+    "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+    "outlet": "Reuters",
+    "publishedAt": "2026-12-21T19:47:29.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Reuters"
+    ],
+    "members": [
+      "67d550c4ed4e6e"
+    ]
+  },
+  {
+    "id": "xai:b69ff5648c05c3",
+    "lab": "xai",
+    "title": "What Is Grok AI? Free Tier, Grok 4.7 and Prices (2026)",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JM0ZtUldQRjVRUUI0UzNEdUpSQ1plQ242NE9KaV9JdlBhcjVlX0g0Tl9zWU9uWmo0Qm9FeEstTXdlQlBOaElSNzdZWXQ?oc=5",
+    "outlet": "Fello AI",
+    "publishedAt": "2026-12-21T19:40:01.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Fello AI"
+    ],
+    "members": [
+      "b69ff5648c05c3"
+    ]
+  },
+  {
+    "id": "anthropic:ca59a4d216dc36",
+    "lab": "anthropic",
+    "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB?oc=5",
+    "outlet": "CNBC",
+    "publishedAt": "2026-12-21T19:30:01.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "CNBC"
+    ],
+    "members": [
+      "ca59a4d216dc36"
+    ]
+  },
+  {
+    "id": "anthropic:5116fc003f1225",
+    "lab": "anthropic",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTB0MzJiQjZhQ3hXSVJvdmItbXFzVU9WZWhjeVo1eUExNmR0aFF2b08tcEMxRHgxZEhTWGR4NFRHRS05Mm5BMlVORmh2VmVFMGNfZlVrRmQ3OC1zdFJGTjZVUEYxczJZMDdTNVRCX0oxM3hDcDFGekwzZ2cwOG9zM25XUkpIbFozcGotMlFENnJ3Sm5CYXJDdjhfUnhaRDY2VzlnaTBUMA?oc=5",
+    "outlet": "TechCrunch",
+    "publishedAt": "2026-12-21T19:30:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "TechCrunch"
+    ],
+    "members": [
+      "5116fc003f1225"
+    ]
+  },
+  {
+    "id": "google-deepmind:fc62c73a76301e",
+    "lab": "google-deepmind",
+    "title": "Google To Launch Gemini Helium, Replacing Gemini 4 Hydrogen",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5",
+    "outlet": "Nasdaq",
+    "publishedAt": "2026-12-21T19:07:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Nasdaq"
+    ],
+    "members": [
+      "fc62c73a76301e"
+    ]
+  },
+  {
+    "id": "amazon:dcb42aaa6a5903",
+    "lab": "amazon",
+    "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFJseE1iMS0zdXBTcm5VSzNlWTdkdkRLdGQ0SmJMbTUxeDlHZW83NnZBS2taTTBJU1ZsTDRSSFFDeWhic0pJOXA4bmFDUERMN1RJSEVjVksweHVSaUFYYzBadHF4WEhOOWo3cE1RcnJKME1lbE9oamlGc0FDWVh4alFuNnFVNTRJZ3lKZ3d6bUlJNmo1OFZ0UHBBY2dNRjJzaUYzSnItdncwSHNOM3JzM1EyMVpNRmNRRDJRQ0ktNktjUTFxLUlucFNvYTE?oc=5",
+    "outlet": "Amazon Web Services",
+    "publishedAt": "2026-12-21T19:00:09.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Amazon Web Services"
+    ],
+    "members": [
+      "dcb42aaa6a5903"
+    ]
+  },
+  {
+    "id": "amazon:60742687c8a82b",
+    "lab": "amazon",
+    "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPelJuOWxOV05wYVVYMXAtQzNoQ2JZS2ZVRTFpNnpqNUVyZ3JKblRQTFZfc0EzMXYyWU44UnQ4RExUM3F2a0lBdXFtOXlXYXdkQm5IdkJua1k3RFFjTE8zM2tzZUozSDNFMTRheWMwWHloc2h1VndRdkxEZDdXZlBrTzQ1WGJpaU5WaUw2WFNLNHJxcDNZN1cyRDNmMXBWaWMwY2ZkcGtWMXpZMWQ3YkVtY3FR?oc=5",
+    "outlet": "Amazon Web Services",
+    "publishedAt": "2026-12-21T18:41:58.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Amazon Web Services"
+    ],
+    "members": [
+      "60742687c8a82b"
+    ]
+  },
+  {
+    "id": "nvidia:a65cd00058ed3e",
+    "lab": "nvidia",
+    "title": "Nvidia’s AI Customers Are Becoming Its Biggest Competitors: Here’s Why Investors Should Care",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUk8yYi1XMk52dnJBV1lIS0dUaWtadm0zZXRrbEc4TVhBdWd6Yk5IMUN3MDhTR2lUX1pWbjBpZzBsWDRKWGJOVWdoLWg3NDd3UmNVelU3djYxSGk3TkhJVGVKLVJxQlMwUUthckZGS2R1QU9YVm5jQk9FOURFM01TS3ZSOWVGbnlObGJkcW1GaGhaZ2ZWeDFFQXVXaFBpaUk?oc=5",
+    "outlet": "Benzinga",
+    "publishedAt": "2026-12-21T18:41:04.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Benzinga"
+    ],
+    "members": [
+      "a65cd00058ed3e"
+    ]
+  },
+  {
+    "id": "nvidia:2005bd5213f321",
+    "lab": "nvidia",
+    "title": "Nvidia’s AI chips could soon face new requirement",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWnhENGJkdHlidU9sa3dublB0MHI3Q1FXMkxqNlVOY1Z1QnBJaTYyZE80Q25GUmJHZ0dST2RqQ2N0R0paalVmX0JUNV9Fb29iMkxITFVDMFJFMTdDUjRkRmNxLV9Uc0pYSEp3V0VRbWhZZGZTR2FSNmVEQjhQNmsxNHJUbUVHNVFzWThv?oc=5",
+    "outlet": "TheStreet",
+    "publishedAt": "2026-12-21T18:33:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "TheStreet"
+    ],
+    "members": [
+      "2005bd5213f321"
+    ]
+  },
+  {
+    "id": "openai:bd2125b8294bd0",
+    "lab": "openai",
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVhGMWR6N1VyM2YyMS1zU2ZQXzRjQkhaRlYtbzMtaGZSdlpLVUwzeWRWQm4wTnFoRWFOdlFtdUF1UEtPQ3JEd1BQNnZmVmp3eG50VG9oRkV5Vjk5d2hueXRoVjFqY0dzMEpuUVp3UHlGWXhPUEZXNG5lWW5FTWgtYVNHbkVLQzI0cHRpay1FcmRCQmd4elVxRmtxUVduY2Q0?oc=5",
+    "outlet": "TechCrunch",
+    "publishedAt": "2026-12-21T18:05:35.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "TechCrunch"
+    ],
+    "members": [
+      "bd2125b8294bd0"
+    ]
+  },
+  {
+    "id": "anthropic:42c75c0a1f3d67",
+    "lab": "anthropic",
+    "title": "Updating Claude’s constitution",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+    "outlet": "Anthropic",
+    "publishedAt": "2026-12-21T18:03:22.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Anthropic"
+    ],
+    "members": [
+      "42c75c0a1f3d67"
+    ]
+  },
+  {
+    "id": "anthropic:9af505434787ec",
+    "lab": "anthropic",
+    "title": "Sharing our current approach to aligning Claude",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+    "outlet": "Anthropic",
+    "publishedAt": "2026-12-21T17:54:12.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Anthropic"
+    ],
+    "members": [
+      "9af505434787ec"
+    ]
+  },
+  {
+    "id": "mistral:55ae87905e3e94",
+    "lab": "mistral",
+    "title": "Google debuts Helium and Titanium, as Mistral aims at Chinese vendors",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp?oc=5",
+    "outlet": "TechTarget",
+    "publishedAt": "2026-12-21T17:34:36.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "TechTarget"
+    ],
+    "members": [
+      "55ae87905e3e94"
+    ]
+  },
+  {
+    "id": "meta:bf184d7966731c",
+    "lab": "meta",
+    "title": "Llama-3.1-8B-Instruct Still Leads: 78 Llama Models Ranked by Real Downloads",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnI2b3piNkhvOTVOTDZfOF9rZFlsRTJaMmVlVFpMQi1YdzJoQ1VCbHpyV2xwRzhwLTM3WlBHbVVsMFdYem1rQVZwWF9UVzJBdnhjTU5rc09YSnlvU3ZRSmYxemcyMEc3QlBxUjBpckRmM1RaVUNUNE9lb2RfalptMVRQYTdIS2NITURKNUVYMlhGWmJZZjFRTTdzeFY?oc=5",
+    "outlet": "HackerNoon",
+    "publishedAt": "2026-12-21T17:31:42.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "HackerNoon"
+    ],
+    "members": [
+      "bf184d7966731c"
+    ]
+  },
+  {
+    "id": "google-deepmind:e97d9dd2616988",
+    "lab": "google-deepmind",
+    "title": "Google DeepMind whistleblower warns of AI Chernobyl threat",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16aml2NFU1SXl0ZVFMR1FDb2VYZjM0aWozeTdEdnZNbVR0cEQ4c1FvWkZEbDJVb1VoemIxUV9xUlVuOVF5Y2RMQWNwNW56QjNmUlZ6eklnODNVOFE?oc=5",
+    "outlet": "Fox Business",
+    "publishedAt": "2026-12-21T17:30:21.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Fox Business"
+    ],
+    "members": [
+      "e97d9dd2616988"
+    ]
+  },
+  {
+    "id": "openai:462c746e4ef9d7",
+    "lab": "openai",
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5",
+    "outlet": "TechCrunch",
+    "publishedAt": "2026-12-21T16:42:11.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "TechCrunch"
+    ],
+    "members": [
+      "462c746e4ef9d7"
+    ]
+  },
+  {
+    "id": "anthropic:e4807730aaea3a",
+    "lab": "anthropic",
+    "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
+    "outlet": "Reuters",
+    "publishedAt": "2026-12-21T15:54:45.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Reuters"
+    ],
+    "members": [
+      "e4807730aaea3a"
+    ]
+  },
+  {
+    "id": "google-deepmind:873aa3523dd514",
+    "lab": "google-deepmind",
+    "title": "Google DeepMind Safety Lead Quits, Warns AI Needs Brakes",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXJ5Q2tXbTBqUldKakJLZm94Q2Z3SDFqeWx6S2FnZ3RZM3haVXVVUWpTRk5rYk9SSjduOGl6NmNfUklRcFJuVVF2R1JPeXI1ak9TNTR1cGxHeGJXREliejJBeEVoWVZMclVvNEdDMjdiMlFLZTdEalRzcDVDZDZrMDNycWxNV1BrbTVUcFBDZFhhdEhsZTltWA?oc=5",
+    "outlet": "Newser",
+    "publishedAt": "2026-12-21T15:44:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Newser"
+    ],
+    "members": [
+      "873aa3523dd514"
+    ]
+  },
+  {
+    "id": "anthropic:21bcdf7a8d0f98",
+    "lab": "anthropic",
+    "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWljTWs3cG01Y3VlRmxsUmRMV2RRd3VaY0VTRndIRmJEUzdlVDFfdXFFZXRoYWx3MFI5dGhLLXdqSWpjSkRZY1ZPYmFOeFNEb0pFby00LXFXSmtjX0NoQzQ1V3VpUDZWdXFsNjk2Wlh2N3FPQVkwWUVKUFFET3RTd3ljTWozeE1mRmdIMjA4STNnbDN3MGJ1WVVDRTJSMVBTdXpZaDNqWmkwSld6WEdrNURvWHY0MDlCWWVYdEJoeHBDZ1p2Tk9v?oc=5",
+    "outlet": "Yahoo Finance",
+    "publishedAt": "2026-12-21T15:40:19.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Yahoo Finance"
+    ],
+    "members": [
+      "21bcdf7a8d0f98"
+    ]
+  },
+  {
+    "id": "zai:5ae319722373fc",
+    "lab": "zai",
+    "title": "GPT-Ada vs GLM-5.5: One Is Invite-Only, One Is Missing",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9meTNaY3JzSDd4TDRKVWdveFJrNHhuTXRTMzhXOUFVa1gwb1lHOEh1LXQxQXcySXNIdXBJZkxnRTNpNzJJR19qdE50cE1SekQ3RkJ1Rk0tZzJlRTRPYXc?oc=5",
+    "outlet": "OrcaRouter",
+    "publishedAt": "2026-12-21T15:14:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "OrcaRouter"
+    ],
+    "members": [
+      "5ae319722373fc"
+    ]
+  },
+  {
+    "id": "zai:18db414a4f1276",
+    "lab": "zai",
+    "title": "Zhipu, MiniMax Surge Over 10% in Hong Kong as Anthropic's Nasdaq-100 Inclusion Spills Over",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80RGdZZ0VFc09YMkR3RnRBbTN5a2l6cEtRZjFESHNadmNnRndpTXZ4ZnVhUEVrNzc5WlFIRk9yd05aQk8xRXlFdTJVMm04WElJWHVkMFRpYS1GQzF5bWFqNlZ4QmRhYmRfMVA3MVpTcmoxTjVod2c?oc=5",
+    "outlet": "BigGo Finance",
+    "publishedAt": "2026-12-21T14:55:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "BigGo Finance"
+    ],
+    "members": [
+      "18db414a4f1276"
+    ]
+  },
+  {
+    "id": "deepseek:2fd2e93fd6569a",
+    "lab": "deepseek",
+    "title": "DeepSeek to start charging chatbot users, pay-as-you-go, ahead of IPO",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMlNYV0I3S0NXdC1pVDhXOE12YUF4dlhEN0l3M3pYUmFhTWtSLWEyZ2FqOEt6QzREVHVJSmRyMnAxUlVQOW9BSy1MZDYyeDZzOW1xWmlqYW5TN2FWVHZCLTRWUmlWeFhjWk9EbWthNUlFd3p5OHN6NjhZenNQdzhxNTdYTDQyZWc?oc=5",
+    "outlet": "The Next Web",
+    "publishedAt": "2026-12-21T14:37:13.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "The Next Web"
+    ],
+    "members": [
+      "2fd2e93fd6569a"
+    ]
+  },
+  {
+    "id": "openai:d127415fbaf543",
+    "lab": "openai",
+    "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFFqbWxoUFdFbV9nRENtWDRVNldlaUJDcml2bDJxYjZCQ3RVZzJZZjVFcnJTZjRucU1WVWVmVUMxTGpmSjg5Q0djeVZXZ0wtU2Iwcl8tckJNZXQ4TTFtZTcwZHRkN0VORk1qZG55aTRHM3BZanBuVE9mTHJ5SFR0UkVyN1lJdw?oc=5",
+    "outlet": "Axios",
+    "publishedAt": "2026-12-21T14:07:17.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Axios"
+    ],
+    "members": [
+      "d127415fbaf543"
+    ]
+  },
+  {
+    "id": "anthropic:d127415fbaf543",
+    "lab": "anthropic",
+    "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFFqbWxoUFdFbV9nRENtWDRVNldlaUJDcml2bDJxYjZCQ3RVZzJZZjVFcnJTZjRucU1WVWVmVUMxTGpmSjg5Q0djeVZXZ0wtU2Iwcl8tckJNZXQ4TTFtZTcwZHRkN0VORk1qZG55aTRHM3BZanBuVE9mTHJ5SFR0UkVyN1lJdw?oc=5",
+    "outlet": "Axios",
+    "publishedAt": "2026-12-21T14:07:17.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Axios"
+    ],
+    "members": [
+      "d127415fbaf543"
+    ]
+  },
+  {
+    "id": "deepseek:b236b4dac42e0b",
+    "lab": "deepseek",
+    "title": "DeepSeek plans to charge website and mobile app users for the first time: report",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSnQ2SHg1d21oUmN4LWViUzNCem5QWFBxSXl4N2NuWkNIRnJ6dXRodk5DbHFfZ3lESDVHQ2MzOWVIQXZQajRXSlNvelZXdzlTZUlYOS16ang4Tms2QUl0RG40Tl9iT1l5UkhoR0dORHBwSG5SWlQ1MEh0SFllV1FSclY0aXVVQU85T3BFSnhxYjcyUjNnTlJTYjRGaFdFZjhhTTFKeW1HLXh4S2pDZlVHeW5ZdE5hbG1sYndV0gG7AUFVX3lxTE5CYjlnV1lDQUhWMVlqTUhkVWt4TzRyZEU4X21qMzltMlNaZ0xsZHBxQWJGTU5hVWlodHdTSEdUQVFyc1lLaUhHX2d0SlpwU0Q1ZzJNMmctcmxaR1MzTzZ1Z284UXJPTHpZUEppWG0yUl9QZ1V1RTFCTldWSERvZnF1ZXRGZ3ljdURsQXFsS3RnNW1Kc04yaG1LY2dILVlrSlJhcFVfMEVqRjRfX2Q0VTNTZWR3WngyOFBCNGM?oc=5",
+    "outlet": "South China Morning Post",
+    "publishedAt": "2026-12-21T14:04:43.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "South China Morning Post"
+    ],
+    "members": [
+      "b236b4dac42e0b"
+    ]
+  },
+  {
+    "id": "mistral:4821108838cdfc",
+    "lab": "mistral",
+    "title": "Mistral AI previews Mistral 5 Nano and Flash open-weight models",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMlZJdnlvb1hxMF9yZVBxaHh3UTBVZ0h5dVU3WjJZSjlBR2xVX2R2V0tUeUVsUjM3eTh0TjFhTzFJbXFyRHNTRlBON0E4SldVV3c1bjZjajBXUmhMN1JULUp6aUNhV0R4Z2hZWjlvRDloaHE0TUtnRWJTbnJTWGVkSU1qcDlBa3BKRkFpSGNzTmk1THliRVNwbG9xdHZCZXRt?oc=5",
+    "outlet": "The Paypers",
+    "publishedAt": "2026-12-21T14:01:26.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "The Paypers"
+    ],
+    "members": [
+      "4821108838cdfc"
+    ]
+  },
+  {
+    "id": "openai:0ee39ebdd1c6be",
+    "lab": "openai",
+    "title": "OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5",
+    "outlet": "The New York Times",
+    "publishedAt": "2026-12-21T13:50:25.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "The New York Times"
+    ],
+    "members": [
+      "0ee39ebdd1c6be"
+    ]
+  },
+  {
+    "id": "openai:2597880be3bd10",
+    "lab": "openai",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5",
+    "outlet": "OpenAI",
+    "publishedAt": "2026-12-21T13:48:26.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "OpenAI"
+    ],
+    "members": [
+      "2597880be3bd10"
+    ]
+  },
+  {
+    "id": "openai:856a3c752e3dce",
+    "lab": "openai",
+    "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHlad9IBowFBVV95cUxOU3dudlZVbjNmeW5KeEc1Y0ZoY3dORG9kRmxfejJDTXp1T3FKQXM5bWM0NFdwN3JYSGRQVTVlOVNyT2R4RDdMMG02aUVIX1BKZTMySFp1ek1lVmd3WVZ3ZldJekxGSlA2MXczX1VJdFJYOUdNaDRGOGFDQThMWnhIdXZLSXRFMnF5SE9hcm0xbkRPM2FMenN4YkJYSi1lT2tHZldZ?oc=5",
+    "outlet": "CNBC",
+    "publishedAt": "2026-12-21T13:45:01.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "CNBC"
+    ],
+    "members": [
+      "856a3c752e3dce"
+    ]
+  },
+  {
+    "id": "bytedance:1ed2c7c3d014d0",
+    "lab": "bytedance",
+    "title": "AIVA opens ByteDance-powered ME7 pre-sales from 250,000 CNY",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdzQ5SFJEOUI0dzlYbDJaNDRqdzhtLWJveVN4X0htbV9vU3oxdktKenVDRnA0UFRXY1dwY083VXNYc29QT3N4VXJXU2FaT0JIa2NXeUxzODJNWnlza2RRRld0clJzTEF3aDJ2NWp2cnFRQWFRNWh0VVRjTy1GNGdSVkc2TzRrNExOeEV0VTlGMDEyNVVIV2tfLQ?oc=5",
+    "outlet": "GlobalChinaEV",
+    "publishedAt": "2026-12-21T13:39:35.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "GlobalChinaEV"
+    ],
+    "members": [
+      "1ed2c7c3d014d0"
+    ]
+  },
+  {
+    "id": "anthropic:32bf6367f57f7b",
+    "lab": "anthropic",
+    "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGc21kM0c3SFpRd1YydFI3R1h6MkY3SVJ4bmRBUjlydGp3eGlZN3dlMnRMaHdXeDJIaDRoU2k2ZDg3RzJSTFZ0N0FEcE1BQkF6Q3hIZDhCV2JEQ3lqT25qZC0zU0E3ajVCWHp5bGlhaWNSSndZemJuaNIBfkFVX3lxTE1ob1JPUlNZM3kwMmd3bWI4aTlaSUJIMnQwamF5VGMwY0p4cXVXNFJ4YjVJU1hpUTBweWx3S1lzRWZjb3drNTJMdzQ4c1R3UWVhR09GWEVCeElOWnlocWRoZk45MVAzdVJUWXZUSFRCZVQyZGFPMmtvOTlXdzRrQQ?oc=5",
+    "outlet": "CNBC",
+    "publishedAt": "2026-12-21T13:15:01.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "CNBC"
+    ],
+    "members": [
+      "32bf6367f57f7b"
+    ]
+  },
+  {
+    "id": "mistral:0a93795f8c1ed1",
+    "lab": "mistral",
+    "title": "Mistral unveils 'NemoChonks', AI models built with Nvidia",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tMEc2aUlzV0pWcVV0RVpHMzNnS19Pc2E0YWYtdHI1TTdrUUNKRjFvaVZ0QklKVDRTWmFWcG5NaFEwUTd6NXBZZXR6UUs3bXVWZ1R6NnZfYl9TamU5UEJWUDJXNGZyQm1ub1BIUHZYMEt4T0FX?oc=5",
+    "outlet": "YourStory.com",
+    "publishedAt": "2026-12-21T13:05:38.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "YourStory.com"
+    ],
+    "members": [
+      "0a93795f8c1ed1"
+    ]
+  },
+  {
+    "id": "ibm:0edafafd0f05f9",
+    "lab": "ibm",
+    "title": "FineRich-4B vs Granite 4.2 3B: A Document Reader and a Text Reasoner",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNE1fcUVwQjQ1elNCTTVHMS1XQU52aEZxRXJuRTVxTm9fX3k5RkhRSnNlbld2OC1ReDB3VmlRY192d2xSejRJbVcxTDFYMGZ0RlBGaXN5elQxWFNUeTd0MGFhcEk2OHFOYlRzcg?oc=5",
+    "outlet": "OrcaRouter",
+    "publishedAt": "2026-12-21T12:13:08.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "OrcaRouter"
+    ],
+    "members": [
+      "0edafafd0f05f9"
+    ]
+  },
+  {
+    "id": "baidu:15b3fee31a4886",
+    "lab": "baidu",
+    "title": "Weekly Recap: Baidu revenue declines and ERNIE Agent Platform will cease operations",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUWNGWUNGaGlfWmFyYy02YjYwQ2FLN0hQZmduN2x2R3lWZnNiTnU4M3BfVDM2SFVtMUlqUHdXaFRDcFcyYXR0V0VFZXBRSjI3NW5kMV8xTzVzVkhmajZtRm9pUTcyeVlBRG5OdXk3Z2pmU3dXTW5oeFg5d3IzZWFGQ3VVVmFHdDFqc3otV0JTVWJPdjZkaTVpSDcydnoxTDdZRG9jTnpCeFFiRVh1VF9WdG5ISTlROUx1SVpqalBUSVB1a3JRNHFJNVFMWW9LMTJxZTg4YTRaV1VCcTlZ?oc=5",
+    "outlet": "TradingView",
+    "publishedAt": "2026-12-21T11:00:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "TradingView"
+    ],
+    "members": [
+      "15b3fee31a4886"
+    ]
+  },
+  {
+    "id": "zai:416258d2658d5f",
+    "lab": "zai",
+    "title": "Z.ai Off ~81% and MiniMax Off ~87% From Peaks as China AI Model Gap Widens, $150B Wiped",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTFvQTQ4NzVycDA5RWN5MHI0NlZJbUNPTU1SV3VLdDJIYlBTdU1aUnNrMjhBT2d5X0NmQmNMMmxUeWFraVZ6dlRXZUZoWVB6anRMRVpxZjFJaklHZ1ZfTU5oVlAxLXFGczgySkF4SmxvMzhZSkpuZS1SbFdJelNfVDM2ZUYyTDhSRF9JZzRDcHJzY1pWVlJPYW1SQlFFNzNUOFlDR0Z6eURmTjQ?oc=5",
+    "outlet": "AI Weekly",
+    "publishedAt": "2026-12-21T10:59:35.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "AI Weekly"
+    ],
+    "members": [
+      "416258d2658d5f"
+    ]
+  },
+  {
+    "id": "minimax:416258d2658d5f",
+    "lab": "minimax",
+    "title": "Z.ai Off ~81% and MiniMax Off ~87% From Peaks as China AI Model Gap Widens, $150B Wiped",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTFvQTQ4NzVycDA5RWN5MHI0NlZJbUNPTU1SV3VLdDJIYlBTdU1aUnNrMjhBT2d5X0NmQmNMMmxUeWFraVZ6dlRXZUZoWVB6anRMRVpxZjFJaklHZ1ZfTU5oVlAxLXFGczgySkF4SmxvMzhZSkpuZS1SbFdJelNfVDM2ZUYyTDhSRF9JZzRDcHJzY1pWVlJPYW1SQlFFNzNUOFlDR0Z6eURmTjQ?oc=5",
+    "outlet": "AI Weekly",
+    "publishedAt": "2026-12-21T10:59:35.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "AI Weekly"
+    ],
+    "members": [
+      "416258d2658d5f"
+    ]
+  },
+  {
     "id": "tencent:c4004b030203d2",
     "lab": "tencent",
     "title": "Tencent Says WorldMirror 3 Handles 2,000 Frames on One GPU",
@@ -32,6 +688,22 @@
     ]
   },
   {
+    "id": "tencent:f5785247c7d661",
+    "lab": "tencent",
+    "title": "HKD1.4B Southbound Trading Net Outflow from TENCENT",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaNFVIY1JJR01hYnY2c1F4Wkl5RkN5TEZNbENUWE1wTVoxODE1ZU5RZVpiQmhmR1V1enJhXzU2YkF2NXoxT3V1UzJJSEpsOURTLTFMSElzeG55UHBjZlAyRGIyM2w5ZHdaN0FCelh1b08?oc=5",
+    "outlet": "AAstocks",
+    "publishedAt": "2026-12-21T10:25:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "AAstocks"
+    ],
+    "members": [
+      "f5785247c7d661"
+    ]
+  },
+  {
     "id": "minimax:6cbc7312ac53e0",
     "lab": "minimax",
     "title": "INTELLECT-4 vs MiniMax M4: MIT Weights vs a Promise",
@@ -45,6 +717,39 @@
     ],
     "members": [
       "6cbc7312ac53e0"
+    ]
+  },
+  {
+    "id": "microsoft:6062406f293064",
+    "lab": "microsoft",
+    "title": "OpenAI, NVIDIA & Microsoft: AI Magazine's Year In Covers",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFgzRmdHMjJXT2dGOHJfS014YllJS0pNMVVkbFBOZGF0b3JZaFFiNDRQVVBoWWF2aVVYd1RMZG1mLUZLSlpJenhHYkFBNER4QmhXdFlfNlAwZkxfdEJkMW5DUDZiMmVuSXRNUGp6U3g0WXNNVVdySUdWT09McFNaSHJycFdURGl2MjMwWkxxNnZ3MjN4SXktNUl4MjU0b3U3SVotbl8zQXZwOGM2REZN?oc=5",
+    "outlet": "AI Magazine",
+    "publishedAt": "2026-12-21T10:00:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "AI Magazine"
+    ],
+    "members": [
+      "6062406f293064"
+    ]
+  },
+  {
+    "id": "tencent:5adc7d60c12b64",
+    "lab": "tencent",
+    "title": "TENCENT Opens Public Beta for Hunyuan Hy4.1 flash",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SZzdacDZkd0dveUFVUjRDT1JHVjVkdklmU0ZEbWJBMlA5Qk0zNjRkMFp3bmQ4M0dFd3ZHYi15Z2xJNDA1WEpXaWNLZGU2QmhOdk5QMjZadGhFc1dkT29maTF0SzdSYmhTWkUzUWFwRWQ?oc=5",
+    "outlet": "AAstocks",
+    "publishedAt": "2026-12-21T10:00:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "AAstocks"
+    ],
+    "members": [
+      "5adc7d60c12b64",
+      "053b49bc0ba310"
     ]
   },
   {
@@ -124,7 +829,40 @@
       "OrcaRouter"
     ],
     "members": [
-      "d5b3a963f55895"
+      "d5b3a963f55895",
+      "25d8b895db00bb"
+    ]
+  },
+  {
+    "id": "mistral:a096158c6dfd4b",
+    "lab": "mistral",
+    "title": "Mistral 5 Nano vs Flash: GPUs, Prices, and Licensing",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zZFlFWnhfX25ScU9od1kzNXlRUHVtY3NqeE5mTG1mMHd6c044Z2VIbFBmcUFjR3BLRE9rN0ZVV0w5alNKWkJUY1R1OXFXMXl3SmhfZ09zMGtCdUE5TW5DdkR2ZEp1dU9GT2Y2LWxYdXA0Nm51?oc=5",
+    "outlet": "TechRepublic",
+    "publishedAt": "2026-12-21T09:01:52.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "TechRepublic"
+    ],
+    "members": [
+      "a096158c6dfd4b"
+    ]
+  },
+  {
+    "id": "amazon:cb522b9fb00466",
+    "lab": "amazon",
+    "title": "Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LeC1PLTFxalRqZzUwdm9iSHFQZmNXdV9TNUw0OU9BbVVpaTk3OFdxV0E2MUotTmVVVUF4WXZvRDd3TW9oOU5rZUQ1aWU4YS1qQUVILUNLZUxId3I5TUNmSXJUN2xRd05taE1yY2xiaw?oc=5",
+    "outlet": "infoq.com",
+    "publishedAt": "2026-12-21T09:00:20.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "infoq.com"
+    ],
+    "members": [
+      "cb522b9fb00466"
     ]
   },
   {
@@ -179,16 +917,33 @@
     "id": "nvidia:785aca6b63ba57",
     "lab": "nvidia",
     "title": "NVIDIA’s Nemotron Cascade 3 Puts Agentic Coding in a 3B-Active Open Model",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTzlrYi1TbXNuc0M1TzZ3VlNqSS1iSm5EOExlVVMxa3ZJVldkNVNkRndHbml4WWlmQ3prVEZHYVhTUHVlYnBDZVlXckwyR2MtRW95bTBUdEtscjgtVTU5VUJhajMyd3lxMUNMcFduNXFtRmhCNjlqWUFSTGM3azQzeWVBUWszcWw2SWtxa0wzZ0VBVElYSFhj?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0ZKUzBId1ZzT2ttNHE4Ny05QXBOTktJbzNLZzQ4SG1LWGhVU3pjRG5QaUpETDVoSmc2NnlibTNhNFlvSzdSWDlUWjFaU1p1dTdKempTcnhPU1k5NnlWZ3lIOGZBenRpNXhFWG9XOW5ZMWFVZXZCc1ozUkZMenlnTHlRMnhzMjBIdGhUT2dWbC1neDNkclE?oc=5",
     "outlet": "DevOps.com",
-    "publishedAt": "2026-12-21T06:27:10.000Z",
+    "publishedAt": "2026-12-21T06:27:00.000Z",
     "firstSeenAt": "2026-12-21T10:50:01.707Z",
     "reports": 1,
     "outlets": [
       "DevOps.com"
     ],
     "members": [
-      "785aca6b63ba57"
+      "785aca6b63ba57",
+      "e4d6456b3a3ccc"
+    ]
+  },
+  {
+    "id": "anthropic:8025c1d204a876",
+    "lab": "anthropic",
+    "title": "AI can 'erode' thinking in work and schools, Anthropic warns",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDE0ZGVwRWRrTHFhMHhNb1Z1cmV3bFZYOUFlSzB5MFlmYnBIaVo4eDFWRGlvMF9GU3lhN3lPXzZqWS11eWp6SVU3dlB0Q09aMUhQNmc5TmtEMEg4SkNLZkFubXloTlJYSTFWakN6MmMzaFZMM1JXUmZTam1TQ3VTQkxYd2xzM3RjNTZrWExNWjZEYU92akZXTF9hM3VhM2g5MGc?oc=5",
+    "outlet": "Politico",
+    "publishedAt": "2026-12-21T04:44:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Politico"
+    ],
+    "members": [
+      "8025c1d204a876"
     ]
   },
   {
@@ -205,6 +960,22 @@
     ],
     "members": [
       "d8c5dfa769c42d"
+    ]
+  },
+  {
+    "id": "openai:dee76ec8cc6b08",
+    "lab": "openai",
+    "title": "OpenAI pauses experimental AI model after agents started pursuing their own goals",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXdXNzB1a2ZCVW55THdWRHhVNUFCbkNBcXI1aE01aWNpelZLcUZGN2xKSW90bGlySTRLTkVVNzJCa1FLdHVmU3ZXY0tSQzhwVkFjeGdvalN1RGc4dzU0cW8tNkd4amZNNk1nVVN4ZUV3WDhwT25Cb0FjVDBYb1hvdFZFQ2U4bEV6SFBLN0E5WTlOTGNVaWptUE9lOWs2UHpKNS1sdWVhMUUxTVlFX2JBeWJ1Z24tajZqVXVUVjBBcV9aLTNHZ3RuWDF6V1ZTaUxRUE84Wg?oc=5",
+    "outlet": "Yahoo Finance",
+    "publishedAt": "2026-12-21T02:51:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Yahoo Finance"
+    ],
+    "members": [
+      "dee76ec8cc6b08"
     ]
   },
   {
@@ -237,6 +1008,22 @@
     ],
     "members": [
       "693ab244c068bf"
+    ]
+  },
+  {
+    "id": "zai:b491180c0e418b",
+    "lab": "zai",
+    "title": "HSI Opens Up 30 Pts; MINIMAX Soars 3%+; Z.AI Up 2%+",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGRQX2lsb3NVWEdPU0I3RHoycVhWa1A5ell6Qy1yRHZ6dExKR1pETldwUHFvczFPdGdoallWMGRKXzI0bU5qZS13ZE1YZUg2OXB1c0tSd2RWNmJlLXh1bHhLMmU3TmliMFJRRGU4bmZTcjdxU3hBa0p5Mi1NOW1TbEVZZjg5SGpLckw4clZxNjZNLWE5RHhmZktyTHBpdGo5dWc?oc=5",
+    "outlet": "AAstocks",
+    "publishedAt": "2026-12-21T01:36:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "AAstocks"
+    ],
+    "members": [
+      "b491180c0e418b"
     ]
   },
   {
@@ -399,6 +1186,22 @@
     ],
     "members": [
       "dbb647e1ffc2e4"
+    ]
+  },
+  {
+    "id": "google-deepmind:ff5ae6cca4146f",
+    "lab": "google-deepmind",
+    "title": "Google engineer second in days to resign with dire warning about the dangers of AI",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUxULTdsRTd1Q2NpZHhFWmVEU2E3QTJ2LXgzNUZWVEhGZlJJVXRReEtaZmFBZ3RraGR5OWJBbFREcnNXMXBGS3R3RU5kT1JhekFmOUw3TGV0eW5kdDE3TW1yaWFydGRDdEpTRHpOTld5aUI2WU9aS0ZUei1uR0xhaGRQVzlmd2FFRVVhVzFjV1BMZw?oc=5",
+    "outlet": "New York Post",
+    "publishedAt": "2026-12-20T15:55:36.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "New York Post"
+    ],
+    "members": [
+      "ff5ae6cca4146f"
     ]
   },
   {
@@ -754,6 +1557,22 @@
     ]
   },
   {
+    "id": "anthropic:8d0f4c5f9c5383",
+    "lab": "anthropic",
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
+    "outlet": "Interconnects AI",
+    "publishedAt": "2026-12-19T14:24:43.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Interconnects AI"
+    ],
+    "members": [
+      "8d0f4c5f9c5383"
+    ]
+  },
+  {
     "id": "mistral:e94bf027944408",
     "lab": "mistral",
     "title": "Mistral develops Bytes, new proactive AI agents for Vibe",
@@ -933,6 +1752,22 @@
     ],
     "members": [
       "3e1c6cca1dcffe"
+    ]
+  },
+  {
+    "id": "xai:5fb5b6bfeca161",
+    "lab": "xai",
+    "title": "How to Download & Use Grok (by xAI) on Your Mac As an App",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SajlKTExUdG1FdkllZG0tUVBkM3p5YnlVdExWTGcyQ2l1aWdaRUV4R1hVbFJuVXBvWWJsZXpKM1EwWmtGdXA2amRWSDdSRldzcldtWVBpUlNHSXI0aFhvdGZDOTVvenN5M1ZQWHJySU9sRDhTSGxlb2dQWmJuSjQ?oc=5",
+    "outlet": "Fello AI",
+    "publishedAt": "2026-12-19T08:00:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Fello AI"
+    ],
+    "members": [
+      "5fb5b6bfeca161"
     ]
   },
   {
@@ -1809,7 +2644,7 @@
     "outlet": "WDBJ7",
     "publishedAt": "2026-12-18T14:00:00.000Z",
     "firstSeenAt": "2026-12-18T19:50:25.882Z",
-    "reports": 13,
+    "reports": 14,
     "outlets": [
       "WDBJ7",
       "AZ Family",
@@ -1823,7 +2658,8 @@
       "WTVA",
       "Alaska's News Source",
       "WSAZ",
-      "Action News 5"
+      "Action News 5",
+      "WTOK"
     ],
     "members": [
       "b912b6458e7424",
@@ -1839,7 +2675,8 @@
       "91b1c464e8cd79",
       "92169f3488966d",
       "42fd19d61fe9e0",
-      "488e2d8dfaef62"
+      "488e2d8dfaef62",
+      "65fc971a913179"
     ]
   },
   {
@@ -2002,7 +2839,8 @@
     ],
     "members": [
       "9570a1dfdfdeab",
-      "ef23c68a88bb0e"
+      "ef23c68a88bb0e",
+      "872cfff3389bb3"
     ]
   },
   {
@@ -2252,6 +3090,22 @@
     ]
   },
   {
+    "id": "bytedance:3454863d93fb04",
+    "lab": "bytedance",
+    "title": "ByteDance - 2026 Funding Rounds & List of Investors",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd0RmY1gwOWxUcHpWSU5MRF9iS1puZ1g1ejVlZDV6X3lKNk1mWWJZTjFFemZJUlktcE1veXlvZXF0X29mTWEwUWxmVXA0SFFEY2p2MjUxeF9IdEJYWTR2VDU1c1VLN1lFNDQ3Zk8xTzFKV290MlpRM0xtc2lvX0hsMFZLWFhLb3h2U0xHejhZMm1hUG5YbTk4NmZXMjZlUHc3OGdrWW5yTjdaRm9y?oc=5",
+    "outlet": "Tracxn",
+    "publishedAt": "2026-12-18T08:54:51.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Tracxn"
+    ],
+    "members": [
+      "3454863d93fb04"
+    ]
+  },
+  {
     "id": "zai:4a3c77482bf456",
     "lab": "zai",
     "title": "HSI Climbs 133 pts to Close Above 22,000; Z.AI Surges 7%Financial News",
@@ -2267,6 +3121,22 @@
       "4a3c77482bf456",
       "5fbdd4a600374b",
       "99e4dc722c91bc"
+    ]
+  },
+  {
+    "id": "baidu:5498a0307ae174",
+    "lab": "baidu",
+    "title": "Baidu, Tencent, Alibaba Shut Down Agent Products in China as Big Tech's Agent Race Turns Into Elimination Round",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WE1xUkRPczBUa3lOcHZBUF83ZVQwdTZkUURmUGcwVEFQTDhZdW8teFMyLVBjaWRKb29vamN0MnhXMzRpdjZhXzhyWjRzYUt3OFl4Vzc1ZkdidDZueVVwR2ROcS1lZWoyVHlscWppNnA3RXpVQkE?oc=5",
+    "outlet": "BigGo Finance",
+    "publishedAt": "2026-12-18T08:05:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "BigGo Finance"
+    ],
+    "members": [
+      "5498a0307ae174"
     ]
   },
   {
@@ -2589,7 +3459,8 @@
     "members": [
       "7e95cd061deab2",
       "569f0c1242bece",
-      "711b5f23298612"
+      "711b5f23298612",
+      "0d46eea5a01985"
     ]
   },
   {
@@ -4251,6 +5122,22 @@
     ],
     "members": [
       "4cdb7f236405c3"
+    ]
+  },
+  {
+    "id": "deepseek:367d7f5313044e",
+    "lab": "deepseek",
+    "title": "DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGl0YV9fdEwzdlJFNUZZUHJZRHNTVWNjMWF4WlFrTTZQemlaNndIUVFLWVpUTzdBcEQwSlhMYjJORGlVeTBkWGhYUEl3T0RWMFkyZUhpQTFNTTVsWnl5WTFfZm05Mno2SDh0NEp5WGRvaVYxSlZqci10V2NzeTM1aUhjVDNoWE9YNk54cFJmUWo?oc=5",
+    "outlet": "Hardware Busters",
+    "publishedAt": "2026-12-17T10:21:47.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Hardware Busters"
+    ],
+    "members": [
+      "367d7f5313044e"
     ]
   },
   {
@@ -6855,12 +7742,14 @@
     "outlet": "The GitHub Blog",
     "publishedAt": "2026-12-15T21:31:11.000Z",
     "firstSeenAt": "2026-12-16T08:41:37.570Z",
-    "reports": 1,
+    "reports": 2,
     "outlets": [
-      "The GitHub Blog"
+      "The GitHub Blog",
+      "Windows Forum"
     ],
     "members": [
-      "d6c1e1fd8c10de"
+      "d6c1e1fd8c10de",
+      "eeaef8bba81726"
     ]
   },
   {
@@ -8910,7 +9799,8 @@
       "935857f7126846",
       "0bddcbbf8094af",
       "ee703fa8bc1fe5",
-      "95cd5be99c7fed"
+      "95cd5be99c7fed",
+      "54e8c5efb6d87d"
     ]
   },
   {
@@ -14043,6 +14933,22 @@
     ]
   },
   {
+    "id": "mistral:9ceab27ae6ef17",
+    "lab": "mistral",
+    "title": "Macron Backs Mistral's le Chonk as Europe's Frontier AI Bet",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBcG83WV9OR2c1NnlZQjBrbkYwQzB1ZWVjMDMzWUdiaU9iN3Z3eGhsNklRalp2d2tLYTZyeG5kN2ZDQWx4cnYydENGWlBwdHZFc1BEbXFoOTNmX3JzX0dvdnN6RTNxNk9SWnlieGJ2TTJlbGs?oc=5",
+    "outlet": "Emergent",
+    "publishedAt": "2026-12-10T16:39:38.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "Emergent"
+    ],
+    "members": [
+      "9ceab27ae6ef17"
+    ]
+  },
+  {
     "id": "mistral:e560078431d404",
     "lab": "mistral",
     "title": "Emmanuel Macron calls on Europe to support Mistral AI, the “European public good” and the continent’s chance to compete with the US and China in the field of AI",
@@ -14072,6 +14978,22 @@
     ],
     "members": [
       "6fdbc8a0d65754"
+    ]
+  },
+  {
+    "id": "mistral:379fe74bc63b46",
+    "lab": "mistral",
+    "title": "Macron Says Europe Has Not Lost AI Race, Calls Mistral Its Only Hope",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHRDQ3VidlhXTHBxY1JYaTN1VWx3UzltVUYxenV5dC1QTUJGdkRkaUZtU0o4U2dDUndvckxJQ0dDZ3hfRFVmd0QwVzRfOW5GemNpakUteHB3SjNSNWoyenhqZjZWcjBQaW1PcElidnVfcmZRZURkTjhuY2dlOWFRRTRIOGE5NjEyVEZuV084M0ZLRHM?oc=5",
+    "outlet": "ClashReport",
+    "publishedAt": "2026-12-10T16:24:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "ClashReport"
+    ],
+    "members": [
+      "379fe74bc63b46"
     ]
   },
   {
@@ -15092,6 +16014,22 @@
     ],
     "members": [
       "e8f36d69f27d69"
+    ]
+  },
+  {
+    "id": "anthropic:9a570f1986d691",
+    "lab": "anthropic",
+    "title": "Meet the man who designed Anthropic’s wild corporate structure",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDUwbUlVdzdod1FpRGlaeE9FUGE3R0NtMDhDYUZLMXJudDRZZGJvN3A1c0pmMFlfOU9udFktdDVEbmhVQjVrZVAtclJtVms1ZV9vc3VuTTQ0REV3ZThuRTBiVG04UjBWUFQ5STN4QmZPNjBFcU4xZjU1NXBwTTlKbWRSUHZvcTI5STR1aG85dU5FWmdYaVVrVkk5OFBiUGxZdWxXd2swN2lYdm8xQllxZ3RNUk9EOExLWTZZcW9BUQ?oc=5",
+    "outlet": "The Verge",
+    "publishedAt": "2026-12-10T08:00:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "The Verge"
+    ],
+    "members": [
+      "9a570f1986d691"
     ]
   },
   {
@@ -18760,24 +19698,6 @@
     ]
   },
   {
-    "id": "nvidia:97cc4f3036d466",
-    "lab": "nvidia",
-    "title": "The Latest: US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQblhSSXUtWHdWeTViRTVSZ3BoSTVHNVVOZl8wYkZyMVB0Q2VoY3AteUlBeU1ndEl4MzhRc19BRDBjclpsTDBRVUxvbC1CQUFqVEVSeTdIaTNOMUdDbDUxa3pVQlJGdlFETUVJZF8yZ2tabktkbWdCM3d6cnAyNFpXV0NXb3RzZGM1UUdnSk8yM202dmZKdE5hRVk4ZEt0eXNaaGtzTEhvVmRZMDhnNFBkb1BtZS1JM3h5Y3hsUDNPVGZrMkhQeFlTZ2x4WVhMQVcxNzJn?oc=5",
-    "outlet": "MyNorthwest.com",
-    "publishedAt": "2026-12-08T13:31:19.000Z",
-    "firstSeenAt": "2026-12-08T18:43:42.171Z",
-    "reports": 2,
-    "outlets": [
-      "MyNorthwest.com",
-      "KMVT"
-    ],
-    "members": [
-      "97cc4f3036d466",
-      "8e87ab96056f05"
-    ]
-  },
-  {
     "id": "qwen:15011f73d6265c",
     "lab": "qwen",
     "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM — n-gram lookup table allows 57 billion parameter model to fit on modest hardware",
@@ -19283,6 +20203,30 @@
     ]
   },
   {
+    "id": "nvidia:97cc4f3036d466",
+    "lab": "nvidia",
+    "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+    "outlet": "AP News",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "firstSeenAt": "2026-12-08T18:43:42.171Z",
+    "reports": 5,
+    "outlets": [
+      "MyNorthwest.com",
+      "KMVT",
+      "AP News",
+      "CBC",
+      "KLFY.com"
+    ],
+    "members": [
+      "97cc4f3036d466",
+      "8e87ab96056f05",
+      "e79d3b313f5738",
+      "96561aa8a74b04",
+      "b398f2d0fb0f3e"
+    ]
+  },
+  {
     "id": "nvidia:c01b774381711f",
     "lab": "nvidia",
     "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
@@ -19526,6 +20470,22 @@
     ],
     "members": [
       "35f2a39968bd55"
+    ]
+  },
+  {
+    "id": "microsoft:f4aaf18c192f94",
+    "lab": "microsoft",
+    "title": "Microsoft calls for urgent action to legally restrict AI before a ‘crisis’",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlOG14aVlmMmt0WENXNmV4SlNzamV2SXhmQlJUN1hGY1RtWVh5S0V4dXBwRkpPeXhNTkRjOGUyS2l6QTBVWGFZcm5XbFJuMVRYZlRiV2Q1alVNQkJiWjlpbXJn?oc=5",
+    "outlet": "CNN",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "reports": 1,
+    "outlets": [
+      "CNN"
+    ],
+    "members": [
+      "f4aaf18c192f94"
     ]
   },
   {
@@ -40462,985 +41422,6 @@
     "members": [
       "55e8b163ac6f46",
       "4a65e4503ecef4"
-    ]
-  },
-  {
-    "id": "microsoft:83ded37574fa06",
-    "lab": "microsoft",
-    "title": "Ooredoo Qatar rolls out Microsoft Copilot to entire workforce",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMjUtMF9WelRyY3NIZFhHZkNlTzQxSnNZT2c3MDc1MDF4bnlpZjQxVG5vM25JNnVST1lZeEEwUTZFYXV5bzE4bjNRVUxpc2NRbHJvLWlfQlY2aUxqeGlKYjhFbDNMdl9PS1NHdzNYUGtLRXJSTU5zb1FGRXFSZHM3cVNJUlJYNW43SmtoS04wcFlLX0E1QjVTdGNFNDlDRnhDbDFQYWtOUQ?oc=5",
-    "outlet": "Telecompaper",
-    "publishedAt": "2026-11-27T11:11:46.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "Telecompaper"
-    ],
-    "members": [
-      "83ded37574fa06"
-    ]
-  },
-  {
-    "id": "openai:2a20c96e4f259d",
-    "lab": "openai",
-    "title": "Anthropic and OpenAI Race to Embed Engineers as Faith in AI Buildout Wobbles",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVBQmdpU09pZXdvRmNYTnpTRThRVUxldWJRVDR0dDk5RjVJM0c1WWN1SzU2LXNzakp4aHB5TVlsRjlkdldhWjVlOVRoMW9zZmNXelFKS0IxLVo4OG9JZ0hBcS1SbV95QXpxR0d1Rnh1VWxfNmxOZU85VkhtUGdNMERTdFdhRHhlOFpn?oc=5",
-    "outlet": "Barron's",
-    "publishedAt": "2026-11-27T11:00:00.000Z",
-    "firstSeenAt": "2026-11-28T17:38:52.069Z",
-    "reports": 1,
-    "outlets": [
-      "Barron's"
-    ],
-    "members": [
-      "2a20c96e4f259d"
-    ]
-  },
-  {
-    "id": "anthropic:2a20c96e4f259d",
-    "lab": "anthropic",
-    "title": "Anthropic and OpenAI Race to Embed Engineers as Faith in AI Buildout Wobbles",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVBQmdpU09pZXdvRmNYTnpTRThRVUxldWJRVDR0dDk5RjVJM0c1WWN1SzU2LXNzakp4aHB5TVlsRjlkdldhWjVlOVRoMW9zZmNXelFKS0IxLVo4OG9JZ0hBcS1SbV95QXpxR0d1Rnh1VWxfNmxOZU85VkhtUGdNMERTdFdhRHhlOFpn?oc=5",
-    "outlet": "Barron's",
-    "publishedAt": "2026-11-27T11:00:00.000Z",
-    "firstSeenAt": "2026-11-29T17:57:52.683Z",
-    "reports": 1,
-    "outlets": [
-      "Barron's"
-    ],
-    "members": [
-      "2a20c96e4f259d"
-    ]
-  },
-  {
-    "id": "nvidia:089a2466f471c9",
-    "lab": "nvidia",
-    "title": "NVIDIA's AI Cloud Revenues Nearly Triple: Can NVDA Keep the Pace Ahead?",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ01mbUJWQVhaX0FqR29rYUc3a2ZYNGM2bUsyQWJjd3NiLW83Q3ZEUDhyYjA1MzNTdWNXSDR5Z0I1ZG5ibkl4RlJTZ283dElHTWd3eXBoVWdHYWkzMUQxSG8yeDZWY2hWbTU3WkV2eDRuS05hS2Z1YS04NzcwckhiN0JueUlrRjhXbFZ0SlhXQnM0cjE1MEIwVS1YZzA?oc=5",
-    "outlet": "Yahoo Finance",
-    "publishedAt": "2026-11-27T10:53:00.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 3,
-    "outlets": [
-      "Zacks Investment Research",
-      "The Globe and Mail",
-      "Yahoo Finance"
-    ],
-    "members": [
-      "089a2466f471c9",
-      "8fdbe4668fab37",
-      "597d094f82631a",
-      "fccf861b13d400"
-    ]
-  },
-  {
-    "id": "moonshot:43ff11ed786b1f",
-    "lab": "moonshot",
-    "title": "Moonshot AI reportedly sought Nvidia Blackwell access in Europe, raising remote-access questions",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWJjeExWYmFWX0FleFJ3Vm9SMkpDX3F0cDNtX3lLbWdvbGh6NUlSb3c5cnpVZE9YUWhndkJ6SmF0bldvZTBHWms0MU52cW51RXpsclpIcm9FTWFyWndMMEw2aWx6ZWlBc2hvcmdXaDcweUJCY1ZtZG9NY01ad2pZSkcyaDlxRUJfRXdtSS03VQ?oc=5",
-    "outlet": "CASRAI",
-    "publishedAt": "2026-11-27T10:46:59.000Z",
-    "firstSeenAt": "2026-12-04T15:00:28.832Z",
-    "reports": 1,
-    "outlets": [
-      "CASRAI"
-    ],
-    "members": [
-      "43ff11ed786b1f"
-    ]
-  },
-  {
-    "id": "moonshot:b0f1a795da7a91",
-    "lab": "moonshot",
-    "title": "Moonshot AI (MOONSHOT) Price Prediction: Oversold bounce potential, but trend remains under pressure",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONnBxaTUzakhvd3o5NHl2aTZOQW5aMldIZkpYUWhCWG9RWXAzd1RwVVlycmRyNFRTMEI5X2cyT2VlZ3VTZjJLS1VNTUtJQTZMOFFmMkswMzgtQ0g4dEdGMGV0ekdVT29FSTBtX0FJSXlrdTY2dER6d21PTmJxcHQwbVpMcEFLTVoxaXA1TDlCcWhuMkhkUFYzN3hQWElxMkhiQ1VBR2Y2N0tPMnc?oc=5",
-    "outlet": "Blockchain News",
-    "publishedAt": "2026-11-27T10:35:00.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "Blockchain News"
-    ],
-    "members": [
-      "b0f1a795da7a91"
-    ]
-  },
-  {
-    "id": "minimax:91c190bf1645e6",
-    "lab": "minimax",
-    "title": "Apple Pulls MiniMax' Talkie App From App Store After Reporters Flag Abusive Chats With Children",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSGhrclhLc3Z5Vks0N3hiZFNiVnRYX2hmenBoUHpHdmJXY29MbHNGV00yZkhMV3QydUc3OTg3ekNXNlFueHIwV1Y2cWt3WXFUcjdpWk5xMzFtd2JDdkFrZ0RFOGR2emJ4MlZEclg3c3lWOXprblhmRnF0cFplb01nWDJvUXNXdFNKWTRLZVBUY3BDdGliQ0xocllzNl9aQ196ZDItbWJxOEJESlUtOVlmN1RxellsYXhld0dNanlqWFh6X0RFT0hUOVk4cjRvZ3JM?oc=5",
-    "outlet": "WinBuzzer",
-    "publishedAt": "2026-11-27T10:30:34.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "WinBuzzer"
-    ],
-    "members": [
-      "91c190bf1645e6"
-    ]
-  },
-  {
-    "id": "meta:669c911305cbf6",
-    "lab": "meta",
-    "title": "Dutch Groups Ask Court to Halt Meta AI Glasses Sales on Privacy Concerns",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdHRLUHp4YS1OR1BBTUdpVnpmdmlwUGg5Y0I2VWl2cmJpQlZwV0ZkUlpkR05yLWg1bmhIZHBESlJ5LVhCZ1VvWE9YYkJsR0dhM09tRklOOExzTEFQMDlZZWFpY0QxQ19NYkR3ajNoaE8yc0t1QnZMbXFOb0c1OVpyVmhCdmt1U0REM2ZMdkoyWVJsbkk5ODlUQjg2azQzaDNVR3JVSWNNRVhwYk0zT3JmRlNTelBtdUFSa05OZlkxVDU?oc=5",
-    "outlet": "The Business of Fashion",
-    "publishedAt": "2026-11-27T10:07:30.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "The Business of Fashion"
-    ],
-    "members": [
-      "669c911305cbf6"
-    ]
-  },
-  {
-    "id": "deepseek:7f4bcd8b1bed87",
-    "lab": "deepseek",
-    "title": "Sber Releases GigaChat 4 With 1M-Token Window but Lists 35% on Coding Test Where DeepSeek Gets 74%",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR0hiM2YzblFobmhCQXZZMFdrOEtEMUVGcFVGcmRqU0lWT0JxbTF3cjJKdWt6U3JVVXNZbGpVTDI5YUVoWkFEUWU1OTdMR2JtTlVVbmEwOHQ0b2poVkF4ckNJME0wYTQ3dmJPb3J2aVJjamlCbEFuZ2RDdE5sYldXSWhQcVp1NEFqOXVtZm5SUjZwNm9lR2VyQ0NvMTRDa2QxbU14RHFVaG1YWGZWTUFCVlJmbmNhWTJvb0kxMDNPY1FoZFo1RHhjcG1raXhVcjdGVzZ4Q0RR?oc=5",
-    "outlet": "Tech Times",
-    "publishedAt": "2026-11-27T09:56:00.000Z",
-    "firstSeenAt": "2026-11-28T23:44:45.720Z",
-    "reports": 1,
-    "outlets": [
-      "Tech Times"
-    ],
-    "members": [
-      "7f4bcd8b1bed87"
-    ]
-  },
-  {
-    "id": "xai:ebc48bdd49c4c3",
-    "lab": "xai",
-    "title": "Former xAI Founders Built A Time Machine For AI Agents. Will It Help Them Predict The Future?",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2xZc1R0Uk05cV9JWVJuVk1vRW1DLVlscS1Icmp1QjFfdnR2UDlXVGdEY1dLSlZzVWlfaTN6cnhBejN2SU83Q2ZVcWJOQ19LNmZlMUR3dHFDSnRkVXpOUjZGbGpMbnVuanM0cHJ4bkJ1VklxTWxXYmREbDhXSkNBeXJ2eUFsQzhfeXVDOVVPUW0tc2ZRUmZkemh5bHFucy1QYzEyNlJKbzdNdEtvZlB3Sm0tNlY5VWRfOVRKUVJYdHl1Tzk5MjQ3QzFCbU1PYlZOYkx6aUZqTm8wc1lONnc?oc=5",
-    "outlet": "Forbes",
-    "publishedAt": "2026-11-27T09:21:31.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 2,
-    "outlets": [
-      "Forbes",
-      "Yahoo Tech"
-    ],
-    "members": [
-      "ebc48bdd49c4c3",
-      "80da1c0ad21812"
-    ]
-  },
-  {
-    "id": "nvidia:b512cfab46e988",
-    "lab": "nvidia",
-    "title": "Watch Nvidia, AI Fears Jolt Markets: Market Snapshot",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUpKdll3YnRTeXhYejFpMFNxZEJnRk5KWEZJN0RISXB0Y3JHcVM4YlY4dnF3djFFeTNlRXZER2tPYXBONFYwcUhNY3FGQU9QWEpqMzgtNDhxc0VqbXE2QTVCR0Q1WVFyZ0ExSVM4azhiRVRrQkl2RDNWWUFOakRrVG5mMlA4VW56NGJ1SzVFdmpwcmRneE5UbWdWS1lsNkJH?oc=5",
-    "outlet": "Bloomberg",
-    "publishedAt": "2026-11-27T08:29:12.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "Bloomberg"
-    ],
-    "members": [
-      "b512cfab46e988"
-    ]
-  },
-  {
-    "id": "zai:534455a80a685b",
-    "lab": "zai",
-    "title": "US makes AI development harder for China: new Z.AI and Moonshot models could be delayed until 2027",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JMTZEWmFpamhoVlhoQ1pWUWlGWjA3R1piOWNxQ0VMTE1MaHlvMldTRkJhUGRCdE1EOUFyeld4YUtrT0k2TVlRclcwczd0WExBY3VXS195X0QtSnJYNHBV0gFkQVVfeXFMTUJVZTdTd0dZS1Zyd295Y2swUXVxNUQ1Qk5QQXZGeDh1dDZ2SDNFRV9fMlZ5cG1kME1tVHpJbm5CaXR0a1IzVFgyRG9NRzJNaG9qWER1TFJidjRVVm42OUY4OGJ0NQ?oc=5",
-    "outlet": "Mezha",
-    "publishedAt": "2026-11-27T08:29:00.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "Mezha"
-    ],
-    "members": [
-      "534455a80a685b"
-    ]
-  },
-  {
-    "id": "moonshot:534455a80a685b",
-    "lab": "moonshot",
-    "title": "US makes AI development harder for China: new Z.AI and Moonshot models could be delayed until 2027",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JMTZEWmFpamhoVlhoQ1pWUWlGWjA3R1piOWNxQ0VMTE1MaHlvMldTRkJhUGRCdE1EOUFyeld4YUtrT0k2TVlRclcwczd0WExBY3VXS195X0QtSnJYNHBV0gFkQVVfeXFMTUJVZTdTd0dZS1Zyd295Y2swUXVxNUQ1Qk5QQXZGeDh1dDZ2SDNFRV9fMlZ5cG1kME1tVHpJbm5CaXR0a1IzVFgyRG9NRzJNaG9qWER1TFJidjRVVm42OUY4OGJ0NQ?oc=5",
-    "outlet": "Mezha",
-    "publishedAt": "2026-11-27T08:29:00.000Z",
-    "firstSeenAt": "2026-12-04T22:35:25.019Z",
-    "reports": 1,
-    "outlets": [
-      "Mezha"
-    ],
-    "members": [
-      "534455a80a685b"
-    ]
-  },
-  {
-    "id": "openai:9d6af244f68d1d",
-    "lab": "openai",
-    "title": "This Black Friday, get ChatGPT, Claude, Gemini, and more for life for $65",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT24yOHV3dGt5dG5qWDU2LXlpSmdDSm1zMVlHWUtwbHlCcTZJS1Z1X29QcGdvWVpDc3RUZ1JUSGRLZEFSeWhXNkYxZFdtRkctajltUi00anByZE1LbFFjSENRZWZQQV9WV3A0ZWpQN25ZNWJTbkViTkRvcU9MekZmckdFNWtPYURBeHNHbk9DVkg0M1l6X3dCMlNZcm1LdFFfMDd4TzJ6OXlPcmZscUFDWGtEQQ?oc=5",
-    "outlet": "PCWorld",
-    "publishedAt": "2026-11-27T08:27:42.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "PCWorld"
-    ],
-    "members": [
-      "9d6af244f68d1d"
-    ]
-  },
-  {
-    "id": "cohere:553b84474aacb8",
-    "lab": "cohere",
-    "title": "WEKA Appoints Former Cohere Executive Nic Morales as Its First Chief Customer Officer",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNakwteU9qRklDa29YeEpyMnktZV9JNTd6UTlqckE2VzVtNmstMWpRa1p6Z1J3Wi0zd0tVUUtmZFJ4QUhGTDJDb0M0VDBYMzNRMU9oVEFSeXBJbTVxUXByTndwM1Vhd0Q0c3FFRFhXWjBqTUNVUG9QZ2lodjE5bDNFLWpkTTFxTXNZRW93YnRFY20taXREYldPYWR1Y2VpSHFfZU9wV211NkdqQXZrNXdldDRZU3o4WnROMnY1Um5DaDlZUHhRZ3pza013?oc=5",
-    "outlet": "https://www.thekeyexecutives.com/",
-    "publishedAt": "2026-11-27T08:00:35.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "https://www.thekeyexecutives.com/"
-    ],
-    "members": [
-      "553b84474aacb8"
-    ]
-  },
-  {
-    "id": "deepseek:405611157594bd",
-    "lab": "deepseek",
-    "title": "DeepSeek safety tests reveal risks in autonomous AI deployment",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGJIUjNXendlN1pVRzh5dk1FLW9yX21FelI1VHpTUzRRa0xTR2VoQlhzVTJxT0RHNTJxSHFmMWZ5VDJuRnM4cVpYUHlBc1NTaXRrUWd4dmpFRWFjSVgwYjdJbmxCUXBGN0RzUkQwQXVfaHFMN0djU1FGUzZGVk1JMlhnek8xeVU?oc=5",
-    "outlet": "Tech Wire Asia",
-    "publishedAt": "2026-11-27T08:00:00.000Z",
-    "firstSeenAt": "2026-11-30T13:56:41.153Z",
-    "reports": 1,
-    "outlets": [
-      "Tech Wire Asia"
-    ],
-    "members": [
-      "405611157594bd"
-    ]
-  },
-  {
-    "id": "minimax:cd5dfa042050d3",
-    "lab": "minimax",
-    "title": "Novita suspends MiniMax models after request-routing configuration issue",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDhGRUpzM21XNXJpT3VFb2ppaERuM3UyRXFWdlZoXzRCOHdZM0lRbnQwMml2enVDR1h3T2dKbHdYV2lZTE8zeldvbmctd2tSVlFiQTM5S3RKUUsxeVl2aUM2ZzZnSFM1bFlySlVyNUZnWXZ4QWc1SHRWQzM4X2VxWnpURjkzSFNjQW84?oc=5",
-    "outlet": "DysruptionHub",
-    "publishedAt": "2026-11-27T08:00:00.000Z",
-    "firstSeenAt": "2026-11-30T13:56:41.153Z",
-    "reports": 1,
-    "outlets": [
-      "DysruptionHub"
-    ],
-    "members": [
-      "cd5dfa042050d3"
-    ]
-  },
-  {
-    "id": "meta:a5d48b784f3694",
-    "lab": "meta",
-    "title": "Meta AI Image Generator: Is Muse Image Free in 2026?",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVYzByNzNlV2RhS0hpVHdFWlk3RWxJWFJmY1V5bGlmdjRUbWc5ZUFGemtOendjMjNlVEZvWjh3VkVGd3VYRnZnb2V4VXM1aVJldzZyQzNIUQ?oc=5",
-    "outlet": "Fello AI",
-    "publishedAt": "2026-11-27T08:00:00.000Z",
-    "firstSeenAt": "2026-12-06T17:58:35.973Z",
-    "reports": 1,
-    "outlets": [
-      "Fello AI"
-    ],
-    "members": [
-      "a5d48b784f3694"
-    ]
-  },
-  {
-    "id": "minimax:756d29a722bf02",
-    "lab": "minimax",
-    "title": "Dragos Names MiniMax; Trap Link Surfaced in a Feishu Chat",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPczVuWGRWZDVCcnpfOXVNT29penVMQ0w0Ykp4d0RXYUtjcHBpYlBSV3VVa2dHWHdabDBUbVlxcWRrb1M1eWhPYlhOYkZrVDBBa29QbE1jV01UeUhfa2JxajdnLVBuUEk3ZXRyczRtcVRMd24xbEVKYUt5bmtsRXVock5NUDdrTzZHVXFnSQ?oc=5",
-    "outlet": "FourWeekMBA",
-    "publishedAt": "2026-11-27T07:47:26.000Z",
-    "firstSeenAt": "2026-11-28T07:59:40.758Z",
-    "reports": 1,
-    "outlets": [
-      "FourWeekMBA"
-    ],
-    "members": [
-      "756d29a722bf02"
-    ]
-  },
-  {
-    "id": "deepseek:8870ba6d21e20f",
-    "lab": "deepseek",
-    "title": "DeepSeek APP Sudden Billing System Update: Is the AI Platform Preparing to Launch Paid Services?",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EM3RkZGZjWmNnUGpDaWUtcWJ6Wk9GMmRGaG5vSVFVbWZPT2tJMjRUZk9qdVduZWx0azVfVUtOUnBXTVJBWWlzcTRYQ3dHM0FxRFJF?oc=5",
-    "outlet": "36Kr",
-    "publishedAt": "2026-11-27T07:46:21.000Z",
-    "firstSeenAt": "2026-11-30T13:56:41.153Z",
-    "reports": 1,
-    "outlets": [
-      "36Kr"
-    ],
-    "members": [
-      "8870ba6d21e20f"
-    ]
-  },
-  {
-    "id": "mistral:d02f999a45382c",
-    "lab": "mistral",
-    "title": "Mozilla Partners With Mistral AI for Firefox",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNDQyN1hmQmhmbV9MaFNsUC1sZ2RFQzhqZVZIcU5Ca0ZtYTJDVi1aclloc01rc3BiaVR6blZzRE0tVzdidnZRMkQ3STZRY0xCeUtNcVR1alRrbExVNkJINGJ2X1B1X3hWbWF2ZjBTS0JNZ0taT1RkR2ktRTJHQnBYcjdIWG8?oc=5",
-    "outlet": "Wisevoter",
-    "publishedAt": "2026-11-27T07:38:56.000Z",
-    "firstSeenAt": "2026-11-28T07:59:40.758Z",
-    "reports": 1,
-    "outlets": [
-      "Wisevoter"
-    ],
-    "members": [
-      "d02f999a45382c"
-    ]
-  },
-  {
-    "id": "minimax:875ae3503bf717",
-    "lab": "minimax",
-    "title": "Hong Kong-Listed AI Model Duo Surge Over 20%; Goldman Sachs Sets HK$760 Target Price on MINIMAX",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0SjhURTFzX2ZtRkJ3VnZFNDVvTUNrNmVmMHlpeWtGaG1JeFI1NnZkZFNnUTlGWVRpZGdTZ0FuTG9ZQ2lmYzhGbEdyb2ZIRkhNN0VRQi1PTnFrVGRWUE04a1dTdXlEQkk0aEd6eWIyNUVGeVZvNlE?oc=5",
-    "outlet": "BigGo Finance",
-    "publishedAt": "2026-11-27T07:36:00.000Z",
-    "firstSeenAt": "2026-11-28T07:59:40.758Z",
-    "reports": 1,
-    "outlets": [
-      "BigGo Finance"
-    ],
-    "members": [
-      "875ae3503bf717"
-    ]
-  },
-  {
-    "id": "qwen:98d4b252bc8a45",
-    "lab": "qwen",
-    "title": "Alibaba Expands North America Hiring for Top AI Researchers, Qwen Team Adds Hundreds This Year",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtLVE3RHN0eHFmODRNcVVHcF9hbHpscXBKRzAwRV84UmpIdld2ck9henU3amFsdWlGenhkcWxqQ2hhV3ZkTHBXNk1xdlF5XzRJcHZfY3hzcmdZaGVtckJMUHhOa3lkOFhuSVNxT25XTGx3cWI1YUE?oc=5",
-    "outlet": "BigGo Finance",
-    "publishedAt": "2026-11-27T07:25:00.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 2,
-    "outlets": [
-      "BigGo Finance",
-      "eu.36kr.com"
-    ],
-    "members": [
-      "98d4b252bc8a45",
-      "d55c03a2f5fc73"
-    ]
-  },
-  {
-    "id": "tencent:999f64a3560a8c",
-    "lab": "tencent",
-    "title": "Tencent Hunyuan Releases Hy3D 3.6 for Professional High-Poly 3D Assets",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QMkUtM21UOERWYm1LZjVsNVJZaFNfSzFRdHFoZDdEUUR3REw0SDdOMFVVeFh5YVg5MXkzdWRWZkZMX2ZlLUJKSENyYUN1aUpyQVlZSWVGRDRNalpMSVViMlVhSmllbDluT2hITmZCSzZOemswTGVV?oc=5",
-    "outlet": "Pandaily",
-    "publishedAt": "2026-11-27T07:20:05.000Z",
-    "firstSeenAt": "2026-12-01T05:52:52.728Z",
-    "reports": 4,
-    "outlets": [
-      "Yahoo Finance",
-      "Tencent",
-      "UrduPoint",
-      "Pandaily"
-    ],
-    "members": [
-      "999f64a3560a8c",
-      "1c618afd252604",
-      "4f9d5ce1e4e7cd",
-      "637b8aaa9e7695"
-    ]
-  },
-  {
-    "id": "moonshot:666a0e954823ec",
-    "lab": "moonshot",
-    "title": "Moonshot AI Opens Applications for the Kimi for Science Research Program",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByNV9ILUpRaVg5X1FDQXVDN0xSU0FuMXlrbVpEbFhRZG81LU40eVVCN0FpLVNTQnZiYXByaVB6T2dDSmpDVWZWU2hOM2xhU3huQy04TlgxOTY1V3l0cXZ4ZzNlZF9zRVhyX2N3dG9MSmQ?oc=5",
-    "outlet": "Pandaily",
-    "publishedAt": "2026-11-27T07:20:05.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "Pandaily"
-    ],
-    "members": [
-      "666a0e954823ec"
-    ]
-  },
-  {
-    "id": "tencent:637b8aaa9e7695",
-    "lab": "tencent",
-    "title": "Tencent Hunyuan Releases Hy3D 3.6 for Professional High-Poly 3D Assets",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QMkUtM21UOERWYm1LZjVsNVJZaFNfSzFRdHFoZDdEUUR3REw0SDdOMFVVeFh5YVg5MXkzdWRWZkZMX2ZlLUJKSENyYUN1aUpyQVlZSWVGRDRNalpMSVViMlVhSmllbDluT2hITmZCSzZOemswTGVV?oc=5",
-    "outlet": "Pandaily",
-    "publishedAt": "2026-11-27T07:20:05.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 2,
-    "outlets": [
-      "Pandaily",
-      "UrduPoint"
-    ],
-    "members": [
-      "637b8aaa9e7695",
-      "4f9d5ce1e4e7cd"
-    ]
-  },
-  {
-    "id": "tencent:0e74a161487be6",
-    "lab": "tencent",
-    "title": "Tencent Hunyuan Open-Sources DFly2, a Speculative-Decoding Draft Model",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOODlHbGJlWmJmeGJyaGFhOFY5MTZPVnROSkwtOFVnRzdrYjM4OUo2b0dMRHRteG5BMkpFeFN5ZmdDMENqRTQtd3hnQU1hZjFtdUpDQllsbkw5ZWhsWWJCWTVKbFVRU3NmQ3FmOXk3eVlkcnAzVUYwTlVfazRqeUVQYg?oc=5",
-    "outlet": "Pandaily",
-    "publishedAt": "2026-11-27T07:20:05.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 2,
-    "outlets": [
-      "Pandaily",
-      "Wisevoter"
-    ],
-    "members": [
-      "0e74a161487be6",
-      "70fb313a31d92f"
-    ]
-  },
-  {
-    "id": "zai:1a0b8076a4d6a2",
-    "lab": "zai",
-    "title": "Distilling US AI models gets harder as Z.ai's GLM-5.5 slips and Moonshot turns to Google and Meta models, Reuters reports",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdnNFSzJzYXNkV1JnRUJtVzhoN1dfNVFVcFVIZE81TzFXazFOcHdIaHhYSTdXSHZnR0tNVTRkc3lRcjhFUWNmQVlrVlJ2eVB0czMtd1o5YU5KU1oyVDU5YWEtX0hyY0ctWjRZck4wM01yRVYxTEhVQUsySG5YNFJ1YVJYYXJsOHVQaEVRNC04VVgydE92TE9hS19jckRDNVJDdW5UNFhMdUJ3VW9sZGxlRjFVN3FKLUkxY0tCMG1sTGVjODFjcndXVVFkZHUySUotYUFzMlE5LXFmVDVIS2pMdFIzaFBJUFM2aFE?oc=5",
-    "outlet": "Dealroom",
-    "publishedAt": "2026-11-27T06:59:22.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 2,
-    "outlets": [
-      "Dealroom",
-      "shattered.io"
-    ],
-    "members": [
-      "1a0b8076a4d6a2",
-      "664e8423fa0c60"
-    ]
-  },
-  {
-    "id": "moonshot:1a0b8076a4d6a2",
-    "lab": "moonshot",
-    "title": "Distilling US AI models gets harder as Z.ai's GLM-5.5 slips and Moonshot turns to Google and Meta models, Reuters reports",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdnNFSzJzYXNkV1JnRUJtVzhoN1dfNVFVcFVIZE81TzFXazFOcHdIaHhYSTdXSHZnR0tNVTRkc3lRcjhFUWNmQVlrVlJ2eVB0czMtd1o5YU5KU1oyVDU5YWEtX0hyY0ctWjRZck4wM01yRVYxTEhVQUsySG5YNFJ1YVJYYXJsOHVQaEVRNC04VVgydE92TE9hS19jckRDNVJDdW5UNFhMdUJ3VW9sZGxlRjFVN3FKLUkxY0tCMG1sTGVjODFjcndXVVFkZHUySUotYUFzMlE5LXFmVDVIS2pMdFIzaFBJUFM2aFE?oc=5",
-    "outlet": "Dealroom",
-    "publishedAt": "2026-11-27T06:59:22.000Z",
-    "firstSeenAt": "2026-12-04T22:35:25.019Z",
-    "reports": 1,
-    "outlets": [
-      "Dealroom"
-    ],
-    "members": [
-      "1a0b8076a4d6a2"
-    ]
-  },
-  {
-    "id": "mistral:fcb9d60477b63a",
-    "lab": "mistral",
-    "title": "Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrdlBXMW4wTmxsZWhIdjB5ZHBoRlhQNXAzNk0wZXNEQlNtZDN4QzVXX1VTQUpndjlVYmZEQ0YtUFdqTG1EcE5tX19mbkNGY0hPNjVOTkxzaklubUxtT0liODBNNHVUaVVubHdHdHFoMURHd3JqUWc?oc=5",
-    "outlet": "infoq.com",
-    "publishedAt": "2026-11-27T06:59:07.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 2,
-    "outlets": [
-      "infoq.com",
-      "news.lavx.hu"
-    ],
-    "members": [
-      "fcb9d60477b63a",
-      "945907fad7d7af"
-    ]
-  },
-  {
-    "id": "mistral:c95c04f78fd372",
-    "lab": "mistral",
-    "title": "Deutsche Telekom Puts 100 Million Euros Into Mistral AI as Two Brokers Map Out a Two-Speed 2027",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcnM5UG45bWpobWdJSDZURjZadExWVGtjV292ZGxrR1RZYTMyaWpjMjQ2Z3FsUm93NkRWMGtranU5VzUxSk83cWNoRkE1TjhTdHZRMk1uUEpWY1MxdmxFY1VwRXc1YXducGxhREp2dGRheEIzTHRBY0Q5cVFJTy1LN3NBWTZueEtIZFlkLWp4cHdwdFdfVDl2elRqMHVRdldYWXlqeHc2NG5TTjQ5cFZfLTc4dTdBdTJVTFk4bkNYQ3kyYm9hYTlSUGc0eDBCaW1leUxlQVE5SldiMDYyaFViRFNYS0U4M1FhbXFsWk1rUEQ4dUFvVy1ESUFrOA?oc=5",
-    "outlet": "ad-hoc-news.de",
-    "publishedAt": "2026-11-27T06:43:48.000Z",
-    "firstSeenAt": "2026-11-28T07:59:40.758Z",
-    "reports": 1,
-    "outlets": [
-      "ad-hoc-news.de"
-    ],
-    "members": [
-      "c95c04f78fd372"
-    ]
-  },
-  {
-    "id": "deepseek:dab0d438e0be52",
-    "lab": "deepseek",
-    "title": "DeepSeek Won't Sell You a Subscription. It's Installing a Meter.",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2xfVW5TT0EtS3hLY0dHTFZseDdIYVNFNWJrMWNSbFR3WS14ZGRjajA5NHFnT2sxN3lnTnRULWVYUUNwcTk0cjVHeGpLenRBclJnRENQZW1MdkRMdXpEaHU4UldsOGdIUG5HMkpjQkNyTkIxT1h6VE9sMUdHRExYQzNXN0Z5Y2lzYzlN?oc=5",
-    "outlet": "Vocal",
-    "publishedAt": "2026-11-27T06:35:15.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "Vocal"
-    ],
-    "members": [
-      "dab0d438e0be52"
-    ]
-  },
-  {
-    "id": "zai:5c59a4a3b8c024",
-    "lab": "zai",
-    "title": "Zhipu's GLM-5.4 Draws Complaints Right After Launch: Weekly Quota Raised to 1.5x, Yet Users Say It's Still Not Enough",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4R054ZkJHX3g2X01xS1I1QkZFbkwyNlJHNHpfTFViU0dwV2c3SEd0UmxOUlRtbHJYUS1WSl9TNjZMTndla0xFcTJSUGJDcDFxNTBYZlFPYl92clJVVHB2QkFJMER1eHNIdG1TMnl6RGNlcUQ5MFE?oc=5",
-    "outlet": "BigGo Finance",
-    "publishedAt": "2026-11-27T06:25:00.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "BigGo Finance"
-    ],
-    "members": [
-      "5c59a4a3b8c024"
-    ]
-  },
-  {
-    "id": "tencent:6899f2c27b5474",
-    "lab": "tencent",
-    "title": "Tencent Lab Leads Nature Paper on AI-Designed Dual-Target Therapeutic Peptides",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLUNKVGlwYXpNSmcwaUx5dFp0MnNxOFc4a2VDZWJJalNSdHBxTDZGc3huZlMxamVvYWZkZlVDTHNSN2JaNzNTamhxU2FlREk3ZEl1T01vQWc5clZUcVcwVkNyX3RzY3BReVZGQnBobE5SdHZNSERZYWJFZXM0dmxlVw?oc=5",
-    "outlet": "Pandaily",
-    "publishedAt": "2026-11-27T06:19:52.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "Pandaily"
-    ],
-    "members": [
-      "6899f2c27b5474"
-    ]
-  },
-  {
-    "id": "bytedance:2f6c6fa6a3abc8",
-    "lab": "bytedance",
-    "title": "[2026 Guangzhou] From CATL battery swap to ByteDance AI… Hyundai Motor unveils 'Mercury Concept' for the first time in the world",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSWxiWm42alFRMmFqd1NMU0pKT1o5WmFJelE2OWdKMUQteUhsZ2RpX00yZnRnUUdWSWlzOHEzTTM2dFJtYTdvemRiLUl3WnNZa0dBbVpCRjVyb0YzZ2Q4OHBSNWxBNWpvbVdQcUJGNmc0MDFaZmxSbURFSjVTb1NzNEJ4WQ?oc=5",
-    "outlet": "스타뉴스",
-    "publishedAt": "2026-11-27T05:32:17.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "스타뉴스"
-    ],
-    "members": [
-      "2f6c6fa6a3abc8"
-    ]
-  },
-  {
-    "id": "meta:56b9db13692262",
-    "lab": "meta",
-    "title": "Downtown Las Vegas 'Gobble Gobble Giveback' turns Llama Lot into Thanksgiving block party",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkV0MUYzX3Fqd0phZGRyc2dodGlpc2g3cXhEZTEwQ3VuNEJtaG9XOFZkRzZERVhJM2pLclZUYVBlS0lEX0dTM1ozazc5RmVlR0VkZXk0ejd4Q1dWLXNwUExaVVBsU2xrN2lScEdMXzZpQkRmUGp0S0xZSm9UNTVNeEp1Z2FScXJsSWRVMC0zTm93MTBULVJJUjVZZTZhTEJmQjI0V0hLTmhleE5TSmNvUU1tQUVFcFU4d0E?oc=5",
-    "outlet": "KSNV",
-    "publishedAt": "2026-11-27T05:29:57.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "KSNV"
-    ],
-    "members": [
-      "56b9db13692262"
-    ]
-  },
-  {
-    "id": "zai:4292315d634b67",
-    "lab": "zai",
-    "title": "[News] Distillation Crackdown, U.S. Curbs Hit China’s AI Roadmaps; Z.AI, Moonshot Face Potential Model Delays",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON09Zb0piTl9ZNkN0YnBweFVRbUhmeDMxRHRKMWpWM0ZmLUgzU0t0eExSczNpR2NtbkJ5aUwxeGtaekU3VlVUYVdNTlAzSnpfTTRhZUM5R2gzQjh0VFFYZk9oSXE1dzVkeU5IWC1jVllYZEVEdzVjZFJ6UDVsMUxiUm5KS1U5ZW9WdjhPZjFnWU95SkZUR2w0WmpFVzVpanpNZEJvU25FZEdnLUFSSzRYU24xNlVFMEtiRmRQeTYwN2hwMXFIZFVuM3IwMGdwTjgwWXE1RF9jSURoSlY3eW53?oc=5",
-    "outlet": "TrendForce",
-    "publishedAt": "2026-11-27T04:13:40.000Z",
-    "firstSeenAt": "2026-12-01T05:52:52.728Z",
-    "reports": 1,
-    "outlets": [
-      "TrendForce"
-    ],
-    "members": [
-      "4292315d634b67"
-    ]
-  },
-  {
-    "id": "nvidia:e6e9f908f9c888",
-    "lab": "nvidia",
-    "title": "NVIDIA Releases Autoregressive Image-Generation AI for Free, Challenging Diffusion-Model Assumptions",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lUFRLRVlDa2ZGOS1mQXAzYzY1bmp5c3psSFlXLTQySnZJa3V0LTAzNDBjNHdTMlZyRi01ZS1QNUtoWHp4UDN5LWdUMVdKaWh2MloyRWFnbW5fcmdEdVVlNkNKLWVTbjhzaFVQVk8zaGVrNHRNRHc?oc=5",
-    "outlet": "BigGo Finance",
-    "publishedAt": "2026-11-27T03:55:00.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "BigGo Finance"
-    ],
-    "members": [
-      "e6e9f908f9c888"
-    ]
-  },
-  {
-    "id": "minimax:b34384402f0ecd",
-    "lab": "minimax",
-    "title": "MiniMax (00100.HK) is reportedly planning to accelerate the adoption of AI chips from Huawei and Alibaba to reduce its reliance on NVIDIA.",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUl0MS1ndm92NTYtRzBsSndVVWdyNkFoUlRHSDlOUEtGWlZXYW56VlpvMTBqbjB5SVRGMTkxVWRVWmdhcTNjZlJOS0N1WGRPMERteFZaaktPWjBEZTJ2dE9reGdDNllWNDFaWk9VcU4xQURXblYxa0w4YlAxd21WSklBTVl5V3A3Vm5VS2YwLVd5dkhyTTd1aXlRM1ZZVzJNdlZDSi1FTUZJVmt5d1E?oc=5",
-    "outlet": "富途牛牛",
-    "publishedAt": "2026-11-27T03:52:37.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "富途牛牛"
-    ],
-    "members": [
-      "b34384402f0ecd"
-    ]
-  },
-  {
-    "id": "tencent:24d6e0bcf04104",
-    "lab": "tencent",
-    "title": "Tencent Hunyuan Announces Hy3D 3.6 3D Model Through Token Hub",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBST1ZqRVZGdnI2ZVJTckt0OGlJQUVRS3REbDk2MEZVLVItTFlkLVFJcVgtSW02aG1ONU5kNGhvZDQyYTg1QlJMMk5MOGlWcmdCbGNCMHFPWEY1VzQ?oc=5",
-    "outlet": "www.tokenpost.com",
-    "publishedAt": "2026-11-27T03:38:00.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "www.tokenpost.com"
-    ],
-    "members": [
-      "24d6e0bcf04104"
-    ]
-  },
-  {
-    "id": "tencent:b248426cc77e47",
-    "lab": "tencent",
-    "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2trR2l2QUZXUFJhVkVIS1pHd1NIQUF3OTZmN1hVTEhMaXZPY2VuX0hpeG9LWHFMSTlKTTdnMS1OM0xmaUlPMGpQQ2MxRUhDWDRmcGRKanFoUHlUVTQ2b2hmUEJ3U3JxS1FqcWZsTXdXWmhqNnhoZUJWMWt6VE5BUmxEbmd6X2Jsa0dVMTNfR2RHeE3SAZMBQVVfeXFMUFNra0dpdkFGV1BSYVZFSEtaR3dTSEFBdzk2ZjdYVUxITGl2T2Nlbl9IaXhvS1hxTEk5Sk03ZzEtTjNMZmlJTzBqUENjMUVIQ1g0ZnBkSmpxaFB5VFU0Nm9oZlBCd1NycUtRanFmbE13V1poajZ4aGVCVjFrelROQVJsRG5nel9ibGtHVTEzX0dkR3hN?oc=5",
-    "outlet": "MarkTechPost",
-    "publishedAt": "2026-11-27T03:31:30.000Z",
-    "firstSeenAt": "2026-11-28T07:59:40.758Z",
-    "reports": 1,
-    "outlets": [
-      "MarkTechPost"
-    ],
-    "members": [
-      "b248426cc77e47"
-    ]
-  },
-  {
-    "id": "ibm:51575988d84789",
-    "lab": "ibm",
-    "title": "IBM recognised as a Leader in the 2026 Gartner® Magic Quadrant™ for Data and Analytics Governance Platforms",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONFRINnBxR2ZuRG5jWHZSTExzb29rVHZINk9GU2NyU1FqVy1vZVpTclBMU1hac3RGb2x3TGl3RUFYNHgxSXMwamR1SlJhUTd6SDctSXQ5V29aT0tGMzJFYTZ5bnZJeU1SRy1nMWZnbTNhTzZNRzZSd05PcE5oaHFOdEd6NGJNNl95YkJwX3c0N041Q215MU5ac1RkVDJJTHI3NWtuWHhVWGo3ODB5QWlnMWFlMDZKa2ZLVnBZb2wwRW1hTFlRclRjX2xFNjI3WXQ4MkRkS0ZlaHU1NmlSSlZyeXdB?oc=5",
-    "outlet": "Cyprus Shipping News",
-    "publishedAt": "2026-11-27T03:16:23.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "Cyprus Shipping News"
-    ],
-    "members": [
-      "51575988d84789"
-    ]
-  },
-  {
-    "id": "deepseek:5a5b46d8c4f8ee",
-    "lab": "deepseek",
-    "title": "DeepSeek Tests a Per-Turn Consumption Quota Display on Web and App",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtQVBNTlF6VlVYU0F2d1JSUXFlZ2FzOHNBQTF0MGRpTkVfSWo0cmEwLWlQOTEzeTRaYWtxX0VvN2NBRDFhbWIzLVRJNElNTGF6ZWJnTFV6LUdELU5HMF94ZFA4eVktNVdZczBud1dHNTB4bU9XdjFkdVhZcDdXNzQ?oc=5",
-    "outlet": "Pandaily",
-    "publishedAt": "2026-11-27T02:44:06.000Z",
-    "firstSeenAt": "2026-11-28T23:44:45.720Z",
-    "reports": 1,
-    "outlets": [
-      "Pandaily"
-    ],
-    "members": [
-      "5a5b46d8c4f8ee"
-    ]
-  },
-  {
-    "id": "xai:8561860ebe7bad",
-    "lab": "xai",
-    "title": "Sabre brings end-to-end travel booking to Grok AI",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xN3hCWG9BcTA5bjZhWVNyb1Z6aWRaTnE0N2lMWm9EajNiRlduTzlHT1o4YUE4WTQzeW5FeUd5Q3FsY0dFYnlhRGZGRUFpSk82QkxqRWNkRjQ1VFFNUkpjWEgwaThBYTQ?oc=5",
-    "outlet": "TravelMole",
-    "publishedAt": "2026-11-27T02:10:35.000Z",
-    "firstSeenAt": "2026-11-28T07:59:40.758Z",
-    "reports": 1,
-    "outlets": [
-      "TravelMole"
-    ],
-    "members": [
-      "8561860ebe7bad"
-    ]
-  },
-  {
-    "id": "moonshot:3deb57537df500",
-    "lab": "moonshot",
-    "title": "Chinese AI Model Delays: Z.AI, Moonshot Hit by US Curbs",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjlNNnFJdWs3eHMtQmRza2FyOWRuT1hrQjNLZ3dWdlo2VTktQm1rbXFqWHEwV0pvX3NkTEZHUkhxRzZwc3ZpaWdzRk92bVN0SVh1UFVPc3p4MkR4eHJucmlReTNIcUxuVEFsbC1GMXFmbWNGVHJTZ29oRmIzT1VadnoyQ3VucDNKWUtieHNrbHl2cFhi?oc=5",
-    "outlet": "shattered.io",
-    "publishedAt": "2026-11-27T01:59:59.000Z",
-    "firstSeenAt": "2026-12-06T17:58:35.973Z",
-    "reports": 1,
-    "outlets": [
-      "shattered.io"
-    ],
-    "members": [
-      "3deb57537df500"
-    ]
-  },
-  {
-    "id": "deepseek:28f96dfdec77c6",
-    "lab": "deepseek",
-    "title": "DeepSeek tests token cost display feature in limited rollout",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM2xsaG56Z1JxRzZrQjJDNzl1Y1ZUaEFjQ0NObjZxVFFFQ3FLSEhBYWF2TjlkLWdRdWxQaXhZVm52dzh6RUJ4RkVnRm43VkNkM3ZIYkRoY0NzbzdKZjBQeW1mV3djVllPU1JMMjZIaTNTN1Zsd1lTWURCQVBtRXBobnk5YVRURzhMcHZYVDl6eVlrTjhvX0xONzRB?oc=5",
-    "outlet": "KuCoin",
-    "publishedAt": "2026-11-27T01:57:09.000Z",
-    "firstSeenAt": "2026-12-01T05:52:52.728Z",
-    "reports": 1,
-    "outlets": [
-      "KuCoin"
-    ],
-    "members": [
-      "28f96dfdec77c6"
-    ]
-  },
-  {
-    "id": "bytedance:8ef932bddee8bf",
-    "lab": "bytedance",
-    "title": "AI Talent Migration Trend: 100+ Core Role Transfers Between ByteDance, Tencent & Alibaba | Top Annual Salary Hits 20 Million RMB",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kd0xXU3hMUTRNOVlDc1p4NV9nN01xQXk1LTVxTEhUMlZkY05ieGhiTjMzR1I0YUpFcU1IVkJXOERLVXhpM0E2M1hKUUdsQzlVenFj?oc=5",
-    "outlet": "36氪",
-    "publishedAt": "2026-11-27T00:30:53.000Z",
-    "firstSeenAt": "2026-11-27T01:48:11.495Z",
-    "reports": 1,
-    "outlets": [
-      "36氪"
-    ],
-    "members": [
-      "8ef932bddee8bf"
-    ]
-  },
-  {
-    "id": "tencent:8ef932bddee8bf",
-    "lab": "tencent",
-    "title": "AI Talent Migration Trend: 100+ Core Role Transfers Between ByteDance, Tencent & Alibaba | Top Annual Salary Hits 20 Million RMB",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kd0xXU3hMUTRNOVlDc1p4NV9nN01xQXk1LTVxTEhUMlZkY05ieGhiTjMzR1I0YUpFcU1IVkJXOERLVXhpM0E2M1hKUUdsQzlVenFj?oc=5",
-    "outlet": "36Kr",
-    "publishedAt": "2026-11-27T00:30:53.000Z",
-    "firstSeenAt": "2026-11-28T07:59:40.758Z",
-    "reports": 1,
-    "outlets": [
-      "36Kr"
-    ],
-    "members": [
-      "8ef932bddee8bf"
-    ]
-  },
-  {
-    "id": "zai:afda111276cc70",
-    "lab": "zai",
-    "title": "Zhipu's GLM-5.5 Reportedly Faces a 2027 Slip That an Executive Disputes",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVHpXUTVacVZnWnBNbjVwNVZmdnRpM09PVWtyT283b3pJTE9QclV6b3dkOF9UTHZEanRMVXpGZ1hMaWdPT1k4M3Y3UlZsczl1N01YeXlQNjFsS0tfS0tYVEJ4a0E2VmZOb3NZVC1SaG1sTVJjWEsxbl9XN1d6VWhRVkgtMnp6MDA4UXhCMUNaWDNUZEpPWTBGQnJBcGRFdw?oc=5",
-    "outlet": "Startup Fortune",
-    "publishedAt": "2026-11-27T00:27:06.000Z",
-    "firstSeenAt": "2026-11-27T01:48:11.495Z",
-    "reports": 1,
-    "outlets": [
-      "Startup Fortune"
-    ],
-    "members": [
-      "afda111276cc70"
-    ]
-  },
-  {
-    "id": "meta:7eea542698f138",
-    "lab": "meta",
-    "title": "Artists leave Instagram, Facebook over Meta AI concerns",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0c5TTZLSG0tNWlWQVRKeDI5ak52N3VYMXVOREozbDNYVlAwQnoyd0U4c29nbElsOHJab0I4OHFrLVJ6c2o5Z2laTzk2NE5VRXI4RnBlNWs3VGktZjNuUUgtZ00wZDJ6bHhZN2lTU0w0REtkVkppMzJkMGhDMVRuMi1zTFVvaFZLLVlDeTZTSXgzNnVSOTF4RzJiVzllQW94eWVZ?oc=5",
-    "outlet": "The American Bazaar",
-    "publishedAt": "2026-11-27T00:23:13.000Z",
-    "firstSeenAt": "2026-11-27T01:48:11.495Z",
-    "reports": 1,
-    "outlets": [
-      "The American Bazaar"
-    ],
-    "members": [
-      "7eea542698f138"
-    ]
-  },
-  {
-    "id": "google-deepmind:92c6e3a186d924",
-    "lab": "google-deepmind",
-    "title": "Google DeepMind researcher maps four routes to AI superintelligence",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHNINUhIbUw0ZTBlNHNFRVhGMVViY1V1b1dMeGtzVmhSYm9JNjZjS0hpS2VBZ0x6enliY0I2MVRIeEFYZFdzS0xIRXFFcGdVN3RjT0lLbEpsX1Fpam5iUmg0QUEzUTBpM3BUNVEwVUhjbnN6ZXZrQ0tscW40QVhiWU00d3BhV0xySy1jN082a3pyaHVVVG1vMkoxRm1YVXFXMUZwTHdGQlNFYVR4?oc=5",
-    "outlet": "EdTech Innovation Hub",
-    "publishedAt": "2026-11-27T00:19:34.000Z",
-    "firstSeenAt": "2026-11-27T01:48:11.495Z",
-    "reports": 1,
-    "outlets": [
-      "EdTech Innovation Hub"
-    ],
-    "members": [
-      "92c6e3a186d924"
-    ]
-  },
-  {
-    "id": "deepseek:cce97438e75aa8",
-    "lab": "deepseek",
-    "title": "DeepSeek V4.1 Flash 1017: 170.27 Billion Tokens and a $0.2625 Blend",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR01PQk04NXIxRFlIa1JhckhJUHN5ck9BUzJYN0lpcW9NaXdGbzZ5U0U0bTdyOEJEb0xFOEFuRUFlN2ZUOTVTVEZpbUxHcDBzWkJvLW9ZTnRBLTAtWFp5NG5iSEVoS09kd1d2ZlFENWJnTm9wT3JQeEJtNExPeHBGTEpjZmoxRXNZUVROLVNFT0Nrbi1xalRGYk43MGpxWVhCUGtZUl9FRkJjaTUtTWlVdmpBN0tVV05obHQ0ZlphR0pBYjRDREE?oc=5",
-    "outlet": "RESIDENT™ | A Luxury Lifestyle Magazine",
-    "publishedAt": "2026-11-26T23:18:12.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "RESIDENT™ | A Luxury Lifestyle Magazine"
-    ],
-    "members": [
-      "cce97438e75aa8"
-    ]
-  },
-  {
-    "id": "xai:3ea43c322d3389",
-    "lab": "xai",
-    "title": "Total common shares outstanding of XAI Floating Rate & Alternative Income Trust – NASDAQ:XFLTX",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmszeEo2V05qaEczYUxPbVdtYWpXdUpUZXRDbFlEemtwR05SZVFFN2E2bmZRb3luMkY1U1JKWHYzWnlqcmpnTVQtZ3htNGlubUFpcjRsb1BUVTZJbG9sUUx5MWxCRWJhUEVVOWhWRWJSTG1INmRyV0U2UWpvdm1UZzRsb1FMVUtJUGRVZjFNZVBqUXdqUTFYMUhDamRJZFd5Tl9NeGhIMGpzMVE?oc=5",
-    "outlet": "TradingView",
-    "publishedAt": "2026-11-26T22:46:51.000Z",
-    "firstSeenAt": "2026-12-05T18:08:39.413Z",
-    "reports": 1,
-    "outlets": [
-      "TradingView"
-    ],
-    "members": [
-      "3ea43c322d3389",
-      "9b7459d7b57943",
-      "ff208c03d48fdf",
-      "b1c2796dd2f629"
-    ]
-  },
-  {
-    "id": "xai:0298aa7d93de85",
-    "lab": "xai",
-    "title": "Total common shares outstanding of XAI Floating Rate & Alternative Income Trust – NASDAQ:XFLTX",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmszeEo2V05qaEczYUxPbVdtYWpXdUpUZXRDbFlEemtwR05SZVFFN2E2bmZRb3luMkY1U1JKWHYzWnlqcmpnTVQtZ3htNGlubUFpcjRsb1BUVTZJbG9sUUx5MWxCRWJhUEVVOWhWRWJSTG1INmRyV0U2UWpvdm1UZzRsb1FMVUtJUGRVZjFNZVBqUXdqUTFYMUhDamRJZFd5Tl9NeGhIMGpzMVE?oc=5",
-    "outlet": "TradingView",
-    "publishedAt": "2026-11-26T22:46:51.000Z",
-    "firstSeenAt": "2026-12-05T18:08:39.413Z",
-    "reports": 1,
-    "outlets": [
-      "TradingView"
-    ],
-    "members": [
-      "0298aa7d93de85",
-      "339047f5df7ac0",
-      "ff208c03d48fdf"
-    ]
-  },
-  {
-    "id": "zai:774fb6e236c286",
-    "lab": "zai",
-    "title": "GLM-5.5 delayed to 2027? A Zhipu executive denies it",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORUJzVl8ySXFWb24zazNvLXB6UW9GUl9OU3BwNUFka0o5TzYwdkFudnNJdDQ4eGczRWMxam5KVFkxUzdkbEYxV0ZBLU5sWkdXVUtQQ2tYSV9FUWMzTmIxbGl2N1F3Y2U4ZUZKZzNTNmkzOGlrVzhOZE5xTDh5TG1fd0gxaVhrZ2ZhQnE4WTZwbDFjekpYbHRjcg?oc=5",
-    "outlet": "Pasquale Pillitteri",
-    "publishedAt": "2026-11-26T22:40:48.000Z",
-    "firstSeenAt": "2026-11-29T07:39:54.811Z",
-    "reports": 1,
-    "outlets": [
-      "Pasquale Pillitteri"
-    ],
-    "members": [
-      "774fb6e236c286"
-    ]
-  },
-  {
-    "id": "xai:6750cd3ad20de7",
-    "lab": "xai",
-    "title": "Net income before discontinued operations of XAI Floating Rate & Alternative Income Trust – NASDAQ:XFLTX",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYjdjT3lYSXFGR2h4WE9MMVFYdGk1LVpuWnJhZFBhZ29jaFdpV2tMUE15VElqcmJzdUlhNHZNT1BfbjZEMEl5aHNDZUZRX2dfdHJSTFJfUFVaUEpRMGxRd1pYVUVCQ1dWNWJoNDBUUVNEVVhnOHVCOG9UUWFOTEV0cm9PTTY2OF9FOHdwRjgydEdTeGl5TTZSQlFldXVEdDIxa1JNYw?oc=5",
-    "outlet": "TradingView",
-    "publishedAt": "2026-11-26T22:36:38.000Z",
-    "firstSeenAt": "2026-12-04T04:31:03.201Z",
-    "reports": 1,
-    "outlets": [
-      "TradingView"
-    ],
-    "members": [
-      "6750cd3ad20de7",
-      "5758208698afee",
-      "cc5ca7a3be8787",
-      "8802e490698858",
-      "bcf0bc9d8b4611",
-      "15e245cb51817f",
-      "d3f76ce1936cfa",
-      "339047f5df7ac0"
-    ]
-  },
-  {
-    "id": "ibm:2e767a0661bc15",
-    "lab": "ibm",
-    "title": "IBM (NYSE:IBM) Strengthens AI Agent Controls Across Enterprise Systems",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2tvbzFRZEdkOThya1dobWc0TlhqNlNiXzVXT3lGQXVna25IbTlPcjkwcG96OGZqQ1AzX0ZJYWNYTGF6ajhKNGxpU08wRVVFa21xZFU2QWJvMFVmREh2eU05V3VqV2VPOTA1M1BaUGFOeFUzOW56Mm9UYlhJZEpWTWwyZXlhbHZSMWhkVDlYVFRzbldvMEt4TzhXX0wwN0ltUDN1NVA3Mlp3QWNJbEwzMUEyRQ?oc=5",
-    "outlet": "Kalkine Media",
-    "publishedAt": "2026-11-26T22:22:00.000Z",
-    "firstSeenAt": "2026-11-28T23:44:45.720Z",
-    "reports": 1,
-    "outlets": [
-      "Kalkine Media"
-    ],
-    "members": [
-      "2e767a0661bc15"
-    ]
-  },
-  {
-    "id": "anthropic:e08a67c02b3534",
-    "lab": "anthropic",
-    "title": "Japan's JERA enters talks with Anthropic, Meta to build data centres, Nikkei reports",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZTV4V1Uwcm12UjRESWc2c1RLT0lrS2p3d29wSW1SRWRDLUJySUV4eG9ZMW4zd3g0OEtCdkw5RkJkVUVVZFdUdDZmcGZXb0hEQVpTSE1XVHpOdzB3UnZVWVVYZUw5dHJuNkZkU2NKYlBtSXUyVnlWTEtxaUxEMmNPN2l3SWVpV1lOaUs5amZLU0VKZ0NOeHV4ajdlYzNRajExcWpyR01ORTFoaVpfWU5ablZnZWVsNVM3SHpKVF84cmdCUXU5a3NoUUFYRHU5dw?oc=5",
-    "outlet": "Reuters",
-    "publishedAt": "2026-11-26T22:13:00.000Z",
-    "firstSeenAt": "2026-11-28T23:44:45.720Z",
-    "reports": 1,
-    "outlets": [
-      "Reuters"
-    ],
-    "members": [
-      "e08a67c02b3534"
-    ]
-  },
-  {
-    "id": "nvidia:1836155165830e",
-    "lab": "nvidia",
-    "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1RNWXNwdFZFTktfejN2MFJLaTVteHYzYWVUUmVPWUNRd3UwU3JUa1FlQjNxR3JGVmRnYm8ya2hMT1ZmaHByRFUweDlRdFB3Q1Z4ci1aci12TTF0dmlNWTNHMUg3b1E0MTZHUkhiWjg1cjVRYTNpcmFGU2l6LWhtbklfTmdRYUZDd0NJ0gGLAUFVX3lxTFBjVE1Zc3B0VkVOS196M3YwUktpNW14djNhZVRSZU9ZQ1F3dTBTclRrUWVCM3FHckZWZGdibzJraExPVmZocHJEVTB4OVF0UHdDVnhyLVpyLXZNMXR2aU1ZM0cxSDdvUTQxNkdSSGJaODVyNVFhM2lyYUZTaXotaG1uSV9OZ1FhRkN3Q0k?oc=5",
-    "outlet": "MarkTechPost",
-    "publishedAt": "2026-11-26T22:06:40.000Z",
-    "firstSeenAt": "2026-11-27T23:32:09.192Z",
-    "reports": 1,
-    "outlets": [
-      "MarkTechPost"
-    ],
-    "members": [
-      "1836155165830e"
     ]
   }
 ]

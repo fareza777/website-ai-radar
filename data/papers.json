@@ -1,27 +1,63 @@
 [
   {
-    "id": "2612.31363",
-    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-    "url": "https://huggingface.co/papers/2612.31363",
-    "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly…",
-    "publishedAt": "2026-12-18T00:00:00.000Z",
-    "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 44,
-    "org": "casia",
-    "githubRepo": "https://github.com/Wang-pengfei/WorldMirror-3",
-    "firstSeenAt": "2026-12-21T10:50:01.707Z"
-  },
-  {
     "id": "2612.12272",
     "title": "Demystifying Thinking With Images",
     "url": "https://huggingface.co/papers/2612.12272",
     "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly…",
     "publishedAt": "2026-12-08T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 44,
+    "upvotes": 132,
     "org": null,
     "githubRepo": "https://github.com/Irisicy4/DemystifyingTWI",
     "firstSeenAt": "2026-12-21T10:50:01.707Z"
+  },
+  {
+    "id": "2612.31363",
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "url": "https://huggingface.co/papers/2612.31363",
+    "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly…",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 81,
+    "org": "casia",
+    "githubRepo": "https://github.com/Wang-pengfei/WorldMirror-3",
+    "firstSeenAt": "2026-12-21T10:50:01.707Z"
+  },
+  {
+    "id": "2612.10994",
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "url": "https://huggingface.co/papers/2612.10994",
+    "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks…",
+    "publishedAt": "2026-12-07T12:52:03.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 61,
+    "org": "huawei-noah",
+    "githubRepo": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z"
+  },
+  {
+    "id": "2612.19990",
+    "title": "Can Video Generation Models Really Learn to Reason?",
+    "url": "https://huggingface.co/papers/2612.19990",
+    "summary": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It…",
+    "publishedAt": "2026-12-12T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 50,
+    "org": "openmoss-team",
+    "githubRepo": "https://github.com/VideoGym/VideoGym",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z"
+  },
+  {
+    "id": "2612.28863",
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "url": "https://huggingface.co/papers/2612.28863",
+    "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted…",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 45,
+    "org": "tracelite-ai",
+    "githubRepo": "https://github.com/TraceLite-AI/TwinEnv-Bench",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z"
   },
   {
     "id": "2612.29491",
@@ -30,7 +66,7 @@
     "summary": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for…",
     "publishedAt": "2026-12-17T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 24,
+    "upvotes": 34,
     "org": "tencent-hunyuan",
     "lab": "tencent",
     "firstSeenAt": "2026-12-21T10:50:01.707Z"
@@ -42,7 +78,7 @@
     "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce ActionMeshV2, which animates a given 3D asset to follow the motion of a video, by building on generic VecSet latents of…",
     "publishedAt": "2026-12-17T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 3,
+    "upvotes": 5,
     "org": "facebook",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/ActionMeshV2",
@@ -55,11 +91,23 @@
     "summary": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from those driving token savings, and that a common evaluation practice obscures this split: reusing a baseline response to both group problems by budget exhaustion and score accuracy adds a within-baseline term that can reverse…",
     "publishedAt": "2026-12-17T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 1,
+    "upvotes": 4,
     "org": "tencent",
     "lab": "tencent",
     "githubRepo": "https://github.com/shibing624/selfloop-rl",
     "firstSeenAt": "2026-12-21T10:50:01.707Z"
+  },
+  {
+    "id": "2612.31328",
+    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+    "url": "https://huggingface.co/papers/2612.31328",
+    "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into…",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 2,
+    "org": "microsoft",
+    "lab": "microsoft",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z"
   },
   {
     "id": "2612.29867",
@@ -80,7 +128,7 @@
     "summary": "Advertisers sometimes refer to a campaign by an account they no longer use. Our support assistant needs the old account ID to find the campaign, but recommending that account would be a mistake. We deployed a long-term memory system that distinguishes additions from replacements at write time. It keeps superseded records searchable and links them to their successors, so a query mentioning an old ID can retrieve the…",
     "publishedAt": "2026-12-18T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 0,
+    "upvotes": 1,
     "org": "tencent",
     "lab": "tencent",
     "githubRepo": "https://github.com/shibing624/memhub",
@@ -117,7 +165,7 @@
     "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources…",
     "publishedAt": "2026-12-17T17:08:15.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 69,
+    "upvotes": 70,
     "org": "dagroup-pku",
     "githubRepo": "https://github.com/DAGroup-PKU/ESPA",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
@@ -129,10 +177,22 @@
     "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects…",
     "publishedAt": "2026-12-17T17:43:42.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 60,
+    "upvotes": 61,
     "org": "openenvisionlab",
     "githubRepo": "https://github.com/OpenEnvision/WorldAtlas",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
+  },
+  {
+    "id": "2612.29132",
+    "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+    "url": "https://huggingface.co/papers/2612.29132",
+    "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization…",
+    "publishedAt": "2026-12-17T16:56:37.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 55,
+    "org": "lark-lab",
+    "githubRepo": "https://github.com/LARK-AI-Lab/Recurva",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z"
   },
   {
     "id": "2612.25628",
@@ -144,18 +204,6 @@
     "upvotes": 53,
     "org": "scaleai",
     "firstSeenAt": "2026-12-19T09:23:29.757Z"
-  },
-  {
-    "id": "2612.29132",
-    "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-    "url": "https://huggingface.co/papers/2612.29132",
-    "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization…",
-    "publishedAt": "2026-12-17T16:56:37.000Z",
-    "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 53,
-    "org": "lark-lab",
-    "githubRepo": "https://github.com/LARK-AI-Lab/Recurva",
-    "firstSeenAt": "2026-12-18T19:50:25.882Z"
   },
   {
     "id": "2612.27404",
@@ -170,6 +218,18 @@
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
   },
   {
+    "id": "2612.29408",
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "url": "https://huggingface.co/papers/2612.29408",
+    "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and…",
+    "publishedAt": "2026-12-17T18:54:49.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 50,
+    "org": "mbzuai",
+    "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
+    "firstSeenAt": "2026-12-19T09:23:29.757Z"
+  },
+  {
     "id": "2612.29072",
     "title": "PEAR-Go: Learning to Use Robots Efficiently",
     "url": "https://huggingface.co/papers/2612.29072",
@@ -182,25 +242,13 @@
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
   },
   {
-    "id": "2612.29408",
-    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-    "url": "https://huggingface.co/papers/2612.29408",
-    "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and…",
-    "publishedAt": "2026-12-17T18:54:49.000Z",
-    "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 49,
-    "org": "mbzuai",
-    "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
-    "firstSeenAt": "2026-12-19T09:23:29.757Z"
-  },
-  {
     "id": "2612.29005",
     "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
     "url": "https://huggingface.co/papers/2612.29005",
     "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full…",
     "publishedAt": "2026-12-17T15:58:28.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 43,
+    "upvotes": 44,
     "org": "agentic-behavioral-perception",
     "githubRepo": "https://github.com/CoderChen01/agentic-behavioral-perception",
     "firstSeenAt": "2026-12-19T09:23:29.757Z"
@@ -310,7 +358,7 @@
     "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find…",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 45,
+    "upvotes": 46,
     "org": "naver",
     "firstSeenAt": "2026-12-18T05:35:02.740Z"
   },
@@ -345,7 +393,7 @@
     "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 21,
+    "upvotes": 22,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/NVlabs/fastgen",
@@ -407,7 +455,7 @@
     "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 282,
+    "upvotes": 284,
     "org": "deepcybo",
     "githubRepo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
@@ -467,7 +515,7 @@
     "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 16,
+    "upvotes": 17,
     "org": "google",
     "lab": "google-deepmind",
     "firstSeenAt": "2026-12-17T01:49:24.573Z"

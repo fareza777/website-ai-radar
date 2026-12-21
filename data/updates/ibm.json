@@ -1,5 +1,27 @@
 [
   {
+    "id": "77b241e4cebe6687",
+    "lab": "ibm",
+    "title": "How a new hypernetwork enables LLMs to get answers by voting",
+    "url": "https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting",
+    "sourceId": "ibm-research",
+    "sourceName": "IBM Research Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T13:00:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "updatedAt": "2026-12-21T13:00:00.000Z",
+    "excerpt": "The “distributional hypernetwork” allows models to temporarily create different versions of themselves to answer an input on the fly, without retraining.",
+    "summary": "The “distributional hypernetwork” allows models to temporarily create different versions of themselves to answer an input on the fly, without retraining.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 60,
+    "contentHash": "772dfce17d97"
+  },
+  {
     "id": "73eb02b942d68f6f",
     "lab": "ibm",
     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -159,7 +181,7 @@
     "contentHash": "c8cff89f5506",
     "meta": {
       "likes": 3,
-      "downloads": 496,
+      "downloads": 638,
       "repo": "ibm-granite/granite-switch-4.2-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -749,7 +771,7 @@
     "contentHash": "35644ac0db5b",
     "meta": {
       "likes": 1219,
-      "downloads": 57038,
+      "downloads": 59531,
       "repo": "ibm-granite/granite-docling-v2-2b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"

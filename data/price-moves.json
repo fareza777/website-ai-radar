@@ -1,5 +1,82 @@
 [
   {
+    "id": "b5a99c2462996849",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-12-21T21:09:35.031Z",
+    "field": "prompt",
+    "from": 0.02,
+    "to": 0.025,
+    "change": 25
+  },
+  {
+    "id": "c64f8db05ab251ab",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-12-21T21:09:35.031Z",
+    "field": "completion",
+    "from": 0.096,
+    "to": 0.1,
+    "change": 4.2
+  },
+  {
+    "id": "ec6ed3cf4dd01085",
+    "modelId": "moonshotai/kimi-k2.5",
+    "name": "MoonshotAI: Kimi K2.5",
+    "lab": "moonshot",
+    "at": "2026-12-21T21:09:35.031Z",
+    "field": "prompt",
+    "from": 0.5,
+    "to": 0.6,
+    "change": 20
+  },
+  {
+    "id": "74057e5139c37a53",
+    "modelId": "moonshotai/kimi-k2.5",
+    "name": "MoonshotAI: Kimi K2.5",
+    "lab": "moonshot",
+    "at": "2026-12-21T21:09:35.031Z",
+    "field": "completion",
+    "from": 2.5,
+    "to": 3,
+    "change": 20
+  },
+  {
+    "id": "542df608e7005238",
+    "modelId": "qwen/qwen3-235b-a22b-2507",
+    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "lab": "qwen",
+    "at": "2026-12-21T21:09:35.031Z",
+    "field": "prompt",
+    "from": 0.09,
+    "to": 0.14,
+    "change": 55.6
+  },
+  {
+    "id": "a97cf28310075d17",
+    "modelId": "qwen/qwen3-235b-a22b-2507",
+    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "lab": "qwen",
+    "at": "2026-12-21T21:09:35.031Z",
+    "field": "completion",
+    "from": 0.55,
+    "to": 0.8,
+    "change": 45.5
+  },
+  {
+    "id": "7987e88266ca2c0a",
+    "modelId": "google/gemma-3-27b-it",
+    "name": "Google: Gemma 3 27B",
+    "lab": "google-deepmind",
+    "at": "2026-12-21T21:09:35.031Z",
+    "field": "completion",
+    "from": 0.45,
+    "to": 0.16,
+    "change": -64.4
+  },
+  {
     "id": "089788d21ad9f667",
     "modelId": "z-ai/glm-5.1",
     "name": "Z.ai: GLM 5.1",

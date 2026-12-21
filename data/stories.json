@@ -1,34 +1,6 @@
 {
-  "generatedAt": "2026-12-21T10:50:01.707Z",
+  "generatedAt": "2026-12-21T21:09:35.031Z",
   "stories": [
-    {
-      "id": "824b40cdfc0e7280",
-      "title": "Building a photorealistic browser game with GPT-6.3 Astra",
-      "entity": "GPT 6.3 Astra",
-      "labs": [
-        "amazon",
-        "openai"
-      ],
-      "official": 2,
-      "press": 5,
-      "outlets": [
-        "Fortune",
-        "Yahoo Finance",
-        "MacRumors",
-        "The Verge",
-        "CNBC",
-        "WSJ",
-        "Reuters"
-      ],
-      "firstAt": "2026-12-11T18:54:00.000Z",
-      "lastAt": "2026-12-13T00:00:00.000Z",
-      "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
-      "lead": {
-        "kind": "official",
-        "id": "824b40cdfc0e7280"
-      },
-      "importance": 100
-    },
     {
       "id": "4a027f04eea33748",
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -37,21 +9,20 @@
         "google-deepmind"
       ],
       "official": 1,
-      "press": 4,
+      "press": 3,
       "outlets": [
-        "WinBuzzer",
         "Crypto Briefing",
         "The Defiant",
         "Dealroom"
       ],
-      "firstAt": "2026-12-11T14:07:22.000Z",
+      "firstAt": "2026-12-12T20:14:01.000Z",
       "lastAt": "2026-12-15T17:35:52.000Z",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
       "lead": {
         "kind": "official",
         "id": "4a027f04eea33748"
       },
-      "importance": 96
+      "importance": 94
     },
     {
       "id": "e8a3a402c6ac52f2",
@@ -76,6 +47,26 @@
         "id": "e8a3a402c6ac52f2"
       },
       "importance": 91
+    },
+    {
+      "id": "4600b918ad266d3e",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "entity": "Claude Opus 5.6",
+      "labs": [
+        "anthropic",
+        "amazon"
+      ],
+      "official": 2,
+      "press": 0,
+      "outlets": [],
+      "firstAt": "2026-12-21T00:00:00.000Z",
+      "lastAt": "2026-12-21T20:02:35.000Z",
+      "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "lead": {
+        "kind": "official",
+        "id": "4600b918ad266d3e"
+      },
+      "importance": 90
     },
     {
       "id": "a93cc6abc854825d",
@@ -257,21 +248,22 @@
         "mistral"
       ],
       "official": 0,
-      "press": 4,
+      "press": 5,
       "outlets": [
         "Fello AI",
         "OrcaRouter",
         "Crypto Briefing",
-        "shattered.io"
+        "shattered.io",
+        "The Paypers"
       ],
       "firstAt": "2026-12-17T08:00:00.000Z",
-      "lastAt": "2026-12-19T17:38:13.000Z",
+      "lastAt": "2026-12-21T14:01:26.000Z",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8ybk1fYUpab0J2VFZ2YjlsNnY5Z3dlZnlROVVZOGxHZVA3bnNJSzFIaVVGS0Q3V0h0TnZHSmpCMlRGcW9pNFZLcQ?oc=5",
       "lead": {
         "kind": "press",
         "id": "mistral:3c514551517a8c"
       },
-      "importance": 56
+      "importance": 57
     },
     {
       "id": "meta:e136ff8f1b964d",
@@ -320,14 +312,36 @@
         "id": "google-deepmind:799a2fd6069fbd"
       },
       "importance": 56
+    },
+    {
+      "id": "ai21:b85ebde374e793",
+      "title": "AI21 Labs - 2026 Funding Rounds & List of Investors",
+      "entity": null,
+      "labs": [
+        "ai21",
+        "bytedance"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "Tracxn"
+      ],
+      "firstAt": "2026-12-17T03:55:56.000Z",
+      "lastAt": "2026-12-18T08:54:51.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYTIwYmxaa1dRclZXRzFsZUc5dTVUVW5nSUlaazF0ZVdvNkZ4UklkS2pzUk5ySFFwSnJvU1FIM1BWNDdvV0ZJa3gtRERqYlhvWVB6SWswTElCVG9KN2l0eUI5N3p3eGwzVFRNMzdDN2lRdHE2Wmc5TVRvMkdudlpSV3JwT3FEYjVUSVp6bEstQ1ZvdjF5TmRsWWYzTnZSS2lTdFJCaDRLVERHaVRI?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "ai21:b85ebde374e793"
+      },
+      "importance": 52
     }
   ],
   "trending": {
     "entities": [
       {
         "name": "DeepSeek 4.1 Flash",
-        "count": 25,
-        "prev": 2,
+        "count": 21,
+        "prev": 7,
         "labs": [
           "deepseek"
         ]
@@ -341,15 +355,27 @@
         ]
       },
       {
+        "name": "Granite 4.2 3B",
+        "count": 9,
+        "prev": 0,
+        "labs": []
+      },
+      {
+        "name": "Mistral 5 Nano",
+        "count": 8,
+        "prev": 0,
+        "labs": []
+      },
+      {
         "name": "Mistral 5 Flash",
         "count": 8,
         "prev": 0,
         "labs": []
       },
       {
-        "name": "Granite 4.2 3B",
-        "count": 8,
-        "prev": 0,
+        "name": "GLM 5.5",
+        "count": 7,
+        "prev": 1,
         "labs": []
       },
       {
@@ -357,6 +383,15 @@
         "count": 7,
         "prev": 5,
         "labs": [
+          "amazon"
+        ]
+      },
+      {
+        "name": "Claude Opus 5.6",
+        "count": 6,
+        "prev": 0,
+        "labs": [
+          "anthropic",
           "amazon"
         ]
       },
@@ -377,16 +412,13 @@
         ]
       },
       {
-        "name": "Mistral 5 Nano",
-        "count": 6,
-        "prev": 0,
-        "labs": []
-      },
-      {
-        "name": "GLM 5.5",
+        "name": "Claude Sonnet 5.6",
         "count": 5,
-        "prev": 1,
-        "labs": []
+        "prev": 0,
+        "labs": [
+          "anthropic",
+          "amazon"
+        ]
       },
       {
         "name": "Qwen 4 Max",
@@ -401,62 +433,45 @@
         "labs": []
       },
       {
-        "name": "Claude Opus 5.5",
+        "name": "Gemini 4 Hydrogen",
         "count": 3,
         "prev": 1,
-        "labs": [
-          "amazon"
-        ]
-      },
-      {
-        "name": "Qwen 4 35B",
-        "count": 3,
-        "prev": 3,
-        "labs": [
-          "tencent"
-        ]
-      },
-      {
-        "name": "Qwen 4",
-        "count": 3,
-        "prev": 3,
         "labs": []
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 45,
-        "prev": 52,
+        "count": 48,
+        "prev": 48,
         "labs": [
-          "google-deepmind",
-          "openai",
           "anthropic",
+          "openai",
+          "google-deepmind",
           "meta",
           "mistral",
           "cohere",
           "qwen",
+          "ibm",
           "amazon",
-          "nvidia",
-          "ibm"
+          "nvidia"
         ]
       },
       {
         "name": "agents",
-        "count": 43,
-        "prev": 45,
+        "count": 41,
+        "prev": 38,
         "labs": [
-          "google-deepmind",
-          "openai",
           "anthropic",
-          "meta",
+          "openai",
+          "google-deepmind",
           "mistral",
           "cohere",
           "microsoft",
           "qwen",
+          "ibm",
           "amazon",
-          "nvidia",
-          "ibm"
+          "nvidia"
         ]
       },
       {
@@ -464,9 +479,9 @@
         "count": 21,
         "prev": 7,
         "labs": [
-          "google-deepmind",
-          "openai",
           "anthropic",
+          "openai",
+          "google-deepmind",
           "deepseek",
           "meta",
           "mistral",
@@ -478,11 +493,11 @@
       {
         "name": "safety",
         "count": 10,
-        "prev": 4,
+        "prev": 6,
         "labs": [
-          "google-deepmind",
-          "openai",
           "anthropic",
+          "openai",
+          "google-deepmind",
           "meta",
           "cohere",
           "microsoft",
@@ -495,22 +510,23 @@
         "count": 9,
         "prev": 2,
         "labs": [
-          "openai",
           "anthropic",
+          "openai",
           "mistral",
           "amazon"
         ]
       },
       {
         "name": "audio",
-        "count": 6,
-        "prev": 6,
+        "count": 5,
+        "prev": 7,
         "labs": [
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "tencent",
           "qwen",
-          "ibm"
+          "ibm",
+          "amazon"
         ]
       },
       {
@@ -518,8 +534,8 @@
         "count": 4,
         "prev": 0,
         "labs": [
-          "google-deepmind",
           "anthropic",
+          "google-deepmind",
           "amazon",
           "nvidia"
         ]
@@ -529,8 +545,8 @@
         "count": 3,
         "prev": 2,
         "labs": [
-          "openai",
           "anthropic",
+          "openai",
           "amazon",
           "nvidia"
         ]

@@ -1,5 +1,123 @@
 [
   {
+    "id": "edf5c4e28b38542e",
+    "lab": "amazon",
+    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T20:25:00.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "updatedAt": "2026-12-21T20:25:00.000Z",
+    "excerpt": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work…",
+    "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "coding"
+    ],
+    "importance": 75,
+    "contentHash": "fe6247df603c"
+  },
+  {
+    "id": "dd8070af335a11f8",
+    "lab": "amazon",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T19:58:28.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "updatedAt": "2026-12-21T19:58:28.000Z",
+    "excerpt": "Today, we’re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS . Claude Opus 5.6 is the most intelligent Opus model for complex coding and professional work. Claude Sonnet 5.6 is a step up for the coding, agent, and knowledge work teams run on every day. AWS provides tools you can use to apply controls to your use of both models hosted on Amazon Bedrock. AWS Identity and…",
+    "summary": "Today, we’re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS .",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 75,
+    "contentHash": "b70b6dc04548"
+  },
+  {
+    "id": "f3f3be545e9648fe",
+    "lab": "amazon",
+    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T19:48:44.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "updatedAt": "2026-12-21T19:48:44.000Z",
+    "excerpt": "Many enterprises still run thousands of integration workflows on platforms such as Informatica PowerCenter and IBM DataStage. These platforms were built for on-premises data centers and scheduled batch jobs, not for cloud-native architectures or AI-driven applications. Moving them off is hard. A manual migration typically takes 12–18 months, costs millions of dollars, and depends on engineers who still know the…",
+    "summary": "Many enterprises still run thousands of integration workflows on platforms such as Informatica PowerCenter and IBM DataStage.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 50,
+    "contentHash": "7dcbc8c9fe63"
+  },
+  {
+    "id": "fd5314a234c7d942",
+    "lab": "amazon",
+    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T19:01:49.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "updatedAt": "2026-12-21T19:01:49.000Z",
+    "excerpt": "We are pleased to introduce the fifth generation of the AWS Elastic Fabric Adapter (EFA), built on the AWS Nitro System. EFAv5 is available on Amazon Elastic Compute Cloud (Amazon EC2) P7n UltraServers, accelerated by NVIDIA Vera Rubin NVL72, along with the Trn3SR, Trn4, and C9gn instances. EFAv5 provides up to a 10x message rate improvement, a 4x throughput improvement, and a step change in latency compared to…",
+    "summary": "We are pleased to introduce the fifth generation of the AWS Elastic Fabric Adapter (EFA), built on the AWS Nitro System.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [],
+    "importance": 65,
+    "contentHash": "43c1de323a58"
+  },
+  {
+    "id": "fa2c2fbdf20bf55d",
+    "lab": "amazon",
+    "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+    "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T19:00:09.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "updatedAt": "2026-12-21T19:00:09.000Z",
+    "excerpt": "Tax and regulatory authorities expect a business to substantiate every financial transaction it reports. A transaction is rarely a single event in a single system. Paying a supplier, for example, depends on a chain of processes: the goods or services are ordered, delivered, invoiced, and finally paid. Each process produces its own documents, such as a purchase order, a delivery note, an invoice, and a payment…",
+    "summary": "Tax and regulatory authorities expect a business to substantiate every financial transaction it reports.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "coding",
+      "audio"
+    ],
+    "importance": 50,
+    "contentHash": "5e4b3bf62168"
+  },
+  {
     "id": "e8a3a402c6ac52f2",
     "lab": "amazon",
     "title": "Introducing GLM 5.4 on Amazon Bedrock",
@@ -1846,7 +1964,7 @@
     "contentHash": "afbb4ed9195d",
     "meta": {
       "likes": 7,
-      "downloads": 30412,
+      "downloads": 30895,
       "repo": "amazon/chronos-3-mini",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -1875,7 +1993,7 @@
     "contentHash": "e283ef281376",
     "meta": {
       "likes": 5,
-      "downloads": 38752,
+      "downloads": 39490,
       "repo": "amazon/chronos-3-small",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -1904,7 +2022,7 @@
     "contentHash": "7dbe048af3ac",
     "meta": {
       "likes": 38,
-      "downloads": 10673,
+      "downloads": 11135,
       "repo": "amazon/chronos-3-large",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -1932,8 +2050,8 @@
     "importance": 66,
     "contentHash": "3f35f6e5664e",
     "meta": {
-      "likes": 107,
-      "downloads": 20968,
+      "likes": 108,
+      "downloads": 21673,
       "repo": "amazon/chronos-3-base",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -2375,7 +2493,7 @@
     "contentHash": "d8bb331b76d0",
     "meta": {
       "likes": 6,
-      "downloads": 23459,
+      "downloads": 23792,
       "repo": "amazon/chronos-3-tiny",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"

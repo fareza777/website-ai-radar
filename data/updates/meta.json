@@ -1,5 +1,29 @@
 [
   {
+    "id": "d2eebd652eb2fbc7",
+    "lab": "meta",
+    "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+    "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography",
+    "sourceId": "meta-eng",
+    "sourceName": "Engineering at Meta",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T17:00:08.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "updatedAt": "2026-12-21T17:00:08.000Z",
+    "excerpt": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term. We plan to complete our planned mitigations by the end of…",
+    "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "safety"
+    ],
+    "importance": 55,
+    "contentHash": "9db02aba536d"
+  },
+  {
     "id": "a2d032dcc31b5d3c",
     "lab": "meta",
     "title": "MetaTextRecommender",
@@ -52,6 +76,37 @@
     "contentHash": "ed26e39ceb6d"
   },
   {
+    "id": "bb50e537c9f0b788",
+    "lab": "meta",
+    "title": "ActionMeshV2",
+    "url": "https://huggingface.co/facebook/ActionMeshV2",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-10T11:37:44.000Z",
+    "firstSeenAt": "2026-12-21T21:09:35.031Z",
+    "updatedAt": "2026-12-10T11:37:44.000Z",
+    "excerpt": "image-to-3d · license: other",
+    "summary": "Meta AI published the ActionMeshV2 model on Hugging Face for image to 3d. License: other.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "multimodal"
+    ],
+    "importance": 70,
+    "contentHash": "a6760cf72f9e",
+    "meta": {
+      "likes": 75,
+      "downloads": 51,
+      "repo": "facebook/ActionMeshV2",
+      "pipeline": "image-to-3d",
+      "license": "other"
+    }
+  },
+  {
     "id": "250035e3525c6474",
     "lab": "meta",
     "title": "surround",
@@ -72,11 +127,11 @@
     "tags": [
       "multimodal"
     ],
-    "importance": 65,
+    "importance": 66,
     "contentHash": "686227db2382",
     "meta": {
-      "likes": 19,
-      "downloads": 73,
+      "likes": 20,
+      "downloads": 88,
       "repo": "facebook/surround",
       "pipeline": "image-to-video",
       "license": "other"
@@ -200,8 +255,8 @@
     "importance": 77,
     "contentHash": "bf4003e35c1e",
     "meta": {
-      "likes": 609,
-      "downloads": 94695,
+      "likes": 610,
+      "downloads": 99975,
       "repo": "facebook/universal-brain-base",
       "license": "cc-by-nc-4.0"
     }
@@ -229,7 +284,7 @@
     "contentHash": "fa10f057fc88",
     "meta": {
       "likes": 12,
-      "downloads": 7512,
+      "downloads": 7661,
       "repo": "facebook/universal-brain-xtiny",
       "license": "cc-by-nc-4.0"
     }
@@ -256,8 +311,8 @@
     "importance": 75,
     "contentHash": "ab003ca9be90",
     "meta": {
-      "likes": 359,
-      "downloads": 4312,
+      "likes": 361,
+      "downloads": 4397,
       "repo": "facebook/loopmap",
       "license": "other"
     }
@@ -283,10 +338,10 @@
     "tags": [
       "audio"
     ],
-    "importance": 73,
+    "importance": 74,
     "contentHash": "93742bca12d6",
     "meta": {
-      "likes": 195,
+      "likes": 215,
       "downloads": 0,
       "repo": "facebook/DeFormer",
       "pipeline": "audio-to-audio",
@@ -317,8 +372,8 @@
     "importance": 77,
     "contentHash": "ff913f7032c6",
     "meta": {
-      "likes": 570,
-      "downloads": 1210,
+      "likes": 574,
+      "downloads": 1245,
       "repo": "facebook/grog3d",
       "pipeline": "image-to-3d",
       "license": "fair-noncommercial-research-license"
@@ -348,8 +403,8 @@
     "importance": 67,
     "contentHash": "68f5aedce0a0",
     "meta": {
-      "likes": 27,
-      "downloads": 293,
+      "likes": 28,
+      "downloads": 301,
       "repo": "facebook/MobileLLM-R2-2.5B",
       "pipeline": "text-generation",
       "license": "fair-noncommercial-research-license"
@@ -864,7 +919,7 @@
     "importance": 68,
     "contentHash": "3f7811be5be5",
     "meta": {
-      "likes": 39,
+      "likes": 40,
       "downloads": 33,
       "repo": "facebook/meta-encoder",
       "pipeline": "feature-extraction",
