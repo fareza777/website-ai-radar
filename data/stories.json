@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:29:50.045Z",
+  "generatedAt": "2026-12-21T10:50:01.707Z",
   "stories": [
     {
       "id": "824b40cdfc0e7280",
@@ -250,31 +250,6 @@
       "importance": 58
     },
     {
-      "id": "zai:7b702af5bff58b",
-      "title": "GLM-5.4 API Endpoints Differ Up to Sevenfold in Speed and Sixfold in Cost Per Task",
-      "entity": "GLM 5.4",
-      "labs": [
-        "zai"
-      ],
-      "official": 0,
-      "press": 5,
-      "outlets": [
-        "Crypto Briefing",
-        "Wisevoter",
-        "www.tokenpost.com",
-        "OrcaRouter",
-        "Digg"
-      ],
-      "firstAt": "2026-12-11T01:55:06.000Z",
-      "lastAt": "2026-12-12T14:02:25.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHBETWFJN0lrSmVzdXZjc0hnNVFIVDlFR2lvazJRRDZJSXNZSGJ2Qzdkd1ZMdFpkU3hKcEdmTjdXV0xFel94SDlKbk42Q2UwM080a0k4UjRFNk5EYUV6TzlNZmdqSE5YdGJhXzA1eGZ6SWYxMlRQX2FHbzJBN3NqdzBabEFMdFU?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "zai:7b702af5bff58b"
-      },
-      "importance": 57
-    },
-    {
       "id": "mistral:3c514551517a8c",
       "title": "Mistral 5 Nano and Flash: Price, Benchmarks and Can a Mac Run Them?",
       "entity": "Mistral 5 Nano",
@@ -297,14 +272,62 @@
         "id": "mistral:3c514551517a8c"
       },
       "importance": 56
+    },
+    {
+      "id": "meta:e136ff8f1b964d",
+      "title": "JeffyG Qwen4-35B-A3B llama.cpp agent speed",
+      "entity": "Qwen 4 35B",
+      "labs": [
+        "meta",
+        "qwen"
+      ],
+      "official": 0,
+      "press": 3,
+      "outlets": [
+        "ServeTheHome",
+        "XDA",
+        "Digg"
+      ],
+      "firstAt": "2026-12-12T00:04:24.000Z",
+      "lastAt": "2026-12-19T10:07:32.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ2tKdV9JVVp1SzM2UHVZTXFfb2FQTUhVc0pZdnFUdW5HdV9xeGg3Sng0eGF3NUp1b2R5cEgyeTlSUDFnX2RMaW0xbjJpQlpvcUJsWXJlVnpNb2wzdFEtdDg0NEs3TDc1NUNRWFV0eFlVWTRHTHpvcEIzOGtMVlFCdzJranc0TDVOaHJmMWl4dlQxSmxZY0JPSDZfVkRob0lMdW5QR3JMZ1UxR0NROHVzeUY2emtOeGpzSnZ0RDcyOHNkRXhVdklGZUF2eU9ETlJqN0U4MTA3cw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "meta:e136ff8f1b964d"
+      },
+      "importance": 56
+    },
+    {
+      "id": "google-deepmind:799a2fd6069fbd",
+      "title": "Neel Nanda Resigns From Google DeepMind and Urges AI Slowdown",
+      "entity": null,
+      "labs": [
+        "google-deepmind"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "The Defiant",
+        "Unite.AI",
+        "Hacked.com",
+        "The American Bazaar"
+      ],
+      "firstAt": "2026-12-18T21:16:59.000Z",
+      "lastAt": "2026-12-18T23:10:06.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0hrMUg0QmhaVDRETngxQThaQkc5YV9SN1ZQRGNOYnc0eldZZEZxaEoyWUw0QTYxRW5nUUxFdDBVNU53VUc4TERESEdTMVRKemZsTUtvV1c0bGVIV1pLY2VWWG5SeUV5c0VValRzVjZWcDB1cUcxQ0h1am9OcThUOEdlcEpEb0otY01z?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "google-deepmind:799a2fd6069fbd"
+      },
+      "importance": 56
     }
   ],
   "trending": {
     "entities": [
       {
         "name": "DeepSeek 4.1 Flash",
-        "count": 26,
-        "prev": 1,
+        "count": 25,
+        "prev": 2,
         "labs": [
           "deepseek"
         ]
@@ -330,6 +353,14 @@
         "labs": []
       },
       {
+        "name": "GLM 5.4",
+        "count": 7,
+        "prev": 5,
+        "labs": [
+          "amazon"
+        ]
+      },
+      {
         "name": "Mistral 5",
         "count": 6,
         "prev": 0,
@@ -352,20 +383,16 @@
         "labs": []
       },
       {
-        "name": "GLM 5.4",
-        "count": 6,
-        "prev": 5,
-        "labs": [
-          "amazon"
-        ]
+        "name": "GLM 5.5",
+        "count": 5,
+        "prev": 1,
+        "labs": []
       },
       {
-        "name": "Claude Haiku 5.5",
+        "name": "Qwen 4 Max",
         "count": 3,
         "prev": 0,
-        "labs": [
-          "amazon"
-        ]
+        "labs": []
       },
       {
         "name": "Claude 5.1",
@@ -374,44 +401,44 @@
         "labs": []
       },
       {
-        "name": "GLM 5.5",
-        "count": 3,
-        "prev": 1,
-        "labs": []
-      },
-      {
         "name": "Claude Opus 5.5",
         "count": 3,
-        "prev": 2,
+        "prev": 1,
         "labs": [
           "amazon"
         ]
       },
       {
-        "name": "Gemini 4",
+        "name": "Qwen 4 35B",
         "count": 3,
-        "prev": 13,
+        "prev": 3,
         "labs": [
-          "google-deepmind"
+          "tencent"
         ]
+      },
+      {
+        "name": "Qwen 4",
+        "count": 3,
+        "prev": 3,
+        "labs": []
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 46,
+        "count": 45,
         "prev": 52,
         "labs": [
-          "anthropic",
           "google-deepmind",
           "openai",
+          "anthropic",
           "meta",
           "mistral",
           "cohere",
           "qwen",
-          "ibm",
           "amazon",
-          "nvidia"
+          "nvidia",
+          "ibm"
         ]
       },
       {
@@ -419,27 +446,27 @@
         "count": 43,
         "prev": 45,
         "labs": [
-          "anthropic",
           "google-deepmind",
           "openai",
+          "anthropic",
           "meta",
           "mistral",
           "cohere",
           "microsoft",
           "qwen",
-          "ibm",
           "amazon",
-          "nvidia"
+          "nvidia",
+          "ibm"
         ]
       },
       {
         "name": "multimodal",
-        "count": 20,
+        "count": 21,
         "prev": 7,
         "labs": [
-          "anthropic",
           "google-deepmind",
           "openai",
+          "anthropic",
           "deepseek",
           "meta",
           "mistral",
@@ -453,9 +480,9 @@
         "count": 10,
         "prev": 4,
         "labs": [
-          "anthropic",
           "google-deepmind",
           "openai",
+          "anthropic",
           "meta",
           "cohere",
           "microsoft",
@@ -468,8 +495,8 @@
         "count": 9,
         "prev": 2,
         "labs": [
-          "anthropic",
           "openai",
+          "anthropic",
           "mistral",
           "amazon"
         ]
@@ -489,11 +516,10 @@
       {
         "name": "rag",
         "count": 4,
-        "prev": 4,
+        "prev": 0,
         "labs": [
-          "anthropic",
           "google-deepmind",
-          "tencent",
+          "anthropic",
           "amazon",
           "nvidia"
         ]
@@ -503,8 +529,8 @@
         "count": 3,
         "prev": 2,
         "labs": [
-          "anthropic",
           "openai",
+          "anthropic",
           "amazon",
           "nvidia"
         ]

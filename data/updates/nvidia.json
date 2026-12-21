@@ -1,5 +1,34 @@
 [
   {
+    "id": "66c4dd02f544b1e6",
+    "lab": "nvidia",
+    "title": "TensorRT-LLM v1.4.0",
+    "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8",
+    "sourceId": "tensorrt-llm",
+    "sourceName": "GitHub · NVIDIA/TensorRT-LLM",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T08:04:29.000Z",
+    "firstSeenAt": "2026-12-21T10:50:01.707Z",
+    "updatedAt": "2026-12-21T08:04:29.000Z",
+    "excerpt": "Highlights Known Issues MiniMax-H3 video generation with CPU offloading may produce outputs that differ slightly from runs without offloading. Serving with the default KV cache manager V2 may crash and stop serving all requests when a request outgrows the KV cache capacity with chunked prefill enabled. Server startup with the default KV cache manager V2 may fail with a CUDA invalid-argument error when GPU memory…",
+    "summary": "NVIDIA shipped TensorRT-LLM v1.4.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "multimodal"
+    ],
+    "importance": 40,
+    "contentHash": "a519dea14d72",
+    "meta": {
+      "version": "v1.4.0",
+      "semver": "minor",
+      "repo": "NVIDIA/TensorRT-LLM"
+    }
+  },
+  {
     "id": "d956c71f85e932c7",
     "lab": "nvidia",
     "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
@@ -42,10 +71,10 @@
     "tags": [
       "30B-A3B"
     ],
-    "importance": 71,
+    "importance": 72,
     "contentHash": "24276969f78d",
     "meta": {
-      "likes": 441,
+      "likes": 560,
       "downloads": 4868,
       "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "pipeline": "text-generation",
@@ -1305,7 +1334,7 @@
     "importance": 67,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 128,
+      "likes": 131,
       "downloads": 70797,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
@@ -1790,7 +1819,7 @@
     "contentHash": "f07de344f3a8",
     "meta": {
       "likes": 98,
-      "downloads": 4443,
+      "downloads": 4243,
       "repo": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
       "pipeline": "text-generation",
       "license": "other"
@@ -1837,11 +1866,11 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 61,
+    "importance": 62,
     "contentHash": "51b87fd943b6",
     "meta": {
-      "likes": 25,
-      "downloads": 1755,
+      "likes": 27,
+      "downloads": 1798,
       "repo": "nvidia/Kumo-Labs-Tabular-Language-Predictor",
       "pipeline": "tabular-classification",
       "license": "openmdw-1.1"
@@ -2036,7 +2065,7 @@
     "contentHash": "e31b5c5bcd6b",
     "meta": {
       "likes": 41,
-      "downloads": 914,
+      "downloads": 929,
       "repo": "nvidia/Qwen3.8-27B-SoloSpec",
       "pipeline": "text-generation",
       "license": "other"
@@ -3809,7 +3838,7 @@
     "contentHash": "6c39ac2571f4",
     "meta": {
       "likes": 76,
-      "downloads": 18213,
+      "downloads": 19096,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
     }

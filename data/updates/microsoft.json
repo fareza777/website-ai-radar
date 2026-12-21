@@ -135,7 +135,7 @@
     "importance": 61,
     "contentHash": "480641192ba5",
     "meta": {
-      "likes": 25,
+      "likes": 26,
       "downloads": 0,
       "repo": "microsoft/moge-3-vitg",
       "pipeline": "depth-estimation",
@@ -239,10 +239,10 @@
       "9B",
       "multimodal"
     ],
-    "importance": 61,
+    "importance": 62,
     "contentHash": "09e9e3ac10d4",
     "meta": {
-      "likes": 26,
+      "likes": 27,
       "downloads": 7069,
       "repo": "microsoft/Sico-GUI-9B",
       "pipeline": "image-text-to-text",
@@ -277,6 +277,38 @@
       "likes": 92,
       "downloads": 3832,
       "repo": "microsoft/Sico-GUI-4B",
+      "pipeline": "image-text-to-text",
+      "license": "mit"
+    }
+  },
+  {
+    "id": "07c1012cf5b9a5bb",
+    "lab": "microsoft",
+    "title": "Sico-GUI-0.8B",
+    "url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
+    "sourceId": "microsoft-hf",
+    "sourceName": "Hugging Face · microsoft",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-04T07:06:48.000Z",
+    "firstSeenAt": "2026-12-21T10:50:01.707Z",
+    "updatedAt": "2026-12-04T07:06:48.000Z",
+    "excerpt": "image-text-to-text · license: mit",
+    "summary": "Microsoft published the Sico-GUI-0.8B model on Hugging Face for multimodal (image + text). License: mit.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "0.8B",
+      "multimodal"
+    ],
+    "importance": 60,
+    "contentHash": "0a2b8d15b0fd",
+    "meta": {
+      "likes": 15,
+      "downloads": 1990,
+      "repo": "microsoft/Sico-GUI-0.8B",
       "pipeline": "image-text-to-text",
       "license": "mit"
     }
@@ -352,7 +384,7 @@
     "importance": 68,
     "contentHash": "cb8c6a90fd37",
     "meta": {
-      "likes": 177,
+      "likes": 178,
       "downloads": 20348,
       "repo": "microsoft/Aion-1.0-Instruct-2.3B",
       "pipeline": "text-generation",
@@ -950,8 +982,8 @@
     "importance": 69,
     "contentHash": "55470560c200",
     "meta": {
-      "likes": 224,
-      "downloads": 3826,
+      "likes": 223,
+      "downloads": 3768,
       "repo": "microsoft/Mage-VL-Cowork",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1312,7 +1344,7 @@
     "contentHash": "c7ac7f097f76",
     "meta": {
       "likes": 37,
-      "downloads": 2143,
+      "downloads": 2097,
       "repo": "microsoft/Sentiment-Analysis-7B",
       "pipeline": "text-generation",
       "license": "mit"
@@ -1467,7 +1499,7 @@
     "contentHash": "f2a424fdb314",
     "meta": {
       "likes": 28,
-      "downloads": 1197,
+      "downloads": 1176,
       "repo": "microsoft/UserRepGen-4B",
       "pipeline": "text-generation",
       "license": "mit"
@@ -1753,7 +1785,7 @@
     "contentHash": "99680487b517",
     "meta": {
       "likes": 25,
-      "downloads": 3040,
+      "downloads": 3084,
       "repo": "microsoft/UserLM-2.0",
       "pipeline": "text-generation",
       "license": "mit"
@@ -1862,7 +1894,7 @@
     "contentHash": "508a2d739bfa",
     "meta": {
       "likes": 56,
-      "downloads": 1078,
+      "downloads": 1090,
       "repo": "microsoft/AesCode-32B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1894,7 +1926,7 @@
     "contentHash": "4f0bc4169b75",
     "meta": {
       "likes": 76,
-      "downloads": 2530,
+      "downloads": 2505,
       "repo": "microsoft/AesCode-8B",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"

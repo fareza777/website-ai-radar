@@ -1,5 +1,49 @@
 [
   {
+    "id": "089788d21ad9f667",
+    "modelId": "z-ai/glm-5.1",
+    "name": "Z.ai: GLM 5.1",
+    "lab": "zai",
+    "at": "2026-12-21T10:50:01.707Z",
+    "field": "prompt",
+    "from": 0.94,
+    "to": 0.966,
+    "change": 2.8
+  },
+  {
+    "id": "df8681824da23e0c",
+    "modelId": "z-ai/glm-5.1",
+    "name": "Z.ai: GLM 5.1",
+    "lab": "zai",
+    "at": "2026-12-21T10:50:01.707Z",
+    "field": "completion",
+    "from": 2.95,
+    "to": 3.036,
+    "change": 2.9
+  },
+  {
+    "id": "7fda335b76a866ba",
+    "modelId": "z-ai/glm-5.1:tee",
+    "name": "Z.ai: GLM 5.1 (TEE)",
+    "lab": "zai",
+    "at": "2026-12-21T10:50:01.707Z",
+    "field": "prompt",
+    "from": 0.94,
+    "to": 1.25,
+    "change": 33
+  },
+  {
+    "id": "e5e90214697c0123",
+    "modelId": "z-ai/glm-5.1:tee",
+    "name": "Z.ai: GLM 5.1 (TEE)",
+    "lab": "zai",
+    "at": "2026-12-21T10:50:01.707Z",
+    "field": "completion",
+    "from": 2.95,
+    "to": 4,
+    "change": 35.6
+  },
+  {
     "id": "72ac9f99668b23a0",
     "modelId": "amazon/ergo-1.0",
     "name": "Amazon Ergo",

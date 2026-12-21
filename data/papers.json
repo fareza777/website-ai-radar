@@ -1,5 +1,92 @@
 [
   {
+    "id": "2612.31363",
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "url": "https://huggingface.co/papers/2612.31363",
+    "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly…",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 44,
+    "org": "casia",
+    "githubRepo": "https://github.com/Wang-pengfei/WorldMirror-3",
+    "firstSeenAt": "2026-12-21T10:50:01.707Z"
+  },
+  {
+    "id": "2612.12272",
+    "title": "Demystifying Thinking With Images",
+    "url": "https://huggingface.co/papers/2612.12272",
+    "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly…",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 44,
+    "org": null,
+    "githubRepo": "https://github.com/Irisicy4/DemystifyingTWI",
+    "firstSeenAt": "2026-12-21T10:50:01.707Z"
+  },
+  {
+    "id": "2612.29491",
+    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+    "url": "https://huggingface.co/papers/2612.29491",
+    "summary": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for…",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 24,
+    "org": "tencent-hunyuan",
+    "lab": "tencent",
+    "firstSeenAt": "2026-12-21T10:50:01.707Z"
+  },
+  {
+    "id": "2612.29558",
+    "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+    "url": "https://huggingface.co/papers/2612.29558",
+    "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce ActionMeshV2, which animates a given 3D asset to follow the motion of a video, by building on generic VecSet latents of…",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 3,
+    "org": "facebook",
+    "lab": "meta",
+    "githubRepo": "https://github.com/facebookresearch/ActionMeshV2",
+    "firstSeenAt": "2026-12-21T10:50:01.707Z"
+  },
+  {
+    "id": "2612.28220",
+    "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+    "url": "https://huggingface.co/papers/2612.28220",
+    "summary": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from those driving token savings, and that a common evaluation practice obscures this split: reusing a baseline response to both group problems by budget exhaustion and score accuracy adds a within-baseline term that can reverse…",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 1,
+    "org": "tencent",
+    "lab": "tencent",
+    "githubRepo": "https://github.com/shibing624/selfloop-rl",
+    "firstSeenAt": "2026-12-21T10:50:01.707Z"
+  },
+  {
+    "id": "2612.29867",
+    "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+    "url": "https://huggingface.co/papers/2612.29867",
+    "summary": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its role in one-step…",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 1,
+    "org": "meta",
+    "lab": "meta",
+    "firstSeenAt": "2026-12-21T10:50:01.707Z"
+  },
+  {
+    "id": "2612.30884",
+    "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+    "url": "https://huggingface.co/papers/2612.30884",
+    "summary": "Advertisers sometimes refer to a campaign by an account they no longer use. Our support assistant needs the old account ID to find the campaign, but recommending that account would be a mistake. We deployed a long-term memory system that distinguishes additions from replacements at write time. It keeps superseded records searchable and links them to their successors, so a query mentioning an old ID can retrieve the…",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "submittedAt": "2026-12-21T00:00:00.000Z",
+    "upvotes": 0,
+    "org": "tencent",
+    "lab": "tencent",
+    "githubRepo": "https://github.com/shibing624/memhub",
+    "firstSeenAt": "2026-12-21T10:50:01.707Z"
+  },
+  {
     "id": "2612.23279",
     "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
     "url": "https://huggingface.co/papers/2612.23279",
@@ -18,7 +105,7 @@
     "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing…",
     "publishedAt": "2026-12-17T14:40:56.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 88,
+    "upvotes": 89,
     "org": "infrec-cardinal",
     "githubRepo": "https://github.com/Tulirous/ARC-AGI-3D",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -65,7 +152,7 @@
     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization…",
     "publishedAt": "2026-12-17T16:56:37.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 52,
+    "upvotes": 53,
     "org": "lark-lab",
     "githubRepo": "https://github.com/LARK-AI-Lab/Recurva",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -77,7 +164,7 @@
     "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current…",
     "publishedAt": "2026-12-16T19:04:53.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 50,
+    "upvotes": 51,
     "org": "maum-ai",
     "githubRepo": "https://github.com/worv-ai/COOK-E",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
@@ -101,7 +188,7 @@
     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and…",
     "publishedAt": "2026-12-17T18:54:49.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 48,
+    "upvotes": 49,
     "org": "mbzuai",
     "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
     "firstSeenAt": "2026-12-19T09:23:29.757Z"
@@ -119,6 +206,18 @@
     "firstSeenAt": "2026-12-19T09:23:29.757Z"
   },
   {
+    "id": "2612.27713",
+    "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+    "url": "https://huggingface.co/papers/2612.27713",
+    "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up…",
+    "publishedAt": "2026-12-17T01:09:35.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 15,
+    "org": "nvidia",
+    "lab": "nvidia",
+    "firstSeenAt": "2026-12-18T05:35:02.740Z"
+  },
+  {
     "id": "2612.28290",
     "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
     "url": "https://huggingface.co/papers/2612.28290",
@@ -130,18 +229,6 @@
     "lab": "google-deepmind",
     "githubRepo": "https://github.com/cirrus-agents/cirrus-search",
     "firstSeenAt": "2026-12-19T00:39:36.612Z"
-  },
-  {
-    "id": "2612.27713",
-    "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-    "url": "https://huggingface.co/papers/2612.27713",
-    "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up…",
-    "publishedAt": "2026-12-17T01:09:35.000Z",
-    "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 13,
-    "org": "nvidia",
-    "lab": "nvidia",
-    "firstSeenAt": "2026-12-18T05:35:02.740Z"
   },
   {
     "id": "2612.29367",
@@ -188,7 +275,7 @@
     "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 193,
+    "upvotes": 263,
     "org": "baai",
     "firstSeenAt": "2026-12-17T17:57:54.589Z"
   },
@@ -199,7 +286,7 @@
     "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against…",
     "publishedAt": "2026-12-07T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 109,
+    "upvotes": 110,
     "org": null,
     "githubRepo": "https://github.com/Linxi000/attention-misalignment",
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
@@ -217,6 +304,17 @@
     "firstSeenAt": "2026-12-17T10:01:53.011Z"
   },
   {
+    "id": "2612.21769",
+    "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+    "url": "https://huggingface.co/papers/2612.21769",
+    "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find…",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "submittedAt": "2026-12-17T00:00:00.000Z",
+    "upvotes": 45,
+    "org": "naver",
+    "firstSeenAt": "2026-12-18T05:35:02.740Z"
+  },
+  {
     "id": "2612.26075",
     "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
     "url": "https://huggingface.co/papers/2612.26075",
@@ -227,17 +325,6 @@
     "org": "vclab-hkpu",
     "githubRepo": "https://github.com/PolyU-VCLab/StreamDuo",
     "firstSeenAt": "2026-12-17T17:57:54.589Z"
-  },
-  {
-    "id": "2612.21769",
-    "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-    "url": "https://huggingface.co/papers/2612.21769",
-    "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find…",
-    "publishedAt": "2026-12-15T00:00:00.000Z",
-    "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 43,
-    "org": "naver",
-    "firstSeenAt": "2026-12-18T05:35:02.740Z"
   },
   {
     "id": "2612.23913",
@@ -258,7 +345,7 @@
     "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts…",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "submittedAt": "2026-12-17T00:00:00.000Z",
-    "upvotes": 20,
+    "upvotes": 21,
     "org": "nvidia",
     "lab": "nvidia",
     "githubRepo": "https://github.com/NVlabs/fastgen",
@@ -320,7 +407,7 @@
     "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled…",
     "publishedAt": "2026-12-14T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 278,
+    "upvotes": 282,
     "org": "deepcybo",
     "githubRepo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
@@ -368,7 +455,7 @@
     "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose Edge-Expert VLA (EE-VLA), an…",
     "publishedAt": "2026-12-10T00:00:00.000Z",
     "submittedAt": "2026-12-16T00:00:00.000Z",
-    "upvotes": 19,
+    "upvotes": 20,
     "org": "meta",
     "lab": "meta",
     "firstSeenAt": "2026-12-16T08:41:37.570Z"
