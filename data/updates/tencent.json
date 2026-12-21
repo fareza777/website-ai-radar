@@ -23,7 +23,7 @@
     "importance": 76,
     "contentHash": "b21ddb76703b",
     "meta": {
-      "likes": 23,
+      "likes": 24,
       "downloads": 3696,
       "repo": "tencent/Qwen4-35B-A3B-DSpine2-b8",
       "pipeline": "text-generation",
@@ -431,6 +431,38 @@
     }
   },
   {
+    "id": "bc7ab5b9ef7631f0",
+    "lab": "tencent",
+    "title": "WeMM-Decision-27B",
+    "url": "https://huggingface.co/tencent/WeMM-Decision-27B",
+    "sourceId": "tencent-hf",
+    "sourceName": "Hugging Face · tencent",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-20T07:37:40.000Z",
+    "firstSeenAt": "2026-12-21T00:29:50.045Z",
+    "updatedAt": "2026-11-20T07:37:40.000Z",
+    "excerpt": "image-text-to-text · license: apache-2.0",
+    "summary": "Tencent published the WeMM-Decision-27B model on Hugging Face for multimodal (image + text). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "27B",
+      "multimodal"
+    ],
+    "importance": 58,
+    "contentHash": "d1e353d96a30",
+    "meta": {
+      "likes": 10,
+      "downloads": 35,
+      "repo": "tencent/WeMM-Decision-27B",
+      "pipeline": "image-text-to-text",
+      "license": "apache-2.0"
+    }
+  },
+  {
     "id": "7fcff7a964fbfee2",
     "lab": "tencent",
     "title": "WeMM-Ecom-35B-A3B",
@@ -705,7 +737,7 @@
     "importance": 64,
     "contentHash": "62f4debc2f30",
     "meta": {
-      "likes": 53,
+      "likes": 54,
       "downloads": 6927,
       "repo": "tencent/WeMM-Video-35BA3B",
       "pipeline": "video-text-to-text",

@@ -1,5 +1,66 @@
 [
   {
+    "id": "c851a7a96ed79b89",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.59",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.59",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-20T21:26:18.000Z",
+    "firstSeenAt": "2026-12-21T00:29:50.045Z",
+    "updatedAt": "2026-12-20T21:26:18.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.30.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.59 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "510b5fd0e99a",
+    "meta": {
+      "version": "v0.1.59",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
+    "id": "26fcca2a08b7ca77",
+    "lab": "qwen",
+    "title": "Qwen Code desktop v0.30.9",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.9",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-20T21:16:18.000Z",
+    "firstSeenAt": "2026-12-21T00:29:50.045Z",
+    "updatedAt": "2026-12-20T21:16:18.000Z",
+    "excerpt": "What's Changed fix(serve): dedupe incomplete history report by workspace by @he-yufeng in #21362 fix(cli): run JavaScript workers with the bundled interpreter in AOT installs by @yiliang114 in #21495 feat(web-shell): open the PR decision console in place and surface sandboxed verification verdicts by @wenshao in #21433 feat(managed-agent,web-shell): add Managed Usage & Time tool timing, turn timeline, and dogfooding…",
+    "summary": "Alibaba Qwen shipped Qwen Code desktop v0.30.9 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "db3c067c378d",
+    "meta": {
+      "version": "v0.30.9",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "desktop"
+    }
+  },
+  {
     "id": "08b4dbb686649da0",
     "lab": "qwen",
     "title": "Qwen Code v0.30.9",
@@ -888,7 +949,7 @@
     "importance": 50,
     "contentHash": "420a76dac066",
     "meta": {
-      "stars": 3652,
+      "stars": 3696,
       "repo": "QwenLM/Qwen-SVG"
     }
   },
@@ -1219,7 +1280,7 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 10878,
+      "likes": 10918,
       "downloads": 439362,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",
