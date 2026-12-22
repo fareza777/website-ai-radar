@@ -1,5 +1,56 @@
 [
   {
+    "id": "734a83b3e14d1ad0",
+    "lab": "mistral",
+    "title": "Mistral Vibe v3.2.8",
+    "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.8",
+    "sourceId": "mistral-vibe",
+    "sourceName": "GitHub · mistralai/mistral-vibe",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-22T17:39:27.000Z",
+    "firstSeenAt": "2026-12-22T19:26:46.256Z",
+    "updatedAt": "2026-12-22T17:39:27.000Z",
+    "excerpt": "Added Added /login slash command to sign in or re-authenticate with a Mistral account in-app (browser or device code) and automatically reload connectors into the live session. Vim mode: d , c and y work with j , k , G and gg ( dj , yk , dG , cgg ), taking whole lines as in Vim Drag across table cells to copy them as tab-separated values. vibe-acp /usage shows the weekly limit of the Vibe plan, with its usage and…",
+    "summary": "Mistral AI shipped Mistral Vibe v3.2.8 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "87d6a1afb51b",
+    "meta": {
+      "version": "v3.2.8",
+      "semver": "patch",
+      "repo": "mistralai/mistral-vibe"
+    }
+  },
+  {
+    "id": "89ef39eb0c8b2861",
+    "lab": "mistral",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery",
+    "sourceId": "mistral-news",
+    "sourceName": "Mistral News",
+    "sourceType": "rss",
+    "trust": "mirror",
+    "verified": true,
+    "publishedAt": "2026-12-22T12:00:42.000Z",
+    "firstSeenAt": "2026-12-22T19:26:46.256Z",
+    "updatedAt": "2026-12-22T12:00:42.000Z",
+    "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+    "summary": "Mistral Discovery is our new research team for science.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 65,
+    "contentHash": "59521a98c58e"
+  },
+  {
     "id": "5cfc0aae0f801377",
     "lab": "mistral",
     "title": "Mistral Vibe v3.2.7",
@@ -132,8 +183,8 @@
     "importance": 80,
     "contentHash": "54ede502dca5",
     "meta": {
-      "likes": 2280,
-      "downloads": 24547,
+      "likes": 2359,
+      "downloads": 29753,
       "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -164,8 +215,8 @@
     "importance": 78,
     "contentHash": "3520e534f600",
     "meta": {
-      "likes": 832,
-      "downloads": 6537,
+      "likes": 848,
+      "downloads": 7771,
       "repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -537,7 +588,7 @@
     "contentHash": "f6009eacb628",
     "meta": {
       "likes": 920,
-      "downloads": 27495,
+      "downloads": 27915,
       "repo": "mistralai/Mistral-Multimodal-Embed-1B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
@@ -943,7 +994,7 @@
     "contentHash": "417d409580a4",
     "meta": {
       "likes": 44,
-      "downloads": 7498,
+      "downloads": 7633,
       "repo": "mistralai/Timestral-123M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -974,7 +1025,7 @@
     "contentHash": "bb226bca6d6b",
     "meta": {
       "likes": 56,
-      "downloads": 18082,
+      "downloads": 18050,
       "repo": "mistralai/Timestral-28M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -1005,7 +1056,7 @@
     "contentHash": "fd4a807fe29b",
     "meta": {
       "likes": 94,
-      "downloads": 9005,
+      "downloads": 8978,
       "repo": "mistralai/Timestral-5M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -1036,7 +1087,7 @@
     "contentHash": "c08e0cb0414f",
     "meta": {
       "likes": 493,
-      "downloads": 27186,
+      "downloads": 27184,
       "repo": "mistralai/Timestral-209M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -1094,7 +1145,7 @@
     "contentHash": "c984e1dce577",
     "meta": {
       "likes": 20,
-      "downloads": 179,
+      "downloads": 180,
       "repo": "mistralai/LIDstral-Arabic",
       "pipeline": "text-classification",
       "license": "apache-2.0"
@@ -1125,8 +1176,8 @@
     "importance": 69,
     "contentHash": "11354caaa84e",
     "meta": {
-      "likes": 62,
-      "downloads": 3946,
+      "likes": 63,
+      "downloads": 3959,
       "repo": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
       "pipeline": "automatic-speech-recognition"
     }
@@ -1209,8 +1260,8 @@
     "importance": 80,
     "contentHash": "c4578af56c8a",
     "meta": {
-      "likes": 1697,
-      "downloads": 695298,
+      "likes": 1698,
+      "downloads": 706326,
       "repo": "mistralai/Mistral-Large-4-1T-A52B",
       "pipeline": "image-text-to-text",
       "license": "other"

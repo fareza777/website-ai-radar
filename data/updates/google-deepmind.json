@@ -1,5 +1,30 @@
 [
   {
+    "id": "05b4320b4b5f3f7d",
+    "lab": "google-deepmind",
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-22T14:02:46.000Z",
+    "firstSeenAt": "2026-12-22T19:26:46.256Z",
+    "updatedAt": "2026-12-22T14:02:46.000Z",
+    "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "agents",
+      "safety"
+    ],
+    "importance": 55,
+    "contentHash": "9815d367374e"
+  },
+  {
     "id": "b2314f97e658b8a5",
     "lab": "google-deepmind",
     "title": "70 of our most helpful tips and prompts of 2026",
@@ -312,8 +337,8 @@
     "importance": 72,
     "contentHash": "c8d4eba6815b",
     "meta": {
-      "likes": 137,
-      "downloads": 43613,
+      "likes": 143,
+      "downloads": 80724,
       "repo": "google/gmr-v4",
       "license": "apache-2.0"
     }
@@ -340,8 +365,8 @@
     "importance": 67,
     "contentHash": "8ffb444977b7",
     "meta": {
-      "likes": 32,
-      "downloads": 31182,
+      "likes": 33,
+      "downloads": 51603,
       "repo": "google/glr-v4",
       "license": "apache-2.0"
     }
@@ -368,8 +393,8 @@
     "importance": 65,
     "contentHash": "55ce880f60c7",
     "meta": {
-      "likes": 15,
-      "downloads": 2809,
+      "likes": 16,
+      "downloads": 4458,
       "repo": "google/gnm-expression-mapper-v4",
       "license": "apache-2.0"
     }
@@ -528,10 +553,10 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 69,
+    "importance": 70,
     "contentHash": "80baf9bd148b",
     "meta": {
-      "likes": 54,
+      "likes": 68,
       "downloads": 0,
       "repo": "google/gnm-v4",
       "license": "apache-2.0"
@@ -1051,8 +1076,8 @@
     "importance": 78,
     "contentHash": "a07527767a41",
     "meta": {
-      "likes": 726,
-      "downloads": 26336,
+      "likes": 727,
+      "downloads": 61521,
       "repo": "google/magenta-realtime-3",
       "pipeline": "audio-to-audio",
       "license": "cc-by-4.0"
@@ -1329,7 +1354,7 @@
     "contentHash": "9ca5a1d1c7b8",
     "meta": {
       "likes": 1039,
-      "downloads": 18262,
+      "downloads": 18866,
       "repo": "google/medgemma-2-26B-A4B-it",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -1359,8 +1384,8 @@
     "importance": 79,
     "contentHash": "d3cd788f150b",
     "meta": {
-      "likes": 1048,
-      "downloads": 21896,
+      "likes": 1053,
+      "downloads": 22810,
       "repo": "google/medgemma-2-E4B-it",
       "pipeline": "any-to-any",
       "license": "other"
@@ -1608,8 +1633,8 @@
     "importance": 75,
     "contentHash": "b2f0083165f0",
     "meta": {
-      "likes": 286,
-      "downloads": 1588,
+      "likes": 293,
+      "downloads": 1847,
       "repo": "google/embeddinggemma-biomed",
       "pipeline": "feature-extraction",
       "license": "other"
@@ -3476,7 +3501,7 @@
     "contentHash": "e41b93941a5f",
     "meta": {
       "likes": 977,
-      "downloads": 33136,
+      "downloads": 33905,
       "repo": "google/cellgemma-e4b",
       "pipeline": "text-generation",
       "license": "apache-2.0"

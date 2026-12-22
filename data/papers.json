@@ -6,7 +6,7 @@
     "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 72,
+    "upvotes": 171,
     "org": "microsoftresearch",
     "firstSeenAt": "2026-12-22T10:27:10.280Z"
   },
@@ -17,10 +17,22 @@
     "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 66,
+    "upvotes": 147,
     "org": "tsinghua",
     "githubRepo": "https://github.com/cyberplayground-bench/cyberplayground",
     "firstSeenAt": "2026-12-22T10:27:10.280Z"
+  },
+  {
+    "id": "2612.34550",
+    "title": "Ichnia: From General to Medical Deep Research",
+    "url": "https://huggingface.co/papers/2612.34550",
+    "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep…",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "submittedAt": "2026-12-22T00:00:00.000Z",
+    "upvotes": 43,
+    "org": "aq-medai",
+    "githubRepo": "https://github.com/AQ-MedAI/Ichnia",
+    "firstSeenAt": "2026-12-22T19:26:46.256Z"
   },
   {
     "id": "2612.32326",
@@ -29,11 +41,35 @@
     "summary": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a…",
     "publishedAt": "2026-12-19T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 15,
+    "upvotes": 19,
     "org": "baidu",
     "lab": "baidu",
     "githubRepo": "https://github.com/baidubce/Miaoda-Bench",
     "firstSeenAt": "2026-12-22T10:27:10.280Z"
+  },
+  {
+    "id": "2612.33907",
+    "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+    "url": "https://huggingface.co/papers/2612.33907",
+    "summary": "Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web…",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "submittedAt": "2026-12-22T00:00:00.000Z",
+    "upvotes": 4,
+    "org": "microsoft",
+    "lab": "microsoft",
+    "firstSeenAt": "2026-12-22T10:27:10.280Z"
+  },
+  {
+    "id": "2612.34622",
+    "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+    "url": "https://huggingface.co/papers/2612.34622",
+    "summary": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The…",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "submittedAt": "2026-12-22T00:00:00.000Z",
+    "upvotes": 3,
+    "org": "tencent-hunyuan",
+    "lab": "tencent",
+    "firstSeenAt": "2026-12-22T19:26:46.256Z"
   },
   {
     "id": "2612.31544",
@@ -49,16 +85,16 @@
     "firstSeenAt": "2026-12-22T10:27:10.280Z"
   },
   {
-    "id": "2612.33907",
-    "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
-    "url": "https://huggingface.co/papers/2612.33907",
-    "summary": "Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web…",
+    "id": "2612.35519",
+    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+    "url": "https://huggingface.co/papers/2612.35519",
+    "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
     "upvotes": 1,
-    "org": "microsoft",
-    "lab": "microsoft",
-    "firstSeenAt": "2026-12-22T10:27:10.280Z"
+    "org": "baidu",
+    "lab": "baidu",
+    "firstSeenAt": "2026-12-22T19:26:46.256Z"
   },
   {
     "id": "2612.12272",
@@ -67,7 +103,7 @@
     "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly…",
     "publishedAt": "2026-12-08T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 145,
+    "upvotes": 150,
     "org": null,
     "githubRepo": "https://github.com/Irisicy4/DemystifyingTWI",
     "firstSeenAt": "2026-12-21T10:50:01.707Z"
@@ -91,7 +127,7 @@
     "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks…",
     "publishedAt": "2026-12-07T12:52:03.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 69,
+    "upvotes": 70,
     "org": "huawei-noah",
     "githubRepo": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
     "firstSeenAt": "2026-12-21T21:09:35.031Z"
@@ -165,7 +201,7 @@
     "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into…",
     "publishedAt": "2026-12-18T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 2,
+    "upvotes": 3,
     "org": "microsoft",
     "lab": "microsoft",
     "firstSeenAt": "2026-12-21T21:09:35.031Z"
@@ -232,6 +268,18 @@
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
   },
   {
+    "id": "2612.29132",
+    "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+    "url": "https://huggingface.co/papers/2612.29132",
+    "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization…",
+    "publishedAt": "2026-12-17T16:56:37.000Z",
+    "submittedAt": "2026-12-18T00:00:00.000Z",
+    "upvotes": 62,
+    "org": "lark-lab",
+    "githubRepo": "https://github.com/LARK-AI-Lab/Recurva",
+    "firstSeenAt": "2026-12-18T19:50:25.882Z"
+  },
+  {
     "id": "2612.29238",
     "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
     "url": "https://huggingface.co/papers/2612.29238",
@@ -242,18 +290,6 @@
     "org": "openenvisionlab",
     "githubRepo": "https://github.com/OpenEnvision/WorldAtlas",
     "firstSeenAt": "2026-12-18T12:58:19.599Z"
-  },
-  {
-    "id": "2612.29132",
-    "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-    "url": "https://huggingface.co/papers/2612.29132",
-    "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization…",
-    "publishedAt": "2026-12-17T16:56:37.000Z",
-    "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 60,
-    "org": "lark-lab",
-    "githubRepo": "https://github.com/LARK-AI-Lab/Recurva",
-    "firstSeenAt": "2026-12-18T19:50:25.882Z"
   },
   {
     "id": "2612.25628",

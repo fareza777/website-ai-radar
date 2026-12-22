@@ -1,5 +1,71 @@
 [
   {
+    "id": "81f29e7b62e2ea4f",
+    "modelId": "z-ai/glm-5.3-flash",
+    "name": "Z.ai: GLM 5.3 Flash",
+    "lab": "zai",
+    "at": "2026-12-22T19:26:46.256Z",
+    "field": "prompt",
+    "from": 0.042,
+    "to": 0.11,
+    "change": 161.9
+  },
+  {
+    "id": "be2a5c10228d1eaf",
+    "modelId": "z-ai/glm-5.3-flash",
+    "name": "Z.ai: GLM 5.3 Flash",
+    "lab": "zai",
+    "at": "2026-12-22T19:26:46.256Z",
+    "field": "completion",
+    "from": 0.184,
+    "to": 0.6,
+    "change": 226.1
+  },
+  {
+    "id": "68b2cf3a3e56c453",
+    "modelId": "openai/gpt-oss-120b",
+    "name": "OpenAI: gpt-oss-120b",
+    "lab": "openai",
+    "at": "2026-12-22T19:26:46.256Z",
+    "field": "prompt",
+    "from": 0.037,
+    "to": 0.09,
+    "change": 143.2
+  },
+  {
+    "id": "f69d06b81bb9c1f0",
+    "modelId": "openai/gpt-oss-120b",
+    "name": "OpenAI: gpt-oss-120b",
+    "lab": "openai",
+    "at": "2026-12-22T19:26:46.256Z",
+    "field": "completion",
+    "from": 0.17,
+    "to": 0.36,
+    "change": 111.8
+  },
+  {
+    "id": "2dd54c413b10d4c2",
+    "modelId": "google/gemma-3-4b-it",
+    "name": "Google: Gemma 3 4B",
+    "lab": "google-deepmind",
+    "at": "2026-12-22T19:26:46.256Z",
+    "field": "prompt",
+    "from": 0.05,
+    "to": 0.04,
+    "change": -20
+  },
+  {
+    "id": "b03f07221a757ce4",
+    "modelId": "google/gemma-3-4b-it",
+    "name": "Google: Gemma 3 4B",
+    "lab": "google-deepmind",
+    "at": "2026-12-22T19:26:46.256Z",
+    "field": "completion",
+    "from": 0.1,
+    "to": 0.05,
+    "change": -50
+  },
+  {
     "id": "64e46fcac39ba586",
     "modelId": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
     "name": "Venice: Uncensored",

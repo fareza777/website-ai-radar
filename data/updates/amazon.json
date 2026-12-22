@@ -1,5 +1,31 @@
 [
   {
+    "id": "ef7d4dbb02720c08",
+    "lab": "amazon",
+    "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-22T16:48:34.000Z",
+    "firstSeenAt": "2026-12-22T19:26:46.256Z",
+    "updatedAt": "2026-12-22T16:48:34.000Z",
+    "excerpt": "Amazon Bedrock AgentCore Evaluations , a capability of Amazon Bedrock AgentCore, supports four kinds of evaluators: built-in evaluators, managed third-party evaluators from open-source libraries such as DeepEval, custom LLM-as-a-Judge, and custom code-based evaluators. When built-in or managed third-party evaluators cover the agent behavior you care about, use them directly. But what makes an agent good or bad…",
+    "summary": "Amazon Bedrock AgentCore Evaluations , a capability of Amazon Bedrock AgentCore, supports four kinds of evaluators: built-in evaluators, managed third-party evaluators from open-source libraries such as DeepEval, custom…",
+    "benefit": "Fresh research that signals where the technology is heading and which techniques to adopt.",
+    "summarySource": "template",
+    "category": "research",
+    "tags": [
+      "open-source",
+      "agents",
+      "coding"
+    ],
+    "importance": 55,
+    "contentHash": "2326baa79614"
+  },
+  {
     "id": "83d30b4ca2c003ac",
     "lab": "amazon",
     "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
@@ -2013,7 +2039,7 @@
     "contentHash": "afbb4ed9195d",
     "meta": {
       "likes": 7,
-      "downloads": 30895,
+      "downloads": 33355,
       "repo": "amazon/chronos-3-mini",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -2042,7 +2068,7 @@
     "contentHash": "e283ef281376",
     "meta": {
       "likes": 5,
-      "downloads": 39490,
+      "downloads": 40694,
       "repo": "amazon/chronos-3-small",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -2071,7 +2097,7 @@
     "contentHash": "7dbe048af3ac",
     "meta": {
       "likes": 39,
-      "downloads": 11135,
+      "downloads": 11678,
       "repo": "amazon/chronos-3-large",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -2100,7 +2126,7 @@
     "contentHash": "3f35f6e5664e",
     "meta": {
       "likes": 109,
-      "downloads": 21673,
+      "downloads": 25539,
       "repo": "amazon/chronos-3-base",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -2542,7 +2568,7 @@
     "contentHash": "d8bb331b76d0",
     "meta": {
       "likes": 6,
-      "downloads": 23792,
+      "downloads": 24958,
       "repo": "amazon/chronos-3-tiny",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -8556,7 +8582,7 @@
     "contentHash": "f6b52138e9a2",
     "meta": {
       "likes": 16,
-      "downloads": 216,
+      "downloads": 218,
       "repo": "amazon/LAR-27B",
       "license": "apache-2.0"
     }
@@ -9616,7 +9642,7 @@
     "contentHash": "2462e1ba8e00",
     "meta": {
       "likes": 14,
-      "downloads": 667,
+      "downloads": 672,
       "repo": "amazon/ALoDLM-1.7B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
@@ -9647,7 +9673,7 @@
     "contentHash": "48b7b19078e5",
     "meta": {
       "likes": 68,
-      "downloads": 773,
+      "downloads": 793,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
