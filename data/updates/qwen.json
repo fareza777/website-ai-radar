@@ -1,5 +1,65 @@
 [
   {
+    "id": "5019022f33addc05",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.60",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.60",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-22T06:13:22.000Z",
+    "firstSeenAt": "2026-12-22T10:27:10.280Z",
+    "updatedAt": "2026-12-22T06:13:22.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.60 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "067658af6ee2",
+    "meta": {
+      "version": "v0.1.60",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
+    "id": "03133c5e3f430230",
+    "lab": "qwen",
+    "title": "Qwen Code v0.31.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-22T05:41:33.000Z",
+    "firstSeenAt": "2026-12-22T10:27:10.280Z",
+    "updatedAt": "2026-12-22T05:41:33.000Z",
+    "excerpt": "Highlights qwen serve --managed now supports optional MySQL 8+ databases via --managed-db-url and related flags or environment variables, with embedded H2 still the default. ( #21277 ) qwen channel managed now loads enabled extension channel plugins and falls back to their managed adapter factory, adding Aone and Microsoft Teams support. ( #21597 ) Managed Agent broker coordination now runs blocking work on virtual…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.31.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 45,
+    "contentHash": "fe70fed67b5d",
+    "meta": {
+      "version": "v0.31.0",
+      "semver": "minor",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "c851a7a96ed79b89",
     "lab": "qwen",
     "title": "Qwen Code sdk-typescript v0.1.59",
@@ -949,7 +1009,7 @@
     "importance": 50,
     "contentHash": "420a76dac066",
     "meta": {
-      "stars": 3810,
+      "stars": 3825,
       "repo": "QwenLM/Qwen-SVG"
     }
   },
@@ -1280,7 +1340,7 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 11126,
+      "likes": 11170,
       "downloads": 455790,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",

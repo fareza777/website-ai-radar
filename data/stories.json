@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-22T02:44:06.875Z",
+  "generatedAt": "2026-12-22T10:27:10.280Z",
   "stories": [
+    {
+      "id": "4600b918ad266d3e",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "entity": "Claude Opus 5.6",
+      "labs": [
+        "anthropic",
+        "amazon"
+      ],
+      "official": 2,
+      "press": 2,
+      "outlets": [
+        "The GitHub Blog",
+        "Yahoo Finance"
+      ],
+      "firstAt": "2026-12-21T00:00:00.000Z",
+      "lastAt": "2026-12-22T09:20:12.000Z",
+      "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "lead": {
+        "kind": "official",
+        "id": "4600b918ad266d3e"
+      },
+      "importance": 94
+    },
     {
       "id": "4a027f04eea33748",
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -23,28 +46,6 @@
         "id": "4a027f04eea33748"
       },
       "importance": 94
-    },
-    {
-      "id": "4600b918ad266d3e",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "entity": "Claude Opus 5.6",
-      "labs": [
-        "anthropic",
-        "amazon"
-      ],
-      "official": 2,
-      "press": 1,
-      "outlets": [
-        "The GitHub Blog"
-      ],
-      "firstAt": "2026-12-21T00:00:00.000Z",
-      "lastAt": "2026-12-21T22:00:36.000Z",
-      "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "lead": {
-        "kind": "official",
-        "id": "4600b918ad266d3e"
-      },
-      "importance": 92
     },
     {
       "id": "e8a3a402c6ac52f2",
@@ -71,6 +72,36 @@
       "importance": 91
     },
     {
+      "id": "329aa057841bfb64",
+      "title": "Mistral 5. Nano and Flash",
+      "entity": "Mistral 5",
+      "labs": [
+        "mistral",
+        "tencent"
+      ],
+      "official": 1,
+      "press": 5,
+      "outlets": [
+        "MLQ.ai",
+        "The Defiant",
+        "TestingCatalog AI News",
+        "OrcaRouter",
+        "CXO Digitalpulse",
+        "Techzine Global",
+        "gHacks",
+        "Analytics India Magazine",
+        "InfoWorld"
+      ],
+      "firstAt": "2026-12-17T11:44:50.000Z",
+      "lastAt": "2026-12-21T21:11:18.000Z",
+      "url": "https://mistral.ai/news/mistral-5",
+      "lead": {
+        "kind": "official",
+        "id": "329aa057841bfb64"
+      },
+      "importance": 87
+    },
+    {
       "id": "a93cc6abc854825d",
       "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
       "entity": "Claude Opus 5.5",
@@ -91,35 +122,6 @@
         "id": "a93cc6abc854825d"
       },
       "importance": 87
-    },
-    {
-      "id": "329aa057841bfb64",
-      "title": "Mistral 5. Nano and Flash",
-      "entity": "Mistral 5",
-      "labs": [
-        "mistral"
-      ],
-      "official": 1,
-      "press": 4,
-      "outlets": [
-        "MLQ.ai",
-        "The Defiant",
-        "TestingCatalog AI News",
-        "OrcaRouter",
-        "CXO Digitalpulse",
-        "Techzine Global",
-        "gHacks",
-        "Analytics India Magazine",
-        "InfoWorld"
-      ],
-      "firstAt": "2026-12-17T11:44:50.000Z",
-      "lastAt": "2026-12-18T16:12:40.000Z",
-      "url": "https://mistral.ai/news/mistral-5",
-      "lead": {
-        "kind": "official",
-        "id": "329aa057841bfb64"
-      },
-      "importance": 86
     },
     {
       "id": "5bd7598fafbdec31",
@@ -205,6 +207,7 @@
         "MetroWest Daily News",
         "IndyStar",
         "Detroit Free Press",
+        "The Tennessean",
         "AMD"
       ],
       "firstAt": "2026-12-14T06:46:43.000Z",
@@ -214,10 +217,10 @@
         "kind": "press",
         "id": "deepseek:f7420ee00f1d3c"
       },
-      "importance": 68
+      "importance": 69
     },
     {
-      "id": "nvidia:4c79279e456e25",
+      "id": "nvidia:87195384de7455",
       "title": "Commerce secretary shifts blame over Nvidia AI chip sales in combative Senate hearing",
       "entity": null,
       "labs": [
@@ -226,31 +229,32 @@
       "official": 0,
       "press": 2,
       "outlets": [
+        "CFO Dive",
+        "KTVU",
+        "The Press Democrat",
+        "Greenwich Time",
+        "Bozeman Daily Chronicle",
+        "cbs19.tv",
+        "23ABC News Bakersfield",
+        "WPLG Local 10",
+        "WHAS11",
+        "AP News",
+        "Scripps News",
+        "kare11.com",
+        "Queen City News",
+        "WPXI",
         "The Guardian",
         "FOX 35 Orlando",
         "FOX 5 Atlanta",
-        "cbs19.tv",
-        "AP News",
-        "Bozeman Daily Chronicle",
-        "KTVU",
-        "The Press Democrat",
-        "23ABC News Bakersfield",
-        "Scripps News",
         "KIRO 7 News Seattle",
-        "WPXI",
-        "WFTV",
-        "WHAS11",
-        "kare11.com",
-        "CFO Dive",
-        "Greenwich Time",
-        "WPLG Local 10"
+        "WFTV"
       ],
       "firstAt": "2026-12-17T16:19:08.000Z",
       "lastAt": "2026-12-17T18:10:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMi14UWlQczJ1cnNDQWdXaEdyVHA0bjlXN1VDcjNSaVVscm5XY1JocXhHMmZWeGh0NWw4SzlPdmNvUE5NLVIxcHlXZFRGSlkyMlhyeHhIUmdfR1J2cVhXaUNxX3dkU0dDRTd5MGhnYlkydUp5eGVxREZnRjdTWDhBNm5QM0lONFdNMUJ6bEZUb1dOajlmQ0QyVHFpMWtOVUNoZU9qY0FsWnRCQjhmUFF0bHNQQTJtVGhZQVdtS3FEN250MG00RlJqOHB4Rk1ySVJ3bm11QkFYam5xWGtHMDBmaHV0TjdwZXNXeVlHeUlpSnFDaWlFZHgteVJVb2NjTm0tZ3IwTGxRX1pOM0k?oc=5",
       "lead": {
         "kind": "press",
-        "id": "nvidia:4c79279e456e25"
+        "id": "nvidia:87195384de7455"
       },
       "importance": 66
     },
@@ -305,6 +309,31 @@
         "id": "mistral:10d951f035aa50"
       },
       "importance": 58
+    },
+    {
+      "id": "moonshot:50a967ae2c9f14",
+      "title": "Moonshot AI Launches New AI Model Kimi K3.2 Flash",
+      "entity": null,
+      "labs": [
+        "moonshot"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "Unite.AI",
+        "TestingCatalog AI News",
+        "AASTOCKS.com",
+        "NewsBytes",
+        "Pasquale Pillitteri"
+      ],
+      "firstAt": "2026-12-22T02:23:00.000Z",
+      "lastAt": "2026-12-22T07:36:21.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNclBVQjRtbzJzbXM1Z2FCVThIandidlJWM2o2MDVMX1BBU1JERnRHVjRwRVlqYkhYakIwOVpVUlNiSTU1SEs1WEVLWVhXc2dxamFLNzhFTndJNXIxUmJOVkFzdnU4cFBsZTRUcnA4YVI4V2RaNktaS1VIUm9TTzJEbUNPd2MtSDlibU1saVVUNW5veHNhVkE?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "moonshot:50a967ae2c9f14"
+      },
+      "importance": 57
     },
     {
       "id": "google-deepmind:799a2fd6069fbd",
@@ -380,8 +409,8 @@
     "entities": [
       {
         "name": "DeepSeek 4.1 Flash",
-        "count": 19,
-        "prev": 9,
+        "count": 13,
+        "prev": 15,
         "labs": [
           "deepseek"
         ]
@@ -403,8 +432,17 @@
       {
         "name": "GLM 5.5",
         "count": 9,
-        "prev": 1,
+        "prev": 2,
         "labs": []
+      },
+      {
+        "name": "Claude Opus 5.6",
+        "count": 8,
+        "prev": 0,
+        "labs": [
+          "anthropic",
+          "amazon"
+        ]
       },
       {
         "name": "Mistral 5 Nano",
@@ -427,7 +465,7 @@
         ]
       },
       {
-        "name": "Claude Opus 5.6",
+        "name": "Claude Sonnet 5.6",
         "count": 7,
         "prev": 0,
         "labs": [
@@ -436,17 +474,8 @@
         ]
       },
       {
-        "name": "Claude Sonnet 5.6",
-        "count": 6,
-        "prev": 0,
-        "labs": [
-          "anthropic",
-          "amazon"
-        ]
-      },
-      {
         "name": "Mistral 5",
-        "count": 6,
+        "count": 7,
         "prev": 0,
         "labs": [
           "mistral"
@@ -461,13 +490,13 @@
         ]
       },
       {
-        "name": "Gemini 4 Hydrogen",
-        "count": 3,
+        "name": "Qwen 4 Max",
+        "count": 4,
         "prev": 0,
         "labs": []
       },
       {
-        "name": "Qwen 4 Max",
+        "name": "Gemini 4 Hydrogen",
         "count": 3,
         "prev": 0,
         "labs": []
@@ -482,8 +511,8 @@
     "topics": [
       {
         "name": "coding",
-        "count": 47,
-        "prev": 47,
+        "count": 46,
+        "prev": 49,
         "labs": [
           "anthropic",
           "google-deepmind",
@@ -492,42 +521,42 @@
           "mistral",
           "cohere",
           "qwen",
-          "amazon",
+          "nvidia",
           "ibm",
-          "nvidia"
+          "amazon"
         ]
       },
       {
         "name": "agents",
-        "count": 42,
-        "prev": 37,
+        "count": 41,
+        "prev": 40,
         "labs": [
           "anthropic",
           "google-deepmind",
           "openai",
           "mistral",
           "cohere",
-          "microsoft",
           "qwen",
-          "amazon",
+          "microsoft",
+          "nvidia",
           "ibm",
-          "nvidia"
+          "amazon"
         ]
       },
       {
         "name": "multimodal",
         "count": 21,
-        "prev": 7,
+        "prev": 6,
         "labs": [
           "anthropic",
           "google-deepmind",
-          "openai",
           "deepseek",
+          "openai",
           "meta",
           "mistral",
           "cohere",
-          "amazon",
-          "nvidia"
+          "nvidia",
+          "amazon"
         ]
       },
       {
@@ -541,8 +570,8 @@
           "meta",
           "cohere",
           "microsoft",
-          "amazon",
-          "nvidia"
+          "nvidia",
+          "amazon"
         ]
       },
       {
@@ -563,10 +592,10 @@
         "labs": [
           "google-deepmind",
           "openai",
-          "tencent",
           "qwen",
-          "amazon",
-          "ibm"
+          "tencent",
+          "ibm",
+          "amazon"
         ]
       },
       {
@@ -576,8 +605,8 @@
         "labs": [
           "anthropic",
           "openai",
-          "amazon",
-          "nvidia"
+          "nvidia",
+          "amazon"
         ]
       },
       {
@@ -587,11 +616,39 @@
         "labs": [
           "anthropic",
           "google-deepmind",
-          "amazon",
-          "nvidia"
+          "nvidia",
+          "amazon"
         ]
       }
     ]
   },
-  "unconfirmed": []
+  "unconfirmed": [
+    {
+      "id": "moonshot:50a967ae2c9f14",
+      "lab": "moonshot",
+      "title": "Moonshot AI Launches New AI Model Kimi K3.2 Flash",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNclBVQjRtbzJzbXM1Z2FCVThIandidlJWM2o2MDVMX1BBU1JERnRHVjRwRVlqYkhYakIwOVpVUlNiSTU1SEs1WEVLWVhXc2dxamFLNzhFTndJNXIxUmJOVkFzdnU4cFBsZTRUcnA4YVI4V2RaNktaS1VIUm9TTzJEbUNPd2MtSDlibU1saVVUNW5veHNhVkE?oc=5",
+      "outlets": [
+        "Unite.AI",
+        "TestingCatalog AI News",
+        "AASTOCKS.com",
+        "NewsBytes"
+      ],
+      "reports": 4,
+      "at": "2026-12-22T02:23:00.000Z"
+    },
+    {
+      "id": "moonshot:a6a95a9e008387",
+      "lab": "moonshot",
+      "title": "Moonshot AI launches low-cost model optimised for Chinese chips",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUVZIV245YktNZWRSdFNaR1MwSm9KTTFIQkNYTWY3cFMwX3A1Tjg0MHQ5SC1KakVBVGtNeEZKQ0oydGR4czlHX3dDYzNMeW52ZVZELWhzRHlSR2NEWGRvNnR4LVFDbHVfMEw3V0VQSGtpVUMwZ2ZKLUh6bUJtWUxMRDNPQXptRWFoRmtGd1RnWnp0MmlicHRHMnRGQ2ZrODAx?oc=5",
+      "outlets": [
+        "The Information",
+        "Breakingthenews.net",
+        "联合早报"
+      ],
+      "reports": 3,
+      "at": "2026-12-22T07:26:40.000Z"
+    }
+  ]
 }
