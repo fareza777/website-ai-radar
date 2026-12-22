@@ -1,5 +1,93 @@
 [
   {
+    "id": "f225db0f30cee0c3",
+    "modelId": "moonshotai/kimi-k3.1-pro",
+    "name": "MoonshotAI: Kimi K3.1 Pro",
+    "lab": "moonshot",
+    "at": "2026-12-22T02:44:06.875Z",
+    "field": "prompt",
+    "from": 0.207,
+    "to": 0.2298,
+    "change": 11
+  },
+  {
+    "id": "a845d0d3b29e8db4",
+    "modelId": "moonshotai/kimi-k3.1-pro",
+    "name": "MoonshotAI: Kimi K3.1 Pro",
+    "lab": "moonshot",
+    "at": "2026-12-22T02:44:06.875Z",
+    "field": "completion",
+    "from": 8.1,
+    "to": 8.991,
+    "change": 11
+  },
+  {
+    "id": "280655d4cd5566b1",
+    "modelId": "deepseek/deepseek-v4.1-flash",
+    "name": "DeepSeek: DeepSeek V4.1 Flash",
+    "lab": "deepseek",
+    "at": "2026-12-22T02:44:06.875Z",
+    "field": "prompt",
+    "from": 0.05,
+    "to": 0.13,
+    "change": 160
+  },
+  {
+    "id": "3c03cde0f6c2b751",
+    "modelId": "deepseek/deepseek-v4.1-flash",
+    "name": "DeepSeek: DeepSeek V4.1 Flash",
+    "lab": "deepseek",
+    "at": "2026-12-22T02:44:06.875Z",
+    "field": "completion",
+    "from": 0.48,
+    "to": 0.59,
+    "change": 22.9
+  },
+  {
+    "id": "3e2c0fb4f97601c1",
+    "modelId": "z-ai/glm-5.3",
+    "name": "Z.ai: GLM 5.3",
+    "lab": "zai",
+    "at": "2026-12-22T02:44:06.875Z",
+    "field": "prompt",
+    "from": 0.0697,
+    "to": 0.0774,
+    "change": 11
+  },
+  {
+    "id": "67098d6b3334bc53",
+    "modelId": "z-ai/glm-5.3",
+    "name": "Z.ai: GLM 5.3",
+    "lab": "zai",
+    "at": "2026-12-22T02:44:06.875Z",
+    "field": "completion",
+    "from": 1.4,
+    "to": 1.554,
+    "change": 11
+  },
+  {
+    "id": "26e83eded5d121a2",
+    "modelId": "qwen/qwen3.8-27b:tee",
+    "name": "Qwen: Qwen3.8 27B (TEE)",
+    "lab": "qwen",
+    "at": "2026-12-22T02:44:06.875Z",
+    "field": "prompt",
+    "from": 0.075,
+    "to": 0.04,
+    "change": -46.7
+  },
+  {
+    "id": "6e490cf177a0b6d5",
+    "modelId": "qwen/qwen3.8-27b:tee",
+    "name": "Qwen: Qwen3.8 27B (TEE)",
+    "lab": "qwen",
+    "at": "2026-12-22T02:44:06.875Z",
+    "field": "completion",
+    "from": 1.56,
+    "to": 1.25,
+    "change": -19.9
+  },
+  {
     "id": "b5a99c2462996849",
     "modelId": "nvidia/nemotron-3.5-lightning",
     "name": "NVIDIA: Nemotron 3.5 Lightning",

@@ -1,5 +1,58 @@
 [
   {
+    "id": "5c845e1a9fdfc93e",
+    "lab": "openai",
+    "title": "Updates for developers building with voice",
+    "url": "https://developers.openai.com/blog/updates-audio-models",
+    "sourceId": "openai-dev",
+    "sourceName": "OpenAI Developer Blog",
+    "sourceType": "rss",
+    "trust": "mirror",
+    "verified": true,
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "firstSeenAt": "2026-12-22T02:44:06.875Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "excerpt": "New audio model snapshots and broader access to Custom Voices for production voice apps.",
+    "summary": "New audio model snapshots and broader access to Custom Voices for production voice apps.",
+    "benefit": "A new product capability you may be able to use right away, without code changes.",
+    "summarySource": "template",
+    "category": "feature",
+    "tags": [
+      "audio"
+    ],
+    "importance": 55,
+    "contentHash": "1bcc13992a26"
+  },
+  {
+    "id": "7be04bf959c53ebb",
+    "lab": "openai",
+    "title": "OpenAI Agents SDK v0.29.0",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+    "sourceId": "openai-agents",
+    "sourceName": "GitHub · openai/openai-agents-python",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T21:16:51.000Z",
+    "firstSeenAt": "2026-12-22T02:44:06.875Z",
+    "updatedAt": "2026-12-21T21:16:51.000Z",
+    "excerpt": "0.29.0 (2026-12-21) Features add an optional A2A Agent executor ( #6670 ) ( 838fd6d ) add camera-assisted clothing stock checks to the GPT-Live example ( c671013 ) add cooperative cancellation for non-streaming Runner tasks ( #6778 ) ( efd5a2d ) expose Agents SDK runs through an optional A2A executor ( 838fd6d ) Bug Fixes a2a: reject malformed agent card entries before RPC dispatch ( #6870 ) ( a3ebdf3 ) a2a: reject…",
+    "summary": "OpenAI shipped OpenAI Agents SDK v0.29.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 45,
+    "contentHash": "52280b24f3a6",
+    "meta": {
+      "version": "v0.29.0",
+      "semver": "minor",
+      "repo": "openai/openai-agents-python"
+    }
+  },
+  {
     "id": "6c6bf9729b708b2e",
     "lab": "openai",
     "title": "Introducing OpenAI Voyager",
@@ -88,6 +141,28 @@
     ],
     "importance": 80,
     "contentHash": "ef6897b16064"
+  },
+  {
+    "id": "1c9692f315920718",
+    "lab": "openai",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News (RSS)",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "firstSeenAt": "2026-12-22T02:44:06.875Z",
+    "updatedAt": "2026-12-21T00:00:00.000Z",
+    "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 80,
+    "contentHash": "b6b3bdde314a"
   },
   {
     "id": "cdb3296351b83d90",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:09:35.031Z",
+  "generatedAt": "2026-12-22T02:44:06.875Z",
   "stories": [
     {
       "id": "4a027f04eea33748",
@@ -25,6 +25,28 @@
       "importance": 94
     },
     {
+      "id": "4600b918ad266d3e",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "entity": "Claude Opus 5.6",
+      "labs": [
+        "anthropic",
+        "amazon"
+      ],
+      "official": 2,
+      "press": 1,
+      "outlets": [
+        "The GitHub Blog"
+      ],
+      "firstAt": "2026-12-21T00:00:00.000Z",
+      "lastAt": "2026-12-21T22:00:36.000Z",
+      "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "lead": {
+        "kind": "official",
+        "id": "4600b918ad266d3e"
+      },
+      "importance": 92
+    },
+    {
       "id": "e8a3a402c6ac52f2",
       "title": "Introducing GLM 5.4 on Amazon Bedrock",
       "entity": "GLM 5.4",
@@ -47,26 +69,6 @@
         "id": "e8a3a402c6ac52f2"
       },
       "importance": 91
-    },
-    {
-      "id": "4600b918ad266d3e",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "entity": "Claude Opus 5.6",
-      "labs": [
-        "anthropic",
-        "amazon"
-      ],
-      "official": 2,
-      "press": 0,
-      "outlets": [],
-      "firstAt": "2026-12-21T00:00:00.000Z",
-      "lastAt": "2026-12-21T20:02:35.000Z",
-      "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "lead": {
-        "kind": "official",
-        "id": "4600b918ad266d3e"
-      },
-      "importance": 90
     },
     {
       "id": "a93cc6abc854825d",
@@ -215,6 +217,70 @@
       "importance": 68
     },
     {
+      "id": "nvidia:4c79279e456e25",
+      "title": "Commerce secretary shifts blame over Nvidia AI chip sales in combative Senate hearing",
+      "entity": null,
+      "labs": [
+        "nvidia"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "The Guardian",
+        "FOX 35 Orlando",
+        "FOX 5 Atlanta",
+        "cbs19.tv",
+        "AP News",
+        "Bozeman Daily Chronicle",
+        "KTVU",
+        "The Press Democrat",
+        "23ABC News Bakersfield",
+        "Scripps News",
+        "KIRO 7 News Seattle",
+        "WPXI",
+        "WFTV",
+        "WHAS11",
+        "kare11.com",
+        "CFO Dive",
+        "Greenwich Time",
+        "WPLG Local 10"
+      ],
+      "firstAt": "2026-12-17T16:19:08.000Z",
+      "lastAt": "2026-12-17T18:10:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMi14UWlQczJ1cnNDQWdXaEdyVHA0bjlXN1VDcjNSaVVscm5XY1JocXhHMmZWeGh0NWw4SzlPdmNvUE5NLVIxcHlXZFRGSlkyMlhyeHhIUmdfR1J2cVhXaUNxX3dkU0dDRTd5MGhnYlkydUp5eGVxREZnRjdTWDhBNm5QM0lONFdNMUJ6bEZUb1dOajlmQ0QyVHFpMWtOVUNoZU9qY0FsWnRCQjhmUFF0bHNQQTJtVGhZQVdtS3FEN250MG00RlJqOHB4Rk1ySVJ3bm11QkFYam5xWGtHMDBmaHV0TjdwZXNXeVlHeUlpSnFDaWlFZHgteVJVb2NjTm0tZ3IwTGxRX1pOM0k?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "nvidia:4c79279e456e25"
+      },
+      "importance": 66
+    },
+    {
+      "id": "mistral:4821108838cdfc",
+      "title": "Mistral 5 Nano and Flash Arrive as Open-Weight Previews, and Nano Runs on a Single Hopper GPU",
+      "entity": "Mistral 5 Nano",
+      "labs": [
+        "mistral"
+      ],
+      "official": 0,
+      "press": 5,
+      "outlets": [
+        "Fello AI",
+        "OrcaRouter",
+        "Crypto Briefing",
+        "The Paypers",
+        "gHacks",
+        "shattered.io"
+      ],
+      "firstAt": "2026-12-17T08:00:00.000Z",
+      "lastAt": "2026-12-19T17:38:13.000Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90TGZLQ0VtV2VfdlhTNmw4WnliTE81alZjWDJXREJGZDItS2NBRkpvNE1CZXoxS043ZmRFdDBrZkJmUnpQZlVtQnpjT29XclY1ZDlhbGhPQXFkOXo0bFZwVTFpUjNDcUNOMndRNmt6NDdTVjJabVhiM29uZw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "mistral:4821108838cdfc"
+      },
+      "importance": 58
+    },
+    {
       "id": "mistral:10d951f035aa50",
       "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet",
       "entity": "Mistral 5 Flash",
@@ -241,55 +307,6 @@
       "importance": 58
     },
     {
-      "id": "mistral:3c514551517a8c",
-      "title": "Mistral 5 Nano and Flash: Price, Benchmarks and Can a Mac Run Them?",
-      "entity": "Mistral 5 Nano",
-      "labs": [
-        "mistral"
-      ],
-      "official": 0,
-      "press": 5,
-      "outlets": [
-        "Fello AI",
-        "OrcaRouter",
-        "Crypto Briefing",
-        "shattered.io",
-        "The Paypers"
-      ],
-      "firstAt": "2026-12-17T08:00:00.000Z",
-      "lastAt": "2026-12-21T14:01:26.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8ybk1fYUpab0J2VFZ2YjlsNnY5Z3dlZnlROVVZOGxHZVA3bnNJSzFIaVVGS0Q3V0h0TnZHSmpCMlRGcW9pNFZLcQ?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "mistral:3c514551517a8c"
-      },
-      "importance": 57
-    },
-    {
-      "id": "meta:e136ff8f1b964d",
-      "title": "JeffyG Qwen4-35B-A3B llama.cpp agent speed",
-      "entity": "Qwen 4 35B",
-      "labs": [
-        "meta",
-        "qwen"
-      ],
-      "official": 0,
-      "press": 3,
-      "outlets": [
-        "ServeTheHome",
-        "XDA",
-        "Digg"
-      ],
-      "firstAt": "2026-12-12T00:04:24.000Z",
-      "lastAt": "2026-12-19T10:07:32.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ2tKdV9JVVp1SzM2UHVZTXFfb2FQTUhVc0pZdnFUdW5HdV9xeGg3Sng0eGF3NUp1b2R5cEgyeTlSUDFnX2RMaW0xbjJpQlpvcUJsWXJlVnpNb2wzdFEtdDg0NEs3TDc1NUNRWFV0eFlVWTRHTHpvcEIzOGtMVlFCdzJranc0TDVOaHJmMWl4dlQxSmxZY0JPSDZfVkRob0lMdW5QR3JMZ1UxR0NROHVzeUY2emtOeGpzSnZ0RDcyOHNkRXhVdklGZUF2eU9ETlJqN0U4MTA3cw?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "meta:e136ff8f1b964d"
-      },
-      "importance": 56
-    },
-    {
       "id": "google-deepmind:799a2fd6069fbd",
       "title": "Neel Nanda Resigns From Google DeepMind and Urges AI Slowdown",
       "entity": null,
@@ -312,6 +329,29 @@
         "id": "google-deepmind:799a2fd6069fbd"
       },
       "importance": 56
+    },
+    {
+      "id": "meta:bfeff28de4e1a7",
+      "title": "Qwen4 35B got a free speed boost on my 8GB laptop, and all it took was a new llama.cpp flag",
+      "entity": "Qwen 4 35B",
+      "labs": [
+        "meta",
+        "qwen"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "XDA",
+        "Digg"
+      ],
+      "firstAt": "2026-12-16T15:30:22.000Z",
+      "lastAt": "2026-12-19T10:07:32.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzJGbXgyU3RrQ1B6YW13OVZxeHhjZm5uLXlkeENGTWVRMnI0aHlVZHhJUTQ0LXZaQ2FCVElERlRWX3ZQVTA0b1lRNHRXb3RnNC1OaHRMVDNlYlE0WGR3YlJmekpacDdWdWlnQkd6Q0J3YkoxOWJ2NkZlUDZjaDB3b0xPVHctSDliRC0xbkFyanN0NElPZmdBZFM4alN3YmlTZk1nd2gwVUgtYVg3V0lSLWROUXVGM2ozTDAyNERJV3I?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "meta:bfeff28de4e1a7"
+      },
+      "importance": 54
     },
     {
       "id": "ai21:b85ebde374e793",
@@ -340,11 +380,17 @@
     "entities": [
       {
         "name": "DeepSeek 4.1 Flash",
-        "count": 21,
-        "prev": 7,
+        "count": 19,
+        "prev": 9,
         "labs": [
           "deepseek"
         ]
+      },
+      {
+        "name": "Granite 4.2 3B",
+        "count": 10,
+        "prev": 0,
+        "labs": []
       },
       {
         "name": "Nemotron 3.5 Decision",
@@ -355,9 +401,9 @@
         ]
       },
       {
-        "name": "Granite 4.2 3B",
+        "name": "GLM 5.5",
         "count": 9,
-        "prev": 0,
+        "prev": 1,
         "labs": []
       },
       {
@@ -373,14 +419,8 @@
         "labs": []
       },
       {
-        "name": "GLM 5.5",
-        "count": 7,
-        "prev": 1,
-        "labs": []
-      },
-      {
         "name": "GLM 5.4",
-        "count": 7,
+        "count": 8,
         "prev": 5,
         "labs": [
           "amazon"
@@ -388,6 +428,15 @@
       },
       {
         "name": "Claude Opus 5.6",
+        "count": 7,
+        "prev": 0,
+        "labs": [
+          "anthropic",
+          "amazon"
+        ]
+      },
+      {
+        "name": "Claude Sonnet 5.6",
         "count": 6,
         "prev": 0,
         "labs": [
@@ -412,13 +461,10 @@
         ]
       },
       {
-        "name": "Claude Sonnet 5.6",
-        "count": 5,
+        "name": "Gemini 4 Hydrogen",
+        "count": 3,
         "prev": 0,
-        "labs": [
-          "anthropic",
-          "amazon"
-        ]
+        "labs": []
       },
       {
         "name": "Qwen 4 Max",
@@ -431,46 +477,40 @@
         "count": 3,
         "prev": 0,
         "labs": []
-      },
-      {
-        "name": "Gemini 4 Hydrogen",
-        "count": 3,
-        "prev": 1,
-        "labs": []
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 48,
-        "prev": 48,
+        "count": 47,
+        "prev": 47,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
           "mistral",
           "cohere",
           "qwen",
-          "ibm",
           "amazon",
+          "ibm",
           "nvidia"
         ]
       },
       {
         "name": "agents",
-        "count": 41,
-        "prev": 38,
+        "count": 42,
+        "prev": 37,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "mistral",
           "cohere",
           "microsoft",
           "qwen",
-          "ibm",
           "amazon",
+          "ibm",
           "nvidia"
         ]
       },
@@ -480,8 +520,8 @@
         "prev": 7,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "deepseek",
           "meta",
           "mistral",
@@ -492,12 +532,12 @@
       },
       {
         "name": "safety",
-        "count": 10,
+        "count": 11,
         "prev": 6,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
           "cohere",
           "microsoft",
@@ -518,35 +558,35 @@
       },
       {
         "name": "audio",
-        "count": 5,
+        "count": 6,
         "prev": 7,
         "labs": [
-          "openai",
           "google-deepmind",
+          "openai",
           "tencent",
           "qwen",
-          "ibm",
-          "amazon"
+          "amazon",
+          "ibm"
         ]
       },
       {
-        "name": "rag",
+        "name": "reasoning",
         "count": 4,
-        "prev": 0,
+        "prev": 2,
         "labs": [
           "anthropic",
-          "google-deepmind",
+          "openai",
           "amazon",
           "nvidia"
         ]
       },
       {
-        "name": "reasoning",
+        "name": "rag",
         "count": 3,
-        "prev": 2,
+        "prev": 1,
         "labs": [
           "anthropic",
-          "openai",
+          "google-deepmind",
           "amazon",
           "nvidia"
         ]

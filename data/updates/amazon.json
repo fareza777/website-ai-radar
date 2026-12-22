@@ -1,5 +1,30 @@
 [
   {
+    "id": "83d30b4ca2c003ac",
+    "lab": "amazon",
+    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T21:20:55.000Z",
+    "firstSeenAt": "2026-12-22T02:44:06.875Z",
+    "updatedAt": "2026-12-21T21:20:55.000Z",
+    "excerpt": "An LLM-as-a-judge (LLMaaJ) uses a large language model (LLM) to review and score the responses or actions taken by a non-deterministic system. LLMaaJ allows for evaluation that is not purely deterministic and requires reasoning such as understanding the intent of queries and using context to judge aspects such as accuracy and tone. Teams use LLMaaJ continuously to evaluate many agent interactions, at a scale that…",
+    "summary": "An LLM-as-a-judge (LLMaaJ) uses a large language model (LLM) to review and score the responses or actions taken by a non-deterministic system.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents",
+      "reasoning"
+    ],
+    "importance": 60,
+    "contentHash": "1f33a05402c0"
+  },
+  {
     "id": "edf5c4e28b38542e",
     "lab": "amazon",
     "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
@@ -116,6 +141,30 @@
     ],
     "importance": 50,
     "contentHash": "5e4b3bf62168"
+  },
+  {
+    "id": "e7cec45d8a216501",
+    "lab": "amazon",
+    "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock",
+    "sourceId": "aws-whats-new",
+    "sourceName": "AWS What's New",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-21T16:00:00.000Z",
+    "firstSeenAt": "2026-12-22T02:44:06.875Z",
+    "updatedAt": "2026-12-21T16:00:00.000Z",
+    "excerpt": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red: GPT-6.2 Cyber is built for advanced security tasks. GPT-6.2 Cyber helps defenders determine which vulnerabilities can actually be exploited, so…",
+    "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "safety"
+    ],
+    "importance": 75,
+    "contentHash": "8a180879267e"
   },
   {
     "id": "e8a3a402c6ac52f2",
