@@ -1,5 +1,32 @@
 [
   {
+    "id": "16d4f636f8300dd5",
+    "lab": "ibm",
+    "title": "Docling v2.159.2",
+    "url": "https://github.com/docling-project/docling/releases/tag/v2.159.2",
+    "sourceId": "docling",
+    "sourceName": "GitHub · docling-project/docling",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-23T16:20:21.000Z",
+    "firstSeenAt": "2026-12-23T19:06:29.518Z",
+    "updatedAt": "2026-12-23T16:20:21.000Z",
+    "excerpt": "Fix xlsx: Keep currency codes and units from number formats ( #6157 ) ( 3b0ef65 ) latex: Read the two names of \\let ( #6179 ) ( 497f633 ) pptx: Map Symbol font characters in chart titles ( #6005 ) ( 090c784 ) xbrl: Preserve reported fact dimensions ( #5969 ) ( 7894468 ) xbrl: Refuse a malformed reference URL instead of aborting the load ( #5516 ) ( 21103b7 ) jats: Preserve authored figure alternative text ( #5907 )…",
+    "summary": "IBM shipped Docling v2.159.2 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 20,
+    "contentHash": "f92f29d6b31f",
+    "meta": {
+      "version": "v2.159.2",
+      "semver": "patch",
+      "repo": "docling-project/docling"
+    }
+  },
+  {
     "id": "77b241e4cebe6687",
     "lab": "ibm",
     "title": "How a new hypernetwork enables LLMs to get answers by voting",
@@ -181,7 +208,7 @@
     "contentHash": "c8cff89f5506",
     "meta": {
       "likes": 3,
-      "downloads": 885,
+      "downloads": 1075,
       "repo": "ibm-granite/granite-switch-4.2-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -770,8 +797,8 @@
     "importance": 75,
     "contentHash": "35644ac0db5b",
     "meta": {
-      "likes": 1223,
-      "downloads": 62308,
+      "likes": 1222,
+      "downloads": 65112,
       "repo": "ibm-granite/granite-docling-v2-2b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -1353,11 +1380,11 @@
       "multimodal",
       "rag"
     ],
-    "importance": 66,
+    "importance": 65,
     "contentHash": "b93874c89525",
     "meta": {
-      "likes": 86,
-      "downloads": 2139,
+      "likes": 85,
+      "downloads": 2206,
       "repo": "ibm-granite/granite-embedding-748m-vision-r2",
       "pipeline": "visual-document-retrieval",
       "license": "apache-2.0"
@@ -1853,7 +1880,7 @@
     "contentHash": "b3f73903e073",
     "meta": {
       "likes": 61,
-      "downloads": 4295,
+      "downloads": 4334,
       "repo": "ibm-granite/granite-switch-4.1-8b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1884,7 +1911,7 @@
     "contentHash": "6f6f69225449",
     "meta": {
       "likes": 50,
-      "downloads": 2829,
+      "downloads": 2781,
       "repo": "ibm-granite/granite-switch-4.1-30b",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -1916,7 +1943,7 @@
     "contentHash": "9f91b8b3c099",
     "meta": {
       "likes": 92,
-      "downloads": 4925,
+      "downloads": 5065,
       "repo": "ibm-granite/granite-vision-5.0-4b",
       "pipeline": "image-text-to-text",
       "license": "apache-2.0"
@@ -2130,7 +2157,7 @@
     "contentHash": "a598e14a409a",
     "meta": {
       "likes": 93,
-      "downloads": 32962,
+      "downloads": 33406,
       "repo": "ibm-granite/granite-speech-5.0-2b",
       "pipeline": "automatic-speech-recognition",
       "license": "apache-2.0"
@@ -2361,7 +2388,7 @@
     "contentHash": "e90d15ccd854",
     "meta": {
       "likes": 21,
-      "downloads": 2011,
+      "downloads": 1956,
       "repo": "ibm-granite/granite-4.1-8b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"
@@ -2392,7 +2419,7 @@
     "contentHash": "4a790aae3abc",
     "meta": {
       "likes": 18,
-      "downloads": 2989,
+      "downloads": 2878,
       "repo": "ibm-granite/granite-4.1-3b-llmon-preview",
       "pipeline": "text-generation",
       "license": "apache-2.0"

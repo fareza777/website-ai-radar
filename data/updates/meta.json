@@ -1,5 +1,33 @@
 [
   {
+    "id": "afc8dd6334405e0f",
+    "lab": "meta",
+    "title": "cowtracker2",
+    "url": "https://huggingface.co/facebook/cowtracker2",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-23T03:39:15.000Z",
+    "firstSeenAt": "2026-12-23T19:06:29.518Z",
+    "updatedAt": "2026-12-23T03:39:15.000Z",
+    "excerpt": "license: other",
+    "summary": "Meta AI published the cowtracker2 model on Hugging Face. License: other.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 66,
+    "contentHash": "780efc90afbd",
+    "meta": {
+      "likes": 21,
+      "downloads": 0,
+      "repo": "facebook/cowtracker2",
+      "license": "other"
+    }
+  },
+  {
     "id": "d2eebd652eb2fbc7",
     "lab": "meta",
     "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
@@ -99,8 +127,8 @@
     "importance": 74,
     "contentHash": "a6760cf72f9e",
     "meta": {
-      "likes": 206,
-      "downloads": 819,
+      "likes": 207,
+      "downloads": 1635,
       "repo": "facebook/ActionMeshV2",
       "pipeline": "image-to-3d",
       "license": "other"
@@ -131,7 +159,7 @@
     "contentHash": "686227db2382",
     "meta": {
       "likes": 23,
-      "downloads": 142,
+      "downloads": 154,
       "repo": "facebook/surround",
       "pipeline": "image-to-video",
       "license": "other"
@@ -256,7 +284,7 @@
     "contentHash": "bf4003e35c1e",
     "meta": {
       "likes": 611,
-      "downloads": 101558,
+      "downloads": 103138,
       "repo": "facebook/universal-brain-base",
       "license": "cc-by-nc-4.0"
     }
@@ -284,7 +312,7 @@
     "contentHash": "fa10f057fc88",
     "meta": {
       "likes": 12,
-      "downloads": 7789,
+      "downloads": 7863,
       "repo": "facebook/universal-brain-xtiny",
       "license": "cc-by-nc-4.0"
     }
@@ -311,8 +339,8 @@
     "importance": 76,
     "contentHash": "ab003ca9be90",
     "meta": {
-      "likes": 368,
-      "downloads": 4498,
+      "likes": 370,
+      "downloads": 4716,
       "repo": "facebook/loopmap",
       "license": "other"
     }
@@ -341,7 +369,7 @@
     "importance": 75,
     "contentHash": "93742bca12d6",
     "meta": {
-      "likes": 282,
+      "likes": 300,
       "downloads": 0,
       "repo": "facebook/DeFormer",
       "pipeline": "audio-to-audio",
@@ -372,8 +400,8 @@
     "importance": 77,
     "contentHash": "ff913f7032c6",
     "meta": {
-      "likes": 580,
-      "downloads": 1315,
+      "likes": 581,
+      "downloads": 1371,
       "repo": "facebook/grog3d",
       "pipeline": "image-to-3d",
       "license": "fair-noncommercial-research-license"
@@ -404,7 +432,7 @@
     "contentHash": "68f5aedce0a0",
     "meta": {
       "likes": 28,
-      "downloads": 302,
+      "downloads": 300,
       "repo": "facebook/MobileLLM-R2-2.5B",
       "pipeline": "text-generation",
       "license": "fair-noncommercial-research-license"
@@ -501,7 +529,7 @@
     "contentHash": "59f174c51551",
     "meta": {
       "likes": 56,
-      "downloads": 693,
+      "downloads": 672,
       "repo": "facebook/meta-encoder-v1",
       "pipeline": "feature-extraction"
     }

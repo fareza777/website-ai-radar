@@ -1,5 +1,34 @@
 [
   {
+    "id": "8ff666eee96bf320",
+    "lab": "mistral",
+    "title": "Mistral Vibe v3.2.9",
+    "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.9",
+    "sourceId": "mistral-vibe",
+    "sourceName": "GitHub · mistralai/mistral-vibe",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-23T16:14:27.000Z",
+    "firstSeenAt": "2026-12-23T19:06:29.518Z",
+    "updatedAt": "2026-12-23T16:14:27.000Z",
+    "excerpt": "Added Sign in with a device code from its own option in vibe --setup , or press d on any browser sign-in waiting screen to switch to it in place Changed On Unix, services started through the local background process tool survive a successful headless CLI run. Set headless_keep_processes = false to stop them on exit. Display math ( $$…$$ ) written inside a sentence now renders as inline math instead of raw TeX Fixed…",
+    "summary": "Mistral AI shipped Mistral Vibe v3.2.9 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "ecec3c1058be",
+    "meta": {
+      "version": "v3.2.9",
+      "semver": "patch",
+      "repo": "mistralai/mistral-vibe"
+    }
+  },
+  {
     "id": "734a83b3e14d1ad0",
     "lab": "mistral",
     "title": "Mistral Vibe v3.2.8",
@@ -183,8 +212,8 @@
     "importance": 80,
     "contentHash": "54ede502dca5",
     "meta": {
-      "likes": 2448,
-      "downloads": 29753,
+      "likes": 2507,
+      "downloads": 34632,
       "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -215,8 +244,8 @@
     "importance": 79,
     "contentHash": "3520e534f600",
     "meta": {
-      "likes": 892,
-      "downloads": 7771,
+      "likes": 902,
+      "downloads": 8832,
       "repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "pipeline": "image-text-to-text",
       "license": "other"
@@ -587,8 +616,8 @@
     "importance": 79,
     "contentHash": "f6009eacb628",
     "meta": {
-      "likes": 920,
-      "downloads": 27915,
+      "likes": 921,
+      "downloads": 28397,
       "repo": "mistralai/Mistral-Multimodal-Embed-1B",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"
@@ -994,7 +1023,7 @@
     "contentHash": "417d409580a4",
     "meta": {
       "likes": 44,
-      "downloads": 7633,
+      "downloads": 7803,
       "repo": "mistralai/Timestral-123M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -1025,7 +1054,7 @@
     "contentHash": "bb226bca6d6b",
     "meta": {
       "likes": 56,
-      "downloads": 18050,
+      "downloads": 17822,
       "repo": "mistralai/Timestral-28M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -1056,7 +1085,7 @@
     "contentHash": "fd4a807fe29b",
     "meta": {
       "likes": 94,
-      "downloads": 8978,
+      "downloads": 8973,
       "repo": "mistralai/Timestral-5M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -1087,7 +1116,7 @@
     "contentHash": "c08e0cb0414f",
     "meta": {
       "likes": 494,
-      "downloads": 27184,
+      "downloads": 27449,
       "repo": "mistralai/Timestral-209M",
       "pipeline": "time-series-forecasting",
       "license": "other"
@@ -1145,7 +1174,7 @@
     "contentHash": "c984e1dce577",
     "meta": {
       "likes": 20,
-      "downloads": 180,
+      "downloads": 219,
       "repo": "mistralai/LIDstral-Arabic",
       "pipeline": "text-classification",
       "license": "apache-2.0"
@@ -1173,11 +1202,11 @@
       "4B",
       "audio"
     ],
-    "importance": 69,
+    "importance": 70,
     "contentHash": "11354caaa84e",
     "meta": {
-      "likes": 63,
-      "downloads": 3959,
+      "likes": 64,
+      "downloads": 3938,
       "repo": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
       "pipeline": "automatic-speech-recognition"
     }
@@ -1260,8 +1289,8 @@
     "importance": 80,
     "contentHash": "c4578af56c8a",
     "meta": {
-      "likes": 1699,
-      "downloads": 706326,
+      "likes": 1701,
+      "downloads": 708249,
       "repo": "mistralai/Mistral-Large-4-1T-A52B",
       "pipeline": "image-text-to-text",
       "license": "other"

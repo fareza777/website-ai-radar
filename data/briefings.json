@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-24",
+    "generatedAt": "2026-12-23T19:06:29.518Z",
+    "stats": {
+      "updates24h": 14,
+      "labsActive24h": 7,
+      "updates7d": 133,
+      "newModels7d": 32
+    },
+    "source": "template",
+    "headline": "14 updates from 7 AI labs in the last 24 hours · 32 model releases this week.",
+    "bullets": [
+      {
+        "text": "Meta AI: cowtracker2",
+        "itemId": "afc8dd6334405e0f",
+        "lab": "meta"
+      },
+      {
+        "text": "Amazon: Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+        "itemId": "8426a1b67f6dce7d",
+        "lab": "amazon"
+      },
+      {
+        "text": "OpenAI: Animating worlds",
+        "itemId": "47c8b3394061b9a3",
+        "lab": "openai"
+      },
+      {
+        "text": "Cohere: Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+        "itemId": "db8881b34fa57697",
+        "lab": "cohere"
+      },
+      {
+        "text": "Amazon: From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+        "itemId": "ea938a8a6c71a6a1",
+        "lab": "amazon"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "generatedAt": "2026-12-23T10:22:18.523Z",
     "stats": {
@@ -1082,50 +1121,6 @@
         "text": "Amazon: AWS CloudFormation makes resource coverage comprehensive with 206 new types",
         "itemId": "66544a659dde9a8e",
         "lab": "amazon"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "generatedAt": "2026-11-24T13:55:03.267Z",
-    "stats": {
-      "updates24h": 18,
-      "labsActive24h": 4,
-      "updates7d": 160,
-      "newModels7d": 42
-    },
-    "source": "template",
-    "headline": "18 updates from 4 AI labs in the last 24 hours · 42 model releases this week.",
-    "bullets": [
-      {
-        "text": "Google DeepMind: Introducing file slicing controls in the Gemini API",
-        "itemId": "1fa47c423ba12b2e",
-        "lab": "google-deepmind"
-      },
-      {
-        "text": "Amazon: Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls",
-        "itemId": "f3f6304a8cca8254",
-        "lab": "amazon"
-      },
-      {
-        "text": "Amazon: AgentCore runtime instances are now generally available in the AWS GovCloud (US-West) Region",
-        "itemId": "e034cbcda52a1cc9",
-        "lab": "amazon"
-      },
-      {
-        "text": "OpenAI: What makes a great ChatGPT app",
-        "itemId": "49fc03a1ae70fd9c",
-        "lab": "openai"
-      },
-      {
-        "text": "OpenAI: OpenAI and Cisco introduce Shirudo",
-        "itemId": "1d0c151fefed0dea",
-        "lab": "openai"
-      },
-      {
-        "text": "Google DeepMind: A more tailored Google Search that’s uniquely yours",
-        "itemId": "39c2da17cef629dc",
-        "lab": "google-deepmind"
       }
     ]
   }
