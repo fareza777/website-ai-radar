@@ -11,17 +11,18 @@
     "verified": true,
     "publishedAt": "2026-12-23T00:05:39.000Z",
     "firstSeenAt": "2026-12-23T01:28:44.408Z",
-    "updatedAt": "2026-12-23T00:05:39.000Z",
-    "excerpt": "Release 0.180.0",
+    "updatedAt": "2026-12-23T10:22:18.523Z",
+    "excerpt": "New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary . ( #68370 , #68374 , #68378 ) Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( #68914 , #68935 , #68944 , #68947 ) Eligible workspace-write sessions now default to automatic approval review, while respecting…",
     "summary": "OpenAI shipped Codex CLI rust v0.180.0 (minor release) on GitHub.",
     "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
     "summarySource": "template",
     "category": "developer",
     "tags": [
-      "coding"
+      "coding",
+      "reasoning"
     ],
     "importance": 45,
-    "contentHash": "44632ed78a93",
+    "contentHash": "e161923b50b7",
     "meta": {
       "version": "v0.180.0",
       "semver": "minor",

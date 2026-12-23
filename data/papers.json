@@ -1,12 +1,70 @@
 [
   {
+    "id": "2612.36899",
+    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "url": "https://huggingface.co/papers/2612.36899",
+    "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device…",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "submittedAt": "2026-12-23T00:00:00.000Z",
+    "upvotes": 85,
+    "org": "alibabagroup",
+    "githubRepo": "https://github.com/AMAP-ML/WorkX",
+    "firstSeenAt": "2026-12-23T10:22:18.523Z"
+  },
+  {
+    "id": "2612.35514",
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "url": "https://huggingface.co/papers/2612.35514",
+    "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified…",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "submittedAt": "2026-12-23T00:00:00.000Z",
+    "upvotes": 74,
+    "org": "amazon-far",
+    "firstSeenAt": "2026-12-23T10:22:18.523Z"
+  },
+  {
+    "id": "2612.35593",
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "url": "https://huggingface.co/papers/2612.35593",
+    "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free…",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "submittedAt": "2026-12-23T00:00:00.000Z",
+    "upvotes": 65,
+    "org": "nanjinguniv",
+    "githubRepo": "https://github.com/MiG-NJU/MiniSkydive",
+    "firstSeenAt": "2026-12-23T10:22:18.523Z"
+  },
+  {
+    "id": "2612.30173",
+    "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "url": "https://huggingface.co/papers/2612.30173",
+    "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and…",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "submittedAt": "2026-12-23T00:00:00.000Z",
+    "upvotes": 41,
+    "org": "galaxygeneralrobotics",
+    "firstSeenAt": "2026-12-23T10:22:18.523Z"
+  },
+  {
+    "id": "2612.36354",
+    "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+    "url": "https://huggingface.co/papers/2612.36354",
+    "summary": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment. Across seven benchmarks spanning chatbot preferences, summarization and machine translation, we find that six judges agree more with one another than with humans. However, this gap cannot distinguish noisy human ratings from shared judge bias. We adapt Spearman's…",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "submittedAt": "2026-12-23T00:00:00.000Z",
+    "upvotes": 2,
+    "org": "amazon",
+    "lab": "amazon",
+    "firstSeenAt": "2026-12-23T10:22:18.523Z"
+  },
+  {
     "id": "2612.34628",
     "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
     "url": "https://huggingface.co/papers/2612.34628",
     "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 178,
+    "upvotes": 197,
     "org": "microsoftresearch",
     "firstSeenAt": "2026-12-22T10:27:10.280Z"
   },
@@ -29,7 +87,7 @@
     "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by…",
     "publishedAt": "2026-12-20T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 75,
+    "upvotes": 91,
     "org": null,
     "githubRepo": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
     "firstSeenAt": "2026-12-23T01:28:44.408Z"
@@ -41,7 +99,7 @@
     "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 45,
+    "upvotes": 51,
     "org": "aq-medai",
     "githubRepo": "https://github.com/AQ-MedAI/Ichnia",
     "firstSeenAt": "2026-12-22T19:26:46.256Z"
@@ -53,7 +111,7 @@
     "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 42,
+    "upvotes": 44,
     "org": "lllab",
     "githubRepo": "https://github.com/lllab-org/llscenes",
     "firstSeenAt": "2026-12-23T01:28:44.408Z"
@@ -65,7 +123,7 @@
     "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 40,
+    "upvotes": 43,
     "org": "nationaluniversityofsingapore",
     "githubRepo": "https://github.com/SuhZhang/AsyncRUA",
     "firstSeenAt": "2026-12-23T01:28:44.408Z"
@@ -84,25 +142,13 @@
     "firstSeenAt": "2026-12-22T10:27:10.280Z"
   },
   {
-    "id": "2612.33907",
-    "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
-    "url": "https://huggingface.co/papers/2612.33907",
-    "summary": "Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web…",
-    "publishedAt": "2026-12-21T00:00:00.000Z",
-    "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 5,
-    "org": "microsoft",
-    "lab": "microsoft",
-    "firstSeenAt": "2026-12-22T10:27:10.280Z"
-  },
-  {
     "id": "2612.35519",
     "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
     "url": "https://huggingface.co/papers/2612.35519",
     "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 4,
+    "upvotes": 14,
     "org": "baidu",
     "lab": "baidu",
     "firstSeenAt": "2026-12-22T19:26:46.256Z"
@@ -114,10 +160,22 @@
     "summary": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 3,
+    "upvotes": 9,
     "org": "tencent-hunyuan",
     "lab": "tencent",
     "firstSeenAt": "2026-12-22T19:26:46.256Z"
+  },
+  {
+    "id": "2612.33907",
+    "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+    "url": "https://huggingface.co/papers/2612.33907",
+    "summary": "Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web…",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "submittedAt": "2026-12-22T00:00:00.000Z",
+    "upvotes": 5,
+    "org": "microsoft",
+    "lab": "microsoft",
+    "firstSeenAt": "2026-12-22T10:27:10.280Z"
   },
   {
     "id": "2612.31544",
@@ -139,7 +197,7 @@
     "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly…",
     "publishedAt": "2026-12-08T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 151,
+    "upvotes": 154,
     "org": null,
     "githubRepo": "https://github.com/Irisicy4/DemystifyingTWI",
     "firstSeenAt": "2026-12-21T10:50:01.707Z"
@@ -151,7 +209,7 @@
     "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly…",
     "publishedAt": "2026-12-18T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 84,
+    "upvotes": 85,
     "org": "casia",
     "githubRepo": "https://github.com/Wang-pengfei/WorldMirror-3",
     "firstSeenAt": "2026-12-21T10:50:01.707Z"
@@ -163,7 +221,7 @@
     "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks…",
     "publishedAt": "2026-12-07T12:52:03.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 71,
+    "upvotes": 78,
     "org": "huawei-noah",
     "githubRepo": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
     "firstSeenAt": "2026-12-21T21:09:35.031Z"
@@ -175,7 +233,7 @@
     "summary": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It…",
     "publishedAt": "2026-12-12T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 60,
+    "upvotes": 61,
     "org": "openmoss-team",
     "githubRepo": "https://github.com/VideoGym/VideoGym",
     "firstSeenAt": "2026-12-21T21:09:35.031Z"
@@ -211,7 +269,7 @@
     "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce ActionMeshV2, which animates a given 3D asset to follow the motion of a video, by building on generic VecSet latents of…",
     "publishedAt": "2026-12-17T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 10,
+    "upvotes": 11,
     "org": "facebook",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/ActionMeshV2",
@@ -357,7 +415,7 @@
     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and…",
     "publishedAt": "2026-12-17T18:54:49.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 50,
+    "upvotes": 51,
     "org": "mbzuai",
     "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
     "firstSeenAt": "2026-12-19T09:23:29.757Z"
@@ -393,7 +451,7 @@
     "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up…",
     "publishedAt": "2026-12-17T01:09:35.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 15,
+    "upvotes": 16,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-18T05:35:02.740Z"
@@ -405,7 +463,7 @@
     "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore…",
     "publishedAt": "2026-12-17T09:52:55.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 14,
+    "upvotes": 15,
     "org": "google",
     "lab": "google-deepmind",
     "githubRepo": "https://github.com/cirrus-agents/cirrus-search",
