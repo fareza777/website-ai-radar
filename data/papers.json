@@ -1,12 +1,98 @@
 [
   {
+    "id": "2612.37536",
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "url": "https://huggingface.co/papers/2612.37536",
+    "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the…",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "submittedAt": "2026-12-24T00:00:00.000Z",
+    "upvotes": 112,
+    "org": "memoraxai",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z"
+  },
+  {
+    "id": "2612.37079",
+    "title": "Parallelizing Flows for One-Pass Action Generation",
+    "url": "https://huggingface.co/papers/2612.37079",
+    "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of…",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "submittedAt": "2026-12-24T00:00:00.000Z",
+    "upvotes": 70,
+    "org": "thu1911",
+    "githubRepo": "https://github.com/ky-ji/OneFlow",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z"
+  },
+  {
+    "id": "2612.39625",
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "url": "https://huggingface.co/papers/2612.39625",
+    "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and…",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "submittedAt": "2026-12-24T00:00:00.000Z",
+    "upvotes": 51,
+    "org": "inclusionai",
+    "githubRepo": "https://github.com/inclusionAI/Agent-Venus",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z"
+  },
+  {
+    "id": "2612.32044",
+    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "url": "https://huggingface.co/papers/2612.32044",
+    "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e…",
+    "publishedAt": "2026-12-19T00:00:00.000Z",
+    "submittedAt": "2026-12-24T00:00:00.000Z",
+    "upvotes": 41,
+    "org": "gd-ml",
+    "githubRepo": "https://github.com/AMAP-ML/DiGPro",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z"
+  },
+  {
+    "id": "2612.38500",
+    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+    "url": "https://huggingface.co/papers/2612.38500",
+    "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the…",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "submittedAt": "2026-12-24T00:00:00.000Z",
+    "upvotes": 12,
+    "org": "qwen",
+    "lab": "qwen",
+    "githubRepo": "https://github.com/HarlandZZC/Imagining",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z"
+  },
+  {
+    "id": "2612.38632",
+    "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+    "url": "https://huggingface.co/papers/2612.38632",
+    "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own queries, ranging from…",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "submittedAt": "2026-12-24T00:00:00.000Z",
+    "upvotes": 5,
+    "org": "meta",
+    "lab": "meta",
+    "githubRepo": "https://github.com/facebookresearch/memor",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z"
+  },
+  {
+    "id": "2612.39690",
+    "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+    "url": "https://huggingface.co/papers/2612.39690",
+    "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews, worker agents from…",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "submittedAt": "2026-12-24T00:00:00.000Z",
+    "upvotes": 0,
+    "org": "anthropic",
+    "lab": "anthropic",
+    "githubRepo": "https://github.com/lsliwko/session-master-kit",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z"
+  },
+  {
     "id": "2612.36899",
     "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
     "url": "https://huggingface.co/papers/2612.36899",
     "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 94,
+    "upvotes": 98,
     "org": "alibabagroup",
     "githubRepo": "https://github.com/AMAP-ML/WorkX",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -18,7 +104,7 @@
     "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 84,
+    "upvotes": 90,
     "org": "nanjinguniv",
     "githubRepo": "https://github.com/MiG-NJU/MiniSkydive",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -30,7 +116,7 @@
     "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 78,
+    "upvotes": 79,
     "org": "amazon-far",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
   },
@@ -41,9 +127,21 @@
     "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and…",
     "publishedAt": "2026-12-18T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 55,
+    "upvotes": 56,
     "org": "galaxygeneralrobotics",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
+  },
+  {
+    "id": "2612.37744",
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "url": "https://huggingface.co/papers/2612.37744",
+    "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We…",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "submittedAt": "2026-12-23T00:00:00.000Z",
+    "upvotes": 41,
+    "org": "fudan-university",
+    "githubRepo": "https://github.com/Transl9/Nested-MoE",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z"
   },
   {
     "id": "2612.36354",
@@ -52,7 +150,7 @@
     "summary": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment. Across seven benchmarks spanning chatbot preferences, summarization and machine translation, we find that six judges agree more with one another than with humans. However, this gap cannot distinguish noisy human ratings from shared judge bias. We adapt Spearman's…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 5,
+    "upvotes": 6,
     "org": "amazon",
     "lab": "amazon",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -88,7 +186,7 @@
     "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 201,
+    "upvotes": 203,
     "org": "microsoftresearch",
     "firstSeenAt": "2026-12-22T10:27:10.280Z"
   },
@@ -99,7 +197,7 @@
     "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing…",
     "publishedAt": "2026-12-11T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 166,
+    "upvotes": 167,
     "org": "tsinghua",
     "githubRepo": "https://github.com/cyberplayground-bench/cyberplayground",
     "firstSeenAt": "2026-12-22T10:27:10.280Z"
@@ -111,10 +209,22 @@
     "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by…",
     "publishedAt": "2026-12-20T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 100,
+    "upvotes": 101,
     "org": null,
     "githubRepo": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
     "firstSeenAt": "2026-12-23T01:28:44.408Z"
+  },
+  {
+    "id": "2612.31362",
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "url": "https://huggingface.co/papers/2612.31362",
+    "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and…",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "submittedAt": "2026-12-22T00:00:00.000Z",
+    "upvotes": 98,
+    "org": null,
+    "githubRepo": "https://github.com/spatial-agi/awesome-spatial-intelligence",
+    "firstSeenAt": "2026-12-23T19:06:29.518Z"
   },
   {
     "id": "2612.34550",
@@ -135,7 +245,7 @@
     "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 45,
+    "upvotes": 46,
     "org": "lllab",
     "githubRepo": "https://github.com/lllab-org/llscenes",
     "firstSeenAt": "2026-12-23T01:28:44.408Z"
@@ -151,18 +261,6 @@
     "org": "nationaluniversityofsingapore",
     "githubRepo": "https://github.com/SuhZhang/AsyncRUA",
     "firstSeenAt": "2026-12-23T01:28:44.408Z"
-  },
-  {
-    "id": "2612.31362",
-    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-    "url": "https://huggingface.co/papers/2612.31362",
-    "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and…",
-    "publishedAt": "2026-12-18T00:00:00.000Z",
-    "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 41,
-    "org": null,
-    "githubRepo": "https://github.com/spatial-agi/awesome-spatial-intelligence",
-    "firstSeenAt": "2026-12-23T19:06:29.518Z"
   },
   {
     "id": "2612.34071",
@@ -196,7 +294,7 @@
     "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 17,
+    "upvotes": 19,
     "org": "baidu",
     "lab": "baidu",
     "firstSeenAt": "2026-12-22T19:26:46.256Z"
@@ -208,7 +306,7 @@
     "summary": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 9,
+    "upvotes": 10,
     "org": "tencent-hunyuan",
     "lab": "tencent",
     "firstSeenAt": "2026-12-22T19:26:46.256Z"
@@ -245,7 +343,7 @@
     "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly…",
     "publishedAt": "2026-12-08T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 156,
+    "upvotes": 158,
     "org": null,
     "githubRepo": "https://github.com/Irisicy4/DemystifyingTWI",
     "firstSeenAt": "2026-12-21T10:50:01.707Z"
@@ -257,7 +355,7 @@
     "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly…",
     "publishedAt": "2026-12-18T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 85,
+    "upvotes": 86,
     "org": "casia",
     "githubRepo": "https://github.com/Wang-pengfei/WorldMirror-3",
     "firstSeenAt": "2026-12-21T10:50:01.707Z"
@@ -416,7 +514,7 @@
     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization…",
     "publishedAt": "2026-12-17T16:56:37.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 63,
+    "upvotes": 64,
     "org": "lark-lab",
     "githubRepo": "https://github.com/LARK-AI-Lab/Recurva",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"
@@ -475,7 +573,7 @@
     "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both…",
     "publishedAt": "2026-12-17T16:26:37.000Z",
     "submittedAt": "2026-12-18T00:00:00.000Z",
-    "upvotes": 49,
+    "upvotes": 50,
     "org": "nationaluniversityofsingapore",
     "githubRepo": "https://github.com/czg1225/PEAR-Go",
     "firstSeenAt": "2026-12-18T19:50:25.882Z"

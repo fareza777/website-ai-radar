@@ -1,5 +1,63 @@
 [
   {
+    "id": "2850409413aa6cfc",
+    "lab": "anthropic",
+    "title": "Claude Agent SDK (Python) v0.2.205",
+    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.205",
+    "sourceId": "anthropic-agent-sdk",
+    "sourceName": "GitHub · anthropics/claude-agent-sdk-python",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-24T04:39:47.000Z",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z",
+    "updatedAt": "2026-12-24T04:39:47.000Z",
+    "excerpt": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.205/ pip install claude-agent-sdk==0.2.205",
+    "summary": "Anthropic shipped Claude Agent SDK (Python) v0.2.205 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents"
+    ],
+    "importance": 25,
+    "contentHash": "b5db3cb98d01",
+    "meta": {
+      "version": "v0.2.205",
+      "semver": "patch",
+      "repo": "anthropics/claude-agent-sdk-python"
+    }
+  },
+  {
+    "id": "e66e91e636212d0a",
+    "lab": "anthropic",
+    "title": "Claude Code v2.1.358",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+    "sourceId": "anthropic-claude-code",
+    "sourceName": "GitHub · anthropics/claude-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-24T03:55:01.000Z",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z",
+    "updatedAt": "2026-12-24T03:55:01.000Z",
+    "excerpt": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+    "summary": "Anthropic shipped Claude Code v2.1.358 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "d23e1019ce66",
+    "meta": {
+      "version": "v2.1.358",
+      "semver": "patch",
+      "repo": "anthropics/claude-code"
+    }
+  },
+  {
     "id": "56fef00c83e0fc31",
     "lab": "anthropic",
     "title": "Claude Agent SDK (Python) v0.2.204",
@@ -265,7 +323,7 @@
     "verified": true,
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "firstSeenAt": "2026-12-21T21:09:35.031Z",
-    "updatedAt": "2026-12-24T01:33:28.762Z",
+    "updatedAt": "2026-12-24T10:37:40.923Z",
     "excerpt": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
     "summary": "More thorough, more perceptive models for the work teams do most.",
     "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
@@ -2190,7 +2248,7 @@
     "verified": true,
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "firstSeenAt": "2026-11-25T19:24:45.184Z",
-    "updatedAt": "2026-12-24T01:33:28.762Z",
+    "updatedAt": "2026-12-24T10:37:40.923Z",
     "excerpt": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
     "summary": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
     "benefit": "API/SDK change — check whether your integration needs an update or can use the new capability.",

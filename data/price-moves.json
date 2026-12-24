@@ -1,5 +1,47 @@
 [
   {
+    "id": "13e89c9b8def0d7d",
+    "modelId": "juice/juice-1",
+    "name": "MagicPath: Juice 1",
+    "at": "2026-12-24T10:37:40.923Z",
+    "field": "prompt",
+    "from": 3.2,
+    "to": 4,
+    "change": 25
+  },
+  {
+    "id": "b7f6c98031227ae1",
+    "modelId": "juice/juice-1",
+    "name": "MagicPath: Juice 1",
+    "at": "2026-12-24T10:37:40.923Z",
+    "field": "completion",
+    "from": 17.6,
+    "to": 22,
+    "change": 25
+  },
+  {
+    "id": "36f44b5afb22b551",
+    "modelId": "google/gemma-3-4b-it",
+    "name": "Google: Gemma 3 4B",
+    "lab": "google-deepmind",
+    "at": "2026-12-24T10:37:40.923Z",
+    "field": "prompt",
+    "from": 0.04,
+    "to": 0.05,
+    "change": 25
+  },
+  {
+    "id": "16418325fcd81be6",
+    "modelId": "google/gemma-3-4b-it",
+    "name": "Google: Gemma 3 4B",
+    "lab": "google-deepmind",
+    "at": "2026-12-24T10:37:40.923Z",
+    "field": "completion",
+    "from": 0.05,
+    "to": 0.1,
+    "change": 100
+  },
+  {
     "id": "dd14651dcde42cdb",
     "modelId": "moonshotai/kimi-k3.1-pro",
     "name": "MoonshotAI: Kimi K3.1 Pro",

@@ -1,5 +1,30 @@
 [
   {
+    "id": "387e9364dd0db1c0",
+    "lab": "amazon",
+    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-24T01:38:04.000Z",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z",
+    "updatedAt": "2026-12-24T01:38:04.000Z",
+    "excerpt": "If your security team already uses a provider to catch prompt injection, sensitive data, and harmful content, you might want to apply those checks to your AI agents. The hard part is getting that provider in front of every agent. Each provider has its own API, credentials, result format, and retry behavior. When each agent calls a provider on its own, you repeat the integration work for every agent, and you have no…",
+    "summary": "If your security team already uses a provider to catch prompt injection, sensitive data, and harmful content, you might want to apply those checks to your AI agents.",
+    "benefit": "API/SDK change — check whether your integration needs an update or can use the new capability.",
+    "summarySource": "template",
+    "category": "api",
+    "tags": [
+      "agents",
+      "safety"
+    ],
+    "importance": 50,
+    "contentHash": "c5e8cb19ff06"
+  },
+  {
     "id": "db4c4990a8a114ff",
     "lab": "amazon",
     "title": "Strands Agents SDK typescript v1.30.0",
