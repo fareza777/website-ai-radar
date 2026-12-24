@@ -6,7 +6,7 @@
     "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 93,
+    "upvotes": 94,
     "org": "alibabagroup",
     "githubRepo": "https://github.com/AMAP-ML/WorkX",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -18,7 +18,7 @@
     "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 82,
+    "upvotes": 84,
     "org": "nanjinguniv",
     "githubRepo": "https://github.com/MiG-NJU/MiniSkydive",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -30,7 +30,7 @@
     "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 76,
+    "upvotes": 78,
     "org": "amazon-far",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
   },
@@ -41,7 +41,7 @@
     "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and…",
     "publishedAt": "2026-12-18T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 54,
+    "upvotes": 55,
     "org": "galaxygeneralrobotics",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
   },
@@ -88,7 +88,7 @@
     "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 200,
+    "upvotes": 201,
     "org": "microsoftresearch",
     "firstSeenAt": "2026-12-22T10:27:10.280Z"
   },
@@ -159,7 +159,7 @@
     "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and…",
     "publishedAt": "2026-12-18T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 40,
+    "upvotes": 41,
     "org": null,
     "githubRepo": "https://github.com/spatial-agi/awesome-spatial-intelligence",
     "firstSeenAt": "2026-12-23T19:06:29.518Z"
@@ -245,7 +245,7 @@
     "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly…",
     "publishedAt": "2026-12-08T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 155,
+    "upvotes": 156,
     "org": null,
     "githubRepo": "https://github.com/Irisicy4/DemystifyingTWI",
     "firstSeenAt": "2026-12-21T10:50:01.707Z"
@@ -3785,125 +3785,5 @@
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/faiss",
     "firstSeenAt": "2026-11-10T23:29:30.795Z"
-  },
-  {
-    "id": "2611.06043",
-    "title": "Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription",
-    "url": "https://huggingface.co/papers/2611.06043",
-    "summary": "Streaming speech recognition is increasingly consumed by machines, such as translators and voice agents, that act on each token as it appears. A token that is later revised costs wasted work or a wrong action. In this work, we present Confucius4-R2T2 (short for Real Real-Time Transcription), a stable-prefix streaming ASR model that never modifies its earlier output while maintaining high accuracy and low latency…",
-    "publishedAt": "2026-11-04T06:46:50.000Z",
-    "submittedAt": "2026-11-09T00:00:00.000Z",
-    "upvotes": 95,
-    "org": "netease-youdao",
-    "githubRepo": "https://github.com/netease-youdao/Confucius4-R2T2",
-    "firstSeenAt": "2026-11-10T04:02:52.140Z"
-  },
-  {
-    "id": "2611.03953",
-    "title": "P^2-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors",
-    "url": "https://huggingface.co/papers/2611.03953",
-    "summary": "Multi-teacher on-policy distillation consolidates expert capabilities by supervising student-generated trajectories, whereas task arithmetic offers a training-free alternative through linear parameter combinations. We view the linear combination of student and expert parameters as a single differentiable model and propose P^2-MOPD, which jointly optimizes the mixing coefficients and the student weights under the…",
-    "publishedAt": "2026-11-02T20:53:15.000Z",
-    "submittedAt": "2026-11-09T00:00:00.000Z",
-    "upvotes": 71,
-    "org": "stepfun-ai",
-    "githubRepo": "https://github.com/SinuoWang/P2-MOPD",
-    "firstSeenAt": "2026-11-09T22:30:13.875Z"
-  },
-  {
-    "id": "2611.08264",
-    "title": "SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes",
-    "url": "https://huggingface.co/papers/2611.08264",
-    "summary": "We identify a key limitation of existing feed-forward 3DGS methods: Gaussian attributes are typically predicted in a radial-distance-normalized space that canonicalizes a global radial statistic of the reconstructed geometry, while the spacing between neighboring Gaussian centers can still vary substantially across scene scales and camera configurations. This mismatch induces systematic shifts in Gaussian-scale…",
-    "publishedAt": "2026-11-05T16:37:29.000Z",
-    "submittedAt": "2026-11-09T00:00:00.000Z",
-    "upvotes": 70,
-    "org": "zju",
-    "githubRepo": "https://github.com/zju3dv/SplatAnything",
-    "firstSeenAt": "2026-11-09T11:46:12.486Z"
-  },
-  {
-    "id": "2611.09124",
-    "title": "Toward the Era of Agentic Embodied Intelligence",
-    "url": "https://huggingface.co/papers/2611.09124",
-    "summary": "Foundation models increasingly guide robot actions, yet sustained autonomy requires efficient control and failure recovery. We introduce A2-MEAS, an embodied multi-agent framework built around code as a scaling interface. Learned correction codes combine corrective language, spatial evidence, execution history, and action proposals. MetaBrain provides training supervision and runtime guidance. A correction encoder…",
-    "publishedAt": "2026-11-06T00:00:00.000Z",
-    "submittedAt": "2026-11-09T00:00:00.000Z",
-    "upvotes": 53,
-    "org": "autolab-sjtu",
-    "githubRepo": "https://github.com/AutoLab-SAI-SJTU/A2MEAS",
-    "firstSeenAt": "2026-11-10T17:07:58.299Z"
-  },
-  {
-    "id": "2611.08175",
-    "title": "PCBRouteAgent: How Close Are LLM Agents to Becoming PCB Routing Engineers?",
-    "url": "https://huggingface.co/papers/2611.08175",
-    "summary": "Automating printed circuit board (PCB) routing requires coordinating board-level connectivity decisions with geometric execution under strict design rules. Although recent agents can interact with native routing tools, reliable routing on complex boards remains challenging. We present PCBRouteAgent, a multimodal PCB routing agent inspired by how human engineers coordinate global strategy with local execution. A…",
-    "publishedAt": "2026-11-05T15:31:15.000Z",
-    "submittedAt": "2026-11-09T00:00:00.000Z",
-    "upvotes": 43,
-    "org": null,
-    "githubRepo": "https://github.com/chip-ai-agent/PCBRouteAgent",
-    "firstSeenAt": "2026-11-10T23:29:30.795Z"
-  },
-  {
-    "id": "2611.04720",
-    "title": "OneTrans-GSR: A Generative Slate Ranking Paradigm Unifying Reranking and Mix-Ranking with One Autoregressive Transformer",
-    "url": "https://huggingface.co/papers/2611.04720",
-    "summary": "Industrial recommender systems allocate substantial computation to pointwise candidate scoring, yet separate reranking and mix-ranking stages still assemble the final exposure slate using hand-crafted rules and specialized low-capacity models. Mix-ranking combines product cards, short videos, livestreams, and advertising cards supplied by distinct upstream business channels. Although these rules and models encode…",
-    "publishedAt": "2026-11-03T00:00:00.000Z",
-    "submittedAt": "2026-11-09T00:00:00.000Z",
-    "upvotes": 42,
-    "org": "bytedance",
-    "lab": "bytedance",
-    "firstSeenAt": "2026-11-09T11:46:12.486Z"
-  },
-  {
-    "id": "2610.35959",
-    "title": "AgentBaton: Efficient Model Collaboration in Agentic Tasks",
-    "url": "https://huggingface.co/papers/2610.35959",
-    "summary": "Solving long-horizon agentic tasks requires language agents to interact with their environments over multiple steps, and reliable performance often comes from the expensive capable models available through cloud providers. Meanwhile, alternative efficient models with inferior performance but a much lower cost are emerging, including lower-tier cloud models and smaller open-weights models deployable on local…",
-    "publishedAt": "2026-10-25T00:00:00.000Z",
-    "submittedAt": "2026-11-09T00:00:00.000Z",
-    "upvotes": 22,
-    "org": "nvidia",
-    "lab": "nvidia",
-    "firstSeenAt": "2026-11-09T04:01:53.165Z"
-  },
-  {
-    "id": "2611.08290",
-    "title": "AutoCompress: Automated Hardware-Guided Model Compression",
-    "url": "https://huggingface.co/papers/2611.08290",
-    "summary": "LLM pruning must preserve quality while meeting hardware- and workload-specific constraints on latency, throughput, and memory. Existing pruning workflows often target parameter counts, requiring practitioners to manually select model sizes that meet latency, throughput, and GPU memory limits. However, parameter count alone does not predict these metrics, which depend on the model architecture, workload, hardware…",
-    "publishedAt": "2026-11-05T16:53:48.000Z",
-    "submittedAt": "2026-11-09T00:00:00.000Z",
-    "upvotes": 12,
-    "org": "nvidia",
-    "lab": "nvidia",
-    "firstSeenAt": "2026-11-09T11:46:12.486Z"
-  },
-  {
-    "id": "2611.09891",
-    "title": "CPU-ARC: Agentic Reasoning Caching for on-CPU Reasoning Reuse",
-    "url": "https://huggingface.co/papers/2611.09891",
-    "summary": "Large language models reinvent the wheel all the time. They conflate task-solving with the execution of the solutions, which forces them to solve every problem from scratch. We show that once a task has been reasoned through, the application of its solution to a new problem instance can be done very efficiently and with little involvement from language models. We introduce agentic reasoning caching, a method for…",
-    "publishedAt": "2026-11-06T00:00:00.000Z",
-    "submittedAt": "2026-11-09T00:00:00.000Z",
-    "upvotes": 11,
-    "org": "nvidia",
-    "lab": "nvidia",
-    "firstSeenAt": "2026-11-09T22:30:13.875Z"
-  },
-  {
-    "id": "2610.41711",
-    "title": "Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width",
-    "url": "https://huggingface.co/papers/2610.41711",
-    "summary": "Residual connections underpin Transformers, but they implicitly tie the residual width carried through depth to the compute width used inside each layer. We introduce Hierarchical Residuals (HiRes), a minimalist architectural change that decouples these dimensions, widening the residual state while keeping per-layer compute width fixed. HiRes groups layers into blocks: standard d-dimensional PreNorm layers operate…",
-    "publishedAt": "2026-10-30T13:18:22.000Z",
-    "submittedAt": "2026-11-09T00:00:00.000Z",
-    "upvotes": 9,
-    "org": "bytedance-seed",
-    "lab": "bytedance",
-    "firstSeenAt": "2026-11-09T11:46:12.486Z"
   }
 ]

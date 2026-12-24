@@ -1,40 +1,45 @@
 [
   {
     "date": "2026-12-24",
-    "generatedAt": "2026-12-23T19:06:29.518Z",
+    "generatedAt": "2026-12-24T01:33:28.762Z",
     "stats": {
-      "updates24h": 14,
-      "labsActive24h": 7,
-      "updates7d": 133,
-      "newModels7d": 32
+      "updates24h": 9,
+      "labsActive24h": 5,
+      "updates7d": 116,
+      "newModels7d": 31
     },
     "source": "template",
-    "headline": "14 updates from 7 AI labs in the last 24 hours · 32 model releases this week.",
+    "headline": "9 updates from 5 AI labs in the last 24 hours · 31 model releases this week.",
     "bullets": [
+      {
+        "text": "Amazon: Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+        "itemId": "0b430cb58528b7e5",
+        "lab": "amazon"
+      },
       {
         "text": "Meta AI: cowtracker2",
         "itemId": "afc8dd6334405e0f",
         "lab": "meta"
       },
       {
-        "text": "Amazon: Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-        "itemId": "8426a1b67f6dce7d",
+        "text": "Amazon: Strands Agents SDK typescript v1.30.0",
+        "itemId": "db4c4990a8a114ff",
         "lab": "amazon"
       },
       {
-        "text": "OpenAI: Animating worlds",
-        "itemId": "47c8b3394061b9a3",
-        "lab": "openai"
+        "text": "Mistral AI: Mistral Vibe v3.2.9",
+        "itemId": "8ff666eee96bf320",
+        "lab": "mistral"
       },
       {
-        "text": "Cohere: Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
-        "itemId": "db8881b34fa57697",
-        "lab": "cohere"
+        "text": "Anthropic: Claude Agent SDK (Python) v0.2.204",
+        "itemId": "56fef00c83e0fc31",
+        "lab": "anthropic"
       },
       {
-        "text": "Amazon: From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-        "itemId": "ea938a8a6c71a6a1",
-        "lab": "amazon"
+        "text": "Anthropic: Claude Code v2.1.357",
+        "itemId": "521a7ef8dcb3e331",
+        "lab": "anthropic"
       }
     ]
   },

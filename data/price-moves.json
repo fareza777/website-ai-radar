@@ -1,5 +1,49 @@
 [
   {
+    "id": "dd14651dcde42cdb",
+    "modelId": "moonshotai/kimi-k3.1-pro",
+    "name": "MoonshotAI: Kimi K3.1 Pro",
+    "lab": "moonshot",
+    "at": "2026-12-24T01:33:28.762Z",
+    "field": "prompt",
+    "from": 0.2298,
+    "to": 0.3,
+    "change": 30.5
+  },
+  {
+    "id": "5fd716958e0abdf0",
+    "modelId": "moonshotai/kimi-k3.1-pro",
+    "name": "MoonshotAI: Kimi K3.1 Pro",
+    "lab": "moonshot",
+    "at": "2026-12-24T01:33:28.762Z",
+    "field": "completion",
+    "from": 8.991,
+    "to": 8,
+    "change": -11
+  },
+  {
+    "id": "afc712c0a4cacb08",
+    "modelId": "z-ai/glm-5.3-flash",
+    "name": "Z.ai: GLM 5.3 Flash",
+    "lab": "zai",
+    "at": "2026-12-24T01:33:28.762Z",
+    "field": "prompt",
+    "from": 0.11,
+    "to": 0.075,
+    "change": -31.8
+  },
+  {
+    "id": "f0426bd6f9bc6253",
+    "modelId": "z-ai/glm-5.3-flash",
+    "name": "Z.ai: GLM 5.3 Flash",
+    "lab": "zai",
+    "at": "2026-12-24T01:33:28.762Z",
+    "field": "completion",
+    "from": 0.6,
+    "to": 0.25,
+    "change": -58.3
+  },
+  {
     "id": "d6bb7ed8de6c1317",
     "modelId": "openai/gpt-5.6-sol",
     "name": "OpenAI: GPT-5.6 Sol",

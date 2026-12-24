@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-23T19:06:29.518Z",
+  "generatedAt": "2026-12-24T01:33:28.762Z",
   "stories": [
+    {
+      "id": "e8a3a402c6ac52f2",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "entity": "GLM 5.4",
+      "labs": [
+        "zai",
+        "amazon"
+      ],
+      "official": 1,
+      "press": 9,
+      "outlets": [
+        "explainx.ai",
+        "MLQ.ai",
+        "Fello AI",
+        "BigGo Finance",
+        "Digg",
+        "Crypto Briefing",
+        "OfficeChai",
+        "OpenTools",
+        "Pasquale Pillitteri"
+      ],
+      "firstAt": "2026-12-18T00:00:00.000Z",
+      "lastAt": "2026-12-23T20:19:49.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+      "lead": {
+        "kind": "official",
+        "id": "e8a3a402c6ac52f2"
+      },
+      "importance": 97
+    },
     {
       "id": "4600b918ad266d3e",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -24,55 +54,6 @@
         "id": "4600b918ad266d3e"
       },
       "importance": 96
-    },
-    {
-      "id": "e8a3a402c6ac52f2",
-      "title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "entity": "GLM 5.4",
-      "labs": [
-        "zai",
-        "amazon"
-      ],
-      "official": 1,
-      "press": 6,
-      "outlets": [
-        "explainx.ai",
-        "MLQ.ai",
-        "Fello AI",
-        "BigGo Finance",
-        "Digg",
-        "Crypto Briefing"
-      ],
-      "firstAt": "2026-12-18T00:00:00.000Z",
-      "lastAt": "2026-12-23T14:38:59.000Z",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
-      "lead": {
-        "kind": "official",
-        "id": "e8a3a402c6ac52f2"
-      },
-      "importance": 94
-    },
-    {
-      "id": "4a027f04eea33748",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "entity": "Gemini 4",
-      "labs": [
-        "google-deepmind"
-      ],
-      "official": 1,
-      "press": 2,
-      "outlets": [
-        "The Defiant",
-        "Dealroom"
-      ],
-      "firstAt": "2026-12-13T23:53:45.000Z",
-      "lastAt": "2026-12-15T17:35:52.000Z",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "lead": {
-        "kind": "official",
-        "id": "4a027f04eea33748"
-      },
-      "importance": 92
     },
     {
       "id": "1c9692f315920718",
@@ -245,7 +226,7 @@
     },
     {
       "id": "nvidia:87195384de7455",
-      "title": "Commerce secretary shifts blame over Nvidia AI chip sales in combative Senate hearing",
+      "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
       "entity": null,
       "labs": [
         "nvidia"
@@ -253,22 +234,24 @@
       "official": 0,
       "press": 2,
       "outlets": [
-        "The Press Democrat",
-        "Bozeman Daily Chronicle",
-        "AP News",
-        "KTVU",
-        "kare11.com",
-        "WHAS11",
-        "23ABC News Bakersfield",
-        "WPXI",
-        "Scripps News",
-        "East Bay Times",
-        "WXYZ 7 News Detroit",
         "CFO Dive",
+        "KTVU",
+        "The Press Democrat",
         "Greenwich Time",
+        "Bozeman Daily Chronicle",
         "cbs19.tv",
+        "23ABC News Bakersfield",
         "WPLG Local 10",
+        "WHAS11",
+        "AP News",
+        "Scripps News",
+        "kare11.com",
         "Queen City News",
+        "WPXI",
+        "East Bay Times",
+        "WXYZ Channel 7",
+        "KGUN 9",
+        "WXYZ 7 News Detroit",
         "The Guardian",
         "FOX 35 Orlando",
         "FOX 5 Atlanta",
@@ -277,12 +260,12 @@
       ],
       "firstAt": "2026-12-17T13:08:10.000Z",
       "lastAt": "2026-12-17T16:19:08.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMi14UWlQczJ1cnNDQWdXaEdyVHA0bjlXN1VDcjNSaVVscm5XY1JocXhHMmZWeGh0NWw4SzlPdmNvUE5NLVIxcHlXZFRGSlkyMlhyeHhIUmdfR1J2cVhXaUNxX3dkU0dDRTd5MGhnYlkydUp5eGVxREZnRjdTWDhBNm5QM0lONFdNMUJ6bEZUb1dOajlmQ0QyVHFpMWtOVUNoZU9qY0FsWnRCQjhmUFF0bHNQQTJtVGhZQVdtS3FEN250MG00RlJqOHB4Rk1ySVJ3bm11QkFYam5xWGtHMDBmaHV0TjdwZXNXeVlHeUlpSnFDaWlFZHgteVJVb2NjTm0tZ3IwTGxRX1pOM0k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxORlp5cDNVSjNWR2ZZbUJIZEZfdm16eFJLX0pxQkQ2RmlLU1MtZGxLNnZQNDY4NTl3R0QzSGFCVk5zeWNPblNtLUhWeXYwbEMwQXg5UnAwNHduQVFCWEw2ejVnYWhQOU5ueFhoZnA0Y01mVjBVS3JrUnZLa2pTNEZGVVdfZmJiNXhBOFNBRnVYRGk4VmdzcVo5WXhRVGRJZ3M2OTYyNDl6WS14RC1nTTZndmVJbUVwdjUzVWJKU0VTeTJoREFldHF3TXkxaGlZV0l3V1pnVmNWMk13b0VsT3YzZm9NNzFBc3BIQ3l0aTFaS3pLbF8zU0FUVjI0NmRQYktaNlg5Y09tWnQ5ZEY2WEljWGp6R245VFNBRHd5ZE53?oc=5",
       "lead": {
         "kind": "press",
         "id": "nvidia:87195384de7455"
       },
-      "importance": 67
+      "importance": 68
     },
     {
       "id": "moonshot:cb04495191a748",
@@ -303,6 +286,7 @@
         "TechNode",
         "Brief IA",
         "OpenTools",
+        "Technetbook",
         "Pasquale Pillitteri"
       ],
       "firstAt": "2026-12-22T02:23:00.000Z",
@@ -466,6 +450,14 @@
   "trending": {
     "entities": [
       {
+        "name": "GLM 5.4",
+        "count": 13,
+        "prev": 4,
+        "labs": [
+          "amazon"
+        ]
+      },
+      {
         "name": "Claude Opus 5.6",
         "count": 11,
         "prev": 0,
@@ -481,20 +473,6 @@
         "labs": []
       },
       {
-        "name": "Granite 4.2 3B",
-        "count": 10,
-        "prev": 0,
-        "labs": []
-      },
-      {
-        "name": "GLM 5.4",
-        "count": 10,
-        "prev": 4,
-        "labs": [
-          "amazon"
-        ]
-      },
-      {
         "name": "Mistral 5",
         "count": 9,
         "prev": 0,
@@ -503,15 +481,21 @@
         ]
       },
       {
-        "name": "Mistral 5 Flash",
+        "name": "Granite 4.2 3B",
         "count": 9,
-        "prev": 0,
+        "prev": 1,
         "labs": []
       },
       {
         "name": "GLM 5.5",
         "count": 9,
         "prev": 2,
+        "labs": []
+      },
+      {
+        "name": "Mistral 5 Flash",
+        "count": 8,
+        "prev": 1,
         "labs": []
       },
       {
@@ -525,10 +509,19 @@
       },
       {
         "name": "Granite 4.1.2",
-        "count": 6,
-        "prev": 0,
+        "count": 5,
+        "prev": 1,
         "labs": [
           "ibm"
+        ]
+      },
+      {
+        "name": "GPT 6.3 Astra",
+        "count": 5,
+        "prev": 12,
+        "labs": [
+          "openai",
+          "amazon"
         ]
       },
       {
@@ -550,15 +543,6 @@
         "labs": []
       },
       {
-        "name": "GPT 6.3 Astra",
-        "count": 4,
-        "prev": 12,
-        "labs": [
-          "openai",
-          "amazon"
-        ]
-      },
-      {
         "name": "DeepSeek 4.1 Flash",
         "count": 4,
         "prev": 24,
@@ -570,15 +554,15 @@
     "topics": [
       {
         "name": "coding",
-        "count": 41,
-        "prev": 50,
+        "count": 38,
+        "prev": 52,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
+          "qwen",
           "mistral",
           "cohere",
-          "qwen",
           "ibm",
           "amazon",
           "nvidia"
@@ -586,48 +570,48 @@
       },
       {
         "name": "agents",
-        "count": 36,
-        "prev": 42,
+        "count": 33,
+        "prev": 46,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
+          "qwen",
           "mistral",
           "cohere",
           "microsoft",
-          "qwen",
           "ibm",
           "amazon",
           "nvidia"
         ]
       },
       {
-        "name": "multimodal",
-        "count": 10,
-        "prev": 15,
+        "name": "safety",
+        "count": 9,
+        "prev": 8,
         "labs": [
           "anthropic",
-          "deepseek",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "meta",
-          "mistral",
           "cohere",
+          "microsoft",
           "amazon",
           "nvidia"
         ]
       },
       {
-        "name": "safety",
-        "count": 10,
-        "prev": 9,
+        "name": "multimodal",
+        "count": 8,
+        "prev": 16,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
+          "deepseek",
           "meta",
+          "mistral",
           "cohere",
-          "microsoft",
           "amazon",
           "nvidia"
         ]
@@ -656,11 +640,11 @@
       },
       {
         "name": "audio",
-        "count": 4,
+        "count": 3,
         "prev": 9,
         "labs": [
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "qwen",
           "tencent",
           "ibm",
@@ -692,9 +676,10 @@
         "shattered.io",
         "TechNode",
         "Brief IA",
-        "OpenTools"
+        "OpenTools",
+        "Technetbook"
       ],
-      "reports": 9,
+      "reports": 10,
       "at": "2026-12-22T02:23:00.000Z"
     },
     {
