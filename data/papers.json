@@ -1,12 +1,24 @@
 [
   {
+    "id": "2612.39766",
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "url": "https://huggingface.co/papers/2612.39766",
+    "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code…",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "submittedAt": "2026-12-24T00:00:00.000Z",
+    "upvotes": 188,
+    "org": "nail-group",
+    "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+    "firstSeenAt": "2026-12-24T18:54:51.667Z"
+  },
+  {
     "id": "2612.37536",
     "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
     "url": "https://huggingface.co/papers/2612.37536",
     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 112,
+    "upvotes": 129,
     "org": "memoraxai",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
   },
@@ -17,9 +29,21 @@
     "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 70,
+    "upvotes": 92,
     "org": "thu1911",
     "githubRepo": "https://github.com/ky-ji/OneFlow",
+    "firstSeenAt": "2026-12-24T10:37:40.923Z"
+  },
+  {
+    "id": "2612.32044",
+    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "url": "https://huggingface.co/papers/2612.32044",
+    "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e…",
+    "publishedAt": "2026-12-19T00:00:00.000Z",
+    "submittedAt": "2026-12-24T00:00:00.000Z",
+    "upvotes": 60,
+    "org": "gd-ml",
+    "githubRepo": "https://github.com/AMAP-ML/DiGPro",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
   },
   {
@@ -35,25 +59,13 @@
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
   },
   {
-    "id": "2612.32044",
-    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-    "url": "https://huggingface.co/papers/2612.32044",
-    "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e…",
-    "publishedAt": "2026-12-19T00:00:00.000Z",
-    "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 41,
-    "org": "gd-ml",
-    "githubRepo": "https://github.com/AMAP-ML/DiGPro",
-    "firstSeenAt": "2026-12-24T10:37:40.923Z"
-  },
-  {
     "id": "2612.38500",
     "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
     "url": "https://huggingface.co/papers/2612.38500",
     "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 12,
+    "upvotes": 14,
     "org": "qwen",
     "lab": "qwen",
     "githubRepo": "https://github.com/HarlandZZC/Imagining",
@@ -66,7 +78,7 @@
     "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own queries, ranging from…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 5,
+    "upvotes": 8,
     "org": "meta",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/memor",
@@ -92,7 +104,7 @@
     "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 98,
+    "upvotes": 100,
     "org": "alibabagroup",
     "githubRepo": "https://github.com/AMAP-ML/WorkX",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -104,7 +116,7 @@
     "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 90,
+    "upvotes": 91,
     "org": "nanjinguniv",
     "githubRepo": "https://github.com/MiG-NJU/MiniSkydive",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -132,13 +144,25 @@
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
   },
   {
+    "id": "2612.35112",
+    "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+    "url": "https://huggingface.co/papers/2612.35112",
+    "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To…",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "submittedAt": "2026-12-23T00:00:00.000Z",
+    "upvotes": 56,
+    "org": "hkucds",
+    "githubRepo": "https://github.com/uni-medical/med-e1",
+    "firstSeenAt": "2026-12-24T18:54:51.667Z"
+  },
+  {
     "id": "2612.37744",
     "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
     "url": "https://huggingface.co/papers/2612.37744",
     "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 41,
+    "upvotes": 42,
     "org": "fudan-university",
     "githubRepo": "https://github.com/Transl9/Nested-MoE",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -209,7 +233,7 @@
     "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by…",
     "publishedAt": "2026-12-20T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 101,
+    "upvotes": 115,
     "org": null,
     "githubRepo": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
     "firstSeenAt": "2026-12-23T01:28:44.408Z"

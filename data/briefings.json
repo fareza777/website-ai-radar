@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-25",
+    "generatedAt": "2026-12-24T18:54:51.667Z",
+    "stats": {
+      "updates24h": 10,
+      "labsActive24h": 4,
+      "updates7d": 104,
+      "newModels7d": 25
+    },
+    "source": "template",
+    "headline": "10 updates from 4 AI labs in the last 24 hours · 25 model releases this week.",
+    "bullets": [
+      {
+        "text": "Amazon: Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+        "itemId": "387e9364dd0db1c0",
+        "lab": "amazon"
+      },
+      {
+        "text": "OpenAI: OpenAI Agents SDK v0.30.0",
+        "itemId": "522832fed62c59a1",
+        "lab": "openai"
+      },
+      {
+        "text": "Amazon: Strands Agents SDK typescript v1.30.0",
+        "itemId": "db4c4990a8a114ff",
+        "lab": "amazon"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code sdk-typescript v0.1.61",
+        "itemId": "0ee2c5f92afb8984",
+        "lab": "qwen"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code desktop v0.31.1",
+        "itemId": "13ff8835b55cee98",
+        "lab": "qwen"
+      },
+      {
+        "text": "Anthropic: Claude Agent SDK (Python) v0.2.205",
+        "itemId": "2850409413aa6cfc",
+        "lab": "anthropic"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "generatedAt": "2026-12-24T10:37:40.923Z",
     "stats": {
@@ -1082,50 +1126,6 @@
         "text": "NVIDIA: How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
         "itemId": "59b73359242c586e",
         "lab": "nvidia"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "generatedAt": "2026-11-25T08:47:27.753Z",
-    "stats": {
-      "updates24h": 11,
-      "labsActive24h": 6,
-      "updates7d": 139,
-      "newModels7d": 36
-    },
-    "source": "template",
-    "headline": "11 updates from 6 AI labs in the last 24 hours · 36 model releases this week.",
-    "bullets": [
-      {
-        "text": "OpenAI: GPT-6 models demonstrate intrinsic protein-design capabilities",
-        "itemId": "3c6728c1bfd19879",
-        "lab": "openai"
-      },
-      {
-        "text": "NVIDIA: Prepare Market Data for Forecasting with NVIDIA Megatron Core",
-        "itemId": "f444edec838cebc3",
-        "lab": "nvidia"
-      },
-      {
-        "text": "Google DeepMind: How Gemini is changing the game for Golden State's organization and fans.",
-        "itemId": "e2544bc1aeb2953e",
-        "lab": "google-deepmind"
-      },
-      {
-        "text": "OpenAI: Searching for distant planets with Astra",
-        "itemId": "f3aa9260f1094b37",
-        "lab": "openai"
-      },
-      {
-        "text": "Amazon: Amazon Bedrock adds bedrock-runtime endpoint support for OpenAI Daybreak Red in AWS GovCloud (US)",
-        "itemId": "276bda52e5b901ce",
-        "lab": "amazon"
-      },
-      {
-        "text": "Amazon: AWS CloudFormation makes resource coverage comprehensive with 206 new types",
-        "itemId": "66544a659dde9a8e",
-        "lab": "amazon"
       }
     ]
   }

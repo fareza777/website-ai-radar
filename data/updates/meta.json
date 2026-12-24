@@ -21,7 +21,7 @@
     "importance": 67,
     "contentHash": "780efc90afbd",
     "meta": {
-      "likes": 28,
+      "likes": 31,
       "downloads": 0,
       "repo": "facebook/cowtracker2",
       "license": "other"
@@ -50,6 +50,36 @@
     ],
     "importance": 55,
     "contentHash": "9db02aba536d"
+  },
+  {
+    "id": "4bfc165b1f563aad",
+    "lab": "meta",
+    "title": "gslm2-90m",
+    "url": "https://huggingface.co/facebook/gslm2-90m",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T17:24:23.000Z",
+    "firstSeenAt": "2026-12-24T18:54:51.667Z",
+    "updatedAt": "2026-12-18T17:24:23.000Z",
+    "excerpt": "license: cc-by-nc-4.0",
+    "summary": "Meta AI published the gslm2-90m model on Hugging Face. License: cc-by-nc-4.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "90M"
+    ],
+    "importance": 63,
+    "contentHash": "b188ec4534c5",
+    "meta": {
+      "likes": 10,
+      "downloads": 36,
+      "repo": "facebook/gslm2-90m",
+      "license": "cc-by-nc-4.0"
+    }
   },
   {
     "id": "a2d032dcc31b5d3c",
@@ -127,8 +157,8 @@
     "importance": 74,
     "contentHash": "a6760cf72f9e",
     "meta": {
-      "likes": 249,
-      "downloads": 1635,
+      "likes": 252,
+      "downloads": 2067,
       "repo": "facebook/ActionMeshV2",
       "pipeline": "image-to-3d",
       "license": "other"
@@ -158,8 +188,8 @@
     "importance": 66,
     "contentHash": "686227db2382",
     "meta": {
-      "likes": 23,
-      "downloads": 154,
+      "likes": 22,
+      "downloads": 164,
       "repo": "facebook/surround",
       "pipeline": "image-to-video",
       "license": "other"
@@ -232,11 +262,11 @@
     "summarySource": "template",
     "category": "model",
     "tags": [],
-    "importance": 64,
+    "importance": 65,
     "contentHash": "27dbfd580686",
     "meta": {
-      "likes": 13,
-      "downloads": 55,
+      "likes": 17,
+      "downloads": 494,
       "repo": "facebook/memor",
       "license": "other"
     }
@@ -311,9 +341,37 @@
     "importance": 77,
     "contentHash": "bf4003e35c1e",
     "meta": {
-      "likes": 611,
-      "downloads": 103138,
+      "likes": 613,
+      "downloads": 106109,
       "repo": "facebook/universal-brain-base",
+      "license": "cc-by-nc-4.0"
+    }
+  },
+  {
+    "id": "b9e50a8e9fb9dfe1",
+    "lab": "meta",
+    "title": "universal-brain-small",
+    "url": "https://huggingface.co/facebook/universal-brain-small",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T16:23:27.000Z",
+    "firstSeenAt": "2026-12-24T18:54:51.667Z",
+    "updatedAt": "2026-12-02T16:23:27.000Z",
+    "excerpt": "license: cc-by-nc-4.0",
+    "summary": "Meta AI published the universal-brain-small model on Hugging Face. License: cc-by-nc-4.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 63,
+    "contentHash": "004a61a3af61",
+    "meta": {
+      "likes": 10,
+      "downloads": 18298,
+      "repo": "facebook/universal-brain-small",
       "license": "cc-by-nc-4.0"
     }
   },
@@ -340,7 +398,7 @@
     "contentHash": "fa10f057fc88",
     "meta": {
       "likes": 12,
-      "downloads": 7863,
+      "downloads": 7998,
       "repo": "facebook/universal-brain-xtiny",
       "license": "cc-by-nc-4.0"
     }
@@ -367,8 +425,8 @@
     "importance": 76,
     "contentHash": "ab003ca9be90",
     "meta": {
-      "likes": 374,
-      "downloads": 4716,
+      "likes": 375,
+      "downloads": 4833,
       "repo": "facebook/loopmap",
       "license": "other"
     }
@@ -397,7 +455,7 @@
     "importance": 75,
     "contentHash": "93742bca12d6",
     "meta": {
-      "likes": 335,
+      "likes": 345,
       "downloads": 0,
       "repo": "facebook/DeFormer",
       "pipeline": "audio-to-audio",
@@ -428,8 +486,8 @@
     "importance": 77,
     "contentHash": "ff913f7032c6",
     "meta": {
-      "likes": 581,
-      "downloads": 1371,
+      "likes": 579,
+      "downloads": 1418,
       "repo": "facebook/grog3d",
       "pipeline": "image-to-3d",
       "license": "fair-noncommercial-research-license"
@@ -460,7 +518,7 @@
     "contentHash": "68f5aedce0a0",
     "meta": {
       "likes": 28,
-      "downloads": 300,
+      "downloads": 302,
       "repo": "facebook/MobileLLM-R2-2.5B",
       "pipeline": "text-generation",
       "license": "fair-noncommercial-research-license"
@@ -557,7 +615,7 @@
     "contentHash": "59f174c51551",
     "meta": {
       "likes": 56,
-      "downloads": 672,
+      "downloads": 668,
       "repo": "facebook/meta-encoder-v1",
       "pipeline": "feature-extraction"
     }

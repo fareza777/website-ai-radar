@@ -1,5 +1,60 @@
 [
   {
+    "id": "569e0d5f9d5b70c9",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "lab": "deepseek",
+    "at": "2026-12-24T18:54:51.667Z",
+    "field": "prompt",
+    "from": 0.55,
+    "to": 0.21,
+    "change": -61.8
+  },
+  {
+    "id": "a8128cc28b7f8938",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "lab": "deepseek",
+    "at": "2026-12-24T18:54:51.667Z",
+    "field": "completion",
+    "from": 1.4,
+    "to": 1.1,
+    "change": -21.4
+  },
+  {
+    "id": "82a8316e9b591b41",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+    "lab": "deepseek",
+    "at": "2026-12-24T18:54:51.667Z",
+    "field": "prompt",
+    "from": 0.3,
+    "to": 0.21,
+    "change": -30
+  },
+  {
+    "id": "349c8577f4b12361",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+    "lab": "deepseek",
+    "at": "2026-12-24T18:54:51.667Z",
+    "field": "completion",
+    "from": 1.2,
+    "to": 1.1,
+    "change": -8.3
+  },
+  {
+    "id": "f82df71f6be484d6",
+    "modelId": "qwen/qwen3.5-35b-a3b",
+    "name": "Qwen: Qwen3.5-35B-A3B",
+    "lab": "qwen",
+    "at": "2026-12-24T18:54:51.667Z",
+    "field": "prompt",
+    "from": 0.15,
+    "to": 0.14,
+    "change": -6.7
+  },
+  {
     "id": "13e89c9b8def0d7d",
     "modelId": "juice/juice-1",
     "name": "MagicPath: Juice 1",

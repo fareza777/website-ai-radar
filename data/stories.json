@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:37:40.923Z",
+  "generatedAt": "2026-12-24T18:54:51.667Z",
   "stories": [
     {
       "id": "e8a3a402c6ac52f2",
@@ -10,7 +10,7 @@
         "amazon"
       ],
       "official": 1,
-      "press": 11,
+      "press": 12,
       "outlets": [
         "explainx.ai",
         "MLQ.ai",
@@ -23,16 +23,17 @@
         "OpenTools",
         "Pasquale Pillitteri",
         "remio",
-        "CASRAI"
+        "CASRAI",
+        "Business Upturn"
       ],
       "firstAt": "2026-12-18T00:00:00.000Z",
-      "lastAt": "2026-12-24T02:31:17.000Z",
+      "lastAt": "2026-12-24T16:44:24.000Z",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
       "lead": {
         "kind": "official",
         "id": "e8a3a402c6ac52f2"
       },
-      "importance": 98
+      "importance": 99
     },
     {
       "id": "4600b918ad266d3e",
@@ -183,32 +184,25 @@
       "importance": 76
     },
     {
-      "id": "deepseek:f7420ee00f1d3c",
-      "title": "DeepSeek Releases V4.1-Flash-1214 with Computer Use Support",
+      "id": "deepseek:1208c94e6b4e34",
+      "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
       "entity": "DeepSeek 4.1 Flash",
       "labs": [
-        "deepseek",
-        "moonshot"
+        "moonshot",
+        "deepseek"
       ],
       "official": 0,
-      "press": 20,
+      "press": 15,
       "outlets": [
-        "Crypto Briefing",
-        "Vals AI",
-        "Fello AI",
-        "Unite.AI",
-        "أراجيك - Arageek",
-        "TestingCatalog AI News",
         "MarkTechPost",
-        "SQ Magazine",
-        "AI Weekly",
-        "VentureBeat",
         "Kingy AI",
         "Howl.Link",
         "OrcaRouter",
         "Cybernews",
         "The Rundown AI",
         "Vercel",
+        "VentureBeat",
+        "Crypto Briefing",
         "Medium",
         "Akron Beacon Journal",
         "MetroWest Daily News",
@@ -217,14 +211,14 @@
         "The Tennessean",
         "AMD"
       ],
-      "firstAt": "2026-12-14T12:00:20.000Z",
+      "firstAt": "2026-12-15T00:10:03.000Z",
       "lastAt": "2026-12-18T20:03:41.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWl0ZHU0cVdNXzhSR3VOOVlMMFBGRXc1M1l6eDlSX09ZSUlJX0hOWm1EQjhFZVZPbm8zaVcwMHU4OTBYQUdSb3AzR2lMSVJsY2F3bU9lcGtzVTBBRE9JN0M3blB2N0JOUTZnYnFnc3VCRUtScjc0YkNxLW5kWVUtdGFKQW1oSzFV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
       "lead": {
         "kind": "press",
-        "id": "deepseek:f7420ee00f1d3c"
+        "id": "deepseek:1208c94e6b4e34"
       },
-      "importance": 68
+      "importance": 65
     },
     {
       "id": "moonshot:cb04495191a748",
@@ -234,18 +228,19 @@
         "moonshot"
       ],
       "official": 0,
-      "press": 3,
+      "press": 4,
       "outlets": [
+        "NewsBreak: Local News & Alerts",
         "PYMNTS.com",
         "Unite.AI",
         "TestingCatalog AI News",
         "AASTOCKS.com",
         "NewsBytes",
+        "Technetbook",
+        "OpenTools",
         "shattered.io",
         "TechNode",
         "Brief IA",
-        "OpenTools",
-        "Technetbook",
         "Pasquale Pillitteri"
       ],
       "firstAt": "2026-12-22T02:23:00.000Z",
@@ -254,6 +249,37 @@
       "lead": {
         "kind": "press",
         "id": "moonshot:cb04495191a748"
+      },
+      "importance": 63
+    },
+    {
+      "id": "qwen:430255e25f299c",
+      "title": "Apple (AAPL) Launches Apple Intelligence in China With Alibaba's Qwen",
+      "entity": null,
+      "labs": [
+        "qwen"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "Startup Fortune",
+        "AI Weekly",
+        "MacDailyNews",
+        "tech-ish.com",
+        "Tech Times",
+        "TechNode",
+        "iClarified",
+        "GuruFocus",
+        "MLQ.ai",
+        "eWeek",
+        "Techish Kenya"
+      ],
+      "firstAt": "2026-12-15T00:02:17.000Z",
+      "lastAt": "2026-12-15T01:28:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMXhxWTBLNmFpQUZpakZBTHNaczRLd1U0TlkzUS1MbTBYUUhIdndWdTJfbFBCaDVzT2J5ZDNBUXZQXzh3VEZIR09KOWc2a2JrSHNNeW1oLWNvTG45RGNIU3NQajEzUHZyTmEtUy0tazlpYkJ1c2VpZ01uVXBJSFZOVEV4dFVIOGI4b2Rua0hjNGRKemc5U0t3NHE4OUVIMjVRczBsSmRFRVI?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:430255e25f299c"
       },
       "importance": 62
     },
@@ -346,19 +372,20 @@
         "qwen"
       ],
       "official": 0,
-      "press": 2,
+      "press": 3,
       "outlets": [
         "XDA",
-        "Digg"
+        "Digg",
+        "Geeky Gadgets"
       ],
       "firstAt": "2026-12-16T15:30:22.000Z",
-      "lastAt": "2026-12-19T10:07:32.000Z",
+      "lastAt": "2026-12-22T09:18:37.000Z",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzJGbXgyU3RrQ1B6YW13OVZxeHhjZm5uLXlkeENGTWVRMnI0aHlVZHhJUTQ0LXZaQ2FCVElERlRWX3ZQVTA0b1lRNHRXb3RnNC1OaHRMVDNlYlE0WGR3YlJmekpacDdWdWlnQkd6Q0J3YkoxOWJ2NkZlUDZjaDB3b0xPVHctSDliRC0xbkFyanN0NElPZmdBZFM4alN3YmlTZk1nd2gwVUgtYVg3V0lSLWROUXVGM2ozTDAyNERJV3I?oc=5",
       "lead": {
         "kind": "press",
         "id": "meta:bfeff28de4e1a7"
       },
-      "importance": 54
+      "importance": 56
     },
     {
       "id": "moonshot:7c1b754338ed46",
@@ -411,14 +438,14 @@
       {
         "name": "GLM 5.4",
         "count": 15,
-        "prev": 4,
+        "prev": 5,
         "labs": [
           "amazon"
         ]
       },
       {
         "name": "Claude Opus 5.6",
-        "count": 11,
+        "count": 13,
         "prev": 0,
         "labs": [
           "anthropic",
@@ -426,29 +453,9 @@
         ]
       },
       {
-        "name": "Mistral 5",
-        "count": 9,
-        "prev": 0,
-        "labs": [
-          "mistral"
-        ]
-      },
-      {
-        "name": "Mistral 5 Nano",
-        "count": 9,
-        "prev": 1,
-        "labs": []
-      },
-      {
         "name": "GLM 5.5",
-        "count": 9,
-        "prev": 2,
-        "labs": []
-      },
-      {
-        "name": "Mistral 5 Flash",
         "count": 8,
-        "prev": 1,
+        "prev": 3,
         "labs": []
       },
       {
@@ -461,18 +468,24 @@
         ]
       },
       {
-        "name": "Granite 4.2 3B",
-        "count": 6,
-        "prev": 4,
+        "name": "Mistral 5 Nano",
+        "count": 7,
+        "prev": 3,
         "labs": []
       },
       {
-        "name": "Granite 4.1.2",
-        "count": 5,
-        "prev": 1,
+        "name": "Mistral 5",
+        "count": 6,
+        "prev": 3,
         "labs": [
-          "ibm"
+          "mistral"
         ]
+      },
+      {
+        "name": "Mistral 5 Flash",
+        "count": 6,
+        "prev": 3,
+        "labs": []
       },
       {
         "name": "GPT 6.3 Astra",
@@ -484,18 +497,10 @@
         ]
       },
       {
-        "name": "Gemini 4 Hydrogen",
-        "count": 3,
-        "prev": 0,
+        "name": "Gemini 4 Neon",
+        "count": 4,
+        "prev": 3,
         "labs": []
-      },
-      {
-        "name": "Claude 5.2",
-        "count": 3,
-        "prev": 1,
-        "labs": [
-          "amazon"
-        ]
       },
       {
         "name": "Qwen 4 Max",
@@ -508,13 +513,27 @@
         "count": 3,
         "prev": 1,
         "labs": []
+      },
+      {
+        "name": "Granite 4.2 3B",
+        "count": 3,
+        "prev": 7,
+        "labs": []
+      },
+      {
+        "name": "DeepSeek 4.1 Flash",
+        "count": 3,
+        "prev": 27,
+        "labs": [
+          "deepseek"
+        ]
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 39,
-        "prev": 53,
+        "count": 37,
+        "prev": 52,
         "labs": [
           "anthropic",
           "google-deepmind",
@@ -522,15 +541,15 @@
           "mistral",
           "cohere",
           "qwen",
-          "ibm",
           "amazon",
+          "ibm",
           "nvidia"
         ]
       },
       {
         "name": "agents",
-        "count": 37,
-        "prev": 45,
+        "count": 36,
+        "prev": 40,
         "labs": [
           "anthropic",
           "google-deepmind",
@@ -539,15 +558,14 @@
           "cohere",
           "microsoft",
           "qwen",
-          "ibm",
           "amazon",
           "nvidia"
         ]
       },
       {
         "name": "safety",
-        "count": 11,
-        "prev": 8,
+        "count": 10,
+        "prev": 9,
         "labs": [
           "anthropic",
           "google-deepmind",
@@ -561,14 +579,13 @@
       },
       {
         "name": "multimodal",
-        "count": 7,
-        "prev": 17,
+        "count": 4,
+        "prev": 19,
         "labs": [
           "anthropic",
           "google-deepmind",
           "deepseek",
           "openai",
-          "meta",
           "mistral",
           "cohere",
           "amazon",
@@ -577,8 +594,8 @@
       },
       {
         "name": "mcp",
-        "count": 5,
-        "prev": 5,
+        "count": 4,
+        "prev": 6,
         "labs": [
           "anthropic",
           "openai",
@@ -601,13 +618,12 @@
       {
         "name": "audio",
         "count": 3,
-        "prev": 9,
+        "prev": 6,
         "labs": [
           "google-deepmind",
           "openai",
           "tencent",
           "qwen",
-          "ibm",
           "amazon"
         ]
       },
@@ -643,6 +659,38 @@
       "at": "2026-12-22T02:23:00.000Z"
     },
     {
+      "id": "moonshot:dcd2236daae55b",
+      "lab": "moonshot",
+      "title": "Moonshot AI Launches New AI Model Kimi K3.2 Flash",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSzlFVHViemZ4ekxuOVctazBGaEZoOFRBMTJOOVd3WWNpU1RKLUo1VmxlY3NINmV6TG9XU0Y1OFNlS0dUZF9RWTlUcXpCNmJLMjVKWFFKN2dCVGRGdENrWnFWUm9NYVQ3VG5LLUVIUXNoNmJNR2hwTnNsSTdIOVMtOVRINTFpdXBaWHVj?oc=5",
+      "outlets": [
+        "NewsBreak: Local News & Alerts",
+        "PYMNTS.com",
+        "Unite.AI",
+        "TestingCatalog AI News",
+        "AASTOCKS.com",
+        "NewsBytes",
+        "Technetbook",
+        "OpenTools"
+      ],
+      "reports": 8,
+      "at": "2026-12-22T02:23:00.000Z"
+    },
+    {
+      "id": "mistral:72c32f2827d360",
+      "lab": "mistral",
+      "title": "Mistral AI launches Mistral Discovery to build open AI tools for science",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mM2F1bEktMTZiSXpmZDg2NXJCZkR5a1dpWGRrVnpZaUxjSng0YzBsZk00QmhKdWVVYkdiUXJWM05Gd1ZkUVBQWlZLdno2aUxzTW5pemJZYWJkb1Q1aUdFRUZ4bWNaQTFPa2FOWHQ2TFdSUldMNGRfRFlCSVJkQQ?oc=5",
+      "outlets": [
+        "Crypto Briefing",
+        "Unite.AI",
+        "Emergent",
+        "Dealroom"
+      ],
+      "reports": 4,
+      "at": "2026-12-22T16:19:45.000Z"
+    },
+    {
       "id": "moonshot:4bd0677e18b2b0",
       "lab": "moonshot",
       "title": "Moonshot AI Unveils Kimi K3.2 Flash for Speed and Lower Cost",
@@ -669,19 +717,6 @@
       ],
       "reports": 4,
       "at": "2026-12-22T02:23:00.000Z"
-    },
-    {
-      "id": "mistral:72c32f2827d360",
-      "lab": "mistral",
-      "title": "Mistral AI launches Mistral Discovery to build open AI tools for science",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mM2F1bEktMTZiSXpmZDg2NXJCZkR5a1dpWGRrVnpZaUxjSng0YzBsZk00QmhKdWVVYkdiUXJWM05Gd1ZkUVBQWlZLdno2aUxzTW5pemJZYWJkb1Q1aUdFRUZ4bWNaQTFPa2FOWHQ2TFdSUldMNGRfRFlCSVJkQQ?oc=5",
-      "outlets": [
-        "Crypto Briefing",
-        "Unite.AI",
-        "Emergent"
-      ],
-      "reports": 3,
-      "at": "2026-12-22T16:19:45.000Z"
     },
     {
       "id": "moonshot:a6a95a9e008387",
