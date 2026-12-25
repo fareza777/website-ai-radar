@@ -1,15 +1,15 @@
 [
   {
     "date": "2026-12-25",
-    "generatedAt": "2026-12-24T18:54:51.667Z",
+    "generatedAt": "2026-12-25T01:26:21.966Z",
     "stats": {
-      "updates24h": 10,
+      "updates24h": 7,
       "labsActive24h": 4,
-      "updates7d": 104,
-      "newModels7d": 25
+      "updates7d": 93,
+      "newModels7d": 23
     },
     "source": "template",
-    "headline": "10 updates from 4 AI labs in the last 24 hours · 25 model releases this week.",
+    "headline": "7 updates from 4 AI labs in the last 24 hours · 23 model releases this week.",
     "bullets": [
       {
         "text": "Amazon: Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
@@ -20,11 +20,6 @@
         "text": "OpenAI: OpenAI Agents SDK v0.30.0",
         "itemId": "522832fed62c59a1",
         "lab": "openai"
-      },
-      {
-        "text": "Amazon: Strands Agents SDK typescript v1.30.0",
-        "itemId": "db4c4990a8a114ff",
-        "lab": "amazon"
       },
       {
         "text": "Alibaba Qwen: Qwen Code sdk-typescript v0.1.61",
@@ -39,6 +34,11 @@
       {
         "text": "Anthropic: Claude Agent SDK (Python) v0.2.205",
         "itemId": "2850409413aa6cfc",
+        "lab": "anthropic"
+      },
+      {
+        "text": "Anthropic: Claude Code v2.1.358",
+        "itemId": "e66e91e636212d0a",
         "lab": "anthropic"
       }
     ]

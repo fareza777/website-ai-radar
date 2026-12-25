@@ -1,5 +1,49 @@
 [
   {
+    "id": "8351d8809c9b605a",
+    "modelId": "tencent/hy4-flash",
+    "name": "Tencent: Hy4 flash",
+    "lab": "tencent",
+    "at": "2026-12-25T01:26:21.966Z",
+    "field": "prompt",
+    "from": 0.07,
+    "to": 0.035,
+    "change": -50
+  },
+  {
+    "id": "2c25b71a0aa26145",
+    "modelId": "tencent/hy4-flash",
+    "name": "Tencent: Hy4 flash",
+    "lab": "tencent",
+    "at": "2026-12-25T01:26:21.966Z",
+    "field": "completion",
+    "from": 0.281,
+    "to": 0.1405,
+    "change": -50
+  },
+  {
+    "id": "e05689747c605b67",
+    "modelId": "meta-llama/llama-3.1-8b-instruct",
+    "name": "Meta: Llama 3.1 8B Instruct",
+    "lab": "meta",
+    "at": "2026-12-25T01:26:21.966Z",
+    "field": "prompt",
+    "from": 0.05,
+    "to": 0.02,
+    "change": -60
+  },
+  {
+    "id": "ff16e5eb08830fcf",
+    "modelId": "meta-llama/llama-3.1-8b-instruct",
+    "name": "Meta: Llama 3.1 8B Instruct",
+    "lab": "meta",
+    "at": "2026-12-25T01:26:21.966Z",
+    "field": "completion",
+    "from": 0.08,
+    "to": 0.04,
+    "change": -50
+  },
+  {
     "id": "569e0d5f9d5b70c9",
     "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
