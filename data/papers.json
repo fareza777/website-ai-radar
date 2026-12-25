@@ -1,12 +1,60 @@
 [
   {
+    "id": "2612.31967",
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "url": "https://huggingface.co/papers/2612.31967",
+    "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While…",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "submittedAt": "2026-12-25T00:00:00.000Z",
+    "upvotes": 63,
+    "org": null,
+    "githubRepo": "https://github.com/NoetixAI/awesome-org-agi",
+    "firstSeenAt": "2026-12-25T10:46:12.375Z"
+  },
+  {
+    "id": "2612.32186",
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "url": "https://huggingface.co/papers/2612.32186",
+    "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared…",
+    "publishedAt": "2026-12-19T00:00:00.000Z",
+    "submittedAt": "2026-12-25T00:00:00.000Z",
+    "upvotes": 57,
+    "org": null,
+    "firstSeenAt": "2026-12-25T10:46:12.375Z"
+  },
+  {
+    "id": "2612.39353",
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "url": "https://huggingface.co/papers/2612.39353",
+    "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting…",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "submittedAt": "2026-12-25T00:00:00.000Z",
+    "upvotes": 46,
+    "org": "shanghai-ai-laboratory",
+    "githubRepo": "https://github.com/biuboomc/Multivac-RSI",
+    "firstSeenAt": "2026-12-25T10:46:12.375Z"
+  },
+  {
+    "id": "2612.41332",
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "url": "https://huggingface.co/papers/2612.41332",
+    "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use…",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "submittedAt": "2026-12-25T00:00:00.000Z",
+    "upvotes": 8,
+    "org": "qwen",
+    "lab": "qwen",
+    "githubRepo": "https://github.com/wangyuchi369/CADFlow_Bench",
+    "firstSeenAt": "2026-12-25T10:46:12.375Z"
+  },
+  {
     "id": "2612.39766",
     "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
     "url": "https://huggingface.co/papers/2612.39766",
     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 197,
+    "upvotes": 215,
     "org": "nail-group",
     "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
@@ -18,7 +66,7 @@
     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 183,
+    "upvotes": 211,
     "org": "memoraxai",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
   },
@@ -29,7 +77,7 @@
     "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 92,
+    "upvotes": 93,
     "org": "thu1911",
     "githubRepo": "https://github.com/ky-ji/OneFlow",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -41,7 +89,7 @@
     "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e…",
     "publishedAt": "2026-12-19T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 61,
+    "upvotes": 63,
     "org": "gd-ml",
     "githubRepo": "https://github.com/AMAP-ML/DiGPro",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -53,7 +101,7 @@
     "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 54,
+    "upvotes": 56,
     "org": "inclusionai",
     "githubRepo": "https://github.com/inclusionAI/Agent-Venus",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -78,7 +126,7 @@
     "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own queries, ranging from…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 9,
+    "upvotes": 10,
     "org": "meta",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/memor",
@@ -128,7 +176,7 @@
     "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 91,
+    "upvotes": 92,
     "org": "nanjinguniv",
     "githubRepo": "https://github.com/MiG-NJU/MiniSkydive",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -151,7 +199,7 @@
     "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 58,
+    "upvotes": 61,
     "org": "hkucds",
     "githubRepo": "https://github.com/uni-medical/med-e1",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
@@ -239,6 +287,18 @@
     "firstSeenAt": "2026-12-22T10:27:10.280Z"
   },
   {
+    "id": "2612.31362",
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "url": "https://huggingface.co/papers/2612.31362",
+    "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and…",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "submittedAt": "2026-12-22T00:00:00.000Z",
+    "upvotes": 157,
+    "org": null,
+    "githubRepo": "https://github.com/spatial-agi/awesome-spatial-intelligence",
+    "firstSeenAt": "2026-12-23T19:06:29.518Z"
+  },
+  {
     "id": "2612.33656",
     "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
     "url": "https://huggingface.co/papers/2612.33656",
@@ -251,25 +311,13 @@
     "firstSeenAt": "2026-12-23T01:28:44.408Z"
   },
   {
-    "id": "2612.31362",
-    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-    "url": "https://huggingface.co/papers/2612.31362",
-    "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and…",
-    "publishedAt": "2026-12-18T00:00:00.000Z",
-    "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 98,
-    "org": null,
-    "githubRepo": "https://github.com/spatial-agi/awesome-spatial-intelligence",
-    "firstSeenAt": "2026-12-23T19:06:29.518Z"
-  },
-  {
     "id": "2612.34550",
     "title": "Ichnia: From General to Medical Deep Research",
     "url": "https://huggingface.co/papers/2612.34550",
     "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-22T00:00:00.000Z",
-    "upvotes": 52,
+    "upvotes": 53,
     "org": "aq-medai",
     "githubRepo": "https://github.com/AQ-MedAI/Ichnia",
     "firstSeenAt": "2026-12-22T19:26:46.256Z"
@@ -451,7 +499,7 @@
     "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce ActionMeshV2, which animates a given 3D asset to follow the motion of a video, by building on generic VecSet latents of…",
     "publishedAt": "2026-12-17T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 11,
+    "upvotes": 12,
     "org": "facebook",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/ActionMeshV2",
