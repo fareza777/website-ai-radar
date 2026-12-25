@@ -1,12 +1,24 @@
 [
   {
+    "id": "2612.41291",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "url": "https://huggingface.co/papers/2612.41291",
+    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each…",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "submittedAt": "2026-12-25T00:00:00.000Z",
+    "upvotes": 92,
+    "org": "suyoumo",
+    "githubRepo": "https://github.com/suyoumo/3DGameAgentBench",
+    "firstSeenAt": "2026-12-25T18:48:55.673Z"
+  },
+  {
     "id": "2612.31967",
     "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
     "url": "https://huggingface.co/papers/2612.31967",
     "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 63,
+    "upvotes": 77,
     "org": null,
     "githubRepo": "https://github.com/NoetixAI/awesome-org-agi",
     "firstSeenAt": "2026-12-25T10:46:12.375Z"
@@ -18,7 +30,7 @@
     "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared…",
     "publishedAt": "2026-12-19T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 57,
+    "upvotes": 71,
     "org": null,
     "firstSeenAt": "2026-12-25T10:46:12.375Z"
   },
@@ -29,7 +41,7 @@
     "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 46,
+    "upvotes": 47,
     "org": "shanghai-ai-laboratory",
     "githubRepo": "https://github.com/biuboomc/Multivac-RSI",
     "firstSeenAt": "2026-12-25T10:46:12.375Z"
@@ -54,7 +66,7 @@
     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 215,
+    "upvotes": 224,
     "org": "nail-group",
     "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
@@ -77,7 +89,7 @@
     "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 93,
+    "upvotes": 94,
     "org": "thu1911",
     "githubRepo": "https://github.com/ky-ji/OneFlow",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -89,7 +101,7 @@
     "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e…",
     "publishedAt": "2026-12-19T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 63,
+    "upvotes": 64,
     "org": "gd-ml",
     "githubRepo": "https://github.com/AMAP-ML/DiGPro",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -107,13 +119,25 @@
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
   },
   {
+    "id": "2612.36232",
+    "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+    "url": "https://huggingface.co/papers/2612.36232",
+    "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam…",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "submittedAt": "2026-12-24T00:00:00.000Z",
+    "upvotes": 46,
+    "org": "netease-youdao",
+    "githubRepo": "https://github.com/netease-youdao/Confucius4-T3PO",
+    "firstSeenAt": "2026-12-25T18:48:55.673Z"
+  },
+  {
     "id": "2612.38500",
     "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
     "url": "https://huggingface.co/papers/2612.38500",
     "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 18,
+    "upvotes": 19,
     "org": "qwen",
     "lab": "qwen",
     "githubRepo": "https://github.com/HarlandZZC/Imagining",
@@ -222,7 +246,7 @@
     "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 42,
+    "upvotes": 43,
     "org": "fudan-university",
     "githubRepo": "https://github.com/Transl9/Nested-MoE",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -512,7 +536,7 @@
     "summary": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from those driving token savings, and that a common evaluation practice obscures this split: reusing a baseline response to both group problems by budget exhaustion and score accuracy adds a within-baseline term that can reverse…",
     "publishedAt": "2026-12-17T00:00:00.000Z",
     "submittedAt": "2026-12-21T00:00:00.000Z",
-    "upvotes": 5,
+    "upvotes": 6,
     "org": "tencent",
     "lab": "tencent",
     "githubRepo": "https://github.com/shibing624/selfloop-rl",

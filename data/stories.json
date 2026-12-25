@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:46:12.375Z",
+  "generatedAt": "2026-12-25T18:48:55.673Z",
   "stories": [
     {
       "id": "e8a3a402c6ac52f2",
@@ -10,7 +10,7 @@
         "amazon"
       ],
       "official": 1,
-      "press": 19,
+      "press": 18,
       "outlets": [
         "explainx.ai",
         "MLQ.ai",
@@ -21,15 +21,15 @@
         "OfficeChai",
         "Kingy AI",
         "OpenTools",
+        "Pandaily",
+        "AI Weekly",
         "Pasquale Pillitteri",
         "remio",
-        "AI Weekly",
         "CASRAI",
         "Forkast News",
         "Howl.link",
         "Business Upturn",
         "Vercel",
-        "Pandaily",
         "Startup Fortune",
         "Superpower Daily",
         "OrcaRouter"
@@ -72,20 +72,22 @@
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "entity": "GPT 6.3 Astra",
       "labs": [
-        "openai",
-        "microsoft"
+        "microsoft",
+        "openai"
       ],
       "official": 2,
-      "press": 0,
-      "outlets": [],
-      "firstAt": "2026-12-21T00:00:00.000Z",
+      "press": 1,
+      "outlets": [
+        "Neowin"
+      ],
+      "firstAt": "2026-12-18T11:32:01.000Z",
       "lastAt": "2026-12-22T19:03:18.000Z",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "lead": {
         "kind": "official",
         "id": "1c9692f315920718"
       },
-      "importance": 90
+      "importance": 92
     },
     {
       "id": "329aa057841bfb64",
@@ -119,35 +121,6 @@
       "importance": 87
     },
     {
-      "id": "5bd7598fafbdec31",
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "entity": "Nemotron 3.5 Decision",
-      "labs": [
-        "nvidia"
-      ],
-      "official": 2,
-      "press": 6,
-      "outlets": [
-        "AI News",
-        "Techzine Global",
-        "AI Weekly",
-        "Unite.AI",
-        "The Defiant",
-        "MarkTechPost",
-        "VentureBeat",
-        "AI Insider",
-        "OrcaRouter"
-      ],
-      "firstAt": "2026-12-15T16:00:00.000Z",
-      "lastAt": "2026-12-17T18:03:00.000Z",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
-      "lead": {
-        "kind": "official",
-        "id": "5bd7598fafbdec31"
-      },
-      "importance": 81
-    },
-    {
       "id": "73eb02b942d68f6f",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "entity": "Granite 4.1.2",
@@ -170,6 +143,29 @@
         "id": "73eb02b942d68f6f"
       },
       "importance": 76
+    },
+    {
+      "id": "bb6f3f5d47770d45",
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "entity": "Nemotron 3.5 Decision",
+      "labs": [
+        "nvidia"
+      ],
+      "official": 1,
+      "press": 3,
+      "outlets": [
+        "VentureBeat",
+        "AI Insider",
+        "OrcaRouter"
+      ],
+      "firstAt": "2026-12-15T21:43:00.000Z",
+      "lastAt": "2026-12-17T18:03:00.000Z",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+      "lead": {
+        "kind": "official",
+        "id": "bb6f3f5d47770d45"
+      },
+      "importance": 74
     },
     {
       "id": "moonshot:dcd2236daae55b",
@@ -204,6 +200,28 @@
       "importance": 63
     },
     {
+      "id": "db8881b34fa57697",
+      "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+      "entity": null,
+      "labs": [
+        "cohere"
+      ],
+      "official": 1,
+      "press": 1,
+      "outlets": [
+        "TestingCatalog AI News",
+        "CMS Critic"
+      ],
+      "firstAt": "2026-12-23T00:00:00.000Z",
+      "lastAt": "2026-12-23T16:14:36.000Z",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "lead": {
+        "kind": "official",
+        "id": "db8881b34fa57697"
+      },
+      "importance": 62
+    },
+    {
       "id": "deepseek:1208c94e6b4e34",
       "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
       "entity": "DeepSeek 4.1 Flash",
@@ -211,14 +229,13 @@
         "deepseek"
       ],
       "official": 0,
-      "press": 9,
+      "press": 7,
       "outlets": [
-        "OrcaRouter",
-        "The Rundown AI",
         "Vercel",
         "VentureBeat",
         "Crypto Briefing",
         "Medium",
+        "OrcaRouter",
         "Akron Beacon Journal",
         "MetroWest Daily News",
         "IndyStar",
@@ -226,14 +243,14 @@
         "The Tennessean",
         "AMD"
       ],
-      "firstAt": "2026-12-15T12:32:57.000Z",
+      "firstAt": "2026-12-15T19:09:00.000Z",
       "lastAt": "2026-12-18T20:03:41.000Z",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
       "lead": {
         "kind": "press",
         "id": "deepseek:1208c94e6b4e34"
       },
-      "importance": 63
+      "importance": 62
     },
     {
       "id": "mistral:4821108838cdfc",
@@ -317,6 +334,31 @@
       "importance": 58
     },
     {
+      "id": "meta:bfeff28de4e1a7",
+      "title": "Qwen4 35B got a free speed boost on my 8GB laptop, and all it took was a new llama.cpp flag",
+      "entity": "Qwen 4 35B",
+      "labs": [
+        "meta",
+        "qwen"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "XDA",
+        "Wccftech",
+        "Digg",
+        "Geeky Gadgets"
+      ],
+      "firstAt": "2026-12-16T15:30:22.000Z",
+      "lastAt": "2026-12-22T09:18:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzJGbXgyU3RrQ1B6YW13OVZxeHhjZm5uLXlkeENGTWVRMnI0aHlVZHhJUTQ0LXZaQ2FCVElERlRWX3ZQVTA0b1lRNHRXb3RnNC1OaHRMVDNlYlE0WGR3YlJmekpacDdWdWlnQkd6Q0J3YkoxOWJ2NkZlUDZjaDB3b0xPVHctSDliRC0xbkFyanN0NElPZmdBZFM4alN3YmlTZk1nd2gwVUgtYVg3V0lSLWROUXVGM2ozTDAyNERJV3I?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "meta:bfeff28de4e1a7"
+      },
+      "importance": 57
+    },
+    {
       "id": "google-deepmind:ab62c1f3e5b655",
       "title": "Neel Nanda Quits Google DeepMind, Urges AI Slowdown",
       "entity": null,
@@ -340,30 +382,6 @@
         "id": "google-deepmind:ab62c1f3e5b655"
       },
       "importance": 57
-    },
-    {
-      "id": "meta:bfeff28de4e1a7",
-      "title": "Qwen4 35B got a free speed boost on my 8GB laptop, and all it took was a new llama.cpp flag",
-      "entity": "Qwen 4 35B",
-      "labs": [
-        "meta",
-        "qwen"
-      ],
-      "official": 0,
-      "press": 3,
-      "outlets": [
-        "XDA",
-        "Digg",
-        "Geeky Gadgets"
-      ],
-      "firstAt": "2026-12-16T15:30:22.000Z",
-      "lastAt": "2026-12-22T09:18:37.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzJGbXgyU3RrQ1B6YW13OVZxeHhjZm5uLXlkeENGTWVRMnI0aHlVZHhJUTQ0LXZaQ2FCVElERlRWX3ZQVTA0b1lRNHRXb3RnNC1OaHRMVDNlYlE0WGR3YlJmekpacDdWdWlnQkd6Q0J3YkoxOWJ2NkZlUDZjaDB3b0xPVHctSDliRC0xbkFyanN0NElPZmdBZFM4alN3YmlTZk1nd2gwVUgtYVg3V0lSLWROUXVGM2ozTDAyNERJV3I?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "meta:bfeff28de4e1a7"
-      },
-      "importance": 56
     },
     {
       "id": "moonshot:7c1b754338ed46",
@@ -454,7 +472,7 @@
       {
         "name": "GPT 6.3 Astra",
         "count": 5,
-        "prev": 13,
+        "prev": 14,
         "labs": [
           "openai",
           "amazon"
@@ -463,30 +481,8 @@
       {
         "name": "Gemini 4 Neon",
         "count": 4,
-        "prev": 3,
+        "prev": 2,
         "labs": []
-      },
-      {
-        "name": "Mistral 5",
-        "count": 4,
-        "prev": 5,
-        "labs": [
-          "mistral"
-        ]
-      },
-      {
-        "name": "Mistral 5 Flash",
-        "count": 4,
-        "prev": 5,
-        "labs": []
-      },
-      {
-        "name": "DeepSeek 4.1 Flash",
-        "count": 4,
-        "prev": 28,
-        "labs": [
-          "deepseek"
-        ]
       },
       {
         "name": "Gemini 4 Argon",
@@ -509,53 +505,67 @@
       {
         "name": "Qwen 4 35B",
         "count": 3,
-        "prev": 3,
+        "prev": 4,
         "labs": [
           "tencent"
+        ]
+      },
+      {
+        "name": "Granite 4.2 3B",
+        "count": 3,
+        "prev": 8,
+        "labs": []
+      },
+      {
+        "name": "DeepSeek 4.1 Flash",
+        "count": 3,
+        "prev": 29,
+        "labs": [
+          "deepseek"
         ]
       }
     ],
     "topics": [
       {
-        "name": "agents",
-        "count": 33,
-        "prev": 38,
-        "labs": [
-          "openai",
-          "anthropic",
-          "google-deepmind",
-          "qwen",
-          "mistral",
-          "cohere",
-          "microsoft",
-          "amazon",
-          "nvidia"
-        ]
-      },
-      {
         "name": "coding",
-        "count": 32,
-        "prev": 51,
+        "count": 31,
+        "prev": 52,
         "labs": [
-          "openai",
           "anthropic",
           "google-deepmind",
-          "qwen",
+          "openai",
           "mistral",
           "cohere",
+          "qwen",
           "ibm",
           "amazon",
           "nvidia"
         ]
       },
       {
-        "name": "safety",
-        "count": 8,
-        "prev": 9,
+        "name": "agents",
+        "count": 27,
+        "prev": 43,
         "labs": [
-          "openai",
           "anthropic",
           "google-deepmind",
+          "openai",
+          "mistral",
+          "cohere",
+          "microsoft",
+          "qwen",
+          "amazon",
+          "nvidia"
+        ]
+      },
+      {
+        "name": "safety",
+        "count": 7,
+        "prev": 10,
+        "labs": [
+          "anthropic",
+          "google-deepmind",
+          "openai",
           "meta",
           "cohere",
           "microsoft",
@@ -568,34 +578,10 @@
         "count": 4,
         "prev": 3,
         "labs": [
-          "openai",
           "anthropic",
+          "openai",
           "amazon",
           "nvidia"
-        ]
-      },
-      {
-        "name": "mcp",
-        "count": 4,
-        "prev": 6,
-        "labs": [
-          "openai",
-          "anthropic",
-          "qwen",
-          "mistral",
-          "amazon"
-        ]
-      },
-      {
-        "name": "audio",
-        "count": 3,
-        "prev": 5,
-        "labs": [
-          "openai",
-          "google-deepmind",
-          "qwen",
-          "tencent",
-          "amazon"
         ]
       },
       {
@@ -611,32 +597,55 @@
         "count": 2,
         "prev": 21,
         "labs": [
-          "openai",
           "anthropic",
           "google-deepmind",
           "deepseek",
+          "openai",
           "mistral",
           "cohere",
           "amazon",
           "nvidia"
+        ]
+      },
+      {
+        "name": "mcp",
+        "count": 2,
+        "prev": 8,
+        "labs": [
+          "anthropic",
+          "openai",
+          "mistral",
+          "qwen",
+          "amazon"
+        ]
+      },
+      {
+        "name": "audio",
+        "count": 2,
+        "prev": 6,
+        "labs": [
+          "google-deepmind",
+          "openai",
+          "tencent",
+          "qwen",
+          "amazon"
         ]
       }
     ]
   },
   "unconfirmed": [
     {
-      "id": "mistral:72c32f2827d360",
-      "lab": "mistral",
-      "title": "Mistral AI launches Mistral Discovery to build open AI tools for science",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mM2F1bEktMTZiSXpmZDg2NXJCZkR5a1dpWGRrVnpZaUxjSng0YzBsZk00QmhKdWVVYkdiUXJWM05Gd1ZkUVBQWlZLdno2aUxzTW5pemJZYWJkb1Q1aUdFRUZ4bWNaQTFPa2FOWHQ2TFdSUldMNGRfRFlCSVJkQQ?oc=5",
+      "id": "zai:c23564d6adf2db",
+      "lab": "zai",
+      "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5",
       "outlets": [
-        "Crypto Briefing",
-        "Unite.AI",
-        "Emergent",
-        "Dealroom"
+        "Pandaily",
+        "AI Weekly",
+        "Pasquale Pillitteri"
       ],
-      "reports": 4,
-      "at": "2026-12-22T16:19:45.000Z"
+      "reports": 3,
+      "at": "2026-12-23T20:19:49.000Z"
     },
     {
       "id": "zai:f1e1cb8c59e2b9",

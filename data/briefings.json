@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-26",
+    "generatedAt": "2026-12-25T18:48:55.673Z",
+    "stats": {
+      "updates24h": 0,
+      "labsActive24h": 0,
+      "updates7d": 77,
+      "newModels7d": 19
+    },
+    "source": "template",
+    "headline": "A quiet day — here are the highlights from the last 72 hours across 8 labs.",
+    "bullets": [
+      {
+        "text": "OpenAI: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "itemId": "aeb6ccc70b9b6bc6",
+        "lab": "openai"
+      },
+      {
+        "text": "Amazon: Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+        "itemId": "0b430cb58528b7e5",
+        "lab": "amazon"
+      },
+      {
+        "text": "Meta AI: cowtracker2",
+        "itemId": "afc8dd6334405e0f",
+        "lab": "meta"
+      },
+      {
+        "text": "Amazon: Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+        "itemId": "8426a1b67f6dce7d",
+        "lab": "amazon"
+      },
+      {
+        "text": "OpenAI: Animating worlds",
+        "itemId": "47c8b3394061b9a3",
+        "lab": "openai"
+      },
+      {
+        "text": "Cohere: Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+        "itemId": "db8881b34fa57697",
+        "lab": "cohere"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "generatedAt": "2026-12-25T10:46:12.375Z",
     "stats": {
@@ -1092,40 +1136,6 @@
         "text": "Alibaba Qwen: Qwen Code v0.28.7",
         "itemId": "a1411dc283e3ca5a",
         "lab": "qwen"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "generatedAt": "2026-11-26T03:38:56.250Z",
-    "stats": {
-      "updates24h": 4,
-      "labsActive24h": 3,
-      "updates7d": 119,
-      "newModels7d": 28
-    },
-    "source": "template",
-    "headline": "4 updates from 3 AI labs in the last 24 hours · 28 model releases this week.",
-    "bullets": [
-      {
-        "text": "Amazon: Strands Agents SDK harness-cli v0.5.0",
-        "itemId": "351ce2751f2a5a6d",
-        "lab": "amazon"
-      },
-      {
-        "text": "Amazon: Strands Agents SDK python v1.67.0",
-        "itemId": "059900695e819cd8",
-        "lab": "amazon"
-      },
-      {
-        "text": "IBM: Docling v2.153.0",
-        "itemId": "6c41a1e90cfe6448",
-        "lab": "ibm"
-      },
-      {
-        "text": "NVIDIA: How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
-        "itemId": "59b73359242c586e",
-        "lab": "nvidia"
       }
     ]
   }
