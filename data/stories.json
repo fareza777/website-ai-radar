@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:44:19.908Z",
+  "generatedAt": "2026-12-26T22:00:36.098Z",
   "stories": [
     {
       "id": "e8a3a402c6ac52f2",
@@ -77,9 +77,10 @@
         "openai"
       ],
       "official": 2,
-      "press": 2,
+      "press": 3,
       "outlets": [
         "Neowin",
+        "Windows Forum",
         "Cyber Press"
       ],
       "firstAt": "2026-12-18T11:32:01.000Z",
@@ -89,7 +90,7 @@
         "kind": "official",
         "id": "1c9692f315920718"
       },
-      "importance": 94
+      "importance": 96
     },
     {
       "id": "329aa057841bfb64",
@@ -146,28 +147,6 @@
         "id": "73eb02b942d68f6f"
       },
       "importance": 76
-    },
-    {
-      "id": "bb6f3f5d47770d45",
-      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
-      "entity": "Nemotron 3.5 Decision",
-      "labs": [
-        "nvidia"
-      ],
-      "official": 1,
-      "press": 1,
-      "outlets": [
-        "OrcaRouter",
-        "remio"
-      ],
-      "firstAt": "2026-12-16T18:37:15.000Z",
-      "lastAt": "2026-12-17T18:03:00.000Z",
-      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
-      "lead": {
-        "kind": "official",
-        "id": "bb6f3f5d47770d45"
-      },
-      "importance": 72
     },
     {
       "id": "db8881b34fa57697",
@@ -366,14 +345,14 @@
         "qwen"
       ],
       "official": 0,
-      "press": 3,
+      "press": 4,
       "outlets": [
         "Wccftech",
         "Digg",
         "Geeky Gadgets"
       ],
       "firstAt": "2026-12-18T12:22:42.000Z",
-      "lastAt": "2026-12-22T09:18:37.000Z",
+      "lastAt": "2026-12-26T21:45:40.000Z",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc3FmMEF1aWZFa2NTVmFmd0JqR3g4ZlNZUHhvVnFOVDhiTHg3SkhvOUpraTNDbGw3WTM5OHVuM3FYNU8wejItZmNXUXVKZDZRUXAxcXpHN2g4SXlEUFU4Ym5WaUZxYVZOdW1HV1lIb3VvTHFEZU1yRURfSWd2d3lyVUtsTk0yMTFSVEM3dnhYTDhzN3ZrRVhNWmx2OENYMWttZFAyYlFNcllwZGl2RXoyaEQxRUZyb0t1UVZFYU9RUmVpMlNvWHJyVXh1c2lra1VTekhkNTRDeXJXU2RnOHNYOUNBUVlPMFVtRGVKLW5IcnYxMjdVVUJlelByZTVzd9IBgwJBVV95cUxQU2g2ckFwVGxELXhwYTBWcEJoTEllTWNORW4yU3VGMkFRdlFVTHdZXzVmT0dsVkt2NVlFd2hEZE5PS2ZMNnRkX2Q1T2dMdjNHbERGVHUwNHZCTFJPcmxzMTUxSzBFeGtRSlpIYlNqOFdwemxYa0c5V3hLMzFibllLbDNDd05RRDV5VTRUdlVYUHdIcDV0TnIyR25US2RaZVR2SlV4VF9BSFdWZ0ZqMXNCaDRnN2pyZDMxYktjSDdaMTB4Y3BFN0lsM3lPWWRQUEpKeHN1OGpkUHZFVVlKb3E3dm5nWTFkdVVfcHFSMTlzejAyMXJDYXVKZTExSzBrazMySk9n?oc=5",
       "lead": {
         "kind": "press",
@@ -506,7 +485,7 @@
       },
       {
         "name": "Claude Opus 5.6",
-        "count": 15,
+        "count": 16,
         "prev": 0,
         "labs": [
           "anthropic",
@@ -530,7 +509,7 @@
       },
       {
         "name": "GPT 6.3 Astra",
-        "count": 6,
+        "count": 7,
         "prev": 5,
         "labs": [
           "openai"
@@ -539,7 +518,7 @@
       {
         "name": "Gemini 4 Neon",
         "count": 4,
-        "prev": 1,
+        "prev": 2,
         "labs": []
       },
       {
@@ -559,6 +538,14 @@
         "count": 3,
         "prev": 0,
         "labs": []
+      },
+      {
+        "name": "Qwen 4 35B",
+        "count": 3,
+        "prev": 5,
+        "labs": [
+          "tencent"
+        ]
       },
       {
         "name": "Granite 4.2 3B",
@@ -586,9 +573,9 @@
           "openai",
           "mistral",
           "cohere",
-          "amazon",
           "qwen",
           "ibm",
+          "amazon",
           "nvidia"
         ]
       },
@@ -603,8 +590,8 @@
           "mistral",
           "cohere",
           "microsoft",
-          "amazon",
           "qwen",
+          "amazon",
           "nvidia"
         ]
       },
@@ -649,40 +636,12 @@
         "labs": [
           "google-deepmind",
           "openai",
-          "amazon",
           "tencent",
-          "qwen"
+          "qwen",
+          "amazon"
         ]
       }
     ]
   },
-  "unconfirmed": [
-    {
-      "id": "zai:c23564d6adf2db",
-      "lab": "zai",
-      "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5",
-      "outlets": [
-        "Pandaily",
-        "AI Weekly",
-        "Pasquale Pillitteri",
-        "remio"
-      ],
-      "reports": 4,
-      "at": "2026-12-23T20:19:49.000Z"
-    },
-    {
-      "id": "zai:f1e1cb8c59e2b9",
-      "lab": "zai",
-      "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5",
-      "outlets": [
-        "Pasquale Pillitteri",
-        "remio",
-        "AI Weekly"
-      ],
-      "reports": 3,
-      "at": "2026-12-23T20:19:49.000Z"
-    }
-  ]
+  "unconfirmed": []
 }

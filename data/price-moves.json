@@ -1,5 +1,27 @@
 [
   {
+    "id": "e8bd85a2974c2e1b",
+    "modelId": "google/gemma-4-31b-it",
+    "name": "Google: Gemma 4 31B",
+    "lab": "google-deepmind",
+    "at": "2026-12-26T22:00:36.098Z",
+    "field": "prompt",
+    "from": 0.2,
+    "to": 0.069,
+    "change": -65.5
+  },
+  {
+    "id": "3690f78720d90061",
+    "modelId": "google/gemma-4-31b-it",
+    "name": "Google: Gemma 4 31B",
+    "lab": "google-deepmind",
+    "at": "2026-12-26T22:00:36.098Z",
+    "field": "completion",
+    "from": 0.4,
+    "to": 0.116,
+    "change": -71
+  },
+  {
     "id": "52e82c1da13fb081",
     "modelId": "deepseek/deepseek-v4.1-flash-1017",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
