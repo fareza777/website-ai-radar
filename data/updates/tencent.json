@@ -18,10 +18,10 @@
     "summarySource": "template",
     "category": "developer",
     "tags": [],
-    "importance": 36,
+    "importance": 37,
     "contentHash": "4c44bbef2e55",
     "meta": {
-      "stars": 61,
+      "stars": 90,
       "repo": "Tencent-Hunyuan/Hy4.1-flash"
     },
     "seenIn": [
@@ -31,6 +31,35 @@
         "url": "https://huggingface.co/tencent/Hy4.1-flash"
       }
     ]
+  },
+  {
+    "id": "5cc15dc13396f5d2",
+    "lab": "tencent",
+    "title": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "sourceId": "tencent-hf",
+    "sourceName": "Hugging Face · tencent",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T07:36:57.000Z",
+    "firstSeenAt": "2026-12-26T01:18:31.977Z",
+    "updatedAt": "2026-12-18T07:36:57.000Z",
+    "excerpt": "text-generation · license: apache-2.0",
+    "summary": "Tencent published the DeepSeek-V4.1-Flash-1214-DSpine2-b8 model on Hugging Face for text generation (LLM). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 73,
+    "contentHash": "fdd1cfacc76f",
+    "meta": {
+      "likes": 10,
+      "downloads": 0,
+      "repo": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+      "pipeline": "text-generation",
+      "license": "apache-2.0"
+    }
   },
   {
     "id": "556da37f3c2ccf83",
@@ -56,7 +85,7 @@
     "importance": 78,
     "contentHash": "b21ddb76703b",
     "meta": {
-      "likes": 40,
+      "likes": 43,
       "downloads": 7904,
       "repo": "tencent/Qwen4-35B-A3B-DSpine2-b8",
       "pipeline": "text-generation",
@@ -88,7 +117,7 @@
     "importance": 62,
     "contentHash": "1d703fcdfec9",
     "meta": {
-      "likes": 28,
+      "likes": 29,
       "downloads": 350,
       "repo": "tencent/LIVoice-Simul-4B",
       "pipeline": "audio-to-audio",
@@ -394,7 +423,7 @@
     "importance": 67,
     "contentHash": "b66cc474955a",
     "meta": {
-      "likes": 137,
+      "likes": 138,
       "downloads": 4335,
       "repo": "tencent/OmniEVIE-4B",
       "pipeline": "feature-extraction",
@@ -833,7 +862,7 @@
     "importance": 62,
     "contentHash": "431d7a816878",
     "meta": {
-      "likes": 31,
+      "likes": 33,
       "downloads": 3999,
       "repo": "tencent/Hy4-flash-base",
       "pipeline": "image-text-to-text",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:48:55.673Z",
+  "generatedAt": "2026-12-26T01:18:31.977Z",
   "stories": [
     {
       "id": "e8a3a402c6ac52f2",
@@ -76,9 +76,10 @@
         "openai"
       ],
       "official": 2,
-      "press": 1,
+      "press": 2,
       "outlets": [
-        "Neowin"
+        "Neowin",
+        "Cyber Press"
       ],
       "firstAt": "2026-12-18T11:32:01.000Z",
       "lastAt": "2026-12-22T19:03:18.000Z",
@@ -87,7 +88,7 @@
         "kind": "official",
         "id": "1c9692f315920718"
       },
-      "importance": 92
+      "importance": 94
     },
     {
       "id": "329aa057841bfb64",
@@ -152,20 +153,19 @@
         "nvidia"
       ],
       "official": 1,
-      "press": 3,
+      "press": 2,
       "outlets": [
-        "VentureBeat",
         "AI Insider",
         "OrcaRouter"
       ],
-      "firstAt": "2026-12-15T21:43:00.000Z",
+      "firstAt": "2026-12-16T08:37:24.000Z",
       "lastAt": "2026-12-17T18:03:00.000Z",
       "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
       "lead": {
         "kind": "official",
         "id": "bb6f3f5d47770d45"
       },
-      "importance": 74
+      "importance": 72
     },
     {
       "id": "moonshot:dcd2236daae55b",
@@ -222,37 +222,6 @@
       "importance": 62
     },
     {
-      "id": "deepseek:1208c94e6b4e34",
-      "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
-      "entity": "DeepSeek 4.1 Flash",
-      "labs": [
-        "deepseek"
-      ],
-      "official": 0,
-      "press": 7,
-      "outlets": [
-        "Vercel",
-        "VentureBeat",
-        "Crypto Briefing",
-        "Medium",
-        "OrcaRouter",
-        "Akron Beacon Journal",
-        "MetroWest Daily News",
-        "IndyStar",
-        "Detroit Free Press",
-        "The Tennessean",
-        "AMD"
-      ],
-      "firstAt": "2026-12-15T19:09:00.000Z",
-      "lastAt": "2026-12-18T20:03:41.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "deepseek:1208c94e6b4e34"
-      },
-      "importance": 62
-    },
-    {
       "id": "mistral:4821108838cdfc",
       "title": "Mistral 5 Nano and Flash Arrive as Open-Weight Previews, and Nano Runs on a Single Hopper GPU",
       "entity": "Mistral 5 Nano",
@@ -277,6 +246,34 @@
       "lead": {
         "kind": "press",
         "id": "mistral:4821108838cdfc"
+      },
+      "importance": 60
+    },
+    {
+      "id": "deepseek:1208c94e6b4e34",
+      "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
+      "entity": "DeepSeek 4.1 Flash",
+      "labs": [
+        "deepseek"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "Medium",
+        "OrcaRouter",
+        "Akron Beacon Journal",
+        "MetroWest Daily News",
+        "IndyStar",
+        "Detroit Free Press",
+        "The Tennessean",
+        "AMD"
+      ],
+      "firstAt": "2026-12-16T13:41:04.000Z",
+      "lastAt": "2026-12-18T20:03:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "deepseek:1208c94e6b4e34"
       },
       "importance": 60
     },
@@ -433,8 +430,8 @@
     "entities": [
       {
         "name": "GLM 5.4",
-        "count": 21,
-        "prev": 2,
+        "count": 18,
+        "prev": 5,
         "labs": [
           "amazon"
         ]
@@ -451,7 +448,7 @@
       {
         "name": "GLM 5.5",
         "count": 8,
-        "prev": 3,
+        "prev": 2,
         "labs": []
       },
       {
@@ -464,19 +461,18 @@
         ]
       },
       {
+        "name": "GPT 6.3 Astra",
+        "count": 6,
+        "prev": 6,
+        "labs": [
+          "openai"
+        ]
+      },
+      {
         "name": "Mistral 5 Nano",
         "count": 5,
         "prev": 5,
         "labs": []
-      },
-      {
-        "name": "GPT 6.3 Astra",
-        "count": 5,
-        "prev": 14,
-        "labs": [
-          "openai",
-          "amazon"
-        ]
       },
       {
         "name": "Gemini 4 Neon",
@@ -486,12 +482,6 @@
       },
       {
         "name": "Gemini 4 Argon",
-        "count": 3,
-        "prev": 0,
-        "labs": []
-      },
-      {
-        "name": "GLM 5.3",
         "count": 3,
         "prev": 0,
         "labs": []
@@ -515,21 +505,13 @@
         "count": 3,
         "prev": 8,
         "labs": []
-      },
-      {
-        "name": "DeepSeek 4.1 Flash",
-        "count": 3,
-        "prev": 29,
-        "labs": [
-          "deepseek"
-        ]
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 31,
-        "prev": 52,
+        "count": 29,
+        "prev": 50,
         "labs": [
           "anthropic",
           "google-deepmind",
@@ -537,22 +519,22 @@
           "mistral",
           "cohere",
           "qwen",
-          "ibm",
           "amazon",
+          "ibm",
           "nvidia"
         ]
       },
       {
         "name": "agents",
-        "count": 27,
+        "count": 26,
         "prev": 43,
         "labs": [
           "anthropic",
           "google-deepmind",
           "openai",
           "mistral",
-          "cohere",
           "microsoft",
+          "cohere",
           "qwen",
           "amazon",
           "nvidia"
@@ -567,15 +549,15 @@
           "google-deepmind",
           "openai",
           "meta",
-          "cohere",
           "microsoft",
+          "cohere",
           "amazon",
           "nvidia"
         ]
       },
       {
         "name": "reasoning",
-        "count": 4,
+        "count": 3,
         "prev": 3,
         "labs": [
           "anthropic",
@@ -589,33 +571,6 @@
         "count": 3,
         "prev": 1,
         "labs": [
-          "amazon"
-        ]
-      },
-      {
-        "name": "multimodal",
-        "count": 2,
-        "prev": 21,
-        "labs": [
-          "anthropic",
-          "google-deepmind",
-          "deepseek",
-          "openai",
-          "mistral",
-          "cohere",
-          "amazon",
-          "nvidia"
-        ]
-      },
-      {
-        "name": "mcp",
-        "count": 2,
-        "prev": 8,
-        "labs": [
-          "anthropic",
-          "openai",
-          "mistral",
-          "qwen",
           "amazon"
         ]
       },
@@ -642,9 +597,10 @@
       "outlets": [
         "Pandaily",
         "AI Weekly",
-        "Pasquale Pillitteri"
+        "Pasquale Pillitteri",
+        "remio"
       ],
-      "reports": 3,
+      "reports": 4,
       "at": "2026-12-23T20:19:49.000Z"
     },
     {
@@ -659,18 +615,6 @@
       ],
       "reports": 3,
       "at": "2026-12-23T20:19:49.000Z"
-    },
-    {
-      "id": "mistral:62458c9329d32c",
-      "lab": "mistral",
-      "title": "Mistral launches $74.99 Vibe Max plan with 5x Pro usage",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLU83bDRub2wzMldnSXdQa1Q2enJxRXppb2pTbU1GRDBfRVVjejlGWGRRQUZFeUlVTHk2OHJvbHl1Y1ZvZ0hEdGJSeEJXeEs5cFl3Q1U3RjNZWWNZSGFUX0Q4OTlfOTRnUTVEZW1aYjJESjk1Wl8tMXRRRzBjN3dmU3FDa2tqMWJIZ1MzQ3ZZOA?oc=5",
-      "outlets": [
-        "TestingCatalog AI News",
-        "AI Weekly"
-      ],
-      "reports": 2,
-      "at": "2026-12-22T22:09:36.000Z"
     }
   ]
 }

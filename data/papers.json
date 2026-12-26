@@ -1,12 +1,24 @@
 [
   {
+    "id": "2612.41450",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "url": "https://huggingface.co/papers/2612.41450",
+    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness…",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "submittedAt": "2026-12-25T00:00:00.000Z",
+    "upvotes": 101,
+    "org": "nail-group",
+    "githubRepo": "https://github.com/AgentExams/RSIBench",
+    "firstSeenAt": "2026-12-26T01:18:31.977Z"
+  },
+  {
     "id": "2612.41291",
     "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
     "url": "https://huggingface.co/papers/2612.41291",
     "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 92,
+    "upvotes": 97,
     "org": "suyoumo",
     "githubRepo": "https://github.com/suyoumo/3DGameAgentBench",
     "firstSeenAt": "2026-12-25T18:48:55.673Z"
@@ -18,7 +30,7 @@
     "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 77,
+    "upvotes": 78,
     "org": null,
     "githubRepo": "https://github.com/NoetixAI/awesome-org-agi",
     "firstSeenAt": "2026-12-25T10:46:12.375Z"
@@ -30,7 +42,7 @@
     "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared…",
     "publishedAt": "2026-12-19T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 71,
+    "upvotes": 72,
     "org": null,
     "firstSeenAt": "2026-12-25T10:46:12.375Z"
   },
@@ -163,7 +175,7 @@
     "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 1,
+    "upvotes": 2,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-25T01:26:21.966Z"
@@ -223,7 +235,7 @@
     "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 61,
+    "upvotes": 62,
     "org": "hkucds",
     "githubRepo": "https://github.com/uni-medical/med-e1",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
@@ -246,7 +258,7 @@
     "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 43,
+    "upvotes": 44,
     "org": "fudan-university",
     "githubRepo": "https://github.com/Transl9/Nested-MoE",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -3833,65 +3845,6 @@
     "upvotes": 40,
     "org": null,
     "githubRepo": "https://github.com/air-embodied-brain/SteerDistill",
-    "firstSeenAt": "2026-11-16T06:44:24.686Z"
-  },
-  {
-    "id": "2611.14033",
-    "title": "Few-Step Streaming Video Generation via Condition Shifting",
-    "url": "https://huggingface.co/papers/2611.14033",
-    "summary": "Few-step sampling reduces the cost of streaming video generation. Distribution Matching Distillation (DMD) supervises few-step generators with a separate fake-score network, which adds training memory and computation and must track the evolving generator. We extend APEX to streaming video by using condition shifting to estimate the velocity field of the generated distribution within the generator. The original text…",
-    "publishedAt": "2026-11-10T00:00:00.000Z",
-    "submittedAt": "2026-11-11T00:00:00.000Z",
-    "upvotes": 89,
-    "org": "tsinghua",
-    "firstSeenAt": "2026-11-11T17:15:19.267Z"
-  },
-  {
-    "id": "2611.14210",
-    "title": "Tree-Ising: Repairing Language Models with Bit-Level Ising Edits",
-    "url": "https://huggingface.co/papers/2611.14210",
-    "summary": "Weight-space programming, introduced in recent MIT work by Takehi et al., enables a frontier LLM agent to read a network's weights and write a repair. Their GPT-6 Astra agent corrected the reasoning loops of Qwen3.5-0.8B without gradients, using 158 agent turns, 89.7 million tokens, and 50 forward-pass requests. Our method, Tree-Ising, casts this repair as a sparse discrete optimization problem over the model's own…",
-    "publishedAt": "2026-11-10T00:00:00.000Z",
-    "submittedAt": "2026-11-11T00:00:00.000Z",
-    "upvotes": 85,
-    "org": null,
-    "githubRepo": "https://github.com/TheQuantumGOAT/Tree-Ising",
-    "firstSeenAt": "2026-11-11T17:15:19.267Z"
-  },
-  {
-    "id": "2611.14320",
-    "title": "Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents",
-    "url": "https://huggingface.co/papers/2611.14320",
-    "summary": "External memory enables LLM agents to improve from experience by distilling trajectories of past tasks into concise lessons for new tasks. However, memory can also lead to memory-induced degradation, where an agent fails on tasks it would solve without memory, often because it follows a lesson that is incorrect, or misapplies or misreads a valid one. This is because lessons are inferred from trajectories labeled…",
-    "publishedAt": "2026-11-10T00:00:00.000Z",
-    "submittedAt": "2026-11-11T00:00:00.000Z",
-    "upvotes": 70,
-    "org": "kaist-ai",
-    "githubRepo": "https://github.com/yukyeongleee/wikitrace",
-    "firstSeenAt": "2026-11-11T17:15:19.267Z"
-  },
-  {
-    "id": "2611.12885",
-    "title": "World In-Context Learning for Agentic Robot Manipulation",
-    "url": "https://huggingface.co/papers/2611.12885",
-    "summary": "Trained action policies write manipulation skill into network weights, tying what is learned to the distribution it is learned from. In-context learning (ICL) avoids this coupling but has not matched trained policies, because a demonstration recorded in another scene carries no feedback from the world the robot currently faces. We observe that what an agent learns in context is semantic, recording task steps and…",
-    "publishedAt": "2026-11-09T00:00:00.000Z",
-    "submittedAt": "2026-11-11T00:00:00.000Z",
-    "upvotes": 67,
-    "org": "archeone-ai",
-    "githubRepo": "https://github.com/ArcheOne-AI/RoboScript",
-    "firstSeenAt": "2026-11-11T17:15:19.267Z"
-  },
-  {
-    "id": "2611.13001",
-    "title": "One Table, Many Queries: Benchmarking Generalist Tabular Models Across Generation, Imputation, and Prediction",
-    "url": "https://huggingface.co/papers/2611.13001",
-    "summary": "Generation, imputation, and prediction query different aspects of the same tabular distribution, but are usually evaluated separately. This leaves unclear which capabilities they share, how their training objectives interact, and whether one model can perform all three well. We introduce the One Table Benchmark (), spanning 56 datasets, 46 registered methods, and 20 capability axes under aligned data splits and…",
-    "publishedAt": "2026-11-08T00:00:00.000Z",
-    "submittedAt": "2026-11-11T00:00:00.000Z",
-    "upvotes": 40,
-    "org": "stable-ai",
-    "githubRepo": "https://github.com/limix-ldm-ai/OTBench",
     "firstSeenAt": "2026-11-16T06:44:24.686Z"
   }
 ]
