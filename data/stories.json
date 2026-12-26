@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:18:31.977Z",
+  "generatedAt": "2026-12-26T10:15:45.815Z",
   "stories": [
     {
       "id": "e8a3a402c6ac52f2",
@@ -10,7 +10,7 @@
         "amazon"
       ],
       "official": 1,
-      "press": 18,
+      "press": 19,
       "outlets": [
         "explainx.ai",
         "MLQ.ai",
@@ -35,7 +35,7 @@
         "OrcaRouter"
       ],
       "firstAt": "2026-12-18T00:00:00.000Z",
-      "lastAt": "2026-12-25T09:25:03.000Z",
+      "lastAt": "2026-12-26T04:15:57.000Z",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
       "lead": {
         "kind": "official",
@@ -108,6 +108,7 @@
         "CXO Digitalpulse",
         "Techzine Global",
         "gHacks",
+        "theoptimist.news",
         "Analytics India Magazine",
         "Medium",
         "InfoWorld"
@@ -119,7 +120,7 @@
         "kind": "official",
         "id": "329aa057841bfb64"
       },
-      "importance": 87
+      "importance": 88
     },
     {
       "id": "73eb02b942d68f6f",
@@ -153,12 +154,12 @@
         "nvidia"
       ],
       "official": 1,
-      "press": 2,
+      "press": 1,
       "outlets": [
-        "AI Insider",
-        "OrcaRouter"
+        "OrcaRouter",
+        "remio"
       ],
-      "firstAt": "2026-12-16T08:37:24.000Z",
+      "firstAt": "2026-12-16T18:37:15.000Z",
       "lastAt": "2026-12-17T18:03:00.000Z",
       "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
       "lead": {
@@ -166,6 +167,29 @@
         "id": "bb6f3f5d47770d45"
       },
       "importance": 72
+    },
+    {
+      "id": "db8881b34fa57697",
+      "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+      "entity": null,
+      "labs": [
+        "cohere"
+      ],
+      "official": 1,
+      "press": 1,
+      "outlets": [
+        "TestingCatalog AI News",
+        "CMS Critic",
+        "The Daily Scrum News"
+      ],
+      "firstAt": "2026-12-23T00:00:00.000Z",
+      "lastAt": "2026-12-23T16:14:36.000Z",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "lead": {
+        "kind": "official",
+        "id": "db8881b34fa57697"
+      },
+      "importance": 64
     },
     {
       "id": "moonshot:dcd2236daae55b",
@@ -200,28 +224,6 @@
       "importance": 63
     },
     {
-      "id": "db8881b34fa57697",
-      "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
-      "entity": null,
-      "labs": [
-        "cohere"
-      ],
-      "official": 1,
-      "press": 1,
-      "outlets": [
-        "TestingCatalog AI News",
-        "CMS Critic"
-      ],
-      "firstAt": "2026-12-23T00:00:00.000Z",
-      "lastAt": "2026-12-23T16:14:36.000Z",
-      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-      "lead": {
-        "kind": "official",
-        "id": "db8881b34fa57697"
-      },
-      "importance": 62
-    },
-    {
       "id": "mistral:4821108838cdfc",
       "title": "Mistral 5 Nano and Flash Arrive as Open-Weight Previews, and Nano Runs on a Single Hopper GPU",
       "entity": "Mistral 5 Nano",
@@ -229,7 +231,7 @@
         "mistral"
       ],
       "official": 0,
-      "press": 7,
+      "press": 8,
       "outlets": [
         "Fello AI",
         "OrcaRouter",
@@ -238,16 +240,17 @@
         "gHacks",
         "shattered.io",
         "App Developer Magazine",
-        "Vals AI"
+        "Vals AI",
+        "The Decoder"
       ],
       "firstAt": "2026-12-17T08:00:00.000Z",
-      "lastAt": "2026-12-22T20:55:52.000Z",
+      "lastAt": "2026-12-26T09:34:13.000Z",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90TGZLQ0VtV2VfdlhTNmw4WnliTE81alZjWDJXREJGZDItS2NBRkpvNE1CZXoxS043ZmRFdDBrZkJmUnpQZlVtQnpjT29XclY1ZDlhbGhPQXFkOXo0bFZwVTFpUjNDcUNOMndRNmt6NDdTVjJabVhiM29uZw?oc=5",
       "lead": {
         "kind": "press",
         "id": "mistral:4821108838cdfc"
       },
-      "importance": 60
+      "importance": 61
     },
     {
       "id": "deepseek:1208c94e6b4e34",
@@ -381,6 +384,29 @@
       "importance": 57
     },
     {
+      "id": "zai:b491180c0e418b",
+      "title": "HSI Opens Up 30 Pts; MINIMAX Soars 3%+; Z.AI Up 2%+",
+      "entity": "MiniMax 3",
+      "labs": [
+        "zai",
+        "minimax"
+      ],
+      "official": 0,
+      "press": 3,
+      "outlets": [
+        "AAstocks",
+        "AASTOCKS.com"
+      ],
+      "firstAt": "2026-12-21T01:36:00.000Z",
+      "lastAt": "2026-12-22T01:37:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGRQX2lsb3NVWEdPU0I3RHoycVhWa1A5ell6Qy1yRHZ6dExKR1pETldwUHFvczFPdGdoallWMGRKXzI0bU5qZS13ZE1YZUg2OXB1c0tSd2RWNmJlLXh1bHhLMmU3TmliMFJRRGU4bmZTcjdxU3hBa0p5Mi1NOW1TbEVZZjg5SGpLckw4clZxNjZNLWE5RHhmZktyTHBpdGo5dWc?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "zai:b491180c0e418b"
+      },
+      "importance": 54
+    },
+    {
       "id": "moonshot:7c1b754338ed46",
       "title": "Epoch AI finds Kimi K3 and GLM-5.3 write most like Claude Fable 5",
       "entity": "GLM 5.3",
@@ -430,7 +456,7 @@
     "entities": [
       {
         "name": "GLM 5.4",
-        "count": 18,
+        "count": 19,
         "prev": 5,
         "labs": [
           "amazon"
@@ -463,21 +489,21 @@
       {
         "name": "GPT 6.3 Astra",
         "count": 6,
-        "prev": 6,
+        "prev": 5,
         "labs": [
           "openai"
         ]
       },
       {
         "name": "Mistral 5 Nano",
-        "count": 5,
+        "count": 6,
         "prev": 5,
         "labs": []
       },
       {
         "name": "Gemini 4 Neon",
         "count": 4,
-        "prev": 2,
+        "prev": 1,
         "labs": []
       },
       {
@@ -487,18 +513,10 @@
         "labs": []
       },
       {
-        "name": "Qwen 4 Max",
+        "name": "MiniMax 3",
         "count": 3,
-        "prev": 1,
+        "prev": 0,
         "labs": []
-      },
-      {
-        "name": "Qwen 4 35B",
-        "count": 3,
-        "prev": 4,
-        "labs": [
-          "tencent"
-        ]
       },
       {
         "name": "Granite 4.2 3B",
@@ -510,31 +528,31 @@
     "topics": [
       {
         "name": "coding",
-        "count": 29,
-        "prev": 50,
+        "count": 32,
+        "prev": 47,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "mistral",
           "cohere",
           "qwen",
-          "amazon",
           "ibm",
+          "amazon",
           "nvidia"
         ]
       },
       {
         "name": "agents",
-        "count": 26,
-        "prev": 43,
+        "count": 27,
+        "prev": 42,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "mistral",
-          "microsoft",
           "cohere",
+          "microsoft",
           "qwen",
           "amazon",
           "nvidia"
@@ -546,11 +564,11 @@
         "prev": 10,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "meta",
-          "microsoft",
           "cohere",
+          "microsoft",
           "amazon",
           "nvidia"
         ]
@@ -579,8 +597,8 @@
         "count": 2,
         "prev": 6,
         "labs": [
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "tencent",
           "qwen",
           "amazon"
