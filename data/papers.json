@@ -1,27 +1,27 @@
 [
   {
-    "id": "2612.41291",
-    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-    "url": "https://huggingface.co/papers/2612.41291",
-    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each…",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 136,
-    "org": "suyoumo",
-    "githubRepo": "https://github.com/suyoumo/3DGameAgentBench",
-    "firstSeenAt": "2026-12-25T18:48:55.673Z"
-  },
-  {
     "id": "2612.41450",
     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
     "url": "https://huggingface.co/papers/2612.41450",
     "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 110,
+    "upvotes": 177,
     "org": "nail-group",
     "githubRepo": "https://github.com/AgentExams/RSIBench",
     "firstSeenAt": "2026-12-26T01:18:31.977Z"
+  },
+  {
+    "id": "2612.41291",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "url": "https://huggingface.co/papers/2612.41291",
+    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each…",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "submittedAt": "2026-12-25T00:00:00.000Z",
+    "upvotes": 140,
+    "org": "suyoumo",
+    "githubRepo": "https://github.com/suyoumo/3DGameAgentBench",
+    "firstSeenAt": "2026-12-25T18:48:55.673Z"
   },
   {
     "id": "2612.31967",
@@ -53,7 +53,7 @@
     "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 58,
+    "upvotes": 62,
     "org": "omni-verses",
     "githubRepo": "https://github.com/Omni-Verses/Omni-Agent",
     "firstSeenAt": "2026-12-26T10:15:45.815Z"
@@ -77,7 +77,7 @@
     "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 8,
+    "upvotes": 9,
     "org": "qwen",
     "lab": "qwen",
     "githubRepo": "https://github.com/wangyuchi369/CADFlow_Bench",
@@ -90,7 +90,7 @@
     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 230,
+    "upvotes": 231,
     "org": "nail-group",
     "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
@@ -137,7 +137,7 @@
     "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 56,
+    "upvotes": 58,
     "org": "inclusionai",
     "githubRepo": "https://github.com/inclusionAI/Agent-Venus",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"

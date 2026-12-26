@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:15:45.815Z",
+  "generatedAt": "2026-12-26T17:44:19.908Z",
   "stories": [
     {
       "id": "e8a3a402c6ac52f2",
@@ -10,12 +10,11 @@
         "amazon"
       ],
       "official": 1,
-      "press": 19,
+      "press": 18,
       "outlets": [
         "explainx.ai",
         "MLQ.ai",
         "Fello AI",
-        "BigGo Finance",
         "Digg",
         "Crypto Briefing",
         "OfficeChai",
@@ -49,23 +48,25 @@
       "entity": "Claude Opus 5.6",
       "labs": [
         "anthropic",
-        "amazon"
+        "amazon",
+        "microsoft"
       ],
       "official": 3,
-      "press": 3,
+      "press": 4,
       "outlets": [
         "The GitHub Blog",
         "Yahoo Finance",
-        "The Decoder"
+        "The Decoder",
+        "Neowin"
       ],
       "firstAt": "2026-12-21T00:00:00.000Z",
-      "lastAt": "2026-12-22T11:47:55.000Z",
+      "lastAt": "2026-12-23T06:14:01.000Z",
       "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "lead": {
         "kind": "official",
         "id": "4600b918ad266d3e"
       },
-      "importance": 96
+      "importance": 98
     },
     {
       "id": "1c9692f315920718",
@@ -253,34 +254,6 @@
       "importance": 61
     },
     {
-      "id": "deepseek:1208c94e6b4e34",
-      "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
-      "entity": "DeepSeek 4.1 Flash",
-      "labs": [
-        "deepseek"
-      ],
-      "official": 0,
-      "press": 4,
-      "outlets": [
-        "Medium",
-        "OrcaRouter",
-        "Akron Beacon Journal",
-        "MetroWest Daily News",
-        "IndyStar",
-        "Detroit Free Press",
-        "The Tennessean",
-        "AMD"
-      ],
-      "firstAt": "2026-12-16T13:41:04.000Z",
-      "lastAt": "2026-12-18T20:03:41.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "deepseek:1208c94e6b4e34"
-      },
-      "importance": 60
-    },
-    {
       "id": "mistral:10d951f035aa50",
       "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet",
       "entity": "Mistral 5 Flash",
@@ -334,29 +307,30 @@
       "importance": 58
     },
     {
-      "id": "meta:bfeff28de4e1a7",
-      "title": "Qwen4 35B got a free speed boost on my 8GB laptop, and all it took was a new llama.cpp flag",
-      "entity": "Qwen 4 35B",
+      "id": "deepseek:1208c94e6b4e34",
+      "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
+      "entity": "DeepSeek 4.1 Flash",
       "labs": [
-        "meta",
-        "qwen"
+        "deepseek"
       ],
       "official": 0,
-      "press": 4,
+      "press": 2,
       "outlets": [
-        "XDA",
-        "Wccftech",
-        "Digg",
-        "Geeky Gadgets"
+        "Akron Beacon Journal",
+        "MetroWest Daily News",
+        "IndyStar",
+        "Detroit Free Press",
+        "The Tennessean",
+        "AMD"
       ],
-      "firstAt": "2026-12-16T15:30:22.000Z",
-      "lastAt": "2026-12-22T09:18:37.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzJGbXgyU3RrQ1B6YW13OVZxeHhjZm5uLXlkeENGTWVRMnI0aHlVZHhJUTQ0LXZaQ2FCVElERlRWX3ZQVTA0b1lRNHRXb3RnNC1OaHRMVDNlYlE0WGR3YlJmekpacDdWdWlnQkd6Q0J3YkoxOWJ2NkZlUDZjaDB3b0xPVHctSDliRC0xbkFyanN0NElPZmdBZFM4alN3YmlTZk1nd2gwVUgtYVg3V0lSLWROUXVGM2ozTDAyNERJV3I?oc=5",
+      "firstAt": "2026-12-17T20:57:05.000Z",
+      "lastAt": "2026-12-18T20:03:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
       "lead": {
         "kind": "press",
-        "id": "meta:bfeff28de4e1a7"
+        "id": "deepseek:1208c94e6b4e34"
       },
-      "importance": 57
+      "importance": 58
     },
     {
       "id": "google-deepmind:ab62c1f3e5b655",
@@ -382,6 +356,30 @@
         "id": "google-deepmind:ab62c1f3e5b655"
       },
       "importance": 57
+    },
+    {
+      "id": "meta:31e8a7268d5fde",
+      "title": "Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spark Windows On Arm Laptops — Up To 15x Faster Than Llama.cpp",
+      "entity": "Qwen 4 35B",
+      "labs": [
+        "meta",
+        "qwen"
+      ],
+      "official": 0,
+      "press": 3,
+      "outlets": [
+        "Wccftech",
+        "Digg",
+        "Geeky Gadgets"
+      ],
+      "firstAt": "2026-12-18T12:22:42.000Z",
+      "lastAt": "2026-12-22T09:18:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc3FmMEF1aWZFa2NTVmFmd0JqR3g4ZlNZUHhvVnFOVDhiTHg3SkhvOUpraTNDbGw3WTM5OHVuM3FYNU8wejItZmNXUXVKZDZRUXAxcXpHN2g4SXlEUFU4Ym5WaUZxYVZOdW1HV1lIb3VvTHFEZU1yRURfSWd2d3lyVUtsTk0yMTFSVEM3dnhYTDhzN3ZrRVhNWmx2OENYMWttZFAyYlFNcllwZGl2RXoyaEQxRUZyb0t1UVZFYU9RUmVpMlNvWHJyVXh1c2lra1VTekhkNTRDeXJXU2RnOHNYOUNBUVlPMFVtRGVKLW5IcnYxMjdVVUJlelByZTVzd9IBgwJBVV95cUxQU2g2ckFwVGxELXhwYTBWcEJoTEllTWNORW4yU3VGMkFRdlFVTHdZXzVmT0dsVkt2NVlFd2hEZE5PS2ZMNnRkX2Q1T2dMdjNHbERGVHUwNHZCTFJPcmxzMTUxSzBFeGtRSlpIYlNqOFdwemxYa0c5V3hLMzFibllLbDNDd05RRDV5VTRUdlVYUHdIcDV0TnIyR25US2RaZVR2SlV4VF9BSFdWZ0ZqMXNCaDRnN2pyZDMxYktjSDdaMTB4Y3BFN0lsM3lPWWRQUEpKeHN1OGpkUHZFVVlKb3E3dm5nWTFkdVVfcHFSMTlzejAyMXJDYXVKZTExSzBrazMySk9n?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "meta:31e8a7268d5fde"
+      },
+      "importance": 56
     },
     {
       "id": "zai:b491180c0e418b",
@@ -430,6 +428,50 @@
       "importance": 54
     },
     {
+      "id": "moonshot:6d886774cbe873",
+      "title": "Daiwa: TENCENT Opens Public Beta for Hy4.1 Flash; Moonshot AI Launches K3.2 Reflecting Rapid Iteration",
+      "entity": null,
+      "labs": [
+        "moonshot",
+        "tencent"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "AASTOCKS.com"
+      ],
+      "firstAt": "2026-12-23T03:36:00.000Z",
+      "lastAt": "2026-12-23T03:36:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZU2FtRFpiTGFWZTlKNGNCSUwtS3d5X0lOSTdCN19IZ2JXSmw5cXdORWliSnJKSnlZTWphYUlnRU1ReUVhTHBEX21keVE3SGkwUE9DWVJzMWJVTEpEckpCY0ZfQmhlSU5jNDlVWnBEU2w?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "moonshot:6d886774cbe873"
+      },
+      "importance": 52
+    },
+    {
+      "id": "zai:dceeaf5c8cf9e7",
+      "title": "Z.AI Once Slumps 10% Against Broader Mkt; MINIMAX Slides 4% as OpenAI and Anthropic Intensify Model Launches by YE",
+      "entity": "MiniMax 4",
+      "labs": [
+        "zai",
+        "minimax"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "AASTOCKS.com"
+      ],
+      "firstAt": "2026-12-23T02:26:00.000Z",
+      "lastAt": "2026-12-23T02:26:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDhsbjRWMlhhZnFFVUFoOEtCYWFxczhZTlk3bTcwMmZmRXJjdThPZFBXZE9XaC1ja0YtT2Y3YnVoeDg1YlFYYVRQS3dfMXJFbEozRnlLUTZGQVdXNkxFZFl5MzlPSVBkeFpMWk5iMjl0V1hFcEpsb2F0UUJHdkYxSk9ETng1eUQ4X2lFb3VWVU5kcXN4a1E?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "zai:dceeaf5c8cf9e7"
+      },
+      "importance": 52
+    },
+    {
       "id": "ai21:b85ebde374e793",
       "title": "AI21 Labs - 2026 Funding Rounds & List of Investors",
       "entity": null,
@@ -456,15 +498,24 @@
     "entities": [
       {
         "name": "GLM 5.4",
-        "count": 19,
-        "prev": 5,
+        "count": 18,
+        "prev": 6,
         "labs": [
           "amazon"
         ]
       },
       {
         "name": "Claude Opus 5.6",
-        "count": 14,
+        "count": 15,
+        "prev": 0,
+        "labs": [
+          "anthropic",
+          "amazon"
+        ]
+      },
+      {
+        "name": "Claude Sonnet 5.6",
+        "count": 8,
         "prev": 0,
         "labs": [
           "anthropic",
@@ -473,18 +524,9 @@
       },
       {
         "name": "GLM 5.5",
-        "count": 8,
-        "prev": 2,
-        "labs": []
-      },
-      {
-        "name": "Claude Sonnet 5.6",
         "count": 7,
-        "prev": 0,
-        "labs": [
-          "anthropic",
-          "amazon"
-        ]
+        "prev": 3,
+        "labs": []
       },
       {
         "name": "GPT 6.3 Astra",
@@ -495,15 +537,15 @@
         ]
       },
       {
-        "name": "Mistral 5 Nano",
-        "count": 6,
-        "prev": 5,
-        "labs": []
-      },
-      {
         "name": "Gemini 4 Neon",
         "count": 4,
         "prev": 1,
+        "labs": []
+      },
+      {
+        "name": "Mistral 5 Nano",
+        "count": 4,
+        "prev": 7,
         "labs": []
       },
       {
@@ -523,6 +565,14 @@
         "count": 3,
         "prev": 8,
         "labs": []
+      },
+      {
+        "name": "DeepSeek 4.1 Flash",
+        "count": 3,
+        "prev": 30,
+        "labs": [
+          "tencent"
+        ]
       }
     ],
     "topics": [
@@ -532,13 +582,13 @@
         "prev": 47,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "mistral",
           "cohere",
+          "amazon",
           "qwen",
           "ibm",
-          "amazon",
           "nvidia"
         ]
       },
@@ -548,13 +598,13 @@
         "prev": 42,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "mistral",
           "cohere",
           "microsoft",
-          "qwen",
           "amazon",
+          "qwen",
           "nvidia"
         ]
       },
@@ -564,8 +614,8 @@
         "prev": 10,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
           "cohere",
           "microsoft",
@@ -597,11 +647,11 @@
         "count": 2,
         "prev": 6,
         "labs": [
-          "openai",
           "google-deepmind",
+          "openai",
+          "amazon",
           "tencent",
-          "qwen",
-          "amazon"
+          "qwen"
         ]
       }
     ]
