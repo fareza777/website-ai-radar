@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:00:36.098Z",
+  "generatedAt": "2026-12-27T05:58:57.077Z",
   "stories": [
     {
       "id": "e8a3a402c6ac52f2",
@@ -10,7 +10,7 @@
         "amazon"
       ],
       "official": 1,
-      "press": 18,
+      "press": 19,
       "outlets": [
         "explainx.ai",
         "MLQ.ai",
@@ -31,10 +31,11 @@
         "Vercel",
         "Startup Fortune",
         "Superpower Daily",
-        "OrcaRouter"
+        "OrcaRouter",
+        "FourWeekMBA"
       ],
       "firstAt": "2026-12-18T00:00:00.000Z",
-      "lastAt": "2026-12-26T04:15:57.000Z",
+      "lastAt": "2026-12-27T00:19:54.000Z",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
       "lead": {
         "kind": "official",
@@ -233,16 +234,15 @@
       "importance": 61
     },
     {
-      "id": "mistral:10d951f035aa50",
-      "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet",
+      "id": "mistral:0ad2f6f58b2da5",
+      "title": "Mistral 5 Flash Benchmark: Scores, Cost per Task & Limits | AgentsPulse",
       "entity": "Mistral 5 Flash",
       "labs": [
         "mistral"
       ],
       "official": 0,
-      "press": 7,
+      "press": 6,
       "outlets": [
-        "explainx.ai",
         "GitHub",
         "OrcaRouter",
         "Tech Times",
@@ -250,14 +250,14 @@
         "Crypto Briefing",
         "Vals AI"
       ],
-      "firstAt": "2026-12-17T00:00:00.000Z",
+      "firstAt": "2026-12-17T16:00:00.000Z",
       "lastAt": "2026-12-22T20:46:26.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUR1MjUxenFjaHdaWjdETTMtN1RDMFVPdUdySlEtQXE5Q0E3U2VVeGdsY1dxa2ZsYzVuQy1fN3lncDlXU0ZfWXpJX0Vzak9aMk5jQ2NQVVNJakxtNzRhbXVuZERBaUdEOE9LY0Nwdjl5ZGZ1dGh1MUx0SnZLdEpmZENNLUZ4cElaNzRydzg0NlliRDNmNzVwc1lxVXJsem5vSWRaLUtELTB6NTJzUVZ5U1VVLWxEX0prR3lFOVBZTXdaYXRpY05HSG5wV181OG9hdnh2MWdrQlI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VaUV3bWZ6OWRpQmxycGc1UU8zcnhOSnZfc181dGlHOTNwRTh6Sm5CQzRtdFhwc01zc2tUVnluTk1MbGVfMGZac3BmOWV0Sm90VFUycXctb0x5UklzZVh6RzV1cmdsME0tZjVJNkhmNEtEV2Zx?oc=5",
       "lead": {
         "kind": "press",
-        "id": "mistral:10d951f035aa50"
+        "id": "mistral:0ad2f6f58b2da5"
       },
-      "importance": 59
+      "importance": 58
     },
     {
       "id": "google-deepmind:5597a83a9b0709",
@@ -449,35 +449,13 @@
         "id": "zai:dceeaf5c8cf9e7"
       },
       "importance": 52
-    },
-    {
-      "id": "ai21:b85ebde374e793",
-      "title": "AI21 Labs - 2026 Funding Rounds & List of Investors",
-      "entity": null,
-      "labs": [
-        "ai21",
-        "bytedance"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "Tracxn"
-      ],
-      "firstAt": "2026-12-17T03:55:56.000Z",
-      "lastAt": "2026-12-18T08:54:51.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYTIwYmxaa1dRclZXRzFsZUc5dTVUVW5nSUlaazF0ZVdvNkZ4UklkS2pzUk5ySFFwSnJvU1FIM1BWNDdvV0ZJa3gtRERqYlhvWVB6SWswTElCVG9KN2l0eUI5N3p3eGwzVFRNMzdDN2lRdHE2Wmc5TVRvMkdudlpSV3JwT3FEYjVUSVp6bEstQ1ZvdjF5TmRsWWYzTnZSS2lTdFJCaDRLVERHaVRI?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "ai21:b85ebde374e793"
-      },
-      "importance": 52
     }
   ],
   "trending": {
     "entities": [
       {
         "name": "GLM 5.4",
-        "count": 18,
+        "count": 19,
         "prev": 6,
         "labs": [
           "amazon"
@@ -510,7 +488,7 @@
       {
         "name": "GPT 6.3 Astra",
         "count": 7,
-        "prev": 5,
+        "prev": 4,
         "labs": [
           "openai"
         ]
@@ -565,28 +543,28 @@
     "topics": [
       {
         "name": "coding",
-        "count": 32,
-        "prev": 47,
+        "count": 29,
+        "prev": 49,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "mistral",
           "cohere",
           "qwen",
-          "ibm",
           "amazon",
+          "ibm",
           "nvidia"
         ]
       },
       {
         "name": "agents",
-        "count": 27,
-        "prev": 42,
+        "count": 25,
+        "prev": 44,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "mistral",
           "cohere",
           "microsoft",
@@ -601,8 +579,8 @@
         "prev": 10,
         "labs": [
           "anthropic",
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "meta",
           "cohere",
           "microsoft",
@@ -634,8 +612,8 @@
         "count": 2,
         "prev": 6,
         "labs": [
-          "google-deepmind",
           "openai",
+          "google-deepmind",
           "tencent",
           "qwen",
           "amazon"
