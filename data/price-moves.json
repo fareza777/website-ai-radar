@@ -1,5 +1,49 @@
 [
   {
+    "id": "4157e0c284fccf70",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "lab": "deepseek",
+    "at": "2026-12-27T13:34:57.998Z",
+    "field": "prompt",
+    "from": 0.045,
+    "to": 0.04,
+    "change": -11.1
+  },
+  {
+    "id": "4aa32fbb8130810b",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "lab": "deepseek",
+    "at": "2026-12-27T13:34:57.998Z",
+    "field": "completion",
+    "from": 0.25,
+    "to": 0.3,
+    "change": 20
+  },
+  {
+    "id": "6f089a2f86dc4408",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+    "lab": "deepseek",
+    "at": "2026-12-27T13:34:57.998Z",
+    "field": "prompt",
+    "from": 0.21,
+    "to": 0.3,
+    "change": 42.9
+  },
+  {
+    "id": "a194c5cb2dc55e3e",
+    "modelId": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+    "lab": "deepseek",
+    "at": "2026-12-27T13:34:57.998Z",
+    "field": "completion",
+    "from": 1.1,
+    "to": 1.2,
+    "change": 9.1
+  },
+  {
     "id": "f7493bc03a5b5816",
     "modelId": "qwen/qwen3-30b-a3b-instruct-2507",
     "name": "Qwen: Qwen3 30B A3B Instruct 2507",
