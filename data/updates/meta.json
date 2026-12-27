@@ -52,6 +52,66 @@
     "contentHash": "9db02aba536d"
   },
   {
+    "id": "50a73c9d30671750",
+    "lab": "meta",
+    "title": "gslm2-6.5b",
+    "url": "https://huggingface.co/facebook/gslm2-6.5b",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T17:29:48.000Z",
+    "firstSeenAt": "2026-12-27T19:52:12.335Z",
+    "updatedAt": "2026-12-18T17:29:48.000Z",
+    "excerpt": "license: cc-by-nc-4.0",
+    "summary": "Meta AI published the gslm2-6.5b model on Hugging Face. License: cc-by-nc-4.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "6.5B"
+    ],
+    "importance": 63,
+    "contentHash": "3087fe9817d9",
+    "meta": {
+      "likes": 10,
+      "downloads": 71,
+      "repo": "facebook/gslm2-6.5b",
+      "license": "cc-by-nc-4.0"
+    }
+  },
+  {
+    "id": "13e3a28794e4754a",
+    "lab": "meta",
+    "title": "gslm2-1.2b",
+    "url": "https://huggingface.co/facebook/gslm2-1.2b",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-18T17:29:31.000Z",
+    "firstSeenAt": "2026-12-27T19:52:12.335Z",
+    "updatedAt": "2026-12-18T17:29:31.000Z",
+    "excerpt": "license: cc-by-nc-4.0",
+    "summary": "Meta AI published the gslm2-1.2b model on Hugging Face. License: cc-by-nc-4.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "1.2B"
+    ],
+    "importance": 63,
+    "contentHash": "922e479530c9",
+    "meta": {
+      "likes": 10,
+      "downloads": 54,
+      "repo": "facebook/gslm2-1.2b",
+      "license": "cc-by-nc-4.0"
+    }
+  },
+  {
     "id": "4bfc165b1f563aad",
     "lab": "meta",
     "title": "gslm2-90m",
@@ -157,7 +217,7 @@
     "importance": 75,
     "contentHash": "a6760cf72f9e",
     "meta": {
-      "likes": 345,
+      "likes": 349,
       "downloads": 2868,
       "repo": "facebook/ActionMeshV2",
       "pipeline": "image-to-3d",
@@ -455,7 +515,7 @@
     "importance": 76,
     "contentHash": "93742bca12d6",
     "meta": {
-      "likes": 447,
+      "likes": 453,
       "downloads": 0,
       "repo": "facebook/DeFormer",
       "pipeline": "audio-to-audio",
@@ -486,7 +546,7 @@
     "importance": 77,
     "contentHash": "ff913f7032c6",
     "meta": {
-      "likes": 583,
+      "likes": 584,
       "downloads": 1538,
       "repo": "facebook/grog3d",
       "pipeline": "image-to-3d",
