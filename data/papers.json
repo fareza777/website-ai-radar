@@ -1,12 +1,36 @@
 [
   {
+    "id": "2612.41456",
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "url": "https://huggingface.co/papers/2612.41456",
+    "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning…",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "submittedAt": "2026-12-28T00:00:00.000Z",
+    "upvotes": 68,
+    "org": "h-embodvis",
+    "githubRepo": "https://github.com/H-EmbodVis/Uspace",
+    "firstSeenAt": "2026-12-28T11:48:23.552Z"
+  },
+  {
+    "id": "2612.34357",
+    "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+    "url": "https://huggingface.co/papers/2612.34357",
+    "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the…",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "submittedAt": "2026-12-28T00:00:00.000Z",
+    "upvotes": 49,
+    "org": "gd-ml",
+    "githubRepo": "https://github.com/AMAP-ML/ASM",
+    "firstSeenAt": "2026-12-28T11:48:23.552Z"
+  },
+  {
     "id": "2612.41291",
     "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
     "url": "https://huggingface.co/papers/2612.41291",
     "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 230,
+    "upvotes": 240,
     "org": "suyoumo",
     "githubRepo": "https://github.com/suyoumo/3DGameAgentBench",
     "firstSeenAt": "2026-12-25T18:48:55.673Z"
@@ -18,7 +42,7 @@
     "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 186,
+    "upvotes": 189,
     "org": "nail-group",
     "githubRepo": "https://github.com/AgentExams/RSIBench",
     "firstSeenAt": "2026-12-26T01:18:31.977Z"
@@ -42,7 +66,7 @@
     "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared…",
     "publishedAt": "2026-12-19T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 78,
+    "upvotes": 79,
     "org": null,
     "firstSeenAt": "2026-12-25T10:46:12.375Z"
   },
@@ -90,7 +114,7 @@
     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 234,
+    "upvotes": 236,
     "org": "nail-group",
     "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
@@ -102,7 +126,7 @@
     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 214,
+    "upvotes": 220,
     "org": "memoraxai",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
   },
@@ -137,7 +161,7 @@
     "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 58,
+    "upvotes": 59,
     "org": "inclusionai",
     "githubRepo": "https://github.com/inclusionAI/Agent-Venus",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -212,7 +236,7 @@
     "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 100,
+    "upvotes": 101,
     "org": "alibabagroup",
     "githubRepo": "https://github.com/AMAP-ML/WorkX",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -247,7 +271,7 @@
     "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 64,
+    "upvotes": 65,
     "org": "hkucds",
     "githubRepo": "https://github.com/uni-medical/med-e1",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"

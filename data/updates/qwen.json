@@ -1,5 +1,95 @@
 [
   {
+    "id": "2e09818b47425d3b",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.63",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-28T04:10:08.000Z",
+    "firstSeenAt": "2026-12-28T11:48:23.552Z",
+    "updatedAt": "2026-12-28T04:10:08.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.63 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "1505f64d9dd1",
+    "meta": {
+      "version": "v0.1.63",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
+    "id": "8af596667b539f27",
+    "lab": "qwen",
+    "title": "Qwen Code desktop v0.33.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-28T04:07:45.000Z",
+    "firstSeenAt": "2026-12-28T11:48:23.552Z",
+    "updatedAt": "2026-12-28T04:07:45.000Z",
+    "excerpt": "What's Changed test(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in #22549 test(managed-agent): gate FG12d inherited-stdout drain past 5 s timeout by @yiliang114 in #22536 feat(qwen): Write providers and model routing back under the 0.28 keys by @sorrycc in #22464 feat(qwen): Build the new CLI as a single AOT executable by @sorrycc in #22463 fix(serve): resolve…",
+    "summary": "Alibaba Qwen shipped Qwen Code desktop v0.33.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "06d318b6510f",
+    "meta": {
+      "version": "v0.33.1",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "desktop"
+    }
+  },
+  {
+    "id": "db0bcafd086d62d4",
+    "lab": "qwen",
+    "title": "Qwen Code v0.33.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-28T03:33:30.000Z",
+    "firstSeenAt": "2026-12-28T11:48:23.552Z",
+    "updatedAt": "2026-12-28T03:33:30.000Z",
+    "excerpt": "Highlights See the complete change list below. Breaking Changes No known breaking changes. Complete Change List Features Provider sign-in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by envKey, and model routing mapped to 0.28 models. ( #22464 ) by @sorrycc Adds a build script that compiles the new CLI into a single self-contained qwen executable for…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.33.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "4975b941ab63",
+    "meta": {
+      "version": "v0.33.1",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "1a629a6884230d31",
     "lab": "qwen",
     "title": "Qwen Code desktop v0.32.0",
@@ -1190,7 +1280,7 @@
     "importance": 50,
     "contentHash": "420a76dac066",
     "meta": {
-      "stars": 3949,
+      "stars": 3952,
       "repo": "QwenLM/Qwen-SVG"
     }
   },
@@ -1521,7 +1611,7 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 11976,
+      "likes": 12039,
       "downloads": 567520,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",
@@ -3648,7 +3738,7 @@
     "importance": 79,
     "contentHash": "ba989c597179",
     "meta": {
-      "likes": 1135,
+      "likes": 1136,
       "downloads": 36109,
       "repo": "Qwen/Qwen-Image-2.1-Turbo",
       "pipeline": "text-to-image",
