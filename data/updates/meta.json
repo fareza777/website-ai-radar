@@ -1,5 +1,61 @@
 [
   {
+    "id": "c3783fcb935dd3a5",
+    "lab": "meta",
+    "title": "Astryx: Building a Design System With the Community",
+    "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community",
+    "sourceId": "meta-eng",
+    "sourceName": "Engineering at Meta",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-28T17:00:17.000Z",
+    "firstSeenAt": "2026-12-28T22:39:32.044Z",
+    "updatedAt": "2026-12-28T17:00:17.000Z",
+    "excerpt": "In June 2026, we open-sourced Astryx , a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community experiments, and diverse questions about how interfaces should be…",
+    "summary": "In June 2026, we open-sourced Astryx , a design system built from eight years of lessons learned from our own internal usage at Meta.",
+    "benefit": "Developer tooling release — update for the latest fixes, features, and compatibility.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "open-source",
+      "agents"
+    ],
+    "importance": 35,
+    "contentHash": "9b48a2f9959f"
+  },
+  {
+    "id": "c23014ebce97ad70",
+    "lab": "meta",
+    "title": "stem-fission",
+    "url": "https://huggingface.co/facebook/stem-fission",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-24T07:45:33.000Z",
+    "firstSeenAt": "2026-12-28T22:39:32.044Z",
+    "updatedAt": "2026-12-24T07:45:33.000Z",
+    "excerpt": "audio-to-audio · license: mit",
+    "summary": "Meta AI published the stem-fission model on Hugging Face for audio to audio. License: mit.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "audio"
+    ],
+    "importance": 67,
+    "contentHash": "1eaba0f811c4",
+    "meta": {
+      "likes": 29,
+      "downloads": 0,
+      "repo": "facebook/stem-fission",
+      "pipeline": "audio-to-audio",
+      "license": "mit"
+    }
+  },
+  {
     "id": "afc8dd6334405e0f",
     "lab": "meta",
     "title": "cowtracker2",
@@ -21,7 +77,7 @@
     "importance": 68,
     "contentHash": "780efc90afbd",
     "meta": {
-      "likes": 39,
+      "likes": 41,
       "downloads": 0,
       "repo": "facebook/cowtracker2",
       "license": "other"
@@ -76,7 +132,7 @@
     "contentHash": "3087fe9817d9",
     "meta": {
       "likes": 10,
-      "downloads": 71,
+      "downloads": 78,
       "repo": "facebook/gslm2-6.5b",
       "license": "cc-by-nc-4.0"
     }
@@ -106,7 +162,7 @@
     "contentHash": "922e479530c9",
     "meta": {
       "likes": 10,
-      "downloads": 54,
+      "downloads": 60,
       "repo": "facebook/gslm2-1.2b",
       "license": "cc-by-nc-4.0"
     }
@@ -136,7 +192,7 @@
     "contentHash": "b188ec4534c5",
     "meta": {
       "likes": 10,
-      "downloads": 45,
+      "downloads": 48,
       "repo": "facebook/gslm2-90m",
       "license": "cc-by-nc-4.0"
     }
@@ -217,8 +273,8 @@
     "importance": 76,
     "contentHash": "a6760cf72f9e",
     "meta": {
-      "likes": 386,
-      "downloads": 2868,
+      "likes": 398,
+      "downloads": 3211,
       "repo": "facebook/ActionMeshV2",
       "pipeline": "image-to-3d",
       "license": "other"
@@ -245,11 +301,11 @@
     "tags": [
       "multimodal"
     ],
-    "importance": 66,
+    "importance": 67,
     "contentHash": "686227db2382",
     "meta": {
-      "likes": 26,
-      "downloads": 181,
+      "likes": 27,
+      "downloads": 184,
       "repo": "facebook/surround",
       "pipeline": "image-to-video",
       "license": "other"
@@ -326,7 +382,7 @@
     "contentHash": "27dbfd580686",
     "meta": {
       "likes": 36,
-      "downloads": 1482,
+      "downloads": 1539,
       "repo": "facebook/memor",
       "license": "other"
     }
@@ -401,8 +457,8 @@
     "importance": 77,
     "contentHash": "bf4003e35c1e",
     "meta": {
-      "likes": 617,
-      "downloads": 111533,
+      "likes": 618,
+      "downloads": 112367,
       "repo": "facebook/universal-brain-base",
       "license": "cc-by-nc-4.0"
     }
@@ -430,7 +486,7 @@
     "contentHash": "004a61a3af61",
     "meta": {
       "likes": 12,
-      "downloads": 18634,
+      "downloads": 18774,
       "repo": "facebook/universal-brain-small",
       "license": "cc-by-nc-4.0"
     }
@@ -458,7 +514,7 @@
     "contentHash": "fa10f057fc88",
     "meta": {
       "likes": 12,
-      "downloads": 8907,
+      "downloads": 9098,
       "repo": "facebook/universal-brain-xtiny",
       "license": "cc-by-nc-4.0"
     }
@@ -485,8 +541,8 @@
     "importance": 76,
     "contentHash": "ab003ca9be90",
     "meta": {
-      "likes": 390,
-      "downloads": 5304,
+      "likes": 392,
+      "downloads": 5402,
       "repo": "facebook/loopmap",
       "license": "other"
     }
@@ -512,10 +568,10 @@
     "tags": [
       "audio"
     ],
-    "importance": 76,
+    "importance": 77,
     "contentHash": "93742bca12d6",
     "meta": {
-      "likes": 481,
+      "likes": 497,
       "downloads": 0,
       "repo": "facebook/DeFormer",
       "pipeline": "audio-to-audio",
@@ -546,8 +602,8 @@
     "importance": 77,
     "contentHash": "ff913f7032c6",
     "meta": {
-      "likes": 585,
-      "downloads": 1538,
+      "likes": 587,
+      "downloads": 1565,
       "repo": "facebook/grog3d",
       "pipeline": "image-to-3d",
       "license": "fair-noncommercial-research-license"
@@ -675,7 +731,7 @@
     "contentHash": "59f174c51551",
     "meta": {
       "likes": 57,
-      "downloads": 669,
+      "downloads": 666,
       "repo": "facebook/meta-encoder-v1",
       "pipeline": "feature-extraction"
     }
@@ -1094,7 +1150,7 @@
     "contentHash": "3f7811be5be5",
     "meta": {
       "likes": 40,
-      "downloads": 35,
+      "downloads": 36,
       "repo": "facebook/meta-encoder",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"

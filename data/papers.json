@@ -6,7 +6,7 @@
     "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-28T00:00:00.000Z",
-    "upvotes": 68,
+    "upvotes": 84,
     "org": "h-embodvis",
     "githubRepo": "https://github.com/H-EmbodVis/Uspace",
     "firstSeenAt": "2026-12-28T11:48:23.552Z"
@@ -18,7 +18,7 @@
     "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-28T00:00:00.000Z",
-    "upvotes": 49,
+    "upvotes": 52,
     "org": "gd-ml",
     "githubRepo": "https://github.com/AMAP-ML/ASM",
     "firstSeenAt": "2026-12-28T11:48:23.552Z"
@@ -42,10 +42,21 @@
     "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 189,
+    "upvotes": 192,
     "org": "nail-group",
     "githubRepo": "https://github.com/AgentExams/RSIBench",
     "firstSeenAt": "2026-12-26T01:18:31.977Z"
+  },
+  {
+    "id": "2612.32186",
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "url": "https://huggingface.co/papers/2612.32186",
+    "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared…",
+    "publishedAt": "2026-12-19T00:00:00.000Z",
+    "submittedAt": "2026-12-25T00:00:00.000Z",
+    "upvotes": 81,
+    "org": null,
+    "firstSeenAt": "2026-12-25T10:46:12.375Z"
   },
   {
     "id": "2612.31967",
@@ -60,24 +71,13 @@
     "firstSeenAt": "2026-12-25T10:46:12.375Z"
   },
   {
-    "id": "2612.32186",
-    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-    "url": "https://huggingface.co/papers/2612.32186",
-    "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared…",
-    "publishedAt": "2026-12-19T00:00:00.000Z",
-    "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 79,
-    "org": null,
-    "firstSeenAt": "2026-12-25T10:46:12.375Z"
-  },
-  {
     "id": "2612.35524",
     "title": "Omni-Agent: Harnessing Agents for Any Modality",
     "url": "https://huggingface.co/papers/2612.35524",
     "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 68,
+    "upvotes": 69,
     "org": "omni-verses",
     "githubRepo": "https://github.com/Omni-Verses/Omni-Agent",
     "firstSeenAt": "2026-12-26T10:15:45.815Z"
@@ -114,7 +114,7 @@
     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 236,
+    "upvotes": 237,
     "org": "nail-group",
     "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
@@ -126,7 +126,7 @@
     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 220,
+    "upvotes": 221,
     "org": "memoraxai",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
   },
@@ -198,7 +198,7 @@
     "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own queries, ranging from…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 10,
+    "upvotes": 11,
     "org": "meta",
     "lab": "meta",
     "githubRepo": "https://github.com/facebookresearch/memor",
@@ -211,7 +211,7 @@
     "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 2,
+    "upvotes": 3,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-25T01:26:21.966Z"

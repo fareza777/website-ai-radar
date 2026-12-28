@@ -1,50 +1,9 @@
 {
-  "generatedAt": "2026-12-28T11:48:23.552Z",
+  "generatedAt": "2026-12-28T22:39:32.044Z",
   "stories": [
     {
-      "id": "e8a3a402c6ac52f2",
-      "title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "entity": "GLM 5.4",
-      "labs": [
-        "amazon",
-        "zai"
-      ],
-      "official": 1,
-      "press": 18,
-      "outlets": [
-        "MLQ.ai",
-        "Fello AI",
-        "Digg",
-        "Crypto Briefing",
-        "OfficeChai",
-        "Kingy AI",
-        "OpenTools",
-        "Pandaily",
-        "AI Weekly",
-        "Pasquale Pillitteri",
-        "remio",
-        "CASRAI",
-        "Forkast News",
-        "Howl.link",
-        "Business Upturn",
-        "Vercel",
-        "Startup Fortune",
-        "Superpower Daily",
-        "OrcaRouter",
-        "FourWeekMBA"
-      ],
-      "firstAt": "2026-12-18T19:10:24.000Z",
-      "lastAt": "2026-12-27T00:19:54.000Z",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
-      "lead": {
-        "kind": "official",
-        "id": "e8a3a402c6ac52f2"
-      },
-      "importance": 100
-    },
-    {
       "id": "4600b918ad266d3e",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
       "entity": "Claude Opus 5.6",
       "labs": [
         "anthropic",
@@ -90,6 +49,45 @@
         "id": "1c9692f315920718"
       },
       "importance": 94
+    },
+    {
+      "id": "zai:c23564d6adf2db",
+      "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer",
+      "entity": "GLM 5.4",
+      "labs": [
+        "zai"
+      ],
+      "official": 0,
+      "press": 17,
+      "outlets": [
+        "Fello AI",
+        "Digg",
+        "Crypto Briefing",
+        "OfficeChai",
+        "Kingy AI",
+        "OpenTools",
+        "Pandaily",
+        "AI Weekly",
+        "Pasquale Pillitteri",
+        "remio",
+        "CASRAI",
+        "Forkast News",
+        "Howl.link",
+        "Business Upturn",
+        "Vercel",
+        "Startup Fortune",
+        "Superpower Daily",
+        "OrcaRouter",
+        "FourWeekMBA"
+      ],
+      "firstAt": "2026-12-19T13:54:29.000Z",
+      "lastAt": "2026-12-27T00:19:54.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "zai:c23564d6adf2db"
+      },
+      "importance": 66
     },
     {
       "id": "db8881b34fa57697",
@@ -174,78 +172,26 @@
       "importance": 58
     },
     {
-      "id": "google-deepmind:ab62c1f3e5b655",
-      "title": "Neel Nanda Quits Google DeepMind, Urges AI Slowdown",
-      "entity": null,
-      "labs": [
-        "google-deepmind"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "The Defiant",
-        "Unite.AI",
-        "Hacked.com",
-        "Dealroom",
-        "AI Weekly",
-        "The American Bazaar"
-      ],
-      "firstAt": "2026-12-18T21:16:59.000Z",
-      "lastAt": "2026-12-18T23:10:06.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTm1EMlZUX21tSWx0MHhIU1dVOGxpclRSNFlUWTNJZ0tKU1puN1ctQVNlblA1TlVhYnVhNjVJcXlLdF9kOEZUb0dMWlN4eGF3cE5JdGpzbkh0QkN3X2NlOC1rcWZoS21NMkdOY0RJblJJcVFlRG93TllBc213aXYtYUtLZUFKOWxtSS1fdA?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "google-deepmind:ab62c1f3e5b655"
-      },
-      "importance": 58
-    },
-    {
-      "id": "google-deepmind:5597a83a9b0709",
-      "title": "Top Google DeepMind Researcher Resigns With Warning of an ‘AI Chernobyl’",
-      "entity": null,
-      "labs": [
-        "google-deepmind"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "Anadolu Ajansı",
-        "Gizmodo",
-        "Fox Business",
-        "International Business Times",
-        "Yahoo Tech",
-        "Yahoo Finance"
-      ],
-      "firstAt": "2026-12-18T22:24:02.000Z",
-      "lastAt": "2026-12-18T22:24:02.000Z",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdElmaHJkaWVNdHk3Y2RTaDB1SG9uMTl1eVFBY09KMGJYdHA4M0JzRDdmSGpEQlU3Z043Q3p3NFA4UEp0aFJoVFFkblNMRDJCcFJ0cnVNTmNaRnBEWUx3WTFZd21Tc25YY2RheHcxU3JrNjkxVDZ4WW9ZbVVEcXVRM2pQbw?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "google-deepmind:5597a83a9b0709"
-      },
-      "importance": 58
-    },
-    {
-      "id": "meta:31e8a7268d5fde",
-      "title": "Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spark Windows On Arm Laptops — Up To 15x Faster Than Llama.cpp",
+      "id": "qwen:a76c9639068077",
+      "title": "Alibaba releases open-weight Qwen4-35B-A3B; Unsloth ships quantized builds",
       "entity": "Qwen 4 35B",
       "labs": [
-        "meta",
-        "qwen"
+        "qwen",
+        "meta"
       ],
       "official": 0,
-      "press": 4,
+      "press": 3,
       "outlets": [
-        "Wccftech",
         "Digg",
-        "Geeky Gadgets"
+        "Geeky Gadgets",
+        "Wccftech"
       ],
-      "firstAt": "2026-12-18T12:22:42.000Z",
+      "firstAt": "2026-12-19T10:07:32.000Z",
       "lastAt": "2026-12-26T21:45:40.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc3FmMEF1aWZFa2NTVmFmd0JqR3g4ZlNZUHhvVnFOVDhiTHg3SkhvOUpraTNDbGw3WTM5OHVuM3FYNU8wejItZmNXUXVKZDZRUXAxcXpHN2g4SXlEUFU4Ym5WaUZxYVZOdW1HV1lIb3VvTHFEZU1yRURfSWd2d3lyVUtsTk0yMTFSVEM3dnhYTDhzN3ZrRVhNWmx2OENYMWttZFAyYlFNcllwZGl2RXoyaEQxRUZyb0t1UVZFYU9RUmVpMlNvWHJyVXh1c2lra1VTekhkNTRDeXJXU2RnOHNYOUNBUVlPMFVtRGVKLW5IcnYxMjdVVUJlelByZTVzd9IBgwJBVV95cUxQU2g2ckFwVGxELXhwYTBWcEJoTEllTWNORW4yU3VGMkFRdlFVTHdZXzVmT0dsVkt2NVlFd2hEZE5PS2ZMNnRkX2Q1T2dMdjNHbERGVHUwNHZCTFJPcmxzMTUxSzBFeGtRSlpIYlNqOFdwemxYa0c5V3hLMzFibllLbDNDd05RRDV5VTRUdlVYUHdIcDV0TnIyR25US2RaZVR2SlV4VF9BSFdWZ0ZqMXNCaDRnN2pyZDMxYktjSDdaMTB4Y3BFN0lsM3lPWWRQUEpKeHN1OGpkUHZFVVlKb3E3dm5nWTFkdVVfcHFSMTlzejAyMXJDYXVKZTExSzBrazMySk9n?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1uMXJVeWQyR1BVSVFlQzhhemZ1dHQ2cUVXNjJVY0EzUjNNV3NTTnZlVGd4R0RzMGdFOExFX2RnbzZwdw?oc=5",
       "lead": {
         "kind": "press",
-        "id": "meta:31e8a7268d5fde"
+        "id": "qwen:a76c9639068077"
       },
       "importance": 56
     },
@@ -269,52 +215,6 @@
       "lead": {
         "kind": "press",
         "id": "zai:b491180c0e418b"
-      },
-      "importance": 54
-    },
-    {
-      "id": "mistral:f89e60fdb49bb1",
-      "title": "Mistral 5 open-weight models put a $1B revenue gate on enterprise use",
-      "entity": "Mistral 5",
-      "labs": [
-        "mistral",
-        "tencent"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "InfoWorld",
-        "OrcaRouter"
-      ],
-      "firstAt": "2026-12-18T16:12:40.000Z",
-      "lastAt": "2026-12-21T21:11:18.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczJSWWRoNDV3RjZfcVFaMnpPLTJFVHYtRV9ZWW1BT3hSUkk4WnZub0lXWFBINHRQRWtHaEVQRjVSaGk2LUJCWEtxdDdmcHJ0M0lFVG5uWTBNOW9NY3MzV0pDV2JTQTRIOW5sUUp5MzNYZFlySGUyWl9hMnJLUlFUMDZualJ0b1VVSXkwSDRoVEhFdEZ0YmwtdW91elN4dnFSdzFUUDF0NUVSQXJDU09acWYwS1NUQQ?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "mistral:f89e60fdb49bb1"
-      },
-      "importance": 54
-    },
-    {
-      "id": "moonshot:7c1b754338ed46",
-      "title": "Epoch AI finds Kimi K3 and GLM-5.3 write most like Claude Fable 5",
-      "entity": "GLM 5.3",
-      "labs": [
-        "moonshot",
-        "zai"
-      ],
-      "official": 0,
-      "press": 3,
-      "outlets": [
-        "MLQ.ai",
-        "Fello AI"
-      ],
-      "firstAt": "2026-12-18T19:07:30.000Z",
-      "lastAt": "2026-12-19T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzJwbzdWVV9fM1ZiRUZoNDNZVUtGQy1mSkdvSVNBcDZjeFpkendNSTI4M2lmUWNLbFBGZzRnQlBod0g4bGIxdjRHNWMtaURGN0tGa1oyaHY3eXVtYjlZaU5hdHVSYWJqZFlGRW5Wdkg0XzFTVlc4QnRrbXUyaGhua24zODZSUFljRllNa1NB?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "moonshot:7c1b754338ed46"
       },
       "importance": 54
     },
@@ -367,40 +267,25 @@
     "entities": [
       {
         "name": "GLM 5.4",
-        "count": 18,
-        "prev": 7,
+        "count": 17,
+        "prev": 8,
         "labs": [
           "amazon"
         ]
       },
       {
         "name": "Claude Opus 5.6",
-        "count": 15,
-        "prev": 2,
+        "count": 8,
+        "prev": 9,
         "labs": [
           "anthropic",
           "amazon"
         ]
-      },
-      {
-        "name": "Claude Sonnet 5.6",
-        "count": 7,
-        "prev": 1,
-        "labs": [
-          "anthropic",
-          "amazon"
-        ]
-      },
-      {
-        "name": "Gemini 4 Neon",
-        "count": 7,
-        "prev": 2,
-        "labs": []
       },
       {
         "name": "GPT 6.3 Astra",
-        "count": 7,
-        "prev": 3,
+        "count": 6,
+        "prev": 5,
         "labs": [
           "openai"
         ]
@@ -408,27 +293,21 @@
       {
         "name": "DeepSeek 4.1 Flash",
         "count": 6,
-        "prev": 30,
+        "prev": 25,
         "labs": [
           "tencent"
         ]
       },
       {
+        "name": "Gemini 4 Neon",
+        "count": 5,
+        "prev": 4,
+        "labs": []
+      },
+      {
         "name": "Gemini 4 Argon",
-        "count": 5,
-        "prev": 1,
-        "labs": []
-      },
-      {
-        "name": "GLM 5.5",
-        "count": 5,
-        "prev": 5,
-        "labs": []
-      },
-      {
-        "name": "Gemini 4 Carbon",
         "count": 4,
-        "prev": 1,
+        "prev": 2,
         "labs": []
       },
       {
@@ -440,12 +319,6 @@
         ]
       },
       {
-        "name": "Granite 4.2 3B",
-        "count": 4,
-        "prev": 8,
-        "labs": []
-      },
-      {
         "name": "Gemini 4",
         "count": 3,
         "prev": 3,
@@ -454,12 +327,10 @@
         ]
       },
       {
-        "name": "Mistral 5",
+        "name": "Granite 4.2 3B",
         "count": 3,
-        "prev": 8,
-        "labs": [
-          "mistral"
-        ]
+        "prev": 9,
+        "labs": []
       },
       {
         "name": "Mistral 5 Nano",
@@ -471,66 +342,79 @@
     "topics": [
       {
         "name": "coding",
-        "count": 28,
-        "prev": 46,
+        "count": 25,
+        "prev": 48,
         "labs": [
-          "google-deepmind",
           "anthropic",
+          "google-deepmind",
           "openai",
           "mistral",
-          "amazon",
           "cohere",
           "qwen",
-          "nvidia"
+          "nvidia",
+          "amazon"
         ]
       },
       {
         "name": "agents",
-        "count": 24,
-        "prev": 44,
+        "count": 23,
+        "prev": 43,
         "labs": [
-          "google-deepmind",
           "anthropic",
+          "google-deepmind",
           "openai",
+          "meta",
           "mistral",
-          "amazon",
-          "microsoft",
           "cohere",
           "qwen",
-          "nvidia"
+          "nvidia",
+          "amazon"
         ]
       },
       {
         "name": "safety",
-        "count": 6,
+        "count": 5,
         "prev": 11,
         "labs": [
-          "google-deepmind",
           "anthropic",
+          "google-deepmind",
           "openai",
           "meta",
-          "amazon",
-          "microsoft",
           "cohere",
-          "nvidia"
-        ]
-      },
-      {
-        "name": "reasoning",
-        "count": 3,
-        "prev": 3,
-        "labs": [
-          "anthropic",
-          "openai",
-          "amazon",
-          "nvidia"
+          "microsoft",
+          "nvidia",
+          "amazon"
         ]
       },
       {
         "name": "open-source",
-        "count": 3,
+        "count": 4,
         "prev": 1,
         "labs": [
+          "meta",
+          "amazon"
+        ]
+      },
+      {
+        "name": "mcp",
+        "count": 2,
+        "prev": 9,
+        "labs": [
+          "anthropic",
+          "openai",
+          "mistral",
+          "qwen",
+          "amazon"
+        ]
+      },
+      {
+        "name": "reasoning",
+        "count": 2,
+        "prev": 4,
+        "labs": [
+          "anthropic",
+          "openai",
+          "nvidia",
           "amazon"
         ]
       },
@@ -541,8 +425,9 @@
         "labs": [
           "google-deepmind",
           "openai",
-          "amazon",
-          "qwen"
+          "meta",
+          "qwen",
+          "amazon"
         ]
       }
     ]

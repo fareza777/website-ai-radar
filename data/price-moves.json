@@ -1,5 +1,49 @@
 [
   {
+    "id": "7b6335891d3f40bf",
+    "modelId": "qwen/qwen3.8-27b",
+    "name": "Qwen: Qwen3.8 27B",
+    "lab": "qwen",
+    "at": "2026-12-28T22:39:32.044Z",
+    "field": "prompt",
+    "from": 0.04,
+    "to": 0.06,
+    "change": 50
+  },
+  {
+    "id": "025dfb6eb4c4210c",
+    "modelId": "qwen/qwen3.8-27b",
+    "name": "Qwen: Qwen3.8 27B",
+    "lab": "qwen",
+    "at": "2026-12-28T22:39:32.044Z",
+    "field": "completion",
+    "from": 2.3,
+    "to": 1.96,
+    "change": -14.8
+  },
+  {
+    "id": "b6f832d8117f93dd",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-12-28T22:39:32.044Z",
+    "field": "prompt",
+    "from": 0.025,
+    "to": 0.05,
+    "change": 100
+  },
+  {
+    "id": "66476472483e5fec",
+    "modelId": "nvidia/nemotron-3.5-lightning",
+    "name": "NVIDIA: Nemotron 3.5 Lightning",
+    "lab": "nvidia",
+    "at": "2026-12-28T22:39:32.044Z",
+    "field": "completion",
+    "from": 0.1,
+    "to": 0.16,
+    "change": 60
+  },
+  {
     "id": "6cc051e6c719f7c8",
     "modelId": "tencent/hy4.1-flash:tee",
     "name": "Tencent: Hy4.1 flash (TEE)",
