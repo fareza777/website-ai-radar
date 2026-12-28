@@ -1,18 +1,17 @@
 {
-  "generatedAt": "2026-12-27T19:52:12.335Z",
+  "generatedAt": "2026-12-28T01:19:06.010Z",
   "stories": [
     {
       "id": "e8a3a402c6ac52f2",
       "title": "Introducing GLM 5.4 on Amazon Bedrock",
       "entity": "GLM 5.4",
       "labs": [
-        "zai",
-        "amazon"
+        "amazon",
+        "zai"
       ],
       "official": 1,
-      "press": 19,
+      "press": 18,
       "outlets": [
-        "explainx.ai",
         "MLQ.ai",
         "Fello AI",
         "Digg",
@@ -34,7 +33,7 @@
         "OrcaRouter",
         "FourWeekMBA"
       ],
-      "firstAt": "2026-12-18T00:00:00.000Z",
+      "firstAt": "2026-12-18T19:10:24.000Z",
       "lastAt": "2026-12-27T00:19:54.000Z",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
       "lead": {
@@ -157,9 +156,8 @@
         "mistral"
       ],
       "official": 0,
-      "press": 6,
+      "press": 5,
       "outlets": [
-        "Crypto Briefing",
         "The Paypers",
         "gHacks",
         "shattered.io",
@@ -167,14 +165,14 @@
         "Vals AI",
         "The Decoder"
       ],
-      "firstAt": "2026-12-17T22:30:27.000Z",
+      "firstAt": "2026-12-19T15:09:26.000Z",
       "lastAt": "2026-12-26T09:34:13.000Z",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90TGZLQ0VtV2VfdlhTNmw4WnliTE81alZjWDJXREJGZDItS2NBRkpvNE1CZXoxS043ZmRFdDBrZkJmUnpQZlVtQnpjT29XclY1ZDlhbGhPQXFkOXo0bFZwVTFpUjNDcUNOMndRNmt6NDdTVjJabVhiM29uZw?oc=5",
       "lead": {
         "kind": "press",
         "id": "mistral:4821108838cdfc"
       },
-      "importance": 59
+      "importance": 58
     },
     {
       "id": "google-deepmind:ab62c1f3e5b655",
@@ -229,57 +227,6 @@
       "importance": 58
     },
     {
-      "id": "deepseek:1208c94e6b4e34",
-      "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
-      "entity": "DeepSeek 4.1 Flash",
-      "labs": [
-        "deepseek"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "Akron Beacon Journal",
-        "MetroWest Daily News",
-        "IndyStar",
-        "Detroit Free Press",
-        "The Tennessean",
-        "AMD"
-      ],
-      "firstAt": "2026-12-17T20:57:05.000Z",
-      "lastAt": "2026-12-18T20:03:41.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "deepseek:1208c94e6b4e34"
-      },
-      "importance": 58
-    },
-    {
-      "id": "mistral:d9574a1ee09656",
-      "title": "Mistral 5 Flash Official: Independent 40 for Open Weights",
-      "entity": "Mistral 5 Flash",
-      "labs": [
-        "mistral"
-      ],
-      "official": 0,
-      "press": 5,
-      "outlets": [
-        "OrcaRouter",
-        "Tech Times",
-        "Tom's Hardware",
-        "Crypto Briefing",
-        "Vals AI"
-      ],
-      "firstAt": "2026-12-17T20:45:26.000Z",
-      "lastAt": "2026-12-22T20:46:26.000Z",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iMHFLNnJ0VC1CRnFLOV9icXIzUVRtT2pPeE9TT2NDUU5qczJUQ2dJTkg4ZDRwVFF4MnN2NmJpQ3lSV1pObC03aXQyZjVuZ3NCV1lSaXVfemRJQUl0QlRuQVF2cU96Rmh5VjE1V0l4VmtzeHJsTENWVw?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "mistral:d9574a1ee09656"
-      },
-      "importance": 57
-    },
-    {
       "id": "mistral:2abaf91059a0dd",
       "title": "Mistral 5 is Europe’s Answer to DeepSeek, Qwen, and Kimi",
       "entity": "Mistral 5",
@@ -325,6 +272,30 @@
       "lead": {
         "kind": "press",
         "id": "meta:31e8a7268d5fde"
+      },
+      "importance": 56
+    },
+    {
+      "id": "mistral:009e872d23a035",
+      "title": "Mistral 5 Flash Preview Lands One Point Behind DeepSeek in Independent Test at Similar Task Cost",
+      "entity": "Mistral 5 Flash",
+      "labs": [
+        "mistral"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "Tech Times",
+        "Tom's Hardware",
+        "Crypto Briefing",
+        "Vals AI"
+      ],
+      "firstAt": "2026-12-18T10:50:09.000Z",
+      "lastAt": "2026-12-22T20:46:26.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMVNPd3h1eG5YNi1MU1JCNTYzbF9jZlJNOXdwOG0tZ3Z3eHVjWnZLLXhaTVQ2U1NRYWwyQ21MZHB0c3hfQURMRHcwcGVUR0ZydDB6Zk01SWZJaElYMTBtNmdKOGppajJUZkJsM3JwUFZhM21MRDdVckN3UjhKSUlXM1dRLUJmOW9yVVZtNTVBNXUyT1A4ay1NYzRvREZTUEdVQ3NCdENVLTZmd1hPanZKMi1sODRqbmoyOUxHb2RGY29BdTJjX0VJOXZVajZJMDdsRW1pS0o0U2VESzZrZ3c?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "mistral:009e872d23a035"
       },
       "importance": 56
     },
@@ -431,8 +402,8 @@
       },
       {
         "name": "Claude Opus 5.6",
-        "count": 17,
-        "prev": 0,
+        "count": 15,
+        "prev": 2,
         "labs": [
           "anthropic",
           "amazon"
@@ -440,8 +411,8 @@
       },
       {
         "name": "Claude Sonnet 5.6",
-        "count": 8,
-        "prev": 0,
+        "count": 7,
+        "prev": 1,
         "labs": [
           "anthropic",
           "amazon"
@@ -474,6 +445,12 @@
         "labs": []
       },
       {
+        "name": "Gemini 4 Carbon",
+        "count": 4,
+        "prev": 1,
+        "labs": []
+      },
+      {
         "name": "Qwen 4 35B",
         "count": 4,
         "prev": 5,
@@ -502,15 +479,9 @@
         "labs": []
       },
       {
-        "name": "Gemini 4 Carbon",
-        "count": 3,
-        "prev": 1,
-        "labs": []
-      },
-      {
         "name": "Gemini 4",
         "count": 3,
-        "prev": 4,
+        "prev": 3,
         "labs": [
           "google-deepmind"
         ]
@@ -525,48 +496,48 @@
     "topics": [
       {
         "name": "coding",
-        "count": 28,
-        "prev": 48,
+        "count": 25,
+        "prev": 47,
         "labs": [
+          "openai",
           "anthropic",
           "google-deepmind",
-          "openai",
           "mistral",
+          "amazon",
           "cohere",
           "qwen",
           "ibm",
-          "amazon",
           "nvidia"
         ]
       },
       {
         "name": "agents",
-        "count": 25,
+        "count": 23,
         "prev": 44,
         "labs": [
+          "openai",
           "anthropic",
           "google-deepmind",
-          "openai",
           "mistral",
+          "amazon",
           "cohere",
           "microsoft",
           "qwen",
-          "amazon",
           "nvidia"
         ]
       },
       {
         "name": "safety",
-        "count": 7,
-        "prev": 10,
+        "count": 6,
+        "prev": 11,
         "labs": [
+          "openai",
           "anthropic",
           "google-deepmind",
-          "openai",
           "meta",
+          "amazon",
           "cohere",
           "microsoft",
-          "amazon",
           "nvidia"
         ]
       },
@@ -575,8 +546,8 @@
         "count": 3,
         "prev": 3,
         "labs": [
-          "anthropic",
           "openai",
+          "anthropic",
           "amazon",
           "nvidia"
         ]
@@ -594,11 +565,11 @@
         "count": 2,
         "prev": 6,
         "labs": [
-          "google-deepmind",
           "openai",
-          "tencent",
+          "google-deepmind",
+          "amazon",
           "qwen",
-          "amazon"
+          "tencent"
         ]
       }
     ]
