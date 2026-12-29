@@ -1,25 +1,30 @@
 [
   {
     "date": "2026-12-30",
-    "generatedAt": "2026-12-29T17:23:14.919Z",
+    "generatedAt": "2026-12-29T23:46:31.009Z",
     "stats": {
-      "updates24h": 4,
-      "labsActive24h": 2,
-      "updates7d": 45,
-      "newModels7d": 7
+      "updates24h": 6,
+      "labsActive24h": 4,
+      "updates7d": 39,
+      "newModels7d": 6
     },
     "source": "template",
-    "headline": "4 updates from 2 AI labs in the last 24 hours · 7 model releases this week.",
+    "headline": "6 updates from 4 AI labs in the last 24 hours · 6 model releases this week.",
     "bullets": [
+      {
+        "text": "Google DeepMind: 60 of our biggest announcements in 2026",
+        "itemId": "0a64d9598dfbb48a",
+        "lab": "google-deepmind"
+      },
       {
         "text": "Amazon: No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
         "itemId": "1c94f3bb5a316d5f",
         "lab": "amazon"
       },
       {
-        "text": "Amazon: How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-        "itemId": "27e5dd0797f3d433",
-        "lab": "amazon"
+        "text": "Google DeepMind: The latest AI news we announced in December 2026",
+        "itemId": "5b47fd950137b897",
+        "lab": "google-deepmind"
       },
       {
         "text": "Alibaba Qwen: Qwen Code v0.34.0",
@@ -30,6 +35,11 @@
         "text": "Alibaba Qwen: Qwen Code sdk-typescript v0.1.64",
         "itemId": "9757777d117a1267",
         "lab": "qwen"
+      },
+      {
+        "text": "OpenAI: How to make your 3D worlds sound better",
+        "itemId": "35d95a770540091b",
+        "lab": "openai"
       }
     ]
   },

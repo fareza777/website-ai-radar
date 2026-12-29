@@ -1,5 +1,49 @@
 [
   {
+    "id": "9bf682b91a402ea7",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "lab": "deepseek",
+    "at": "2026-12-29T23:46:31.009Z",
+    "field": "prompt",
+    "from": 0.02,
+    "to": 0.015,
+    "change": -25
+  },
+  {
+    "id": "62524100b7fe7858",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "lab": "deepseek",
+    "at": "2026-12-29T23:46:31.009Z",
+    "field": "completion",
+    "from": 0.1,
+    "to": 0.06,
+    "change": -40
+  },
+  {
+    "id": "1e2afd480073eaf3",
+    "modelId": "qwen/qwen3-235b-a22b-2507",
+    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "lab": "qwen",
+    "at": "2026-12-29T23:46:31.009Z",
+    "field": "prompt",
+    "from": 0.14,
+    "to": 0.09,
+    "change": -35.7
+  },
+  {
+    "id": "027db4de3fbe7d37",
+    "modelId": "qwen/qwen3-235b-a22b-2507",
+    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "lab": "qwen",
+    "at": "2026-12-29T23:46:31.009Z",
+    "field": "completion",
+    "from": 0.8,
+    "to": 0.55,
+    "change": -31.2
+  },
+  {
     "id": "b766cf3159c35bb2",
     "modelId": "qwen/qwen3-coder-30b-a3b-instruct",
     "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
