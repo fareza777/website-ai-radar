@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-30",
+    "generatedAt": "2026-12-29T17:23:14.919Z",
+    "stats": {
+      "updates24h": 4,
+      "labsActive24h": 2,
+      "updates7d": 45,
+      "newModels7d": 7
+    },
+    "source": "template",
+    "headline": "4 updates from 2 AI labs in the last 24 hours · 7 model releases this week.",
+    "bullets": [
+      {
+        "text": "Amazon: No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+        "itemId": "1c94f3bb5a316d5f",
+        "lab": "amazon"
+      },
+      {
+        "text": "Amazon: How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+        "itemId": "27e5dd0797f3d433",
+        "lab": "amazon"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code v0.34.0",
+        "itemId": "4f915c47660440c9",
+        "lab": "qwen"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code sdk-typescript v0.1.64",
+        "itemId": "9757777d117a1267",
+        "lab": "qwen"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "generatedAt": "2026-12-29T07:21:22.885Z",
     "stats": {
@@ -1107,30 +1141,6 @@
         "text": "IBM: New Granite models help agents put documents to work",
         "itemId": "d14ffd10da2f94c8",
         "lab": "ibm"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "generatedAt": "2026-11-30T13:56:41.153Z",
-    "stats": {
-      "updates24h": 12,
-      "labsActive24h": 3,
-      "updates7d": 77,
-      "newModels7d": 12
-    },
-    "source": "template",
-    "headline": "12 updates from 3 AI labs in the last 24 hours · 12 model releases this week.",
-    "bullets": [
-      {
-        "text": "Amazon: Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
-        "itemId": "c51a3487fa84ac42",
-        "lab": "amazon"
-      },
-      {
-        "text": "Amazon: New features for AWS Quick include Kiro integration and a shared license",
-        "itemId": "f3bee7db7ea18b7f",
-        "lab": "amazon"
       }
     ]
   }

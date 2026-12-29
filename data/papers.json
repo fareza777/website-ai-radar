@@ -1,12 +1,24 @@
 [
   {
+    "id": "2612.44721",
+    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+    "url": "https://huggingface.co/papers/2612.44721",
+    "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced…",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "submittedAt": "2026-12-29T00:00:00.000Z",
+    "upvotes": 57,
+    "org": "inclusionai",
+    "githubRepo": "https://github.com/inclusionAI/LLaDA3.0-Live",
+    "firstSeenAt": "2026-12-29T17:23:14.919Z"
+  },
+  {
     "id": "2612.42213",
     "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
     "url": "https://huggingface.co/papers/2612.42213",
     "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a…",
     "publishedAt": "2026-12-25T00:00:00.000Z",
     "submittedAt": "2026-12-29T00:00:00.000Z",
-    "upvotes": 12,
+    "upvotes": 21,
     "org": "tencent",
     "lab": "tencent",
     "firstSeenAt": "2026-12-29T07:21:22.885Z"
@@ -18,7 +30,7 @@
     "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-28T00:00:00.000Z",
-    "upvotes": 91,
+    "upvotes": 95,
     "org": "h-embodvis",
     "githubRepo": "https://github.com/H-EmbodVis/Uspace",
     "firstSeenAt": "2026-12-28T11:48:23.552Z"
@@ -30,7 +42,7 @@
     "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-28T00:00:00.000Z",
-    "upvotes": 56,
+    "upvotes": 59,
     "org": "gd-ml",
     "githubRepo": "https://github.com/AMAP-ML/ASM",
     "firstSeenAt": "2026-12-28T11:48:23.552Z"
@@ -42,7 +54,7 @@
     "summary": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a…",
     "publishedAt": "2026-12-27T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 242,
+    "upvotes": 251,
     "org": "suyoumo",
     "githubRepo": "https://github.com/suyoumo/3DGameAgentBench",
     "firstSeenAt": "2026-12-25T18:48:55.673Z"
@@ -54,7 +66,7 @@
     "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 194,
+    "upvotes": 199,
     "org": "nail-group",
     "githubRepo": "https://github.com/AgentExams/RSIBench",
     "firstSeenAt": "2026-12-26T01:18:31.977Z"
@@ -66,7 +78,7 @@
     "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared…",
     "publishedAt": "2026-12-19T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 81,
+    "upvotes": 83,
     "org": null,
     "firstSeenAt": "2026-12-25T10:46:12.375Z"
   },
@@ -89,7 +101,7 @@
     "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 72,
+    "upvotes": 74,
     "org": "omni-verses",
     "githubRepo": "https://github.com/Omni-Verses/Omni-Agent",
     "firstSeenAt": "2026-12-26T10:15:45.815Z"
@@ -101,7 +113,7 @@
     "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 49,
+    "upvotes": 50,
     "org": "shanghai-ai-laboratory",
     "githubRepo": "https://github.com/biuboomc/Multivac-RSI",
     "firstSeenAt": "2026-12-25T10:46:12.375Z"
@@ -126,7 +138,7 @@
     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 237,
+    "upvotes": 241,
     "org": "nail-group",
     "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
@@ -138,7 +150,7 @@
     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 222,
+    "upvotes": 225,
     "org": "memoraxai",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
   },
@@ -161,7 +173,7 @@
     "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e…",
     "publishedAt": "2026-12-19T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 64,
+    "upvotes": 65,
     "org": "gd-ml",
     "githubRepo": "https://github.com/AMAP-ML/DiGPro",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -173,7 +185,7 @@
     "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 60,
+    "upvotes": 61,
     "org": "inclusionai",
     "githubRepo": "https://github.com/inclusionAI/Agent-Venus",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
@@ -185,7 +197,7 @@
     "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 54,
+    "upvotes": 55,
     "org": "netease-youdao",
     "githubRepo": "https://github.com/netease-youdao/Confucius4-T3PO",
     "firstSeenAt": "2026-12-25T18:48:55.673Z"
@@ -248,7 +260,7 @@
     "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 101,
+    "upvotes": 102,
     "org": "alibabagroup",
     "githubRepo": "https://github.com/AMAP-ML/WorkX",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -260,7 +272,7 @@
     "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 93,
+    "upvotes": 95,
     "org": "nanjinguniv",
     "githubRepo": "https://github.com/MiG-NJU/MiniSkydive",
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
@@ -283,7 +295,7 @@
     "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 65,
+    "upvotes": 66,
     "org": "hkucds",
     "githubRepo": "https://github.com/uni-medical/med-e1",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
@@ -324,23 +336,23 @@
     "firstSeenAt": "2026-12-23T10:22:18.523Z"
   },
   {
-    "id": "2612.29375",
-    "title": "WAMology: What Matters in World Action Modeling",
-    "url": "https://huggingface.co/papers/2612.29375",
-    "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million…",
-    "publishedAt": "2026-12-17T18:47:30.000Z",
-    "submittedAt": "2026-12-23T00:00:00.000Z",
-    "upvotes": 1,
-    "org": "nvidia",
-    "lab": "nvidia",
-    "firstSeenAt": "2026-12-23T19:06:29.518Z"
-  },
-  {
     "id": "2612.25545",
     "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
     "url": "https://huggingface.co/papers/2612.25545",
     "summary": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
+    "submittedAt": "2026-12-23T00:00:00.000Z",
+    "upvotes": 2,
+    "org": "nvidia",
+    "lab": "nvidia",
+    "firstSeenAt": "2026-12-23T19:06:29.518Z"
+  },
+  {
+    "id": "2612.29375",
+    "title": "WAMology: What Matters in World Action Modeling",
+    "url": "https://huggingface.co/papers/2612.29375",
+    "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million…",
+    "publishedAt": "2026-12-17T18:47:30.000Z",
     "submittedAt": "2026-12-23T00:00:00.000Z",
     "upvotes": 1,
     "org": "nvidia",

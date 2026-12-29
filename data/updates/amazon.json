@@ -1,5 +1,30 @@
 [
   {
+    "id": "1c94f3bb5a316d5f",
+    "lab": "amazon",
+    "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-29T16:50:05.000Z",
+    "firstSeenAt": "2026-12-29T17:23:14.919Z",
+    "updatedAt": "2026-12-29T16:50:05.000Z",
+    "excerpt": "Coding agents have moved beyond the developer’s laptop. Today they also run unattended in remote environments: inside autonomous agentic software factories, in continuous integration (CI) pipelines, or in response to a ticket or a failing test. The related post Hosting coding agents on Amazon Bedrock AgentCore shows how to give these agents a safe place to run. This post covers the other half: how they get governed…",
+    "summary": "Coding agents have moved beyond the developer’s laptop.",
+    "benefit": "A new model option to evaluate — compare quality, price, and context length against what you use today.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 60,
+    "contentHash": "e9d445f836a5"
+  },
+  {
     "id": "27e5dd0797f3d433",
     "lab": "amazon",
     "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
@@ -2374,7 +2399,7 @@
     "contentHash": "afbb4ed9195d",
     "meta": {
       "likes": 7,
-      "downloads": 38319,
+      "downloads": 39620,
       "repo": "amazon/chronos-3-mini",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -2403,7 +2428,7 @@
     "contentHash": "e283ef281376",
     "meta": {
       "likes": 6,
-      "downloads": 54229,
+      "downloads": 58629,
       "repo": "amazon/chronos-3-small",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -2432,7 +2457,7 @@
     "contentHash": "7dbe048af3ac",
     "meta": {
       "likes": 42,
-      "downloads": 14939,
+      "downloads": 15519,
       "repo": "amazon/chronos-3-large",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -2460,8 +2485,8 @@
     "importance": 67,
     "contentHash": "3f35f6e5664e",
     "meta": {
-      "likes": 118,
-      "downloads": 33104,
+      "likes": 119,
+      "downloads": 34213,
       "repo": "amazon/chronos-3-base",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -2903,7 +2928,7 @@
     "contentHash": "d8bb331b76d0",
     "meta": {
       "likes": 6,
-      "downloads": 31157,
+      "downloads": 31752,
       "repo": "amazon/chronos-3-tiny",
       "pipeline": "time-series-forecasting",
       "license": "apache-2.0"
@@ -8917,7 +8942,7 @@
     "contentHash": "f6b52138e9a2",
     "meta": {
       "likes": 16,
-      "downloads": 225,
+      "downloads": 223,
       "repo": "amazon/LAR-27B",
       "license": "apache-2.0"
     }
@@ -9977,7 +10002,7 @@
     "contentHash": "2462e1ba8e00",
     "meta": {
       "likes": 14,
-      "downloads": 694,
+      "downloads": 690,
       "repo": "amazon/ALoDLM-1.7B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
@@ -10008,7 +10033,7 @@
     "contentHash": "48b7b19078e5",
     "meta": {
       "likes": 68,
-      "downloads": 778,
+      "downloads": 795,
       "repo": "amazon/ALoDLM-8B",
       "pipeline": "text-generation",
       "license": "cc-by-nc-4.0"
