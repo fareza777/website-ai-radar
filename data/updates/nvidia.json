@@ -74,7 +74,7 @@
     "importance": 75,
     "contentHash": "24276969f78d",
     "meta": {
-      "likes": 1268,
+      "likes": 1310,
       "downloads": 23742,
       "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "pipeline": "text-generation",
@@ -1793,6 +1793,35 @@
     "tags": [],
     "importance": 40,
     "contentHash": "3beb34ae36e8"
+  },
+  {
+    "id": "38c7992936f7514f",
+    "lab": "nvidia",
+    "title": "FoundationFlow",
+    "url": "https://huggingface.co/nvidia/FoundationFlow",
+    "sourceId": "nvidia-hf",
+    "sourceName": "Hugging Face · nvidia",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-12T19:15:49.000Z",
+    "firstSeenAt": "2026-12-29T07:21:22.885Z",
+    "updatedAt": "2026-11-12T19:15:49.000Z",
+    "excerpt": "robotics · license: other",
+    "summary": "NVIDIA published the FoundationFlow model on Hugging Face for robotics. License: other.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [],
+    "importance": 61,
+    "contentHash": "18932580c464",
+    "meta": {
+      "likes": 25,
+      "downloads": 0,
+      "repo": "nvidia/FoundationFlow",
+      "pipeline": "robotics",
+      "license": "other"
+    }
   },
   {
     "id": "2ca4066c8014e29d",

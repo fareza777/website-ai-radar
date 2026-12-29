@@ -1,5 +1,65 @@
 [
   {
+    "id": "9757777d117a1267",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.64",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.64",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-29T01:35:33.000Z",
+    "firstSeenAt": "2026-12-29T07:21:22.885Z",
+    "updatedAt": "2026-12-29T01:35:33.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.64 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "15204f4aa1c6",
+    "meta": {
+      "version": "v0.1.64",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
+    "id": "4f915c47660440c9",
+    "lab": "qwen",
+    "title": "Qwen Code v0.34.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-29T01:03:59.000Z",
+    "firstSeenAt": "2026-12-29T07:21:22.885Z",
+    "updatedAt": "2026-12-29T01:03:59.000Z",
+    "excerpt": "Highlights See the complete change list below. Breaking Changes No known breaking changes. Complete Change List Features feat(serve): let create_sub_session specify reasoning effort ( #22558 ) by @callmeYe feat(managed): Cache verified workspace pull request lists and revalidate stale results ( #22717 ) by @wenshao feat(web-shell): Run approved plans in a fresh sub-session ( #22386 ) by @callmeYe Adds a standalone…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.34.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding",
+      "reasoning"
+    ],
+    "importance": 45,
+    "contentHash": "99988d31a6da",
+    "meta": {
+      "version": "v0.34.0",
+      "semver": "minor",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "2e09818b47425d3b",
     "lab": "qwen",
     "title": "Qwen Code sdk-typescript v0.1.63",
@@ -1611,7 +1671,7 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 12128,
+      "likes": 12191,
       "downloads": 582664,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",
@@ -3620,7 +3680,7 @@
     "importance": 45,
     "contentHash": "561f1736274c",
     "meta": {
-      "stars": 375,
+      "stars": 377,
       "repo": "QwenLM/BlenderWorld",
       "language": "Python"
     }

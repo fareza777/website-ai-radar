@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T22:39:32.044Z",
+  "generatedAt": "2026-12-29T07:21:22.885Z",
   "stories": [
     {
       "id": "4600b918ad266d3e",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
       "entity": "Claude Opus 5.6",
       "labs": [
         "anthropic",
@@ -275,40 +275,28 @@
       },
       {
         "name": "Claude Opus 5.6",
-        "count": 8,
-        "prev": 9,
+        "count": 7,
+        "prev": 10,
         "labs": [
           "anthropic",
           "amazon"
         ]
       },
       {
-        "name": "GPT 6.3 Astra",
-        "count": 6,
-        "prev": 5,
-        "labs": [
-          "openai"
-        ]
-      },
-      {
         "name": "DeepSeek 4.1 Flash",
-        "count": 6,
-        "prev": 25,
+        "count": 7,
+        "prev": 19,
         "labs": [
           "tencent"
         ]
       },
       {
-        "name": "Gemini 4 Neon",
+        "name": "GPT 6.3 Astra",
         "count": 5,
-        "prev": 4,
-        "labs": []
-      },
-      {
-        "name": "Gemini 4 Argon",
-        "count": 4,
-        "prev": 2,
-        "labs": []
+        "prev": 5,
+        "labs": [
+          "openai"
+        ]
       },
       {
         "name": "Qwen 4 35B",
@@ -319,18 +307,18 @@
         ]
       },
       {
+        "name": "Gemini 4 Neon",
+        "count": 4,
+        "prev": 5,
+        "labs": []
+      },
+      {
         "name": "Gemini 4",
         "count": 3,
         "prev": 3,
         "labs": [
           "google-deepmind"
         ]
-      },
-      {
-        "name": "Granite 4.2 3B",
-        "count": 3,
-        "prev": 9,
-        "labs": []
       },
       {
         "name": "Mistral 5 Nano",
@@ -342,33 +330,33 @@
     "topics": [
       {
         "name": "coding",
-        "count": 25,
-        "prev": 48,
+        "count": 24,
+        "prev": 47,
         "labs": [
           "anthropic",
           "google-deepmind",
           "openai",
           "mistral",
-          "cohere",
           "qwen",
-          "nvidia",
-          "amazon"
+          "cohere",
+          "amazon",
+          "nvidia"
         ]
       },
       {
         "name": "agents",
-        "count": 23,
-        "prev": 43,
+        "count": 20,
+        "prev": 42,
         "labs": [
           "anthropic",
           "google-deepmind",
           "openai",
           "meta",
           "mistral",
-          "cohere",
           "qwen",
-          "nvidia",
-          "amazon"
+          "cohere",
+          "amazon",
+          "nvidia"
         ]
       },
       {
@@ -382,8 +370,8 @@
           "meta",
           "cohere",
           "microsoft",
-          "nvidia",
-          "amazon"
+          "amazon",
+          "nvidia"
         ]
       },
       {
@@ -396,6 +384,18 @@
         ]
       },
       {
+        "name": "reasoning",
+        "count": 3,
+        "prev": 4,
+        "labs": [
+          "anthropic",
+          "openai",
+          "qwen",
+          "amazon",
+          "nvidia"
+        ]
+      },
+      {
         "name": "mcp",
         "count": 2,
         "prev": 9,
@@ -403,29 +403,6 @@
           "anthropic",
           "openai",
           "mistral",
-          "qwen",
-          "amazon"
-        ]
-      },
-      {
-        "name": "reasoning",
-        "count": 2,
-        "prev": 4,
-        "labs": [
-          "anthropic",
-          "openai",
-          "nvidia",
-          "amazon"
-        ]
-      },
-      {
-        "name": "audio",
-        "count": 2,
-        "prev": 5,
-        "labs": [
-          "google-deepmind",
-          "openai",
-          "meta",
           "qwen",
           "amazon"
         ]
