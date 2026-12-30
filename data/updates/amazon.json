@@ -1,5 +1,30 @@
 [
   {
+    "id": "58bff79232dc6ae6",
+    "lab": "amazon",
+    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
+    "sourceId": "aws-ml-blog",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "rss",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-30T19:26:23.000Z",
+    "firstSeenAt": "2026-12-30T23:44:45.955Z",
+    "updatedAt": "2026-12-30T19:26:23.000Z",
+    "excerpt": "Senpex, a last-mile delivery platform operating across the United States and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Its dispatchers now get answers from live operational data in plain language, often in under 60 seconds. Senpex manages hundreds of active drivers and thousands of daily orders. At that scale, knowing which orders are at risk of breaching their service-level agreement…",
+    "summary": "Senpex, a last-mile delivery platform operating across the United States and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore.",
+    "benefit": "API/SDK change — check whether your integration needs an update or can use the new capability.",
+    "summarySource": "template",
+    "category": "api",
+    "tags": [
+      "agents",
+      "mcp"
+    ],
+    "importance": 50,
+    "contentHash": "28fa39a71d92"
+  },
+  {
     "id": "eaefe5acd51a2eaa",
     "lab": "amazon",
     "title": "Dropbox transforms product launch process with AWS Quick",
@@ -2507,7 +2532,7 @@
     "importance": 67,
     "contentHash": "3f35f6e5664e",
     "meta": {
-      "likes": 120,
+      "likes": 121,
       "downloads": 36415,
       "repo": "amazon/chronos-3-base",
       "pipeline": "time-series-forecasting",

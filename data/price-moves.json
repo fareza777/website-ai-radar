@@ -1,5 +1,71 @@
 [
   {
+    "id": "8bf9b7d670ee0918",
+    "modelId": "qwen/qwen4-35b-a3b",
+    "name": "Qwen: Qwen4 35B A3B",
+    "lab": "qwen",
+    "at": "2026-12-30T23:44:45.955Z",
+    "field": "prompt",
+    "from": 0.02,
+    "to": 0.06,
+    "change": 200
+  },
+  {
+    "id": "625d889cdbe0d514",
+    "modelId": "qwen/qwen4-35b-a3b",
+    "name": "Qwen: Qwen4 35B A3B",
+    "lab": "qwen",
+    "at": "2026-12-30T23:44:45.955Z",
+    "field": "completion",
+    "from": 0.15,
+    "to": 0.36,
+    "change": 140
+  },
+  {
+    "id": "0edfb9036328b087",
+    "modelId": "tencent/hy4-flash",
+    "name": "Tencent: Hy4 flash",
+    "lab": "tencent",
+    "at": "2026-12-30T23:44:45.955Z",
+    "field": "prompt",
+    "from": 0.035,
+    "to": 0.05,
+    "change": 42.9
+  },
+  {
+    "id": "1fafa5a51a8c3b62",
+    "modelId": "tencent/hy4-flash",
+    "name": "Tencent: Hy4 flash",
+    "lab": "tencent",
+    "at": "2026-12-30T23:44:45.955Z",
+    "field": "completion",
+    "from": 0.1405,
+    "to": 0.2,
+    "change": 42.3
+  },
+  {
+    "id": "d7c6600047cc7188",
+    "modelId": "z-ai/glm-5.3",
+    "name": "Z.ai: GLM 5.3",
+    "lab": "zai",
+    "at": "2026-12-30T23:44:45.955Z",
+    "field": "prompt",
+    "from": 0.45,
+    "to": 0.0774,
+    "change": -82.8
+  },
+  {
+    "id": "e68cf1ea7cfe8b2e",
+    "modelId": "z-ai/glm-5.3",
+    "name": "Z.ai: GLM 5.3",
+    "lab": "zai",
+    "at": "2026-12-30T23:44:45.955Z",
+    "field": "completion",
+    "from": 2,
+    "to": 1.554,
+    "change": -22.3
+  },
+  {
     "id": "570f5137ace4ecaf",
     "modelId": "z-ai/glm-5.2",
     "name": "Z.ai: GLM 5.2",

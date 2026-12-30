@@ -1,5 +1,32 @@
 [
   {
+    "id": "45f7a3bae0e247b9",
+    "lab": "mistral",
+    "title": "Mistral Vibe v3.2.10",
+    "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.10",
+    "sourceId": "mistral-vibe",
+    "sourceName": "GitHub · mistralai/mistral-vibe",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-30T18:23:44.000Z",
+    "firstSeenAt": "2026-12-30T23:44:45.955Z",
+    "updatedAt": "2026-12-30T18:23:44.000Z",
+    "excerpt": "Added /export [path] saves the whole conversation as a Markdown file, by default vibe-session-<id>.md in the session folder Vim mode: W , B , E , gE , ge and g_ motions, with counts, in Normal and Visual mode and after d , c and y . The loading line counts the tokens the model has generated this turn next to the elapsed time, as in (12s ↓1.2k esc to interrupt) p in the /loop manager pauses the highlighted loop so it…",
+    "summary": "Mistral AI shipped Mistral Vibe v3.2.10 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [],
+    "importance": 25,
+    "contentHash": "b29339296156",
+    "meta": {
+      "version": "v3.2.10",
+      "semver": "patch",
+      "repo": "mistralai/mistral-vibe"
+    }
+  },
+  {
     "id": "8ff666eee96bf320",
     "lab": "mistral",
     "title": "Mistral Vibe v3.2.9",
@@ -212,7 +239,7 @@
     "importance": 80,
     "contentHash": "54ede502dca5",
     "meta": {
-      "likes": 3221,
+      "likes": 3253,
       "downloads": 60383,
       "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "pipeline": "image-text-to-text",
@@ -244,7 +271,7 @@
     "importance": 80,
     "contentHash": "3520e534f600",
     "meta": {
-      "likes": 1173,
+      "likes": 1193,
       "downloads": 14269,
       "repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "pipeline": "image-text-to-text",
