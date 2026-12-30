@@ -1,5 +1,97 @@
 [
   {
+    "id": "a5dc97ea886e31ea",
+    "lab": "qwen",
+    "title": "Qwen Code desktop v0.35.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-30T05:43:32.000Z",
+    "firstSeenAt": "2026-12-30T06:46:04.258Z",
+    "updatedAt": "2026-12-30T05:43:32.000Z",
+    "excerpt": "What's Changed test(managed-agent): gate FG8c held-Runtime backfill across Broker restart by @yiliang114 in #22801 feat(serve): let create_sub_session specify reasoning effort by @callmeYe in #22558 feat(managed): Cache verified workspace pull request lists and revalidate stale results by @wenshao in #22717 feat(web-shell): Run approved plans in a fresh sub-session by @callmeYe in #22386 chore(codeowners): Add…",
+    "summary": "Alibaba Qwen shipped Qwen Code desktop v0.35.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding",
+      "reasoning"
+    ],
+    "importance": 45,
+    "contentHash": "cff0cdbcdd1b",
+    "meta": {
+      "version": "v0.35.0",
+      "semver": "minor",
+      "repo": "QwenLM/qwen-code",
+      "package": "desktop"
+    }
+  },
+  {
+    "id": "ac668c93a067bcae",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.65",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.65",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-30T05:43:12.000Z",
+    "firstSeenAt": "2026-12-30T06:46:04.258Z",
+    "updatedAt": "2026-12-30T05:43:12.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.35.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.65 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "b1a3b9653c2e",
+    "meta": {
+      "version": "v0.1.65",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
+    "id": "79f44bd127fba033",
+    "lab": "qwen",
+    "title": "Qwen Code v0.35.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-30T05:06:08.000Z",
+    "firstSeenAt": "2026-12-30T06:46:04.258Z",
+    "updatedAt": "2026-12-30T05:06:08.000Z",
+    "excerpt": "Highlights Adds Runtime resources to Local service status, letting users search, sort, and release idle runtimes individually, by workspace, or across matching pages. ( #22923 ) Managed Agent sessions now offer Send now and Send all now for queued messages, interrupting the in-flight model stream to deliver them mid-turn. ( #22951 ) Web Shell now shows centered chat dividers for context compaction, model switches…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.35.0 (minor release) on GitHub.",
+    "benefit": "New version with notable changes — read the release notes for breaking changes before upgrading.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "importance": 45,
+    "contentHash": "d7c1ac18d536",
+    "meta": {
+      "version": "v0.35.0",
+      "semver": "minor",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "9757777d117a1267",
     "lab": "qwen",
     "title": "Qwen Code sdk-typescript v0.1.64",
@@ -1340,7 +1432,7 @@
     "importance": 50,
     "contentHash": "420a76dac066",
     "meta": {
-      "stars": 3963,
+      "stars": 3965,
       "repo": "QwenLM/Qwen-SVG"
     }
   },
@@ -1671,7 +1763,7 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 12299,
+      "likes": 12349,
       "downloads": 600651,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",

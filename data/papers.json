@@ -1,15 +1,76 @@
 [
   {
+    "id": "2612.44245",
+    "title": "When Agents Can Rewrite Model Weights",
+    "url": "https://huggingface.co/papers/2612.44245",
+    "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output…",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "submittedAt": "2026-12-30T00:00:00.000Z",
+    "upvotes": 46,
+    "org": null,
+    "githubRepo": "https://github.com/Xxxxxsun/weight-space-programming",
+    "firstSeenAt": "2026-12-30T06:46:04.258Z"
+  },
+  {
+    "id": "2612.45409",
+    "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "url": "https://huggingface.co/papers/2612.45409",
+    "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu…",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "submittedAt": "2026-12-30T00:00:00.000Z",
+    "upvotes": 43,
+    "org": "huawei-noah",
+    "githubRepo": "https://github.com/YiMu-VidGen/YiMu",
+    "firstSeenAt": "2026-12-30T06:46:04.258Z"
+  },
+  {
+    "id": "2612.37570",
+    "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "url": "https://huggingface.co/papers/2612.37570",
+    "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts…",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "submittedAt": "2026-12-30T00:00:00.000Z",
+    "upvotes": 13,
+    "org": "microsoft",
+    "lab": "microsoft",
+    "githubRepo": "https://github.com/microsoft/FocalRL",
+    "firstSeenAt": "2026-12-30T06:46:04.258Z"
+  },
+  {
+    "id": "2612.46308",
+    "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+    "url": "https://huggingface.co/papers/2612.46308",
+    "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or…",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "submittedAt": "2026-12-30T00:00:00.000Z",
+    "upvotes": 1,
+    "org": "nvidia",
+    "lab": "nvidia",
+    "firstSeenAt": "2026-12-30T06:46:04.258Z"
+  },
+  {
     "id": "2612.44721",
     "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
     "url": "https://huggingface.co/papers/2612.44721",
     "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-29T00:00:00.000Z",
-    "upvotes": 63,
+    "upvotes": 74,
     "org": "inclusionai",
     "githubRepo": "https://github.com/inclusionAI/LLaDA3.0-Live",
     "firstSeenAt": "2026-12-29T17:23:14.919Z"
+  },
+  {
+    "id": "2612.45408",
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "url": "https://huggingface.co/papers/2612.45408",
+    "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present…",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "submittedAt": "2026-12-29T00:00:00.000Z",
+    "upvotes": 57,
+    "org": "opengwm",
+    "githubRepo": "https://github.com/OpenGWM/GWM-Elysium",
+    "firstSeenAt": "2026-12-30T06:46:04.258Z"
   },
   {
     "id": "2612.42213",
@@ -18,7 +79,7 @@
     "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a…",
     "publishedAt": "2026-12-25T00:00:00.000Z",
     "submittedAt": "2026-12-29T00:00:00.000Z",
-    "upvotes": 27,
+    "upvotes": 29,
     "org": "tencent",
     "lab": "tencent",
     "firstSeenAt": "2026-12-29T07:21:22.885Z"
@@ -30,7 +91,7 @@
     "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-28T00:00:00.000Z",
-    "upvotes": 96,
+    "upvotes": 99,
     "org": "h-embodvis",
     "githubRepo": "https://github.com/H-EmbodVis/Uspace",
     "firstSeenAt": "2026-12-28T11:48:23.552Z"
@@ -42,7 +103,7 @@
     "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-28T00:00:00.000Z",
-    "upvotes": 60,
+    "upvotes": 61,
     "org": "gd-ml",
     "githubRepo": "https://github.com/AMAP-ML/ASM",
     "firstSeenAt": "2026-12-28T11:48:23.552Z"
@@ -54,7 +115,7 @@
     "summary": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a…",
     "publishedAt": "2026-12-27T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 253,
+    "upvotes": 254,
     "org": "suyoumo",
     "githubRepo": "https://github.com/suyoumo/3DGameAgentBench",
     "firstSeenAt": "2026-12-25T18:48:55.673Z"
@@ -66,7 +127,7 @@
     "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 201,
+    "upvotes": 203,
     "org": "nail-group",
     "githubRepo": "https://github.com/AgentExams/RSIBench",
     "firstSeenAt": "2026-12-26T01:18:31.977Z"
@@ -138,7 +199,7 @@
     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 243,
+    "upvotes": 244,
     "org": "nail-group",
     "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
