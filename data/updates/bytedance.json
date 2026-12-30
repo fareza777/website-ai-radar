@@ -1,5 +1,36 @@
 [
   {
+    "id": "f3773e2aac568a9a",
+    "lab": "bytedance",
+    "title": "DreamLite2",
+    "url": "https://huggingface.co/ByteDance/DreamLite2",
+    "sourceId": "bytedance-hf",
+    "sourceName": "Hugging Face · ByteDance",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-30T12:01:33.000Z",
+    "firstSeenAt": "2026-12-30T17:07:36.427Z",
+    "updatedAt": "2026-12-30T12:01:33.000Z",
+    "excerpt": "text-to-image · license: cc-by-nc-4.0",
+    "summary": "ByteDance Seed published the DreamLite2 model on Hugging Face for text to image. License: cc-by-nc-4.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "multimodal"
+    ],
+    "importance": 59,
+    "contentHash": "2cc1e55ef351",
+    "meta": {
+      "likes": 11,
+      "downloads": 0,
+      "repo": "ByteDance/DreamLite2",
+      "pipeline": "text-to-image",
+      "license": "cc-by-nc-4.0"
+    }
+  },
+  {
     "id": "1fa20a1d5c82e207",
     "lab": "bytedance",
     "title": "Cola2",
@@ -114,7 +145,7 @@
     "contentHash": "d786f4da4d0f",
     "meta": {
       "likes": 5,
-      "downloads": 2850,
+      "downloads": 2898,
       "repo": "ByteDance-Seed/Cross-Layer-TopK-CLT",
       "pipeline": "feature-extraction",
       "license": "apache-2.0"

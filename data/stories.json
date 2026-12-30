@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:46:04.258Z",
+  "generatedAt": "2026-12-30T17:07:36.427Z",
   "stories": [
     {
       "id": "4600b918ad266d3e",
@@ -52,7 +52,7 @@
       "importance": 94
     },
     {
-      "id": "google-deepmind:2f6d26c73085ed",
+      "id": "google-deepmind:4bd79c35551f56",
       "title": "Google says hacker stole code from 2 Gemini AI models",
       "entity": null,
       "labs": [
@@ -61,39 +61,50 @@
       "official": 0,
       "press": 2,
       "outlets": [
+        "Hacked.com",
         "Thurrott.com",
         "CNBC",
-        "Yahoo Finance",
-        "SecurityWeek",
-        "Engadget",
-        "CBS News",
-        "The Journal Record",
-        "The Decoder",
+        "Reuters",
         "The New York Times",
-        "Anadolu Ajansı",
+        "Yahoo Finance",
+        "The Decoder",
+        "CBS News",
+        "Engadget",
+        "Al Jazeera",
+        "Yahoo! Finance Canada",
+        "6abc Philadelphia",
         "The Next Web",
+        "Spectrum News",
+        "Bloomberg.com",
+        "Euronews.com",
         "New York Post",
+        "Broadband Breakfast",
+        "Audacy",
+        "Investor's Business Daily",
+        "Jefferson City News Tribune",
+        "Your Valley",
+        "SecurityWeek",
+        "The Journal Record",
+        "Anadolu Ajansı",
         "Seeking Alpha",
         "Yahoo Finance UK",
-        "Investor's Business Daily",
         "Dealroom",
-        "Audacy",
         "Raleigh News & Observer",
         "San Luis Obispo Tribune",
         "Yahoo Finance Singapore",
-        "Reuters",
         "PCMag",
-        "Bloomberg.com",
-        "Claims Journal"
+        "France 24",
+        "Claims Journal",
+        "MacRumors"
       ],
       "firstAt": "2026-12-29T14:39:05.000Z",
       "lastAt": "2026-12-29T16:31:22.000Z",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzRsTm5lVkp1SndjclNLMDdsUEl2aHF6TWstaFJIN1dDQnFQSXMtbUtkVFpua3lNdHhscjV0bGhzQUFKMGhzSk1hbTdsUmVncGNvWjZTY3IxY3RkSFFETmRQUEhkVm44MENZU2RYa1gtcWJLWnJBUEhsSmdjU2NhU0pCX2VjNHBLMzVJVjNNaHpWSlA0SFMzWGZJcUZydFFJNzVEemI0NTdid0hSaW5KeHRxVQ?oc=5",
       "lead": {
         "kind": "press",
-        "id": "google-deepmind:2f6d26c73085ed"
+        "id": "google-deepmind:4bd79c35551f56"
       },
-      "importance": 68
+      "importance": 71
     },
     {
       "id": "zai:c23564d6adf2db",
@@ -133,6 +144,41 @@
         "id": "zai:c23564d6adf2db"
       },
       "importance": 66
+    },
+    {
+      "id": "qwen:b46912a5f83c6e",
+      "title": "Qwen Image 3.5: Claims 100 Edits, Priced in CNY",
+      "entity": "Qwen Image 3.5",
+      "labs": [
+        "qwen"
+      ],
+      "official": 0,
+      "press": 12,
+      "outlets": [
+        "shattered.io",
+        "Howl.Link",
+        "BigGo Finance",
+        "MarkTechPost",
+        "https://www.indiagazette.com/",
+        "explainx.ai",
+        "The Defiant",
+        "Emergent",
+        "The Decoder",
+        "MLQ.ai",
+        "Crypto Briefing",
+        "Fello AI",
+        "Pasquale Pillitteri",
+        "Tbreak UAE",
+        "UrduPoint"
+      ],
+      "firstAt": "2026-12-28T02:27:50.000Z",
+      "lastAt": "2026-12-30T17:02:02.000Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tcTFCdk5GM3d3RTFYWXJUb1RoZ1I2TkI3TVpCaGNrSzRTNnBIR0psQmh6dGNFRzBaWmRtekJPRHB6MVRUNlRCWEo1LUZBQUdMRnlQQ2l6ZEkybnhKdDdWQ3hQNjQxOVNZVXh3WmFSMHdydlJGNWU4ZV9vTQ?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:b46912a5f83c6e"
+      },
+      "importance": 65
     },
     {
       "id": "db8881b34fa57697",
@@ -228,9 +274,10 @@
         "google-deepmind"
       ],
       "official": 0,
-      "press": 6,
+      "press": 7,
       "outlets": [
         "alphaXiv",
+        "Fello AI",
         "shattered.io",
         "Cryptonews.net",
         "CircleID",
@@ -244,6 +291,33 @@
       "lead": {
         "kind": "press",
         "id": "google-deepmind:362cd860af6a54"
+      },
+      "importance": 60
+    },
+    {
+      "id": "google-deepmind:55507bceb9cfce",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "entity": "Gemini 4 Ai",
+      "labs": [
+        "google-deepmind"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "The Hacker News",
+        "BleepingComputer",
+        "Al Jazeera",
+        "Bitdefender",
+        "Homeland Security Today",
+        "Business Insurance",
+        "Beinsure"
+      ],
+      "firstAt": "2026-12-29T15:00:16.000Z",
+      "lastAt": "2026-12-30T13:33:55.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "google-deepmind:55507bceb9cfce"
       },
       "importance": 59
     },
@@ -262,7 +336,8 @@
         "SQ Magazine",
         "Unite.AI",
         "CircleID",
-        "CNET"
+        "CNET",
+        "Fortune"
       ],
       "firstAt": "2026-12-28T16:55:00.000Z",
       "lastAt": "2026-12-29T18:34:30.000Z",
@@ -271,7 +346,31 @@
         "kind": "press",
         "id": "google-deepmind:bb8bbb034736f5"
       },
-      "importance": 58
+      "importance": 59
+    },
+    {
+      "id": "mistral:a997871ab5aba0",
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "entity": "Mistral 5 Nano",
+      "labs": [
+        "mistral"
+      ],
+      "official": 0,
+      "press": 3,
+      "outlets": [
+        "App Developer Magazine",
+        "Vals AI",
+        "The Decoder",
+        "Crypto Briefing"
+      ],
+      "firstAt": "2026-12-22T16:30:43.000Z",
+      "lastAt": "2026-12-26T09:34:13.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVTh1VVdsLWJIVWdvX1hJNTVfZEZOZjlqY2dIekRTRXFtcHVEN0dHWTBrWEdoYlAxOU9LR05TTE54WDVhZ0x6OURIZkl1MmU0eVNJQ1NXWTJOUVJ1b1QwaHlSdzFCbFJvdUZwa1IyQnRMUUZxWDRMODFWU0xHYnlqRHIzUVJhNnYxQjFQSWhEVEwzc3R2ODlQWmdn?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "mistral:a997871ab5aba0"
+      },
+      "importance": 56
     },
     {
       "id": "qwen:f07428342ba0c1",
@@ -362,28 +461,56 @@
         "id": "zai:dceeaf5c8cf9e7"
       },
       "importance": 52
+    },
+    {
+      "id": "anthropic:a9bfd56924205f",
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "entity": null,
+      "labs": [
+        "anthropic",
+        "openai"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "CNBC"
+      ],
+      "firstAt": "2026-12-22T08:00:00.000Z",
+      "lastAt": "2026-12-22T12:00:01.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHQ5SmVqenAyZGNWVmNxV2VyMUtYZFJYT1V2NlJpVVhXc3JZUFNLVlI3V2hjaUFyLWJqVnBmMUoyb0ZPQzBtTlBpNEkzU2FURUVQeEdCLXBRMzBRV3J0MWZWc0twZ3ZYcDA0TTVSNjRkTklKUnNTSlVER0JmZ1Y1M0NsRl8wWkVlbTJOd2FsaHJERk1NSmkyWktJRFM1YmEwdEgxVURDQQ?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "anthropic:a9bfd56924205f"
+      },
+      "importance": 52
     }
   ],
   "trending": {
     "entities": [
       {
         "name": "GLM 5.4",
-        "count": 18,
-        "prev": 9,
+        "count": 17,
+        "prev": 10,
         "labs": [
           "amazon"
         ]
       },
       {
+        "name": "Qwen Image 3.5",
+        "count": 12,
+        "prev": 0,
+        "labs": []
+      },
+      {
         "name": "Gemini 4",
         "count": 7,
-        "prev": 0,
+        "prev": 1,
         "labs": []
       },
       {
         "name": "DeepSeek 4.1 Flash",
         "count": 6,
-        "prev": 13,
+        "prev": 12,
         "labs": [
           "tencent"
         ]
@@ -398,6 +525,12 @@
         ]
       },
       {
+        "name": "Qwen 4 Tts",
+        "count": 4,
+        "prev": 0,
+        "labs": []
+      },
+      {
         "name": "Gemini 4 Code",
         "count": 4,
         "prev": 0,
@@ -410,15 +543,15 @@
         "labs": []
       },
       {
-        "name": "DeepSeek 4.1 Pro",
+        "name": "Nemotron 4",
         "count": 3,
-        "prev": 2,
+        "prev": 0,
         "labs": []
       },
       {
-        "name": "Qwen 4",
+        "name": "DeepSeek 4.1 Pro",
         "count": 3,
-        "prev": 3,
+        "prev": 2,
         "labs": []
       },
       {
@@ -430,24 +563,30 @@
       {
         "name": "Qwen 4 35B",
         "count": 3,
-        "prev": 6,
+        "prev": 5,
         "labs": [
           "tencent"
         ]
+      },
+      {
+        "name": "Granite 4.2 3B",
+        "count": 3,
+        "prev": 10,
+        "labs": []
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 21,
-        "prev": 43,
+        "count": 19,
+        "prev": 44,
         "labs": [
-          "openai",
-          "anthropic",
           "google-deepmind",
+          "anthropic",
+          "openai",
           "mistral",
-          "cohere",
           "qwen",
+          "cohere",
           "nvidia",
           "amazon"
         ]
@@ -455,26 +594,15 @@
       {
         "name": "agents",
         "count": 16,
-        "prev": 40,
+        "prev": 38,
         "labs": [
-          "openai",
-          "anthropic",
           "google-deepmind",
+          "anthropic",
+          "openai",
           "meta",
           "mistral",
+          "qwen",
           "cohere",
-          "qwen",
-          "nvidia",
-          "amazon"
-        ]
-      },
-      {
-        "name": "reasoning",
-        "count": 2,
-        "prev": 5,
-        "labs": [
-          "openai",
-          "qwen",
           "nvidia",
           "amazon"
         ]
@@ -482,14 +610,29 @@
       {
         "name": "safety",
         "count": 2,
-        "prev": 12,
+        "prev": 11,
         "labs": [
-          "openai",
-          "anthropic",
           "google-deepmind",
+          "anthropic",
+          "openai",
           "meta",
           "microsoft",
           "nvidia",
+          "amazon"
+        ]
+      },
+      {
+        "name": "multimodal",
+        "count": 2,
+        "prev": 12,
+        "labs": [
+          "google-deepmind",
+          "anthropic",
+          "openai",
+          "cohere",
+          "tencent",
+          "nvidia",
+          "bytedance",
           "amazon"
         ]
       },
@@ -498,9 +641,19 @@
         "count": 2,
         "prev": 6,
         "labs": [
-          "openai",
           "anthropic",
+          "openai",
           "mistral",
+          "qwen",
+          "amazon"
+        ]
+      },
+      {
+        "name": "reasoning",
+        "count": 2,
+        "prev": 4,
+        "labs": [
+          "openai",
           "qwen",
           "amazon"
         ]
@@ -508,6 +661,42 @@
     ]
   },
   "unconfirmed": [
+    {
+      "id": "qwen:588e00f656b71c",
+      "lab": "qwen",
+      "title": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
+      "outlets": [
+        "The Defiant",
+        "Emergent"
+      ],
+      "reports": 2,
+      "at": "2026-12-30T12:00:54.000Z"
+    },
+    {
+      "id": "bytedance:9a6b5352192bfd",
+      "lab": "bytedance",
+      "title": "ByteDance Seed Formally Launches SeedWorld World Model With Programmable Control",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWHp2Mk1jTEVTdDRZdkp6T0NfeEhXaC15eS1pd0VEWWJfTG5Jb1ZHXzZ4VWQ0MXJQanhqT2kyNzh3WWlrVmNUdHhLODBMZWJpdy1GUmhBaDlqZzJ0ck13OVB1STJRTUJqVW9yMVFVY291NTRvbG4xQmNxTXBaT19ZdWhELW5HVk1tX3o1ZWxB?oc=5",
+      "outlets": [
+        "Pandaily",
+        "Crypto Briefing"
+      ],
+      "reports": 2,
+      "at": "2026-12-30T07:28:43.000Z"
+    },
+    {
+      "id": "qwen:8d65c9fe047848",
+      "lab": "qwen",
+      "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5",
+      "outlets": [
+        "TechNode",
+        "MLQ.ai"
+      ],
+      "reports": 2,
+      "at": "2026-12-30T06:15:45.000Z"
+    },
     {
       "id": "google-deepmind:224d17bf0dda6c",
       "lab": "google-deepmind",

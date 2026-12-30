@@ -1,27 +1,39 @@
 [
   {
-    "id": "2612.44245",
-    "title": "When Agents Can Rewrite Model Weights",
-    "url": "https://huggingface.co/papers/2612.44245",
-    "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output…",
-    "publishedAt": "2026-12-28T00:00:00.000Z",
-    "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 46,
-    "org": null,
-    "githubRepo": "https://github.com/Xxxxxsun/weight-space-programming",
-    "firstSeenAt": "2026-12-30T06:46:04.258Z"
-  },
-  {
     "id": "2612.45409",
     "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
     "url": "https://huggingface.co/papers/2612.45409",
     "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 43,
+    "upvotes": 84,
     "org": "huawei-noah",
     "githubRepo": "https://github.com/YiMu-VidGen/YiMu",
     "firstSeenAt": "2026-12-30T06:46:04.258Z"
+  },
+  {
+    "id": "2612.44245",
+    "title": "When Agents Can Rewrite Model Weights",
+    "url": "https://huggingface.co/papers/2612.44245",
+    "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output…",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "submittedAt": "2026-12-30T00:00:00.000Z",
+    "upvotes": 82,
+    "org": null,
+    "githubRepo": "https://github.com/Xxxxxsun/weight-space-programming",
+    "firstSeenAt": "2026-12-30T06:46:04.258Z"
+  },
+  {
+    "id": "2612.43788",
+    "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+    "url": "https://huggingface.co/papers/2612.43788",
+    "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than…",
+    "publishedAt": "2026-12-27T00:00:00.000Z",
+    "submittedAt": "2026-12-30T00:00:00.000Z",
+    "upvotes": 44,
+    "org": null,
+    "githubRepo": "https://github.com/zmli6/ruler-si",
+    "firstSeenAt": "2026-12-30T17:07:36.427Z"
   },
   {
     "id": "2612.37570",
@@ -30,7 +42,7 @@
     "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 13,
+    "upvotes": 16,
     "org": "microsoft",
     "lab": "microsoft",
     "githubRepo": "https://github.com/microsoft/FocalRL",
@@ -43,9 +55,21 @@
     "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or…",
     "publishedAt": "2026-12-29T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 1,
+    "upvotes": 3,
     "org": "nvidia",
     "lab": "nvidia",
+    "firstSeenAt": "2026-12-30T06:46:04.258Z"
+  },
+  {
+    "id": "2612.45408",
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "url": "https://huggingface.co/papers/2612.45408",
+    "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present…",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "submittedAt": "2026-12-29T00:00:00.000Z",
+    "upvotes": 81,
+    "org": "opengwm",
+    "githubRepo": "https://github.com/OpenGWM/GWM-Elysium",
     "firstSeenAt": "2026-12-30T06:46:04.258Z"
   },
   {
@@ -55,22 +79,10 @@
     "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-29T00:00:00.000Z",
-    "upvotes": 74,
+    "upvotes": 78,
     "org": "inclusionai",
     "githubRepo": "https://github.com/inclusionAI/LLaDA3.0-Live",
     "firstSeenAt": "2026-12-29T17:23:14.919Z"
-  },
-  {
-    "id": "2612.45408",
-    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-    "url": "https://huggingface.co/papers/2612.45408",
-    "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present…",
-    "publishedAt": "2026-12-28T00:00:00.000Z",
-    "submittedAt": "2026-12-29T00:00:00.000Z",
-    "upvotes": 57,
-    "org": "opengwm",
-    "githubRepo": "https://github.com/OpenGWM/GWM-Elysium",
-    "firstSeenAt": "2026-12-30T06:46:04.258Z"
   },
   {
     "id": "2612.42213",
@@ -79,7 +91,7 @@
     "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a…",
     "publishedAt": "2026-12-25T00:00:00.000Z",
     "submittedAt": "2026-12-29T00:00:00.000Z",
-    "upvotes": 29,
+    "upvotes": 30,
     "org": "tencent",
     "lab": "tencent",
     "firstSeenAt": "2026-12-29T07:21:22.885Z"
@@ -91,7 +103,7 @@
     "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-28T00:00:00.000Z",
-    "upvotes": 99,
+    "upvotes": 100,
     "org": "h-embodvis",
     "githubRepo": "https://github.com/H-EmbodVis/Uspace",
     "firstSeenAt": "2026-12-28T11:48:23.552Z"
@@ -115,7 +127,7 @@
     "summary": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a…",
     "publishedAt": "2026-12-27T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 254,
+    "upvotes": 258,
     "org": "suyoumo",
     "githubRepo": "https://github.com/suyoumo/3DGameAgentBench",
     "firstSeenAt": "2026-12-25T18:48:55.673Z"
@@ -127,7 +139,7 @@
     "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 203,
+    "upvotes": 204,
     "org": "nail-group",
     "githubRepo": "https://github.com/AgentExams/RSIBench",
     "firstSeenAt": "2026-12-26T01:18:31.977Z"
@@ -162,7 +174,7 @@
     "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM…",
     "publishedAt": "2026-12-21T00:00:00.000Z",
     "submittedAt": "2026-12-25T00:00:00.000Z",
-    "upvotes": 75,
+    "upvotes": 76,
     "org": "omni-verses",
     "githubRepo": "https://github.com/Omni-Verses/Omni-Agent",
     "firstSeenAt": "2026-12-26T10:15:45.815Z"
@@ -199,7 +211,7 @@
     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 244,
+    "upvotes": 245,
     "org": "nail-group",
     "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "firstSeenAt": "2026-12-24T18:54:51.667Z"
@@ -211,7 +223,7 @@
     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-24T00:00:00.000Z",
-    "upvotes": 227,
+    "upvotes": 229,
     "org": "memoraxai",
     "firstSeenAt": "2026-12-24T10:37:40.923Z"
   },
