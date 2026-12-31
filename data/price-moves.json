@@ -1,5 +1,49 @@
 [
   {
+    "id": "bfb492bb47b008e0",
+    "modelId": "google/gemma-4-26b-a4b-it",
+    "name": "Google: Gemma 4 26B A4B ",
+    "lab": "google-deepmind",
+    "at": "2026-12-31T06:44:06.085Z",
+    "field": "prompt",
+    "from": 0.05625,
+    "to": 0.0455,
+    "change": -19.1
+  },
+  {
+    "id": "5abb68ba7cf21efb",
+    "modelId": "google/gemma-4-26b-a4b-it",
+    "name": "Google: Gemma 4 26B A4B ",
+    "lab": "google-deepmind",
+    "at": "2026-12-31T06:44:06.085Z",
+    "field": "completion",
+    "from": 0.16875,
+    "to": 0.221,
+    "change": 31
+  },
+  {
+    "id": "cc2ef359e22f060d",
+    "modelId": "qwen/qwen3-30b-a3b-instruct-2507",
+    "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+    "lab": "qwen",
+    "at": "2026-12-31T06:44:06.085Z",
+    "field": "prompt",
+    "from": 0.09,
+    "to": 0.1,
+    "change": 11.1
+  },
+  {
+    "id": "97be90277bed2df3",
+    "modelId": "qwen/qwen3-30b-a3b-instruct-2507",
+    "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+    "lab": "qwen",
+    "at": "2026-12-31T06:44:06.085Z",
+    "field": "completion",
+    "from": 0.3,
+    "to": 0.32,
+    "change": 6.7
+  },
+  {
     "id": "8bf9b7d670ee0918",
     "modelId": "qwen/qwen4-35b-a3b",
     "name": "Qwen: Qwen4 35B A3B",

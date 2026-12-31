@@ -12,19 +12,21 @@
     "publishedAt": "2026-12-01T12:44:53.000Z",
     "firstSeenAt": "2026-12-23T19:06:29.518Z",
     "updatedAt": "2026-12-01T12:44:53.000Z",
-    "excerpt": "text-generation · license: other",
-    "summary": "Z.ai GLM published the GLM-5.4 model on Hugging Face for text generation (LLM). License: other.",
+    "excerpt": "image-text-to-text · license: other",
+    "summary": "Z.ai GLM published the GLM-5.4 model on Hugging Face for multimodal (image + text). License: other.",
     "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
     "summarySource": "template",
     "category": "model",
-    "tags": [],
+    "tags": [
+      "multimodal"
+    ],
     "importance": 95,
-    "contentHash": "d2d761780ba7",
+    "contentHash": "8be4bc40823e",
     "meta": {
-      "likes": 1419,
+      "likes": 1438,
       "downloads": 23342,
       "repo": "zai-org/GLM-5.4",
-      "pipeline": "text-generation",
+      "pipeline": "image-text-to-text",
       "license": "other"
     }
   },

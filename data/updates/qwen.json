@@ -1,5 +1,64 @@
 [
   {
+    "id": "a19b4675751a8b89",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.66",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.66",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-31T02:12:05.000Z",
+    "firstSeenAt": "2026-12-31T06:44:06.085Z",
+    "updatedAt": "2026-12-31T02:12:05.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.35.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.35.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.66 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "c3c85abcffcf",
+    "meta": {
+      "version": "v0.1.66",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
+    "id": "3ad9b579906c08ca",
+    "lab": "qwen",
+    "title": "Qwen Code v0.35.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-31T01:42:21.000Z",
+    "firstSeenAt": "2026-12-31T06:44:06.085Z",
+    "updatedAt": "2026-12-31T01:42:21.000Z",
+    "excerpt": "Highlights TypeScript and Python SDKs now default stream-JSON sessions to Ask Permissions on supporting CLIs, with explicit modes and settings still taking precedence. ( #23178 ) The local daemon can now schedule encrypted backups to Alibaba Cloud OSS alongside directory backups, with independent retries and redacted warnings. ( #22816 ) Auto now skips prompts and classifier calls for routine local reads, searches…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.35.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "cd8a8dafa09d",
+    "meta": {
+      "version": "v0.35.1",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
     "id": "a5dc97ea886e31ea",
     "lab": "qwen",
     "title": "Qwen Code desktop v0.35.0",
@@ -1432,7 +1491,7 @@
     "importance": 50,
     "contentHash": "420a76dac066",
     "meta": {
-      "stars": 3972,
+      "stars": 3975,
       "repo": "QwenLM/Qwen-SVG"
     }
   },
@@ -1763,7 +1822,7 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 12483,
+      "likes": 12548,
       "downloads": 620206,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",
@@ -2424,7 +2483,7 @@
     "importance": 41,
     "contentHash": "25cd6ea52155",
     "meta": {
-      "stars": 62,
+      "stars": 63,
       "repo": "QwenLM/Qwen-Live-Delivery-Plugin",
       "language": "TypeScript"
     }
@@ -3442,7 +3501,7 @@
     "importance": 38,
     "contentHash": "53e975208578",
     "meta": {
-      "stars": 18,
+      "stars": 19,
       "repo": "QwenLM/BabelArena",
       "language": "Python"
     }
@@ -3772,7 +3831,7 @@
     "importance": 45,
     "contentHash": "561f1736274c",
     "meta": {
-      "stars": 379,
+      "stars": 380,
       "repo": "QwenLM/BlenderWorld",
       "language": "Python"
     }
@@ -3890,7 +3949,7 @@
     "importance": 79,
     "contentHash": "ba989c597179",
     "meta": {
-      "likes": 1143,
+      "likes": 1147,
       "downloads": 36295,
       "repo": "Qwen/Qwen-Image-2.1-Turbo",
       "pipeline": "text-to-image",
