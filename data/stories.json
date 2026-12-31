@@ -1,33 +1,6 @@
 {
-  "generatedAt": "2026-12-31T17:19:28.338Z",
+  "generatedAt": "2026-12-31T23:43:05.700Z",
   "stories": [
-    {
-      "id": "dd8070af335a11f8",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "entity": "Claude Opus 5.6",
-      "labs": [
-        "amazon",
-        "anthropic",
-        "microsoft"
-      ],
-      "official": 1,
-      "press": 5,
-      "outlets": [
-        "The GitHub Blog",
-        "Yahoo Finance",
-        "The Decoder",
-        "Neowin",
-        "Windows Forum"
-      ],
-      "firstAt": "2026-12-21T19:58:28.000Z",
-      "lastAt": "2026-12-24T05:15:46.000Z",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
-      "lead": {
-        "kind": "official",
-        "id": "dd8070af335a11f8"
-      },
-      "importance": 94
-    },
     {
       "id": "aeb6ccc70b9b6bc6",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -300,36 +273,6 @@
       "importance": 63
     },
     {
-      "id": "google-deepmind:42c93efe08296a",
-      "title": "Google says a hacker stole Gemini 4 Carbon and Hydrogen code",
-      "entity": "Gemini 4 Carbon",
-      "labs": [
-        "google-deepmind"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "OrcaRouter",
-        "Bloomberg",
-        "MacRumors",
-        "The Decoder",
-        "CBS News",
-        "Engadget",
-        "The Journal Record",
-        "The New York Times",
-        "The Next Web",
-        "Seeking Alpha"
-      ],
-      "firstAt": "2026-12-27T15:55:02.000Z",
-      "lastAt": "2026-12-29T15:12:06.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0IzMTlUYmFKTFFGUkc0ck5OUExMZ0Q1M3pVLXpUOVNMTHhMemNQeFBEenhkWjhsY3JuVDR1U3Vpa1BFZGVfVngxZmlYVF9XRzZ0eHIzTm44MlBJYjBxQVZpdzI1eDh4Wk05NWFyNmpTR1NZcllLOXNOSGVxZ0pMdzNvUGs?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "google-deepmind:42c93efe08296a"
-      },
-      "importance": 62
-    },
-    {
       "id": "google-deepmind:a0c86c192da658",
       "title": "Capabilities of Gemini 4 in Medicine",
       "entity": "Gemini 4",
@@ -384,6 +327,33 @@
       "importance": 59
     },
     {
+      "id": "deepseek:28d2643a69bf92",
+      "title": "Protoface Engineers Achieve the Cheapest DeepSeek V4.1 Flash API Through Inference Optimization",
+      "entity": "DeepSeek 4.1 Flash",
+      "labs": [
+        "deepseek"
+      ],
+      "official": 0,
+      "press": 7,
+      "outlets": [
+        "Emergent",
+        "AI Weekly",
+        "Crypto Briefing",
+        "OrcaRouter",
+        "Milwaukee Journal Sentinel",
+        "Cincinnati Enquirer",
+        "The Columbus Dispatch"
+      ],
+      "firstAt": "2026-12-22T01:49:46.000Z",
+      "lastAt": "2026-12-31T06:14:08.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVUhBQkxQTzhqeENVb0o0NDlxM2VYaDNnWWo5a2had1BmbGoyV1ZMYzRRd1hjZGZURldleEdHVF9KaXNDY1o3eTNCR3hvZTN3YWFPVHVMZkk5cElNMlo1WlYySEhjZVdzYWxlOHFEc1FwQWhLc3FfM0lqLUEwVGF6MDJiV01mTUhWdTVxelVOTFNYWDh4QzRZcWY1SjhZaDJ4dG5KZnI5UWs5cTFkM3d6SGFkcExwYXZxVFkwSkRvN1VWV182ejZrM3EzYnd0R04wNElFUXdadXNVc3lTWHJ0RTVB?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "deepseek:28d2643a69bf92"
+      },
+      "importance": 59
+    },
+    {
       "id": "google-deepmind:55507bceb9cfce",
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
       "entity": "Gemini 4 Ai",
@@ -411,32 +381,6 @@
       "importance": 59
     },
     {
-      "id": "deepseek:28d2643a69bf92",
-      "title": "Protoface Engineers Achieve the Cheapest DeepSeek V4.1 Flash API Through Inference Optimization",
-      "entity": "DeepSeek 4.1 Flash",
-      "labs": [
-        "deepseek"
-      ],
-      "official": 0,
-      "press": 7,
-      "outlets": [
-        "Emergent",
-        "AI Weekly",
-        "Crypto Briefing",
-        "OrcaRouter",
-        "Milwaukee Journal Sentinel",
-        "Cincinnati Enquirer"
-      ],
-      "firstAt": "2026-12-22T01:49:46.000Z",
-      "lastAt": "2026-12-31T06:14:08.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVUhBQkxQTzhqeENVb0o0NDlxM2VYaDNnWWo5a2had1BmbGoyV1ZMYzRRd1hjZGZURldleEdHVF9KaXNDY1o3eTNCR3hvZTN3YWFPVHVMZkk5cElNMlo1WlYySEhjZVdzYWxlOHFEc1FwQWhLc3FfM0lqLUEwVGF6MDJiV01mTUhWdTVxelVOTFNYWDh4QzRZcWY1SjhZaDJ4dG5KZnI5UWs5cTFkM3d6SGFkcExwYXZxVFkwSkRvN1VWV182ejZrM3EzYnd0R04wNElFUXdadXNVc3lTWHJ0RTVB?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "deepseek:28d2643a69bf92"
-      },
-      "importance": 58
-    },
-    {
       "id": "qwen:0fae45f4adde27",
       "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
       "entity": "Qwen 4 Live",
@@ -458,6 +402,31 @@
       "lead": {
         "kind": "press",
         "id": "qwen:0fae45f4adde27"
+      },
+      "importance": 57
+    },
+    {
+      "id": "anthropic:d692207e5fc216",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+      "entity": "Claude Opus 5.6",
+      "labs": [
+        "anthropic",
+        "microsoft"
+      ],
+      "official": 0,
+      "press": 4,
+      "outlets": [
+        "Yahoo Finance",
+        "The Decoder",
+        "Neowin",
+        "Windows Forum"
+      ],
+      "firstAt": "2026-12-22T09:20:12.000Z",
+      "lastAt": "2026-12-24T05:15:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "anthropic:d692207e5fc216"
       },
       "importance": 57
     },
@@ -628,14 +597,6 @@
         "labs": []
       },
       {
-        "name": "DeepSeek 4.1 Flash",
-        "count": 10,
-        "prev": 11,
-        "labs": [
-          "tencent"
-        ]
-      },
-      {
         "name": "Gemini 4 Code",
         "count": 8,
         "prev": 0,
@@ -643,13 +604,13 @@
       },
       {
         "name": "Gemini 4",
-        "count": 8,
-        "prev": 1,
+        "count": 7,
+        "prev": 2,
         "labs": []
       },
       {
         "name": "GLM 5.4",
-        "count": 8,
+        "count": 7,
         "prev": 19,
         "labs": [
           "amazon"
@@ -660,15 +621,6 @@
         "count": 6,
         "prev": 0,
         "labs": []
-      },
-      {
-        "name": "Claude Opus 5.6",
-        "count": 5,
-        "prev": 14,
-        "labs": [
-          "anthropic",
-          "amazon"
-        ]
       },
       {
         "name": "Qwen Image 3.5 Ai",
@@ -683,10 +635,12 @@
         "labs": []
       },
       {
-        "name": "DeepSeek 4.1 Pro",
+        "name": "DeepSeek 4.1 Flash",
         "count": 4,
-        "prev": 1,
-        "labs": []
+        "prev": 17,
+        "labs": [
+          "tencent"
+        ]
       },
       {
         "name": "Nemotron 4",
@@ -695,49 +649,36 @@
         "labs": []
       },
       {
-        "name": "Granite 4.2 3B",
+        "name": "DeepSeek 4.1 Pro",
         "count": 3,
-        "prev": 3,
-        "labs": []
-      },
-      {
-        "name": "Gemini 4 Carbon",
-        "count": 3,
-        "prev": 3,
-        "labs": []
-      },
-      {
-        "name": "Gemini 4 Neon",
-        "count": 3,
-        "prev": 5,
+        "prev": 2,
         "labs": []
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 17,
-        "prev": 40,
+        "count": 18,
+        "prev": 35,
         "labs": [
           "openai",
           "anthropic",
-          "google-deepmind",
-          "mistral",
           "qwen",
+          "mistral",
           "amazon"
         ]
       },
       {
         "name": "agents",
-        "count": 13,
-        "prev": 36,
+        "count": 14,
+        "prev": 34,
         "labs": [
           "openai",
           "anthropic",
           "google-deepmind",
+          "qwen",
           "meta",
           "mistral",
-          "qwen",
           "cohere",
           "amazon"
         ]
@@ -753,27 +694,49 @@
         ]
       },
       {
-        "name": "mcp",
+        "name": "safety",
         "count": 2,
-        "prev": 5,
+        "prev": 10,
         "labs": [
           "openai",
           "anthropic",
-          "mistral",
+          "google-deepmind",
+          "meta",
+          "microsoft",
+          "amazon"
+        ]
+      },
+      {
+        "name": "mcp",
+        "count": 2,
+        "prev": 4,
+        "labs": [
+          "openai",
+          "anthropic",
           "qwen",
+          "mistral",
           "amazon"
         ]
       },
       {
         "name": "multimodal",
         "count": 2,
-        "prev": 6,
+        "prev": 5,
         "labs": [
           "openai",
           "anthropic",
           "tencent",
           "bytedance",
           "nvidia"
+        ]
+      },
+      {
+        "name": "open-source",
+        "count": 2,
+        "prev": 3,
+        "labs": [
+          "meta",
+          "amazon"
         ]
       }
     ]
