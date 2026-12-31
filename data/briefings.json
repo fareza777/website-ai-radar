@@ -1,5 +1,44 @@
 [
   {
+    "date": "2027-01-01",
+    "generatedAt": "2026-12-31T17:19:28.338Z",
+    "stats": {
+      "updates24h": 9,
+      "labsActive24h": 3,
+      "updates7d": 35,
+      "newModels7d": 4
+    },
+    "source": "template",
+    "headline": "9 updates from 3 AI labs in the last 24 hours · 4 model releases this week.",
+    "bullets": [
+      {
+        "text": "Amazon: Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+        "itemId": "5d38687d9cc28471",
+        "lab": "amazon"
+      },
+      {
+        "text": "Amazon: Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+        "itemId": "4e230cbb3fa6fa8a",
+        "lab": "amazon"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code sdk-typescript v0.1.66",
+        "itemId": "a19b4675751a8b89",
+        "lab": "qwen"
+      },
+      {
+        "text": "Alibaba Qwen: Qwen Code v0.35.1",
+        "itemId": "3ad9b579906c08ca",
+        "lab": "qwen"
+      },
+      {
+        "text": "Mistral AI: Mistral Vibe v3.2.10",
+        "itemId": "45f7a3bae0e247b9",
+        "lab": "mistral"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "generatedAt": "2026-12-31T06:44:06.085Z",
     "stats": {
@@ -1107,50 +1146,6 @@
         "text": "Amazon: AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
         "itemId": "66fbb94d21c9aaa4",
         "lab": "amazon"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "generatedAt": "2026-12-02T02:57:04.851Z",
-    "stats": {
-      "updates24h": 37,
-      "labsActive24h": 9,
-      "updates7d": 89,
-      "newModels7d": 19
-    },
-    "source": "template",
-    "headline": "37 updates from 9 AI labs in the last 24 hours · 19 model releases this week.",
-    "bullets": [
-      {
-        "text": "Amazon: Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-        "itemId": "786e71a38aee8215",
-        "lab": "amazon"
-      },
-      {
-        "text": "Amazon: Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
-        "itemId": "a566a2dd5c32bb66",
-        "lab": "amazon"
-      },
-      {
-        "text": "Mistral AI: Voxtral Transcribe 3: Under the hood.",
-        "itemId": "df7978377c0c98a4",
-        "lab": "mistral"
-      },
-      {
-        "text": "NVIDIA: NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-        "itemId": "91fae2cb0a63160d",
-        "lab": "nvidia"
-      },
-      {
-        "text": "NVIDIA: NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-        "itemId": "2181f5b22a9f498d",
-        "lab": "nvidia"
-      },
-      {
-        "text": "OpenAI: OpenAI and AWS expand partnership at re:Invent",
-        "itemId": "574d73863e278ecf",
-        "lab": "openai"
       }
     ]
   }
