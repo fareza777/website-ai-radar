@@ -48,8 +48,8 @@
     "importance": 76,
     "contentHash": "1eaba0f811c4",
     "meta": {
-      "likes": 391,
-      "downloads": 0,
+      "likes": 417,
+      "downloads": 54478,
       "repo": "facebook/stem-fission",
       "pipeline": "audio-to-audio",
       "license": "mit"
@@ -132,7 +132,7 @@
     "contentHash": "3087fe9817d9",
     "meta": {
       "likes": 11,
-      "downloads": 83,
+      "downloads": 84,
       "repo": "facebook/gslm2-6.5b",
       "license": "cc-by-nc-4.0"
     }
@@ -162,7 +162,7 @@
     "contentHash": "922e479530c9",
     "meta": {
       "likes": 12,
-      "downloads": 67,
+      "downloads": 69,
       "repo": "facebook/gslm2-1.2b",
       "license": "cc-by-nc-4.0"
     }
@@ -192,7 +192,7 @@
     "contentHash": "b188ec4534c5",
     "meta": {
       "likes": 11,
-      "downloads": 54,
+      "downloads": 55,
       "repo": "facebook/gslm2-90m",
       "license": "cc-by-nc-4.0"
     }
@@ -220,7 +220,7 @@
     "contentHash": "a1ec419a90da",
     "meta": {
       "likes": 10,
-      "downloads": 290,
+      "downloads": 297,
       "repo": "facebook/spidr-2.0",
       "license": "cc-by-nc-4.0"
     }
@@ -302,7 +302,7 @@
     "contentHash": "a6760cf72f9e",
     "meta": {
       "likes": 514,
-      "downloads": 3812,
+      "downloads": 3919,
       "repo": "facebook/ActionMeshV2",
       "pipeline": "image-to-3d",
       "license": "other"
@@ -384,12 +384,43 @@
     "tags": [
       "multimodal"
     ],
-    "importance": 63,
+    "importance": 64,
     "contentHash": "43fa58042097",
+    "meta": {
+      "likes": 13,
+      "downloads": 0,
+      "repo": "facebook/spacetimer-nano",
+      "pipeline": "video-to-video",
+      "license": "other"
+    }
+  },
+  {
+    "id": "e4669282895070e1",
+    "lab": "meta",
+    "title": "spacetimer",
+    "url": "https://huggingface.co/facebook/spacetimer",
+    "sourceId": "facebook-hf",
+    "sourceName": "Hugging Face · facebook",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-09T15:08:41.000Z",
+    "firstSeenAt": "2027-01-01T17:35:05.628Z",
+    "updatedAt": "2026-12-09T15:08:41.000Z",
+    "excerpt": "video-to-video · license: other",
+    "summary": "Meta AI published the spacetimer model on Hugging Face for video to video. License: other.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "multimodal"
+    ],
+    "importance": 63,
+    "contentHash": "e6e558a2e7ed",
     "meta": {
       "likes": 10,
       "downloads": 0,
-      "repo": "facebook/spacetimer-nano",
+      "repo": "facebook/spacetimer",
       "pipeline": "video-to-video",
       "license": "other"
     }
@@ -440,8 +471,8 @@
     "importance": 70,
     "contentHash": "27dbfd580686",
     "meta": {
-      "likes": 68,
-      "downloads": 1990,
+      "likes": 71,
+      "downloads": 2051,
       "repo": "facebook/memor",
       "license": "other"
     }
@@ -516,8 +547,8 @@
     "importance": 77,
     "contentHash": "bf4003e35c1e",
     "meta": {
-      "likes": 624,
-      "downloads": 114970,
+      "likes": 626,
+      "downloads": 115442,
       "repo": "facebook/universal-brain-base",
       "license": "cc-by-nc-4.0"
     }
@@ -545,7 +576,7 @@
     "contentHash": "004a61a3af61",
     "meta": {
       "likes": 12,
-      "downloads": 20805,
+      "downloads": 20830,
       "repo": "facebook/universal-brain-small",
       "license": "cc-by-nc-4.0"
     }
@@ -573,7 +604,7 @@
     "contentHash": "fa10f057fc88",
     "meta": {
       "likes": 12,
-      "downloads": 9484,
+      "downloads": 9538,
       "repo": "facebook/universal-brain-xtiny",
       "license": "cc-by-nc-4.0"
     }
@@ -600,8 +631,8 @@
     "importance": 76,
     "contentHash": "ab003ca9be90",
     "meta": {
-      "likes": 403,
-      "downloads": 5842,
+      "likes": 404,
+      "downloads": 6014,
       "repo": "facebook/loopmap",
       "license": "other"
     }
@@ -630,7 +661,7 @@
     "importance": 77,
     "contentHash": "93742bca12d6",
     "meta": {
-      "likes": 600,
+      "likes": 602,
       "downloads": 0,
       "repo": "facebook/DeFormer",
       "pipeline": "audio-to-audio",
@@ -661,8 +692,8 @@
     "importance": 77,
     "contentHash": "ff913f7032c6",
     "meta": {
-      "likes": 591,
-      "downloads": 1665,
+      "likes": 592,
+      "downloads": 1687,
       "repo": "facebook/grog3d",
       "pipeline": "image-to-3d",
       "license": "fair-noncommercial-research-license"
@@ -693,7 +724,7 @@
     "contentHash": "68f5aedce0a0",
     "meta": {
       "likes": 29,
-      "downloads": 308,
+      "downloads": 198,
       "repo": "facebook/MobileLLM-R2-2.5B",
       "pipeline": "text-generation",
       "license": "fair-noncommercial-research-license"
@@ -790,7 +821,7 @@
     "contentHash": "59f174c51551",
     "meta": {
       "likes": 57,
-      "downloads": 666,
+      "downloads": 647,
       "repo": "facebook/meta-encoder-v1",
       "pipeline": "feature-extraction"
     }
