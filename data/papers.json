@@ -6,7 +6,7 @@
     "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible…",
     "publishedAt": "2026-12-29T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 111,
+    "upvotes": 119,
     "org": "worv-ai",
     "githubRepo": "https://github.com/worv-ai/WoRV-0",
     "firstSeenAt": "2026-12-31T17:19:28.338Z"
@@ -18,9 +18,21 @@
     "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the…",
     "publishedAt": "2026-12-30T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 96,
+    "upvotes": 107,
     "org": "nju-link",
     "githubRepo": "https://github.com/NJU-LINK/OmniALE",
+    "firstSeenAt": "2026-12-31T17:19:28.338Z"
+  },
+  {
+    "id": "2612.48821",
+    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "url": "https://huggingface.co/papers/2612.48821",
+    "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a…",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "submittedAt": "2026-12-31T00:00:00.000Z",
+    "upvotes": 77,
+    "org": "accio-lab",
+    "githubRepo": "https://github.com/Accio-org/SkyCUA",
     "firstSeenAt": "2026-12-31T17:19:28.338Z"
   },
   {
@@ -48,18 +60,6 @@
     "firstSeenAt": "2026-12-31T17:19:28.338Z"
   },
   {
-    "id": "2612.48821",
-    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-    "url": "https://huggingface.co/papers/2612.48821",
-    "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a…",
-    "publishedAt": "2026-12-30T00:00:00.000Z",
-    "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 58,
-    "org": "accio-lab",
-    "githubRepo": "https://github.com/Accio-org/SkyCUA",
-    "firstSeenAt": "2026-12-31T17:19:28.338Z"
-  },
-  {
     "id": "2612.48633",
     "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
     "url": "https://huggingface.co/papers/2612.48633",
@@ -78,7 +78,7 @@
     "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that…",
     "publishedAt": "2026-12-29T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 12,
+    "upvotes": 13,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-31T06:44:06.085Z"
@@ -114,7 +114,7 @@
     "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public…",
     "publishedAt": "2026-12-30T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 3,
+    "upvotes": 4,
     "org": "amazon",
     "lab": "amazon",
     "firstSeenAt": "2026-12-31T06:44:06.085Z"
@@ -126,7 +126,7 @@
     "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where…",
     "publishedAt": "2026-12-30T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 3,
+    "upvotes": 4,
     "org": "tencent",
     "lab": "tencent",
     "firstSeenAt": "2026-12-31T17:19:28.338Z"
@@ -150,7 +150,7 @@
     "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 112,
+    "upvotes": 118,
     "org": "yimu-vidgen",
     "githubRepo": "https://github.com/YiMu-VidGen/YiMu",
     "firstSeenAt": "2026-12-30T06:46:04.258Z"
@@ -162,7 +162,7 @@
     "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 91,
+    "upvotes": 99,
     "org": null,
     "githubRepo": "https://github.com/Xxxxxsun/weight-space-programming",
     "firstSeenAt": "2026-12-30T06:46:04.258Z"
@@ -197,7 +197,7 @@
     "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 18,
+    "upvotes": 19,
     "org": "microsoft",
     "lab": "microsoft",
     "githubRepo": "https://github.com/microsoft/FocalRL",
@@ -234,7 +234,7 @@
     "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-29T00:00:00.000Z",
-    "upvotes": 83,
+    "upvotes": 84,
     "org": "inclusionai",
     "githubRepo": "https://github.com/inclusionAI/LLaDA3.0-Live",
     "firstSeenAt": "2026-12-29T17:23:14.919Z"
@@ -258,7 +258,7 @@
     "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning…",
     "publishedAt": "2026-12-24T00:00:00.000Z",
     "submittedAt": "2026-12-28T00:00:00.000Z",
-    "upvotes": 101,
+    "upvotes": 114,
     "org": "h-embodvis",
     "githubRepo": "https://github.com/H-EmbodVis/Uspace",
     "firstSeenAt": "2026-12-28T11:48:23.552Z"

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T17:35:05.628Z",
+  "generatedAt": "2027-01-01T23:50:21.728Z",
   "stories": [
     {
-      "id": "meta:ff778192aa57ed",
+      "id": "meta:8decc63dea0254",
       "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
       "entity": null,
       "labs": [
@@ -11,13 +11,16 @@
       "official": 0,
       "press": 2,
       "outlets": [
-        "WSJ",
         "CNN",
+        "WSJ",
+        "NBC News",
         "TODAY.com",
+        "Sentinel Colorado",
+        "MacRumors",
+        "Clinton Herald",
+        "Daily Herald",
         "BBC",
         "AsAmNews",
-        "NBC News",
-        "MacRumors",
         "KAKE",
         "KYMA",
         "San Gabriel Valley Tribune",
@@ -39,9 +42,9 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
       "lead": {
         "kind": "press",
-        "id": "meta:ff778192aa57ed"
+        "id": "meta:8decc63dea0254"
       },
-      "importance": 68
+      "importance": 69
     },
     {
       "id": "qwen:b46912a5f83c6e",
@@ -63,17 +66,18 @@
         "explainx.ai",
         "The Defiant",
         "Emergent",
+        "TestingCatalog AI News",
+        "عرب هاردوير",
         "The Decoder",
         "MLQ.ai",
         "Crypto Briefing",
         "Fello AI",
         "Pasquale Pillitteri",
         "Tbreak UAE",
-        "Digg",
-        "TestingCatalog AI News"
+        "Digg"
       ],
       "firstAt": "2026-12-28T02:27:50.000Z",
-      "lastAt": "2027-01-01T12:29:58.000Z",
+      "lastAt": "2026-12-30T15:43:46.000Z",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tcTFCdk5GM3d3RTFYWXJUb1RoZ1I2TkI3TVpCaGNrSzRTNnBIR0psQmh6dGNFRzBaWmRtekJPRHB6MVRUNlRCWEo1LUZBQUdMRnlQQ2l6ZEkybnhKdDdWQ3hQNjQxOVNZVXh3WmFSMHdydlJGNWU4ZV9vTQ?oc=5",
       "lead": {
         "kind": "press",
@@ -181,10 +185,11 @@
       "title": "Capabilities of Gemini 4 in Medicine",
       "entity": "Gemini 4",
       "labs": [
-        "google-deepmind"
+        "google-deepmind",
+        "mistral"
       ],
       "official": 0,
-      "press": 9,
+      "press": 11,
       "outlets": [
         "alphaXiv",
         "Fello AI",
@@ -192,6 +197,8 @@
         "CryptoSlate",
         "Yahoo Finance",
         "VentureBeat",
+        "Cryptopolitan",
+        "The New Stack",
         "Android Headlines",
         "SFist"
       ],
@@ -202,7 +209,62 @@
         "kind": "press",
         "id": "google-deepmind:a0c86c192da658"
       },
+      "importance": 62
+    },
+    {
+      "id": "google-deepmind:55507bceb9cfce",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "entity": "Gemini 4 Ai",
+      "labs": [
+        "google-deepmind"
+      ],
+      "official": 0,
+      "press": 2,
+      "outlets": [
+        "The Hacker News",
+        "BleepingComputer",
+        "Al Jazeera",
+        "Bitdefender",
+        "Homeland Security Today",
+        "Business Insurance",
+        "Beinsure",
+        "The Mac Observer"
+      ],
+      "firstAt": "2026-12-29T15:00:16.000Z",
+      "lastAt": "2026-12-30T11:23:02.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "google-deepmind:55507bceb9cfce"
+      },
       "importance": 60
+    },
+    {
+      "id": "deepseek:28d2643a69bf92",
+      "title": "Protoface Engineers Achieve the Cheapest DeepSeek V4.1 Flash API Through Inference Optimization",
+      "entity": "DeepSeek 4.1 Flash",
+      "labs": [
+        "deepseek"
+      ],
+      "official": 0,
+      "press": 5,
+      "outlets": [
+        "OrcaRouter",
+        "Crypto Briefing",
+        "Milwaukee Journal Sentinel",
+        "Cincinnati Enquirer",
+        "The Columbus Dispatch",
+        "Akron Beacon Journal",
+        "Wccftech"
+      ],
+      "firstAt": "2026-12-24T20:45:58.000Z",
+      "lastAt": "2027-01-01T18:07:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVUhBQkxQTzhqeENVb0o0NDlxM2VYaDNnWWo5a2had1BmbGoyV1ZMYzRRd1hjZGZURldleEdHVF9KaXNDY1o3eTNCR3hvZTN3YWFPVHVMZkk5cElNMlo1WlYySEhjZVdzYWxlOHFEc1FwQWhLc3FfM0lqLUEwVGF6MDJiV01mTUhWdTVxelVOTFNYWDh4QzRZcWY1SjhZaDJ4dG5KZnI5UWs5cTFkM3d6SGFkcExwYXZxVFkwSkRvN1VWV182ejZrM3EzYnd0R04wNElFUXdadXNVc3lTWHJ0RTVB?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "deepseek:28d2643a69bf92"
+      },
+      "importance": 59
     },
     {
       "id": "qwen:e69f098f48e123",
@@ -230,59 +292,6 @@
         "id": "qwen:e69f098f48e123"
       },
       "importance": 59
-    },
-    {
-      "id": "google-deepmind:55507bceb9cfce",
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "entity": "Gemini 4 Ai",
-      "labs": [
-        "google-deepmind"
-      ],
-      "official": 0,
-      "press": 2,
-      "outlets": [
-        "The Hacker News",
-        "BleepingComputer",
-        "Al Jazeera",
-        "Bitdefender",
-        "Homeland Security Today",
-        "Business Insurance",
-        "Beinsure"
-      ],
-      "firstAt": "2026-12-29T15:00:16.000Z",
-      "lastAt": "2026-12-30T13:33:55.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "google-deepmind:55507bceb9cfce"
-      },
-      "importance": 59
-    },
-    {
-      "id": "deepseek:28d2643a69bf92",
-      "title": "Protoface Engineers Achieve the Cheapest DeepSeek V4.1 Flash API Through Inference Optimization",
-      "entity": "DeepSeek 4.1 Flash",
-      "labs": [
-        "deepseek"
-      ],
-      "official": 0,
-      "press": 4,
-      "outlets": [
-        "OrcaRouter",
-        "Crypto Briefing",
-        "Milwaukee Journal Sentinel",
-        "Cincinnati Enquirer",
-        "The Columbus Dispatch",
-        "Akron Beacon Journal"
-      ],
-      "firstAt": "2026-12-24T20:45:58.000Z",
-      "lastAt": "2026-12-31T06:14:08.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVUhBQkxQTzhqeENVb0o0NDlxM2VYaDNnWWo5a2had1BmbGoyV1ZMYzRRd1hjZGZURldleEdHVF9KaXNDY1o3eTNCR3hvZTN3YWFPVHVMZkk5cElNMlo1WlYySEhjZVdzYWxlOHFEc1FwQWhLc3FfM0lqLUEwVGF6MDJiV01mTUhWdTVxelVOTFNYWDh4QzRZcWY1SjhZaDJ4dG5KZnI5UWs5cTFkM3d6SGFkcExwYXZxVFkwSkRvN1VWV182ejZrM3EzYnd0R04wNElFUXdadXNVc3lTWHJ0RTVB?oc=5",
-      "lead": {
-        "kind": "press",
-        "id": "deepseek:28d2643a69bf92"
-      },
-      "importance": 58
     },
     {
       "id": "qwen:0fae45f4adde27",
@@ -407,20 +416,26 @@
         "labs": []
       },
       {
+        "name": "Gemini 4",
+        "count": 9,
+        "prev": 3,
+        "labs": []
+      },
+      {
         "name": "Gemini 4 Code",
         "count": 8,
         "prev": 0,
         "labs": []
       },
       {
-        "name": "Gemini 4",
-        "count": 7,
-        "prev": 3,
+        "name": "Qwen 4 Tts",
+        "count": 6,
+        "prev": 0,
         "labs": []
       },
       {
-        "name": "Qwen 4 Tts",
-        "count": 6,
+        "name": "Grok 5",
+        "count": 4,
         "prev": 0,
         "labs": []
       },
@@ -437,17 +452,15 @@
         "labs": []
       },
       {
-        "name": "GLM 5.4",
+        "name": "DeepSeek 4.1 Flash",
         "count": 4,
-        "prev": 21,
-        "labs": [
-          "amazon"
-        ]
+        "prev": 16,
+        "labs": []
       },
       {
-        "name": "Grok 5",
-        "count": 3,
-        "prev": 0,
+        "name": "GLM 5.4",
+        "count": 4,
+        "prev": 18,
         "labs": []
       },
       {
@@ -461,19 +474,13 @@
         "count": 3,
         "prev": 0,
         "labs": []
-      },
-      {
-        "name": "DeepSeek 4.1 Flash",
-        "count": 3,
-        "prev": 16,
-        "labs": []
       }
     ],
     "topics": [
       {
         "name": "coding",
         "count": 20,
-        "prev": 31,
+        "prev": 29,
         "labs": [
           "anthropic",
           "openai",
@@ -485,47 +492,14 @@
       {
         "name": "agents",
         "count": 14,
-        "prev": 29,
+        "prev": 26,
         "labs": [
           "anthropic",
-          "openai",
           "google-deepmind",
-          "meta",
-          "qwen",
-          "mistral",
-          "cohere",
-          "amazon"
-        ]
-      },
-      {
-        "name": "multimodal",
-        "count": 2,
-        "prev": 3,
-        "labs": [
-          "anthropic",
-          "tencent",
-          "bytedance",
-          "nvidia"
-        ]
-      },
-      {
-        "name": "mcp",
-        "count": 2,
-        "prev": 3,
-        "labs": [
-          "anthropic",
-          "qwen",
-          "mistral",
-          "amazon"
-        ]
-      },
-      {
-        "name": "reasoning",
-        "count": 2,
-        "prev": 4,
-        "labs": [
           "openai",
           "qwen",
+          "meta",
+          "cohere",
           "amazon"
         ]
       },
@@ -534,9 +508,28 @@
         "count": 2,
         "prev": 7,
         "labs": [
-          "openai",
           "google-deepmind",
+          "openai",
           "meta",
+          "amazon"
+        ]
+      },
+      {
+        "name": "reasoning",
+        "count": 2,
+        "prev": 3,
+        "labs": [
+          "openai",
+          "qwen",
+          "amazon"
+        ]
+      },
+      {
+        "name": "mcp",
+        "count": 2,
+        "prev": 1,
+        "labs": [
+          "qwen",
           "amazon"
         ]
       },
@@ -547,6 +540,16 @@
         "labs": [
           "meta",
           "amazon"
+        ]
+      },
+      {
+        "name": "multimodal",
+        "count": 2,
+        "prev": 2,
+        "labs": [
+          "tencent",
+          "bytedance",
+          "nvidia"
         ]
       }
     ]
@@ -618,6 +621,18 @@
       ],
       "reports": 2,
       "at": "2026-12-31T08:32:43.000Z"
+    },
+    {
+      "id": "qwen:c59aab2f1186e6",
+      "lab": "qwen",
+      "title": "Alibaba launches Qwen-Image-3.5 image model",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWGNoaXFfQnlveU5pOEJLWXpLZ0l4SE5tMGRJenhINm5iT01waTVuWndOY08tcURMYlRfdWRfU1E2cmtYaGV1UEM0T25PR0ItOE9kZ2Z2ZTgwTkYzSnB3UUlWaTg?oc=5",
+      "outlets": [
+        "TestingCatalog AI News",
+        "عرب هاردوير"
+      ],
+      "reports": 2,
+      "at": "2026-12-30T12:49:28.000Z"
     },
     {
       "id": "qwen:588e00f656b71c",
