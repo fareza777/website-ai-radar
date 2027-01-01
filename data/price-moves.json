@@ -1,5 +1,69 @@
 [
   {
+    "id": "a4d67bb8625c9253",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "lab": "deepseek",
+    "at": "2027-01-01T07:11:09.186Z",
+    "field": "prompt",
+    "from": 0.015,
+    "to": 0.15,
+    "change": 900
+  },
+  {
+    "id": "3ea7a2a495e883d0",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "lab": "deepseek",
+    "at": "2027-01-01T07:11:09.186Z",
+    "field": "completion",
+    "from": 0.06,
+    "to": 0.6,
+    "change": 900
+  },
+  {
+    "id": "62f7007d8921413f",
+    "modelId": "qwen/qwen4-35b-a3b",
+    "name": "Qwen: Qwen4 35B A3B",
+    "lab": "qwen",
+    "at": "2027-01-01T07:11:09.186Z",
+    "field": "prompt",
+    "from": 0.06,
+    "to": 0.02,
+    "change": -66.7
+  },
+  {
+    "id": "e4c14f1b575317d8",
+    "modelId": "qwen/qwen4-35b-a3b",
+    "name": "Qwen: Qwen4 35B A3B",
+    "lab": "qwen",
+    "at": "2027-01-01T07:11:09.186Z",
+    "field": "completion",
+    "from": 0.36,
+    "to": 0.15,
+    "change": -58.3
+  },
+  {
+    "id": "d3a94534398aa9de",
+    "modelId": "reflection/beam-1.0-501b-a23b",
+    "name": "Reflection: Beam 1.0 501B A23B",
+    "at": "2027-01-01T07:11:09.186Z",
+    "field": "prompt",
+    "from": 0.125,
+    "to": 0.26,
+    "change": 108
+  },
+  {
+    "id": "61d151a5cbc33884",
+    "modelId": "reflection/beam-1.0-501b-a23b",
+    "name": "Reflection: Beam 1.0 501B A23B",
+    "at": "2027-01-01T07:11:09.186Z",
+    "field": "completion",
+    "from": 0.4,
+    "to": 1,
+    "change": 150
+  },
+  {
     "id": "272a4f57f763c369",
     "modelId": "deepseek/deepseek-v4-pro",
     "name": "DeepSeek: DeepSeek V4 Pro 0423",
