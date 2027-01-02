@@ -103,8 +103,8 @@
     "importance": 75,
     "contentHash": "24276969f78d",
     "meta": {
-      "likes": 1496,
-      "downloads": 32667,
+      "likes": 1498,
+      "downloads": 34007,
       "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "pipeline": "text-generation",
       "license": "other"
@@ -643,6 +643,37 @@
     "contentHash": "f5cedab18737"
   },
   {
+    "id": "a08adfee9003768b",
+    "lab": "nvidia",
+    "title": "ASTER",
+    "url": "https://huggingface.co/nvidia/ASTER",
+    "sourceId": "nvidia-hf",
+    "sourceName": "Hugging Face · nvidia",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-12-02T18:48:00.000Z",
+    "firstSeenAt": "2027-01-02T16:24:16.810Z",
+    "updatedAt": "2026-12-02T18:48:00.000Z",
+    "excerpt": "image-to-video · license: openmdw-1.1",
+    "summary": "NVIDIA published the ASTER model on Hugging Face for image to video. License: openmdw-1.1.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "multimodal"
+    ],
+    "importance": 62,
+    "contentHash": "e4bd5ccd6e3f",
+    "meta": {
+      "likes": 27,
+      "downloads": 0,
+      "repo": "nvidia/ASTER",
+      "pipeline": "image-to-video",
+      "license": "openmdw-1.1"
+    }
+  },
+  {
     "id": "17808eda7307df18",
     "lab": "nvidia",
     "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
@@ -1096,7 +1127,7 @@
     "contentHash": "effdeb029636",
     "meta": {
       "likes": 92,
-      "downloads": 4743,
+      "downloads": 4673,
       "repo": "nvidia/Alpamayo2-Edge-Robotics",
       "pipeline": "robotics",
       "license": "other"
@@ -1363,8 +1394,8 @@
     "importance": 67,
     "contentHash": "5f3a9011b8be",
     "meta": {
-      "likes": 148,
-      "downloads": 101555,
+      "likes": 151,
+      "downloads": 104938,
       "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
       "pipeline": "text-generation",
       "license": "other"
@@ -1846,7 +1877,7 @@
     "contentHash": "18932580c464",
     "meta": {
       "likes": 30,
-      "downloads": 245,
+      "downloads": 264,
       "repo": "nvidia/FoundationFlow",
       "pipeline": "robotics",
       "license": "other"
@@ -1877,7 +1908,7 @@
     "contentHash": "f07de344f3a8",
     "meta": {
       "likes": 98,
-      "downloads": 2768,
+      "downloads": 2641,
       "repo": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
       "pipeline": "text-generation",
       "license": "other"
@@ -1928,7 +1959,7 @@
     "contentHash": "51b87fd943b6",
     "meta": {
       "likes": 29,
-      "downloads": 2368,
+      "downloads": 2418,
       "repo": "nvidia/Kumo-Labs-Tabular-Language-Predictor",
       "pipeline": "tabular-classification",
       "license": "openmdw-1.1"
@@ -2123,7 +2154,7 @@
     "contentHash": "e31b5c5bcd6b",
     "meta": {
       "likes": 44,
-      "downloads": 1132,
+      "downloads": 1140,
       "repo": "nvidia/Qwen3.8-27B-SoloSpec",
       "pipeline": "text-generation",
       "license": "other"
@@ -2390,7 +2421,7 @@
     "contentHash": "440a22d35eed",
     "meta": {
       "likes": 28,
-      "downloads": 253,
+      "downloads": 250,
       "repo": "nvidia/MetricTrail",
       "license": "other"
     }
@@ -3895,8 +3926,8 @@
     "importance": 66,
     "contentHash": "6c39ac2571f4",
     "meta": {
-      "likes": 94,
-      "downloads": 36960,
+      "likes": 95,
+      "downloads": 38654,
       "repo": "nvidia/Kimodo-SOMA-RP-v1.2",
       "license": "other"
     }

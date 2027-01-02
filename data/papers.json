@@ -6,10 +6,33 @@
     "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2027-01-01T00:00:00.000Z",
-    "upvotes": 45,
+    "upvotes": 52,
     "org": "illinois",
     "githubRepo": "https://github.com/Violet24K/MetaEnv",
     "firstSeenAt": "2027-01-02T06:42:26.799Z"
+  },
+  {
+    "id": "2612.48539",
+    "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+    "url": "https://huggingface.co/papers/2612.48539",
+    "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue…",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "submittedAt": "2027-01-01T00:00:00.000Z",
+    "upvotes": 45,
+    "org": "genux-tech",
+    "firstSeenAt": "2027-01-02T16:24:16.810Z"
+  },
+  {
+    "id": "2612.51192",
+    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "url": "https://huggingface.co/papers/2612.51192",
+    "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to…",
+    "publishedAt": "2026-12-31T00:00:00.000Z",
+    "submittedAt": "2027-01-01T00:00:00.000Z",
+    "upvotes": 43,
+    "org": "amazon-far",
+    "githubRepo": "https://github.com/jyzhang1208/DreamOne",
+    "firstSeenAt": "2027-01-02T16:24:16.810Z"
   },
   {
     "id": "2612.47164",
@@ -18,21 +41,9 @@
     "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible…",
     "publishedAt": "2026-12-29T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 119,
+    "upvotes": 121,
     "org": "worv-ai",
     "githubRepo": "https://github.com/worv-ai/WoRV-0",
-    "firstSeenAt": "2026-12-31T17:19:28.338Z"
-  },
-  {
-    "id": "2612.48994",
-    "title": "Omni Agents' Last Exam",
-    "url": "https://huggingface.co/papers/2612.48994",
-    "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the…",
-    "publishedAt": "2026-12-30T00:00:00.000Z",
-    "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 107,
-    "org": "nju-link",
-    "githubRepo": "https://github.com/NJU-LINK/OmniALE",
     "firstSeenAt": "2026-12-31T17:19:28.338Z"
   },
   {
@@ -42,9 +53,21 @@
     "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a…",
     "publishedAt": "2026-12-30T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 94,
+    "upvotes": 121,
     "org": "accio-lab",
     "githubRepo": "https://github.com/Accio-org/SkyCUA",
+    "firstSeenAt": "2026-12-31T17:19:28.338Z"
+  },
+  {
+    "id": "2612.48994",
+    "title": "Omni Agents' Last Exam",
+    "url": "https://huggingface.co/papers/2612.48994",
+    "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the…",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "submittedAt": "2026-12-31T00:00:00.000Z",
+    "upvotes": 108,
+    "org": "nju-link",
+    "githubRepo": "https://github.com/NJU-LINK/OmniALE",
     "firstSeenAt": "2026-12-31T17:19:28.338Z"
   },
   {
@@ -54,7 +77,7 @@
     "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 76,
+    "upvotes": 78,
     "org": "tencent",
     "lab": "tencent",
     "githubRepo": "https://github.com/merrick-lei/reelvolve",
@@ -67,7 +90,7 @@
     "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model…",
     "publishedAt": "2026-12-30T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 69,
+    "upvotes": 70,
     "org": null,
     "firstSeenAt": "2026-12-31T17:19:28.338Z"
   },
@@ -78,10 +101,22 @@
     "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents…",
     "publishedAt": "2026-12-30T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 46,
+    "upvotes": 47,
     "org": "tencent",
     "lab": "tencent",
     "firstSeenAt": "2026-12-31T17:19:28.338Z"
+  },
+  {
+    "id": "2612.47191",
+    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "url": "https://huggingface.co/papers/2612.47191",
+    "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis…",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "submittedAt": "2026-12-31T00:00:00.000Z",
+    "upvotes": 41,
+    "org": "adobe-research",
+    "githubRepo": "https://github.com/luo0207/PreciseGen",
+    "firstSeenAt": "2027-01-02T16:24:16.810Z"
   },
   {
     "id": "2612.47240",
@@ -90,7 +125,7 @@
     "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that…",
     "publishedAt": "2026-12-29T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 15,
+    "upvotes": 16,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-31T06:44:06.085Z"
@@ -102,7 +137,7 @@
     "summary": "Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowRL for outcome-grounded self-improvement. Both methods score only policy actions against a frozen…",
     "publishedAt": "2026-12-30T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 9,
+    "upvotes": 11,
     "org": "tencent-hunyuan",
     "lab": "tencent",
     "firstSeenAt": "2026-12-31T06:44:06.085Z"
@@ -114,7 +149,19 @@
     "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing. For text, we examine web…",
     "publishedAt": "2026-12-23T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 4,
+    "upvotes": 5,
+    "org": "tencent",
+    "lab": "tencent",
+    "firstSeenAt": "2026-12-31T17:19:28.338Z"
+  },
+  {
+    "id": "2612.47699",
+    "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+    "url": "https://huggingface.co/papers/2612.47699",
+    "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where…",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "submittedAt": "2026-12-31T00:00:00.000Z",
+    "upvotes": 5,
     "org": "tencent",
     "lab": "tencent",
     "firstSeenAt": "2026-12-31T17:19:28.338Z"
@@ -132,25 +179,13 @@
     "firstSeenAt": "2026-12-31T06:44:06.085Z"
   },
   {
-    "id": "2612.47699",
-    "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-    "url": "https://huggingface.co/papers/2612.47699",
-    "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where…",
-    "publishedAt": "2026-12-30T00:00:00.000Z",
-    "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 4,
-    "org": "tencent",
-    "lab": "tencent",
-    "firstSeenAt": "2026-12-31T17:19:28.338Z"
-  },
-  {
     "id": "2612.44926",
     "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
     "url": "https://huggingface.co/papers/2612.44926",
     "summary": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera parameters can be readily calibrated. We introduce Kinvas-WAM, which exploits this self-knowledge by rendering the robot's geometry and camera…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-31T00:00:00.000Z",
-    "upvotes": 1,
+    "upvotes": 2,
     "org": "meta",
     "lab": "meta",
     "firstSeenAt": "2026-12-31T17:19:28.338Z"
@@ -162,7 +197,7 @@
     "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 118,
+    "upvotes": 119,
     "org": "yimu-vidgen",
     "githubRepo": "https://github.com/YiMu-VidGen/YiMu",
     "firstSeenAt": "2026-12-30T06:46:04.258Z"
@@ -174,7 +209,7 @@
     "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 99,
+    "upvotes": 102,
     "org": null,
     "githubRepo": "https://github.com/Xxxxxsun/weight-space-programming",
     "firstSeenAt": "2026-12-30T06:46:04.258Z"
@@ -186,7 +221,7 @@
     "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than…",
     "publishedAt": "2026-12-27T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 51,
+    "upvotes": 52,
     "org": null,
     "githubRepo": "https://github.com/zmli6/ruler-si",
     "firstSeenAt": "2026-12-30T17:07:36.427Z"
@@ -198,7 +233,7 @@
     "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we…",
     "publishedAt": "2026-12-29T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 40,
+    "upvotes": 41,
     "org": "naver-hyperclovax",
     "firstSeenAt": "2026-12-31T23:43:05.700Z"
   },
@@ -209,7 +244,7 @@
     "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts…",
     "publishedAt": "2026-12-22T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 19,
+    "upvotes": 20,
     "org": "microsoft",
     "lab": "microsoft",
     "githubRepo": "https://github.com/microsoft/FocalRL",
@@ -222,7 +257,7 @@
     "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or…",
     "publishedAt": "2026-12-29T00:00:00.000Z",
     "submittedAt": "2026-12-30T00:00:00.000Z",
-    "upvotes": 7,
+    "upvotes": 8,
     "org": "nvidia",
     "lab": "nvidia",
     "firstSeenAt": "2026-12-30T06:46:04.258Z"
@@ -246,7 +281,7 @@
     "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced…",
     "publishedAt": "2026-12-28T00:00:00.000Z",
     "submittedAt": "2026-12-29T00:00:00.000Z",
-    "upvotes": 84,
+    "upvotes": 85,
     "org": "inclusionai",
     "githubRepo": "https://github.com/inclusionAI/LLaDA3.0-Live",
     "firstSeenAt": "2026-12-29T17:23:14.919Z"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:42:26.799Z",
+  "generatedAt": "2027-01-02T16:24:16.810Z",
   "stories": [
     {
       "id": "meta:a5eea71995f540",
@@ -18,11 +18,11 @@
         "New Castle News",
         "NBC News",
         "Daily Herald",
+        "AsAmNews",
+        "The Guardian",
         "WSJ",
         "Sentinel Colorado",
         "Clinton Herald",
-        "AsAmNews",
-        "The Guardian",
         "BBC",
         "KAKE",
         "KYMA",
@@ -56,9 +56,8 @@
         "zai"
       ],
       "official": 0,
-      "press": 18,
+      "press": 17,
       "outlets": [
-        "Crypto Briefing",
         "OfficeChai",
         "Kingy AI",
         "OpenTools",
@@ -78,7 +77,7 @@
         "FourWeekMBA",
         "BigGo Finance"
       ],
-      "firstAt": "2026-12-23T14:38:59.000Z",
+      "firstAt": "2026-12-23T17:59:13.000Z",
       "lastAt": "2026-12-29T14:43:37.000Z",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5",
       "lead": {
@@ -158,17 +157,16 @@
       "importance": 63
     },
     {
-      "id": "google-deepmind:a0c86c192da658",
-      "title": "Capabilities of Gemini 4 in Medicine",
+      "id": "google-deepmind:ada550dbb8a9d1",
+      "title": "Gemini 4 Models Compared: Which One Do You Get?",
       "entity": "Gemini 4",
       "labs": [
         "google-deepmind",
         "mistral"
       ],
       "official": 0,
-      "press": 11,
+      "press": 10,
       "outlets": [
-        "alphaXiv",
         "Fello AI",
         "shattered.io",
         "CryptoSlate",
@@ -179,12 +177,12 @@
         "Android Headlines",
         "SFist"
       ],
-      "firstAt": "2026-12-23T08:00:00.000Z",
+      "firstAt": "2026-12-25T08:00:00.000Z",
       "lastAt": "2026-12-31T15:39:35.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85Xy1mYTREeTctUjJWampBdlZESHBQMXhjdk5BZGpSYUJfRDNqa09zTHBadjZoMUVlSzN5cXlCXzh6emRuUW54UEY3cURWWEx3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pRU9OQXBqbnlKQUFZRGt1cW1Jb1hTT1pHOGZJLXVGWnZsbTlZYmRNYkVCUlFqU0x4bmpUeVJ1U0FfR1VZY0ctWUNCT3pBaWpFVmtwY1dHUWY?oc=5",
       "lead": {
         "kind": "press",
-        "id": "google-deepmind:a0c86c192da658"
+        "id": "google-deepmind:ada550dbb8a9d1"
       },
       "importance": 62
     },
@@ -267,6 +265,54 @@
         "id": "qwen:0fae45f4adde27"
       },
       "importance": 57
+    },
+    {
+      "id": "xai:f0c3a9c0260d40",
+      "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+      "entity": "Grok 5",
+      "labs": [
+        "xai"
+      ],
+      "official": 0,
+      "press": 5,
+      "outlets": [
+        "spacexsi.com",
+        "Nacionale",
+        "CEO Economy",
+        "BASENOR"
+      ],
+      "firstAt": "2026-12-31T20:45:40.000Z",
+      "lastAt": "2027-01-02T13:05:16.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WkhZbXlqb2FfdFlrT2Z6dDB2TTlsVTJ5MGlOQko3Sndaa3dyZlhiYnlmU2lUREljSU5MYnRGYlFlcHdMNlow?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "xai:f0c3a9c0260d40"
+      },
+      "importance": 56
+    },
+    {
+      "id": "qwen:8d65c9fe047848",
+      "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
+      "entity": "Qwen 4",
+      "labs": [
+        "qwen"
+      ],
+      "official": 0,
+      "press": 3,
+      "outlets": [
+        "Tech in Asia",
+        "TechNode",
+        "MLQ.ai",
+        "Unite.AI"
+      ],
+      "firstAt": "2026-12-30T05:56:00.000Z",
+      "lastAt": "2026-12-31T08:53:06.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5",
+      "lead": {
+        "kind": "press",
+        "id": "qwen:8d65c9fe047848"
+      },
+      "importance": 56
     },
     {
       "id": "zai:6bdda0b7cdee0d",
@@ -398,17 +444,23 @@
         "labs": []
       },
       {
+        "name": "Qwen 4",
+        "count": 3,
+        "prev": 1,
+        "labs": []
+      },
+      {
         "name": "Qwen 4 35B",
         "count": 3,
-        "prev": 3,
+        "prev": 2,
         "labs": []
       }
     ],
     "topics": [
       {
         "name": "coding",
-        "count": 22,
-        "prev": 29,
+        "count": 19,
+        "prev": 32,
         "labs": [
           "anthropic",
           "openai",
@@ -419,8 +471,8 @@
       },
       {
         "name": "agents",
-        "count": 14,
-        "prev": 26,
+        "count": 13,
+        "prev": 27,
         "labs": [
           "anthropic",
           "google-deepmind",
@@ -484,76 +536,6 @@
   },
   "unconfirmed": [
     {
-      "id": "qwen:c59aab2f1186e6",
-      "lab": "qwen",
-      "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5",
-      "outlets": [
-        "TestingCatalog AI News",
-        "عرب هاردوير",
-        "The Defiant",
-        "Arageek",
-        "GuruFocus"
-      ],
-      "reports": 5,
-      "at": "2026-12-30T10:13:34.000Z"
-    },
-    {
-      "id": "qwen:e69f098f48e123",
-      "lab": "qwen",
-      "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5",
-      "outlets": [
-        "Arageek",
-        "Brief IA",
-        "عرب هاردوير",
-        "The Defiant",
-        "GuruFocus"
-      ],
-      "reports": 5,
-      "at": "2026-12-30T10:13:34.000Z"
-    },
-    {
-      "id": "qwen:0a7f1df884bd84",
-      "lab": "qwen",
-      "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5",
-      "outlets": [
-        "UrduPoint",
-        "عرب هاردوير",
-        "The Defiant",
-        "GuruFocus"
-      ],
-      "reports": 4,
-      "at": "2026-12-30T10:13:34.000Z"
-    },
-    {
-      "id": "bytedance:67acab7bb5b04e",
-      "lab": "bytedance",
-      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUdaRzBQSlgtNnFkdzg4bVpFRDRuaE9DOTdneTlUMjAxREg4dEQyNnJrZGs0cENyRHUwZ1JKRHA1T21DR3FhUVdHenFJc05WWTczY2FZRnRJN0dKa3NCcHVYNVlpaDRpLTItcmcwa2MyZUpUT1dQN08xYmM5bC1rYmZwVEZFRVBXejZqaFRmc2hocGhhWDdpa2VwX1hOSEZLNUNyejMzaExZTFZBTWtkVGJGZ05mUQ?oc=5",
-      "outlets": [
-        "The Decoder",
-        "Crypto Briefing",
-        "Arageek"
-      ],
-      "reports": 3,
-      "at": "2026-12-30T14:46:24.000Z"
-    },
-    {
-      "id": "bytedance:9a6b5352192bfd",
-      "lab": "bytedance",
-      "title": "ByteDance Seed Formally Launches SeedWorld World Model With Programmable Control",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWHp2Mk1jTEVTdDRZdkp6T0NfeEhXaC15eS1pd0VEWWJfTG5Jb1ZHXzZ4VWQ0MXJQanhqT2kyNzh3WWlrVmNUdHhLODBMZWJpdy1GUmhBaDlqZzJ0ck13OVB1STJRTUJqVW9yMVFVY291NTRvbG4xQmNxTXBaT19ZdWhELW5HVk1tX3o1ZWxB?oc=5",
-      "outlets": [
-        "Pandaily",
-        "Crypto Briefing",
-        "TestingCatalog AI News"
-      ],
-      "reports": 3,
-      "at": "2026-12-30T07:28:43.000Z"
-    },
-    {
       "id": "qwen:0fae45f4adde27",
       "lab": "qwen",
       "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
@@ -564,42 +546,6 @@
       ],
       "reports": 2,
       "at": "2026-12-31T08:32:43.000Z"
-    },
-    {
-      "id": "qwen:588e00f656b71c",
-      "lab": "qwen",
-      "title": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
-      "outlets": [
-        "The Defiant",
-        "Emergent"
-      ],
-      "reports": 2,
-      "at": "2026-12-30T12:00:54.000Z"
-    },
-    {
-      "id": "qwen:54e514c433e6ec",
-      "lab": "qwen",
-      "title": "Alibaba launches Qwen-Image-3.5 with support for 500 image edits, multilingual text generation",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOblJIRm1NSnZ2QTRmT1VoTHB5UUNNUWpZalRrYjhTbkZuQmQtMnNWNmN4ZXh5Q2x2eXUxMWdXaVByVU1BMlpiclRqYktwV1pmUHhmLW9NcEJXZERLVFVXMEs5VmpwM3BiSDlKajE2Wm5jV2hsMmNEdFlJS3N5d25aT0V5QUFJYkpWbGU0ZWU4VElzbnRqdUU4b2VLLVpYWnJIVXhxWXFBNGFSeFVhX040ajR2cHZBakpYeWpzMWJTRFFDZXFEWmlsZEMzR0Q0X19vdVE?oc=5",
-      "outlets": [
-        "https://www.indiagazette.com/",
-        "The Tribune"
-      ],
-      "reports": 2,
-      "at": "2026-12-30T11:54:00.000Z"
-    },
-    {
-      "id": "qwen:044ead15ec57ba",
-      "lab": "qwen",
-      "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
-      "outlets": [
-        "MarkTechPost",
-        "Kingy AI"
-      ],
-      "reports": 2,
-      "at": "2026-12-30T10:43:15.000Z"
     }
   ]
 }

@@ -1,5 +1,47 @@
 [
   {
+    "id": "b562a79a91e407bb",
+    "modelId": "river/river-1-base",
+    "name": "River: River-1 Base",
+    "at": "2027-01-02T16:24:16.810Z",
+    "field": "prompt",
+    "from": 1,
+    "to": 0.5,
+    "change": -50
+  },
+  {
+    "id": "a429ab93222df3a7",
+    "modelId": "river/river-1-base",
+    "name": "River: River-1 Base",
+    "at": "2027-01-02T16:24:16.810Z",
+    "field": "completion",
+    "from": 5,
+    "to": 2.5,
+    "change": -50
+  },
+  {
+    "id": "c13be99813860e69",
+    "modelId": "google/gemma-4-26b-a4b-it",
+    "name": "Google: Gemma 4 26B A4B ",
+    "lab": "google-deepmind",
+    "at": "2027-01-02T16:24:16.810Z",
+    "field": "prompt",
+    "from": 0.0455,
+    "to": 0.032878,
+    "change": -27.7
+  },
+  {
+    "id": "e571047c7eaa8e7c",
+    "modelId": "google/gemma-4-26b-a4b-it",
+    "name": "Google: Gemma 4 26B A4B ",
+    "lab": "google-deepmind",
+    "at": "2027-01-02T16:24:16.810Z",
+    "field": "completion",
+    "from": 0.221,
+    "to": 0.120553,
+    "change": -45.5
+  },
+  {
     "id": "333a52c0e097e6de",
     "modelId": "mistralai/mistral-5-flash",
     "name": "Mistral: Mistral 5 Flash",
