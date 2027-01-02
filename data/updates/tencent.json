@@ -20,10 +20,10 @@
     "tags": [
       "multimodal"
     ],
-    "importance": 66,
+    "importance": 67,
     "contentHash": "ad88fd733bb4",
     "meta": {
-      "likes": 109,
+      "likes": 126,
       "downloads": 0,
       "repo": "tencent/Joi-C1-Avatar",
       "pipeline": "image-to-video",
@@ -116,7 +116,7 @@
     "importance": 79,
     "contentHash": "b21ddb76703b",
     "meta": {
-      "likes": 60,
+      "likes": 61,
       "downloads": 15871,
       "repo": "tencent/Qwen4-35B-A3B-DSpine2-b8",
       "pipeline": "text-generation",
@@ -148,7 +148,7 @@
     "importance": 62,
     "contentHash": "1d703fcdfec9",
     "meta": {
-      "likes": 34,
+      "likes": 35,
       "downloads": 496,
       "repo": "tencent/LIVoice-Simul-4B",
       "pipeline": "audio-to-audio",
@@ -334,10 +334,10 @@
       "agents",
       "coding"
     ],
-    "importance": 30,
+    "importance": 31,
     "contentHash": "9c0564ae89f5",
     "meta": {
-      "stars": 7,
+      "stars": 8,
       "repo": "Tencent-Hunyuan/InfraDev",
       "language": "Python"
     }
@@ -492,6 +492,38 @@
     }
   },
   {
+    "id": "8a80be9df1d250fa",
+    "lab": "tencent",
+    "title": "WeMM-Decision-9B",
+    "url": "https://huggingface.co/tencent/WeMM-Decision-9B",
+    "sourceId": "tencent-hf",
+    "sourceName": "Hugging Face · tencent",
+    "sourceType": "huggingface",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2026-11-20T07:38:26.000Z",
+    "firstSeenAt": "2027-01-02T06:42:26.799Z",
+    "updatedAt": "2026-11-20T07:38:26.000Z",
+    "excerpt": "image-text-to-text · license: apache-2.0",
+    "summary": "Tencent published the WeMM-Decision-9B model on Hugging Face for multimodal (image + text). License: apache-2.0.",
+    "benefit": "Weights are downloadable for self-hosting or fine-tuning — read the model card and license before production use.",
+    "summarySource": "template",
+    "category": "model",
+    "tags": [
+      "9B",
+      "multimodal"
+    ],
+    "importance": 58,
+    "contentHash": "7c130965cfc2",
+    "meta": {
+      "likes": 10,
+      "downloads": 43,
+      "repo": "tencent/WeMM-Decision-9B",
+      "pipeline": "image-text-to-text",
+      "license": "apache-2.0"
+    }
+  },
+  {
     "id": "2c88be3e0d7e346e",
     "lab": "tencent",
     "title": "WeMM-Decision-35B-A3B",
@@ -545,10 +577,10 @@
       "27B",
       "multimodal"
     ],
-    "importance": 59,
+    "importance": 60,
     "contentHash": "d1e353d96a30",
     "meta": {
-      "likes": 14,
+      "likes": 16,
       "downloads": 43,
       "repo": "tencent/WeMM-Decision-27B",
       "pipeline": "image-text-to-text",
@@ -962,7 +994,7 @@
     "importance": 66,
     "contentHash": "ecc4032f6b6f",
     "meta": {
-      "likes": 87,
+      "likes": 88,
       "downloads": 9415,
       "repo": "tencent/Hy-MT3-1.8B",
       "pipeline": "translation",

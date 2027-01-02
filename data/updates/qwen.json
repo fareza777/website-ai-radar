@@ -1,5 +1,64 @@
 [
   {
+    "id": "dcca6ad04cffed9d",
+    "lab": "qwen",
+    "title": "Qwen Code v0.36.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2027-01-02T05:56:24.000Z",
+    "firstSeenAt": "2027-01-02T06:42:26.799Z",
+    "updatedAt": "2027-01-02T05:56:24.000Z",
+    "excerpt": "Highlights Artifacts now queries the selected Managed workspace and clearly discloses local daemon scope and fallback reasons when Managed artifacts are unavailable. ( #23616 ) Managed drafts preserve worktree isolation and first-turn approval, Plan, and attachment choices, and switching away from a custom directory requires confirmation. ( #23609 ) The gateway marks silent Personal Workers offline, blocks new…",
+    "summary": "Alibaba Qwen shipped Qwen Code v0.36.1 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "25e1249e7474",
+    "meta": {
+      "version": "v0.36.1",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code"
+    }
+  },
+  {
+    "id": "0f2a41ec51c92aa9",
+    "lab": "qwen",
+    "title": "Qwen Code sdk-typescript v0.1.68",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.68",
+    "sourceId": "qwen-code",
+    "sourceName": "GitHub · QwenLM/qwen-code",
+    "sourceType": "github-releases",
+    "trust": "official",
+    "verified": true,
+    "publishedAt": "2027-01-02T05:07:20.000Z",
+    "firstSeenAt": "2027-01-02T06:42:26.799Z",
+    "updatedAt": "2027-01-02T05:07:20.000Z",
+    "excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.36.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.36.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.35.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version…",
+    "summary": "Alibaba Qwen shipped Qwen Code sdk-typescript v0.1.68 (patch release) on GitHub.",
+    "benefit": "Small update (fixes/improvements) — generally safe to upgrade; skim the changelog for behavior changes.",
+    "summarySource": "template",
+    "category": "developer",
+    "tags": [
+      "coding"
+    ],
+    "importance": 25,
+    "contentHash": "f8a9a5dbc5bb",
+    "meta": {
+      "version": "v0.1.68",
+      "semver": "patch",
+      "repo": "QwenLM/qwen-code",
+      "package": "sdk-typescript"
+    }
+  },
+  {
     "id": "f8b7094a4d6c00d5",
     "lab": "qwen",
     "title": "Qwen Code sdk-typescript v0.1.67",
@@ -1881,7 +1940,7 @@
     "importance": 95,
     "contentHash": "3185379331a5",
     "meta": {
-      "likes": 12842,
+      "likes": 12888,
       "downloads": 657885,
       "repo": "Qwen/Qwen4-35B-A3B",
       "pipeline": "image-text-to-text",

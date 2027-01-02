@@ -1,5 +1,115 @@
 [
   {
+    "id": "333a52c0e097e6de",
+    "modelId": "mistralai/mistral-5-flash",
+    "name": "Mistral: Mistral 5 Flash",
+    "lab": "mistral",
+    "at": "2027-01-02T06:42:26.799Z",
+    "field": "prompt",
+    "from": 0.084,
+    "to": 0.168,
+    "change": 100
+  },
+  {
+    "id": "277162651fc5f267",
+    "modelId": "mistralai/mistral-5-flash",
+    "name": "Mistral: Mistral 5 Flash",
+    "lab": "mistral",
+    "at": "2027-01-02T06:42:26.799Z",
+    "field": "completion",
+    "from": 0.24,
+    "to": 0.48,
+    "change": 100
+  },
+  {
+    "id": "81186517bc557f27",
+    "modelId": "mistralai/mistral-5-nano",
+    "name": "Mistral: Mistral 5 Nano",
+    "lab": "mistral",
+    "at": "2027-01-02T06:42:26.799Z",
+    "field": "prompt",
+    "from": 0.042,
+    "to": 0.084,
+    "change": 100
+  },
+  {
+    "id": "e4361666e59a72d3",
+    "modelId": "mistralai/mistral-5-nano",
+    "name": "Mistral: Mistral 5 Nano",
+    "lab": "mistral",
+    "at": "2027-01-02T06:42:26.799Z",
+    "field": "completion",
+    "from": 0.12,
+    "to": 0.24,
+    "change": 100
+  },
+  {
+    "id": "ac975f2e2b06315b",
+    "modelId": "google/gemini-3.8-flash",
+    "name": "Google: Gemini 3.8 Flash",
+    "lab": "google-deepmind",
+    "at": "2027-01-02T06:42:26.799Z",
+    "field": "prompt",
+    "from": 0.825,
+    "to": 1.65,
+    "change": 100
+  },
+  {
+    "id": "f16b11f6f47dcd02",
+    "modelId": "google/gemini-3.8-flash",
+    "name": "Google: Gemini 3.8 Flash",
+    "lab": "google-deepmind",
+    "at": "2027-01-02T06:42:26.799Z",
+    "field": "completion",
+    "from": 4.125,
+    "to": 8.25,
+    "change": 100
+  },
+  {
+    "id": "c77a66f595db0275",
+    "modelId": "google/gemini-3.7-flash",
+    "name": "Google: Gemini 3.7 Flash",
+    "lab": "google-deepmind",
+    "at": "2027-01-02T06:42:26.799Z",
+    "field": "prompt",
+    "from": 0.75,
+    "to": 1.5,
+    "change": 100
+  },
+  {
+    "id": "306fe509ff1b627d",
+    "modelId": "google/gemini-3.7-flash",
+    "name": "Google: Gemini 3.7 Flash",
+    "lab": "google-deepmind",
+    "at": "2027-01-02T06:42:26.799Z",
+    "field": "completion",
+    "from": 3.75,
+    "to": 7.5,
+    "change": 100
+  },
+  {
+    "id": "55052c726c426835",
+    "modelId": "google/gemini-3.6-flash",
+    "name": "Google: Gemini 3.6 Flash",
+    "lab": "google-deepmind",
+    "at": "2027-01-02T06:42:26.799Z",
+    "field": "prompt",
+    "from": 0.75,
+    "to": 1.5,
+    "change": 100
+  },
+  {
+    "id": "649303187dea7433",
+    "modelId": "google/gemini-3.6-flash",
+    "name": "Google: Gemini 3.6 Flash",
+    "lab": "google-deepmind",
+    "at": "2027-01-02T06:42:26.799Z",
+    "field": "completion",
+    "from": 3.75,
+    "to": 7.5,
+    "change": 100
+  },
+  {
     "id": "af36b0e83fddd6d0",
     "modelId": "qwen/qwen3.6-27b",
     "name": "Qwen: Qwen3.6 27B",
